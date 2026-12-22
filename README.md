@@ -1,26 +1,53 @@
-# Campus Bulk · Swiggy Food for Thought 2.0
+# Campus Bulk
 
-[Final presentation](submission/finalized%20ppt.pdf) · [Three-person recording script and PDF review](submission/Recording-guide.html)
+**Bulk meal ordering for college societies on Swiggy.** A team entry for the Swiggy Food for Thought 2.0 case competition.
 
-The prototype follows the 65-person TechFest example in the final PDF. Earlier HTML decks remain in submission for reference.
+## The problem
 
-**Due 22 December 2026 at 11:59 pm IST.** [Submission checklist](submission/checklist.md) · [Official form](https://tally.so/r/o9RLeO) · [Competition rules](https://www.foodforthoughtchallenge.in/)
+Student societies regularly order food for 30–150 people, and the organiser usually pays out of pocket and waits to be repaid. In a survey of 93 society members at NMIMS Mumbai, SIBM Pune and NMIMS Navi Mumbai:
 
-## Start here
+- 68% had paid personally or waited more than 14 days to be reimbursed
+- 72% said their events had 30–150 attendees, and the median was 7 events a year
+- 80% ordered mainly offline, from a caterer, canteen or restaurant directly
+- 63% said a GST invoice was mandatory
 
-| Location | What to use |
+## The idea
+
+An organiser describes the event once: date, venue, headcount, veg split and budget per head. Campus Bulk shows only the kitchens that can handle the order, with an all-in quote. A faculty coordinator approves the quote, accounts confirms the final spend, and the college pays from society funds through Swiggy. The food arrives in one delivery during the kitchen's quiet afternoon hours, and the society gets a bill in its own name.
+
+## Prototype
+
+The demo follows one 65-person TechFest order from start to finish: find kitchens, compare quotes, get approval, confirm funds, lock the order, track delivery and view the invoice.
+
+- **Hosted:** a static version runs in the browser. Your progress is stored in your browser only.
+- **Local:** a Python server with the same flow, plus restaurant search and menu results saved from the [Swiggy MCP](https://mcp.swiggy.com/builders/).
+
+### Run locally
+
+You need Python 3.9 or later. There are no other dependencies.
+
+```sh
+python3 prototype/server.py
+```
+
+Then open <http://127.0.0.1:8420>. To run the tests:
+
+```sh
+cd prototype && python3 -B -m unittest test_flow
+```
+
+See [prototype/README.md](prototype/README.md) for a step-by-step walkthrough.
+
+## Repository layout
+
+| Path | Contents |
 |---|---|
-| [submission](submission/) | Checklist and destination for the final PDF, video link and receipt |
-| [case](case/) | [Current team brief](case/brief.md), [survey findings](case/survey-findings.md), [assumptions](case/assumptions.md) and [competition research](case/food-for-thought-research.md) |
-| [Original concept](case/concept/campus-bulk.html) and [survey workbook](case/survey/responses.xlsx) | The two files originally named “Document from Paritosh Taose” in Final Idea and Files from shruti |
-| [prototype](prototype/README.md) | App and [three-speaker recording script](submission/Recording-guide.html) |
-| [archive](archive/) | Earlier ideas, two reviews, economics models and the unused synthetic review tool. The team brief takes priority over earlier recommendations. |
-| [swiggy-mcp](swiggy-mcp/) and [builder.md](builder.md) | Private tools and saved data. Keep both here because the app reads them from these paths. |
+| [`prototype/`](prototype/) | The app: local server (`server.py`, `logic.py`), static frontend and the hosted build |
+| [`submission/`](submission/) | Final presentation and slide decks |
+| [`case/`](case/) | Team brief, survey findings, assumptions and the anonymised survey responses |
+| [`swiggy-mcp/`](swiggy-mcp/) | A small command-line client for the Swiggy MCP and the saved results the prototype uses |
+| [`archive/`](archive/) | Earlier ideas and analyses, kept for reference |
 
-## Run the demo
+## Disclaimer
 
-From this folder run `python3 prototype/server.py`, then open [the local app](http://127.0.0.1:8420). Choose **Start over** before recording. Stop with Ctrl+C.
-
-The default walkthrough uses Dabba Garam at ₹165 for 65 meals, totalling ₹10,725. The demo handover code is 4821. See the recording guide for cues and exceptions.
-
-Keep the project private. The folder includes account and address data. Share only the required entry materials with judges.
+This is a student concept. It is not made or endorsed by Swiggy. Prices, capacity, approvals, tracking and invoices in the demo are illustrative. The app cannot place orders, take payments or issue tax invoices.
