@@ -1,0 +1,138 @@
+{
+  "html_claimed_basket": {
+    "singles": 888,
+    "multipack": 744,
+    "saved": 144,
+    "pct": 16.22,
+    "per_student": 36.0
+  },
+  "live_realistic_basket": {
+    "items": [
+      {
+        "item": "Maggi 2-Min Noodles (420g x 2 = 840g)",
+        "singles": 158,
+        "multipack": 156,
+        "note": "Live: \u20b979 x 2 vs \u20b9156 (1.3%)"
+      },
+      {
+        "item": "Dettol Original Soap (400g = 4 bars)",
+        "singles": 164,
+        "multipack": 164,
+        "note": "Live: Smallest SKU is ALREADY 4-pack (0.0% incremental)"
+      },
+      {
+        "item": "Britannia Good Day Butter (150g x 3)",
+        "singles": 75,
+        "multipack": 75,
+        "note": "Live: \u20b925 x 3 vs \u20b975 (0.0%)"
+      },
+      {
+        "item": "Real Mixed Fruit Juice (1L x 2)",
+        "singles": 234,
+        "multipack": 231,
+        "note": "Live: \u20b9117 x 2 vs \u20b9231 (1.3%)"
+      },
+      {
+        "item": "Coca-Cola 300ml Can (x 4)",
+        "singles": 180,
+        "multipack": 176,
+        "note": "Live: \u20b945 x 4 vs \u20b9176 (2.2%)"
+      },
+      {
+        "item": "Parle-G Glucose (250g x 3)",
+        "singles": 90,
+        "multipack": 90,
+        "note": "Live: \u20b930 x 3 vs \u20b990 (0.0%)"
+      }
+    ],
+    "singles": 901,
+    "multipack": 892,
+    "saved": 9,
+    "pct": 1.0,
+    "per_student": 2.25
+  },
+  "live_cherry_picked_basket": {
+    "items": [
+      {
+        "item": "Maggi 2-Min Noodles (280g x 4 vs 560g x 2)",
+        "singles": 240,
+        "multipack": 216,
+        "note": "Live: +10.0%"
+      },
+      {
+        "item": "Hide & Seek Choco Chip (100g x 4 vs 200g x 2)",
+        "singles": 100,
+        "multipack": 80,
+        "note": "Live: +20.0%"
+      },
+      {
+        "item": "Coca-Cola Zero 750ml (x 4)",
+        "singles": 148,
+        "multipack": 124,
+        "note": "Live: +16.2%"
+      },
+      {
+        "item": "Real Activ Cranberry 1L (x 2)",
+        "singles": 320,
+        "multipack": 275,
+        "note": "Live: +14.1%"
+      }
+    ],
+    "singles": 808,
+    "multipack": 695,
+    "saved": 113,
+    "pct": 13.99,
+    "per_student": 28.25
+  },
+  "five_baselines_total_landed_cost": {
+    "1a_four_individual_orders_no_swiggy_one": {
+      "goods": 901,
+      "fees": 140,
+      "total": 1041,
+      "per_student": 260.25
+    },
+    "1b_four_individual_orders_with_swiggy_one": {
+      "goods": 901,
+      "fees": 40,
+      "total": 941,
+      "per_student": 235.25
+    },
+    "2_one_manual_shared_cart_singles_swiggy_one": {
+      "goods": 901,
+      "fees": 10,
+      "total": 911,
+      "per_student": 227.75,
+      "note": "Students ALREADY do this manually on WhatsApp/one phone! Saves \u20b930 (with One) or \u20b9130 (no One) vs 4 orders WITHOUT multipack matching."
+    },
+    "3_shared_cart_plus_maxxsaver_topup_to_999": {
+      "goods": 901,
+      "fees": 10,
+      "est_discount": -60,
+      "total": 851,
+      "per_student": 212.75,
+      "note": "Adding \u20b998 of essentials triggers existing Instamart Maxxsaver (>=\u20b9999), saving ~\u20b950-75 automatically."
+    },
+    "4_proposed_bulk_buy_multipack_realistic_live": {
+      "goods": 892,
+      "fees": 10,
+      "total": 902,
+      "per_student": 225.5,
+      "incremental_saving_vs_manual_shared_cart_total": 9,
+      "incremental_saving_vs_manual_shared_cart_per_student": 2.25
+    },
+    "4b_proposed_bulk_buy_cherry_picked_live": {
+      "goods_singles": 808,
+      "goods_multipack": 695,
+      "fees": 10,
+      "total": 705,
+      "per_student": 176.25,
+      "incremental_saving_vs_manual_shared_cart_total": 113,
+      "incremental_saving_vs_manual_shared_cart_per_student": 28.25
+    },
+    "5_offline_kirana_dmart_proxy": {
+      "goods_est_kirana_mrp": 946,
+      "goods_est_dmart": 811,
+      "note": "Proxy benchmark (not MCP-verified): Kirana sells at MRP (0 fee, instant); D-Mart cheaper by ~5-10% on bulk but requires \u20b960-100 travel + 45-60 min."
+    }
+  }
+}

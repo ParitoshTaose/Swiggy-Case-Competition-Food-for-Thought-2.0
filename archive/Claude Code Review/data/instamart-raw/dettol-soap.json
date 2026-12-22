@@ -1,0 +1,1615 @@
+{
+  "query": "dettol soap",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+      "brand": "Dettol",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "QCCP7N4V4R",
+          "skuId": "QJ0H8AYVD5",
+          "quantityDescription": "400 g",
+          "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+          "brandName": "Dettol",
+          "price": {
+            "mrp": 178,
+            "offerPrice": 164,
+            "unitLevelPrice": "41/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/449261f6-efc3-4af1-a59c-49ed041aaf2a_QCCP7N4V4R_MN_11022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "6.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "JI9OTINXMJ",
+      "parentProductId": "OC0Q4GQMNA",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Dettol Skincare Moisturizing Beauty Bathing Soap",
+      "brand": "Dettol",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "HM3ZIWNSO9",
+          "skuId": "RGQI4Z9NMI",
+          "quantityDescription": "400 g",
+          "displayName": "Dettol Skincare Moisturizing Beauty Bathing Soap",
+          "brandName": "Dettol",
+          "price": {
+            "mrp": 156,
+            "offerPrice": 145,
+            "unitLevelPrice": "36.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/afcc76b8-42f1-44ee-bdcf-3b7a289382b2_HM3ZIWNSO9_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "VYVTRPBVF5",
+      "parentProductId": "FHKBQNUEHI",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Dettol Lime Fresh Bathing Soap Bar with 12hr Freshness",
+      "brand": "Dettol",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "0BKZQS5G6U",
+          "skuId": "Y0ADL8ZTVS",
+          "quantityDescription": "400 g",
+          "displayName": "Dettol Lime Fresh Bathing Soap Bar with 12hr Freshness",
+          "brandName": "Dettol",
+          "price": {
+            "mrp": 156,
+            "offerPrice": 141,
+            "unitLevelPrice": "35.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/f367164c-a9c2-4fc3-a43d-a51a295a7705_0BKZQS5G6U_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "QXXTLZ0Q0T",
+      "parentProductId": "KUBZU2JRGH",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+      "brand": "Dettol",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "UIX6DNQ6A1",
+          "skuId": "8198CBX9Z4",
+          "quantityDescription": "625 g",
+          "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+          "brandName": "Dettol",
+          "price": {
+            "mrp": 312,
+            "offerPrice": 289,
+            "unitLevelPrice": "46.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/bae41491-a856-4d42-b200-823b7155cabe_UIX6DNQ6A1_MN_11022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "1.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "SCDHACRKP7",
+      "parentProductId": "Q8OXHERZ79",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Dettol Icy Cool Bathing Soap Bar With 3x intense cooling  (Pack of 4)",
+      "brand": "Dettol",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "513QTAIPS4",
+          "skuId": "3BHYLOGI6C",
+          "quantityDescription": "400 g",
+          "displayName": "Dettol Icy Cool Bathing Soap Bar With 3x intense cooling  (Pack of 4)",
+          "brandName": "Dettol",
+          "price": {
+            "mrp": 178,
+            "offerPrice": 166,
+            "unitLevelPrice": "41.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/86acfddd-dd52-4af3-9cf0-b703495a0136_513QTAIPS4_MN_11022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "T2D05EF88L",
+      "parentProductId": "UAOBUSX6KE",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Dettol Cologne Fresh Bathing Soap Bar with 12hr Freshness",
+      "brand": "Dettol",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "0TR8KXHCHU",
+          "skuId": "LHXBF3WCFK",
+          "quantityDescription": "400 g",
+          "displayName": "Dettol Cologne Fresh Bathing Soap Bar with 12hr Freshness",
+          "brandName": "Dettol",
+          "price": {
+            "mrp": 149,
+            "offerPrice": 135,
+            "unitLevelPrice": "33.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/eeba6fc4-4f42-4723-91f9-c1502b35f28d_0TR8KXHCHU_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "DKGV39BTFH",
+      "parentProductId": "VSNP14J81V",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+      "brand": "Dettol",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "VW5BSCI4CN",
+          "skuId": "9F1VJRQH9Z",
+          "quantityDescription": "750 g",
+          "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+          "brandName": "Dettol",
+          "price": {
+            "mrp": 290,
+            "offerPrice": 268,
+            "unitLevelPrice": "35.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/3e92c9a8-a96c-4f83-b1f6-c12e2652a4fc_VW5BSCI4CN_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "3BYIK3YGMX",
+      "parentProductId": "OC0Q4GQMNA",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+      "brand": "Dettol",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "QCCP7N4V4R",
+          "skuId": "QJ0H8AYVD5",
+          "quantityDescription": "400 g",
+          "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+          "brandName": "Dettol",
+          "price": {
+            "mrp": 178,
+            "offerPrice": 164,
+            "unitLevelPrice": "41/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/449261f6-efc3-4af1-a59c-49ed041aaf2a_QCCP7N4V4R_MN_11022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "6.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "JI9OTINXMJ",
+      "parentProductId": "OC0Q4GQMNA",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Dettol Icy Cool Bathing Soap Bar With 3x intense cooling (Pack of 5)",
+      "brand": "Dettol",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "4LD8UBD89U",
+          "skuId": "F3ZSF88N29",
+          "quantityDescription": "750 g",
+          "displayName": "Dettol Icy Cool Bathing Soap Bar With 3x intense cooling (Pack of 5)",
+          "brandName": "Dettol",
+          "price": {
+            "mrp": 290,
+            "offerPrice": 274,
+            "unitLevelPrice": "36.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/739114d6-f944-4fbe-8864-37b9ca24d1fb_4LD8UBD89U_MN_11022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "637"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "FGGT7L43W4",
+      "parentProductId": "NUXC84W1BX",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Dettol Lime Fresh Bathing Soap Bar with 12hr Freshness",
+      "brand": "Dettol",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "0BKZQS5G6U",
+          "skuId": "Y0ADL8ZTVS",
+          "quantityDescription": "400 g",
+          "displayName": "Dettol Lime Fresh Bathing Soap Bar with 12hr Freshness",
+          "brandName": "Dettol",
+          "price": {
+            "mrp": 156,
+            "offerPrice": 141,
+            "unitLevelPrice": "35.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/f367164c-a9c2-4fc3-a43d-a51a295a7705_0BKZQS5G6U_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "QXXTLZ0Q0T",
+      "parentProductId": "KUBZU2JRGH",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+      "brand": "Dettol",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "QX8D9UD3QT",
+          "skuId": "RFKQW9UVN3",
+          "quantityDescription": "900 g",
+          "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+          "brandName": "Dettol",
+          "price": {
+            "mrp": 440,
+            "offerPrice": 330,
+            "unitLevelPrice": "36.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/46ae1f36-85c7-4061-bd68-0530a1759024_QX8D9UD3QT_MN_11022026.png",
+          "rating": {
+            "value": "4.4",
+            "count": "384"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "MKX0Q6QHDJ",
+      "parentProductId": "8K9ZGE02AS",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Dettol Lime Fresh Bathing Soap Bar with 12hr Freshness",
+      "brand": "Dettol",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "Y4VLQL64T4",
+          "skuId": "C6MZ2BXRCI",
+          "quantityDescription": "750 g",
+          "displayName": "Dettol Lime Fresh Bathing Soap Bar with 12hr Freshness",
+          "brandName": "Dettol",
+          "price": {
+            "mrp": 380,
+            "offerPrice": 331,
+            "unitLevelPrice": "44.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/740a3985-bd06-485c-b2c7-2198458d8e53_Y4VLQL64T4_MN_11022026.png",
+          "rating": {
+            "value": "4.3",
+            "count": "254"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "TXDTIWWQ13",
+      "parentProductId": "KUBZU2JRGH",
+      "isPromoted": false
+    }
+  ],
+  "similarProducts": [
+    {
+      "displayName": "Cinthol Original Soap",
+      "brand": "Cinthol",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "8H80HXE1B3",
+          "skuId": "AZJNIXR2CP",
+          "quantityDescription": "100 g",
+          "displayName": "Cinthol Original Soap",
+          "brandName": "Cinthol",
+          "price": {
+            "mrp": 45,
+            "offerPrice": 45,
+            "unitLevelPrice": "45/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/3851956a-b143-4d2c-825d-dc4e42f6f984_8H80HXE1B3_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 9,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "U8NMHF0UAT",
+      "parentProductId": "Q25ACNE0WS",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Mysore Sandal Soap",
+      "brand": "Mysore Sandal",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "8ZC4Z0SXF9",
+          "skuId": "P7XQF7OHW7",
+          "quantityDescription": "75 g",
+          "displayName": "Mysore Sandal Soap",
+          "brandName": "Mysore Sandal",
+          "price": {
+            "mrp": 42,
+            "offerPrice": 42,
+            "unitLevelPrice": "56/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/ccd6b458-f523-411f-ba8e-9532c569eec4_8ZC4Z0SXF9_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "44.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "NEU72H8Q4L",
+      "parentProductId": "W220RU225W",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Medimix Classic Ayurvedic Soap | 18 Herbs",
+      "brand": "Medimix Ayurvedic",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "AH3F84FG9V",
+          "skuId": "945ZYQSN3Y",
+          "quantityDescription": "125 g x 3",
+          "displayName": "Medimix Classic Ayurvedic Soap | 18 Herbs",
+          "brandName": "Medimix Ayurvedic",
+          "price": {
+            "mrp": 165,
+            "offerPrice": 156,
+            "unitLevelPrice": "41.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/17/6aaae02b-bff1-4903-97b0-ae1df6ccd39f_570_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "A5UIRHOBWR",
+          "skuId": "03J0TWTSP1",
+          "quantityDescription": "125 g x 2",
+          "displayName": "Medimix Classic Ayurvedic Soap | 18 Herbs",
+          "brandName": "Medimix Ayurvedic",
+          "price": {
+            "mrp": 110,
+            "offerPrice": 104,
+            "unitLevelPrice": "41.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/17/6aaae02b-bff1-4903-97b0-ae1df6ccd39f_570_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "RT1Y4YVXKM",
+          "skuId": "W3A18A5Q5V",
+          "quantityDescription": "125 g",
+          "displayName": "Medimix Classic Ayurvedic Soap | 18 Herbs",
+          "brandName": "Medimix Ayurvedic",
+          "price": {
+            "mrp": 55,
+            "offerPrice": 52,
+            "unitLevelPrice": "41.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/17/6aaae02b-bff1-4903-97b0-ae1df6ccd39f_570_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "VMWKZRWTP9",
+      "parentProductId": "0GQFLBQI5Z",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Dove Cream Beauty Bathing Bar",
+      "brand": "Dove",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "301Y3POLCZ",
+          "skuId": "BYWDYMM46C",
+          "quantityDescription": "100 g",
+          "displayName": "Dove Cream Beauty Bathing Bar",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 65,
+            "offerPrice": 59,
+            "unitLevelPrice": "59/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/10/b437bc86-9f28-4d97-b443-b7bf6a4a8045_79049_b5073595-7cc0-479e-b3a8-546a0e867fb3.png",
+          "rating": {
+            "value": "4.6",
+            "count": "5.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "ZWIKJLG7Q4",
+      "parentProductId": "7N9O93QFCF",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Hamam 100% Pure Neem Oil Soap",
+      "brand": "Hamam",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "WBY3FASB7J",
+          "skuId": "FDIPCH9QJN",
+          "quantityDescription": "100 g x 3",
+          "displayName": "Hamam 100% Pure Neem Oil Soap",
+          "brandName": "Hamam",
+          "price": {
+            "mrp": 126,
+            "offerPrice": 126,
+            "unitLevelPrice": "42/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/20/edf9fb0a-83aa-4744-a53c-c3de9c6f2844_mn_bg_removed_AL10_140e66f8-d850-4b86-898b-2663ce5b5a41.png",
+          "rating": {
+            "value": "4.5",
+            "count": "7.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "XIHY9A2GT7",
+          "skuId": "UMS5BV7XYS",
+          "quantityDescription": "150 g",
+          "displayName": "Hamam 100% Pure Neem Oil Soap",
+          "brandName": "Hamam",
+          "price": {
+            "mrp": 58,
+            "offerPrice": 58,
+            "unitLevelPrice": "38.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/3/b251302c-b0a6-4918-b58c-2890f7bf2d04_35532_1_MN_ac8be1f7-b57d-45fa-8c43-6b3dfcc3979d.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "7.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "Z23X5YRWFR",
+          "skuId": "80BLBGRVAJ",
+          "quantityDescription": "100 g",
+          "displayName": "Hamam 100% Pure Neem Oil Soap",
+          "brandName": "Hamam",
+          "price": {
+            "mrp": 42,
+            "offerPrice": 42,
+            "unitLevelPrice": "42/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/20/edf9fb0a-83aa-4744-a53c-c3de9c6f2844_mn_bg_removed_AL10_140e66f8-d850-4b86-898b-2663ce5b5a41.png",
+          "rating": {
+            "value": "4.5",
+            "count": "7.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "FLP3RNZSLP",
+          "skuId": "1FZSTTZGDU",
+          "quantityDescription": "150 g x 3",
+          "displayName": "Hamam 100% Pure Neem Oil Soap",
+          "brandName": "Hamam",
+          "price": {
+            "mrp": 174,
+            "offerPrice": 174,
+            "unitLevelPrice": "38.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/3/b251302c-b0a6-4918-b58c-2890f7bf2d04_35532_1_MN_ac8be1f7-b57d-45fa-8c43-6b3dfcc3979d.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "7.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "X0YHQ33I7P",
+      "parentProductId": "1JOEXY4O30",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Cinthol Cool Bath Soap 100g & Cinthol Original Soap 100g",
+      "brand": "Cinthol",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "96UCU219HC",
+          "skuId": "UC3RO0FM3P",
+          "quantityDescription": "1 combo",
+          "displayName": "Cinthol Cool Bath Soap 100g & Cinthol Original Soap 100g",
+          "brandName": "Cinthol",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 90
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/16/abe53b24-150d-4630-b204-639329aad672_96UCU219HC.png",
+          "rating": {
+            "value": "4.5",
+            "count": "6.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "73AT57QFXY",
+          "skuId": "L5H73J9GH6",
+          "quantityDescription": "100 g",
+          "displayName": "Cinthol Cool Bath Soap 100g & Cinthol Original Soap 100g",
+          "brandName": "Cinthol",
+          "price": {
+            "mrp": 45,
+            "offerPrice": 45,
+            "unitLevelPrice": "45/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/6ab52f41-dcae-4fc2-bb65-298deb3858b1_73AT57QFXY_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "6.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "GMH3ZEAZWB",
+      "parentProductId": "JADD5Y549U",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Himalaya Neem & Turmeric Soap",
+      "brand": "Himalaya",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "2XCN212IPV",
+          "skuId": "KDPJZWFA0Z",
+          "quantityDescription": "125 g",
+          "displayName": "Himalaya Neem & Turmeric Soap",
+          "brandName": "Himalaya",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 51,
+            "unitLevelPrice": "40.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/22/24640fcd-4f2a-46d0-b633-bcef61751da1_01_MN_0f8ea5ac-41b0-4082-9ccd-5613b8c898d5.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "1.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "S4H29B8L11",
+          "skuId": "3WPPUO3BAO",
+          "quantityDescription": "125 g x 3",
+          "displayName": "Himalaya Neem & Turmeric Soap",
+          "brandName": "Himalaya",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 153,
+            "unitLevelPrice": "40.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/22/24640fcd-4f2a-46d0-b633-bcef61751da1_01_MN_0f8ea5ac-41b0-4082-9ccd-5613b8c898d5.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "1.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        },
+        {
+          "spinId": "Q7S5B2B3DP",
+          "skuId": "GHADIGCGPA",
+          "quantityDescription": "125 g x 2",
+          "displayName": "Himalaya Neem & Turmeric Soap",
+          "brandName": "Himalaya",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 102,
+            "unitLevelPrice": "40.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/22/24640fcd-4f2a-46d0-b633-bcef61751da1_01_MN_0f8ea5ac-41b0-4082-9ccd-5613b8c898d5.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "1.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "XOTLQHFX01",
+      "parentProductId": "WZXVHKP7AY",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Pears Moisturising Bathing Bar Soap with Glycerine Pure & Gentle - For Golden Glow",
+      "brand": "Pears",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "Y3Y1U9KB4V",
+          "skuId": "TAZM1PZOB3",
+          "quantityDescription": "625 g",
+          "displayName": "Pears Moisturising Bathing Bar Soap with Glycerine Pure & Gentle - For Golden Glow",
+          "brandName": "Pears",
+          "price": {
+            "mrp": 401,
+            "offerPrice": 265,
+            "unitLevelPrice": "42.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/4/5abdcd26-657a-414d-be4b-7c17b7a8553a_16984_1.png",
+          "rating": {
+            "value": "4.7",
+            "count": "3.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "A6GPK013L9",
+      "parentProductId": "0EYYQATS1L",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Parachute Pure Coconut Oil",
+      "brand": "Parachute",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "B7SBVPX9B3",
+          "skuId": "1W3MPG5Q4D",
+          "quantityDescription": "100 ml",
+          "displayName": "Parachute Pure Coconut Oil",
+          "brandName": "Parachute",
+          "price": {
+            "mrp": 65,
+            "offerPrice": 58,
+            "unitLevelPrice": "0.6/ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/4f6ac3bc-bac0-4670-bdbd-164143431b5d_B7SBVPX9B3_MN_11022026.png",
+          "rating": {
+            "value": "4.4",
+            "count": "24.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "1283HKNFGM",
+      "parentProductId": "W9ZB61S3VF",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Dettol Body Wash and Shower Gel, Icy Cool",
+      "brand": "Dettol",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "PYGX0TI8JF",
+          "skuId": "NLVJ4KH2HK",
+          "quantityDescription": "250 ml",
+          "displayName": "Dettol Body Wash and Shower Gel, Icy Cool",
+          "brandName": "Dettol",
+          "price": {
+            "mrp": 129,
+            "offerPrice": 103,
+            "unitLevelPrice": "41.2/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/f3d21595-b078-4b24-a351-88523a6dc95c_PYGX0TI8JF_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "A45RVGFXYX",
+      "parentProductId": "XZX41OKVAH",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Godrej No.1 Lime and Aloe Vera Bathing Soap With Natural Ingredients (4+1) Free",
+      "brand": "Godrej No.1",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "5U11PPDL0O",
+          "skuId": "NCCTRSAB53",
+          "quantityDescription": "500 g",
+          "displayName": "Godrej No.1 Lime and Aloe Vera Bathing Soap With Natural Ingredients (4+1) Free",
+          "brandName": "Godrej No.1",
+          "price": {
+            "mrp": 125,
+            "offerPrice": 125,
+            "unitLevelPrice": "25/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/15/87cf6a41-29c9-40c8-9b3c-8df6de78f40b_5U11PPDL0O_1_AL1_3a133f30-ca07-4fa8-996f-b25413036fb1.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "10.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "382RGMKPL1",
+          "skuId": "VRMMT0A2K9",
+          "quantityDescription": "500 g x 5",
+          "displayName": "Godrej No.1 Lime and Aloe Vera Bathing Soap With Natural Ingredients (4+1) Free",
+          "brandName": "Godrej No.1",
+          "price": {
+            "mrp": 625,
+            "offerPrice": 625,
+            "unitLevelPrice": "25/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/15/87cf6a41-29c9-40c8-9b3c-8df6de78f40b_5U11PPDL0O_1_AL1_3a133f30-ca07-4fa8-996f-b25413036fb1.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "10.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "ZFRQZHQHZF",
+      "parentProductId": "TKOLY8CW1U",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Mysore Sandal Soap",
+      "brand": "Mysore Sandal",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "LYEJKHA2LD",
+          "skuId": "UUW0DC7OS9",
+          "quantityDescription": "125 g",
+          "displayName": "Mysore Sandal Soap",
+          "brandName": "Mysore Sandal",
+          "price": {
+            "mrp": 69,
+            "offerPrice": 69,
+            "unitLevelPrice": "55.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/5c0d5cc2-7cb2-4def-b61a-94a1086e0af4_LYEJKHA2LD_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "11.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "EZJMAQCSRW",
+      "parentProductId": "W220RU225W",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Himalaya Almond & Rose Soap",
+      "brand": "Himalaya",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "0X2GQI0OPF",
+          "skuId": "F41PZYK1N7",
+          "quantityDescription": "1 combo",
+          "displayName": "Himalaya Almond & Rose Soap",
+          "brandName": "Himalaya",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 102
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/16/687df0d0-8844-4d88-bc5d-eb9e3d2c2290_0X2GQI0OPF.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "ZDKX7XIU29",
+          "skuId": "F8B9NH8J5W",
+          "quantityDescription": "125 g x 2",
+          "displayName": "Himalaya Almond & Rose Soap",
+          "brandName": "Himalaya",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 102,
+            "unitLevelPrice": "40.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/d279d025-a946-44ce-b6f7-12c3c4076eb1_C2SO6SO116_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "C2SO6SO116",
+          "skuId": "UMP35X2ZA5",
+          "quantityDescription": "125 g",
+          "displayName": "Himalaya Almond & Rose Soap",
+          "brandName": "Himalaya",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 51,
+            "unitLevelPrice": "40.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/d279d025-a946-44ce-b6f7-12c3c4076eb1_C2SO6SO116_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "49OK1UFCGF",
+          "skuId": "JAH3LN8BBV",
+          "quantityDescription": "125 g x 3",
+          "displayName": "Himalaya Almond & Rose Soap",
+          "brandName": "Himalaya",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 153,
+            "unitLevelPrice": "40.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/d279d025-a946-44ce-b6f7-12c3c4076eb1_C2SO6SO116_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "IZSIJWBVHL",
+      "parentProductId": "EOSIH0SNK4",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Medimix Ayurvedic Soap With 18 Herbs",
+      "brand": "Medimix Ayurvedic",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "RJIKJQUGMP",
+          "skuId": "0DNMF3JDO0",
+          "quantityDescription": "375 g",
+          "displayName": "Medimix Ayurvedic Soap With 18 Herbs",
+          "brandName": "Medimix Ayurvedic",
+          "price": {
+            "mrp": 155,
+            "offerPrice": 147,
+            "unitLevelPrice": "39.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/7/67eae3e4-f69a-4bcd-936f-fa751330fbe5_mn_bg_removed_AL4_8614d10b-eba9-457c-8ac8-ad634d1ad5d1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "J14KVHQ0NZ",
+      "parentProductId": "U6KGNTPJT4",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Fiama Skin Barrier Strengthening Moisturizing Soap Bar Japanese Hokkaido Milk &Acai Berry",
+      "brand": "Fiama",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "2GDQJ6WK5E",
+          "skuId": "7N4UFDLSAC",
+          "quantityDescription": "125 g",
+          "displayName": "Fiama Skin Barrier Strengthening Moisturizing Soap Bar Japanese Hokkaido Milk &Acai Berry",
+          "brandName": "Fiama",
+          "price": {
+            "mrp": 85,
+            "offerPrice": 72,
+            "unitLevelPrice": "57.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/16/763e5e42-1f18-411b-a61e-3fb19c872524_846799_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "4.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "Y9AFYHCGYH",
+      "parentProductId": "HP2G94WVZN",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Liril Lime Bathing Bar | All Day Freshness | Pack of 4 (4 x 125g)",
+      "brand": "Liril",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "GHMPHVN0UB",
+          "skuId": "1TK2YCOCCR",
+          "quantityDescription": "500 g",
+          "displayName": "Liril Lime Bathing Bar | All Day Freshness | Pack of 4 (4 x 125g)",
+          "brandName": "Liril",
+          "price": {
+            "mrp": 236,
+            "offerPrice": 149,
+            "unitLevelPrice": "29.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/16/3032b67c-be5f-46eb-a7fc-2c314d54e9bc_5421_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "5.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "RQIQW56H9X",
+      "parentProductId": "TDG87WOUXW",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Medimix Ayurvedic Natural Glycerine Soap",
+      "brand": "Medimix Ayurvedic",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "D24H06OHXX",
+          "skuId": "QHNG9A4JRC",
+          "quantityDescription": "125 g x 3",
+          "displayName": "Medimix Ayurvedic Natural Glycerine Soap",
+          "brandName": "Medimix Ayurvedic",
+          "price": {
+            "mrp": 225,
+            "offerPrice": 201,
+            "unitLevelPrice": "53.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/7/edca2e9b-8bb7-41a0-b0e6-cc0012754e80_4266_1_8a1ddd36-f248-493d-b19f-53f5cb0197a7.png",
+          "rating": {
+            "value": "4.6",
+            "count": "362"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "RYSECCV9VO",
+          "skuId": "644BK2D7PD",
+          "quantityDescription": "125 g",
+          "displayName": "Medimix Ayurvedic Natural Glycerine Soap",
+          "brandName": "Medimix Ayurvedic",
+          "price": {
+            "mrp": 75,
+            "offerPrice": 67,
+            "unitLevelPrice": "53.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/7/edca2e9b-8bb7-41a0-b0e6-cc0012754e80_4266_1_8a1ddd36-f248-493d-b19f-53f5cb0197a7.png",
+          "rating": {
+            "value": "4.6",
+            "count": "362"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "0CNE186OLE",
+      "parentProductId": "AGQ9BAYCDF",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Medimix Ayurvedic Classic 18 Herbs Soap, (4 + 1 Offer Pack)",
+      "brand": "Medimix Ayurvedic",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "HDKLGW6MTB",
+          "skuId": "7XTKBMNTAM",
+          "quantityDescription": "625 g",
+          "displayName": "Medimix Ayurvedic Classic 18 Herbs Soap, (4 + 1 Offer Pack)",
+          "brandName": "Medimix Ayurvedic",
+          "price": {
+            "mrp": 220,
+            "offerPrice": 209,
+            "unitLevelPrice": "33.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/f54eed6e-83aa-43bb-9425-d7ac775bf716_HDKLGW6MTB_MN_11022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "NFQKMQRZB3",
+      "parentProductId": "NFUYBFO98X",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Cinthol Original Bathing Soap",
+      "brand": "Cinthol",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "L4OZJ4PYGG",
+          "skuId": "9B7HAKRKKG",
+          "quantityDescription": "4 pieces",
+          "displayName": "Cinthol Original Bathing Soap",
+          "brandName": "Cinthol",
+          "price": {
+            "mrp": 270,
+            "offerPrice": 248
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/17cd8ad7-6a33-4504-a171-b8de153bb219_L4OZJ4PYGG_MN_11022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "1.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "LC6KFRLF3U",
+      "parentProductId": "F1IVV627BX",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Pears Pure & Gentle Bathing Bar Pack of 4 X 75g",
+      "brand": "Pears",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "GNGCL8V8QY",
+          "skuId": "3LZFR44I0W",
+          "quantityDescription": "300 g",
+          "displayName": "Pears Pure & Gentle Bathing Bar Pack of 4 X 75g",
+          "brandName": "Pears",
+          "price": {
+            "mrp": 164,
+            "offerPrice": 139,
+            "unitLevelPrice": "46.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/3/60e63024-3169-49f9-ac74-0365a4dd647e_1_4db81117-39a0-4ae6-a2fb-74124b648f19.png",
+          "rating": {
+            "value": "4.6",
+            "count": "9.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "I3C58EIK99",
+      "parentProductId": "WSK6X5SBY1",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    }
+  ]
+}

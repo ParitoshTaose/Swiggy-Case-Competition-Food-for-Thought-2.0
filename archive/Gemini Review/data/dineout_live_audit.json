@@ -1,0 +1,20 @@
+{
+  "auditType": "dineout_single_campus_point_in_time_audit",
+  "location": "Vile Parle West / NMIMS Mumbai area (19.1035, 72.8371)",
+  "timestamp": "2026-12-20T15:51:36.268946+05:30",
+  "searches": {
+    "Vile Parle": {
+      "_error": "Error: Rate limited; retry after ? s"
+    },
+    "Juhu": {
+      "_error": "Error: Rate limited; retry after ? s"
+    },
+    "fast food": {
+      "_error": "Error: Rate limited; retry after ? s"
+    },
+    "pizza": {
+      "_error": "Error: Rate limited; retry after ? s"
+    }
+  },
+  "closestSlots": []
+}

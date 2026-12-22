@@ -1,0 +1,138 @@
+{
+  "location": "Vile Parle West / NMIMS Mumbai area (19.1035, 72.8371)",
+  "timestamp": "2026-12-20T15:51:36.268946+05:30",
+  "unique_restaurants_found": 10,
+  "median_distance_km": 5.15,
+  "min_distance_km": 1.4,
+  "walkable_le_1km_count": 0,
+  "near_le_2km_count": 1,
+  "median_cost_for_two": 1100,
+  "median_cost_per_head": 550,
+  "budget_le_600_for_two_count": 1,
+  "budget_le_800_for_two_count": 2,
+  "already_has_dineout_offer_count": 10,
+  "already_has_dineout_offer_pct": 100.0,
+  "closest_10_restaurants": [
+    {
+      "id": "659310",
+      "name": "Bayleaf Cafe",
+      "locality": "Juhu",
+      "distance_km": 1.4,
+      "costForTwo": 1000,
+      "costPerHead": 500,
+      "rating": "4.4",
+      "offers": [
+        "10% cashback + 10% with bank offers"
+      ]
+    },
+    {
+      "id": "945107",
+      "name": "Journal",
+      "locality": "Santacruz West",
+      "distance_km": 3.6,
+      "costForTwo": 500,
+      "costPerHead": 250,
+      "rating": "4.6",
+      "offers": [
+        "Flat 25% off"
+      ]
+    },
+    {
+      "id": "1372103",
+      "name": "Four chairs",
+      "locality": "Bandra West",
+      "distance_km": 4.3,
+      "costForTwo": 1000,
+      "costPerHead": 500,
+      "rating": "4.7",
+      "offers": [
+        "Flat 25% off"
+      ]
+    },
+    {
+      "id": "1460550",
+      "name": "Blondie House",
+      "locality": "Andheri West",
+      "distance_km": 4.5,
+      "costForTwo": 2000,
+      "costPerHead": 1000,
+      "rating": "3.9",
+      "offers": [
+        "20% cashback + 10% with bank offers"
+      ]
+    },
+    {
+      "id": "1445430",
+      "name": "ROLA PALI HILL",
+      "locality": "Bandra West",
+      "distance_km": 5.1,
+      "costForTwo": 1500,
+      "costPerHead": 750,
+      "rating": "4.5",
+      "offers": [
+        "Flat 10% off"
+      ]
+    },
+    {
+      "id": "1448143",
+      "name": "Araku Coffee",
+      "locality": "Bandra West",
+      "distance_km": 5.2,
+      "costForTwo": 1800,
+      "costPerHead": 900,
+      "rating": "4.3",
+      "offers": [
+        "10% cashback + 10% with bank offers"
+      ]
+    },
+    {
+      "id": "1259354",
+      "name": "Kefi",
+      "locality": "Andheri West",
+      "distance_km": 5.8,
+      "costForTwo": 800,
+      "costPerHead": 400,
+      "rating": "4.5",
+      "offers": [
+        "Flat 20% off"
+      ]
+    },
+    {
+      "id": "877562",
+      "name": "The Homemade Cafe",
+      "locality": "Oshiwara",
+      "distance_km": 5.9,
+      "costForTwo": 1500,
+      "costPerHead": 750,
+      "rating": "4.3",
+      "offers": [
+        "Flat 10% off"
+      ]
+    },
+    {
+      "id": "945572",
+      "name": "Darry\u2019s house",
+      "locality": "Hill Road, Bandra West",
+      "distance_km": 6.0,
+      "costForTwo": 1200,
+      "costPerHead": 600,
+      "rating": "4.3",
+      "offers": [
+        "10% cashback + 10% with bank offers"
+      ]
+    },
+    {
+      "id": "1306394",
+      "name": "Harajuku Tokyo Cafe",
+      "locality": "Jio World Drive, Bandra Kurla Complex",
+      "distance_km": 7.5,
+      "costForTwo": 1000,
+      "costPerHead": 500,
+      "rating": "4.0",
+      "offers": [
+        "10% cashback + 10% with bank offers"
+      ]
+    }
+  ],
+  "slot_audit": []
+}

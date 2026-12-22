@@ -1,0 +1,13 @@
+{
+  "in_stock_variants_parsed": 752,
+  "product_families": 405,
+  "comparable_ladders": 170,
+  "ladders_with_saving_gt_0": 63,
+  "ladders_with_saving_ge_10pct": 20,
+  "ladders_with_big_pack_dearer_per_unit": 2,
+  "median_unit_saving_pct": 0.0,
+  "mean_unit_saving_pct": 2.7,
+  "exact_multiple_ladders": 159,
+  "median_rupee_saving_exact": 0.0,
+  "spend_weighted_saving_pct_exact": 2.2
+}

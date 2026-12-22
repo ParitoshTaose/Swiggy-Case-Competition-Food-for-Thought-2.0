@@ -1,0 +1,1670 @@
+{
+  "query": "amul butter",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "Amul Pasteurised Butter",
+      "brand": "Amul",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "O4WS9UOMQ4",
+          "skuId": "C2QMUMPJK4",
+          "quantityDescription": "100 g",
+          "displayName": "Amul Pasteurised Butter",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 66,
+            "offerPrice": 66,
+            "unitLevelPrice": "66/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/17/450803f3-4b07-49e3-b2f2-ce445c4d45dd_126_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "246k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "TN0BERMP8A",
+      "parentProductId": "82S8AX96LS",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Amul Pasteurised Butter",
+      "brand": "Amul",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "HW6O669TYE",
+          "skuId": "9BB7NKCXUK",
+          "quantityDescription": "500 g",
+          "displayName": "Amul Pasteurised Butter",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 325,
+            "offerPrice": 325,
+            "unitLevelPrice": "65/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/17/e8b503c1-1a0e-4f0e-b011-c0330be6124e_127_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "58k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "0EMYJQNOM4",
+      "parentProductId": "82S8AX96LS",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Amul Butter Unsalted Box",
+      "brand": "Amul",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "BQRY6LMG9O",
+          "skuId": "FGTNC906JR",
+          "quantityDescription": "500 g",
+          "displayName": "Amul Butter Unsalted Box",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 340,
+            "offerPrice": 340,
+            "unitLevelPrice": "68/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/17/426e51a2-5c74-407e-b2cc-adaf3e4a7b49_3636_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "9.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "3UZLJDSGFI",
+      "parentProductId": "YG9W4MV9VN",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Amul Pasteurised Butter & iD Fresh Idli & Dosa Batter",
+      "brand": "Amul",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "OX92PMUGFL",
+          "skuId": "8P0XNDIO77",
+          "quantityDescription": "1 Combo",
+          "displayName": "Amul Pasteurised Butter & iD Fresh Idli & Dosa Batter",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 133,
+            "offerPrice": 133
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/4/30/02e87257-8f15-4cc4-8895-a19370f0bd46_115692.png",
+          "rating": {
+            "value": "4.3",
+            "count": "210"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "LGJW2SG0BR",
+      "parentProductId": "ZA8R830SXL",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Amul Pasteurised Butter + The Health Factory Zero Maida Milk Bread",
+      "brand": "Amul",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "XFLTFGFFIP",
+          "skuId": "LQ8S32WVI3",
+          "quantityDescription": "1 Combo",
+          "displayName": "Amul Pasteurised Butter + The Health Factory Zero Maida Milk Bread",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 131,
+            "offerPrice": 125
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/2/25/a2b6ce96-dbc5-4b2f-8c1a-2f9126ca0ef6_450994.png",
+          "rating": {
+            "value": "4.5",
+            "count": "300"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "2VVBM2RLZB",
+      "parentProductId": "H4CHBDU3W8",
+      "isPromoted": false
+    }
+  ],
+  "similarProducts": [
+    {
+      "displayName": "Amul Garlic & Herbs Butter",
+      "brand": "Amul",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "2UWS516ZKJ",
+          "skuId": "I7V5FZFQ6M",
+          "quantityDescription": "100 g",
+          "displayName": "Amul Garlic & Herbs Butter",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 80,
+            "unitLevelPrice": "80/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/17/67c253ec-fb25-4ee2-ab54-ad3f463d57c4_128_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "21.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "QXBIOH3DXP",
+      "parentProductId": "AFNFX64R1R",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Chitale Dairy Butter",
+      "brand": "Chitale Dairy",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "3I9RK0X36T",
+          "skuId": "AZNQ38O900",
+          "quantityDescription": "100 g",
+          "displayName": "Chitale Dairy Butter",
+          "brandName": "Chitale Dairy",
+          "price": {
+            "mrp": 65,
+            "offerPrice": 64,
+            "unitLevelPrice": "64/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/13/b77f3f36-645f-4ac6-8bf6-cf412cdf22f2_NPI-144690_1_20260613_084105.png",
+          "rating": {
+            "value": "4.5",
+            "count": "127"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "4TZYS9BF53",
+      "parentProductId": "6TED5RZYSP",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Mother Dairy Pasteurized Table Butter",
+      "brand": "Mother Dairy",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "746TYAHX8X",
+          "skuId": "US1JA1KYHP",
+          "quantityDescription": "100 g x 2",
+          "displayName": "Mother Dairy Pasteurized Table Butter",
+          "brandName": "Mother Dairy",
+          "price": {
+            "mrp": 132,
+            "offerPrice": 128,
+            "unitLevelPrice": "64/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/8692398c-d520-41cb-9342-0573767dcbe5_CKHFFD97S3_MN_16122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "CKHFFD97S3",
+          "skuId": "YGLFVXLDQ8",
+          "quantityDescription": "100 g",
+          "displayName": "Mother Dairy Pasteurized Table Butter",
+          "brandName": "Mother Dairy",
+          "price": {
+            "mrp": 66,
+            "offerPrice": 64,
+            "unitLevelPrice": "64/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/8692398c-d520-41cb-9342-0573767dcbe5_CKHFFD97S3_MN_16122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "LM3GAXCK1U",
+      "parentProductId": "4WFKNXO17W",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_TRENDING",
+          "text": "Trending",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Amul Processed Cheese Slices",
+      "brand": "Amul",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "NJ88FJJ3B8",
+          "skuId": "6IKQCM9DHQ",
+          "quantityDescription": "100 g x 4",
+          "displayName": "Amul Processed Cheese Slices",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 328,
+            "offerPrice": 328,
+            "unitLevelPrice": "82/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/0df385da-706d-4c59-af5b-4502556156c6_PSLTUXPOU9_MN_16122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "79.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "3AJO2KAZIH",
+          "skuId": "8BN91X5CS3",
+          "quantityDescription": "100 g x 3",
+          "displayName": "Amul Processed Cheese Slices",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 246,
+            "offerPrice": 246,
+            "unitLevelPrice": "82/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/0df385da-706d-4c59-af5b-4502556156c6_PSLTUXPOU9_MN_16122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "79.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "W0F1HSA8JT",
+          "skuId": "D45H6ISN65",
+          "quantityDescription": "100 g x 2",
+          "displayName": "Amul Processed Cheese Slices",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 164,
+            "offerPrice": 164,
+            "unitLevelPrice": "82/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/0df385da-706d-4c59-af5b-4502556156c6_PSLTUXPOU9_MN_16122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "79.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "PSLTUXPOU9",
+          "skuId": "QWBGYXI6G1",
+          "quantityDescription": "100 g",
+          "displayName": "Amul Processed Cheese Slices",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 82,
+            "offerPrice": 82,
+            "unitLevelPrice": "82/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/0df385da-706d-4c59-af5b-4502556156c6_PSLTUXPOU9_MN_16122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "79.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 21,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "C30406YCTW",
+      "parentProductId": "27R9NVZGM6",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Milky Mist Table Salted Butter",
+      "brand": "Milky Mist",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "Q3QMYYCRF1",
+          "skuId": "C0FRGXXSCZ",
+          "quantityDescription": "100 g x 2",
+          "displayName": "Milky Mist Table Salted Butter",
+          "brandName": "Milky Mist",
+          "price": {
+            "mrp": 170,
+            "offerPrice": 166,
+            "unitLevelPrice": "83/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/668c2512-5d54-4167-87c2-7dc0f5a87e4b_OTLML2WHG1_MN_17122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "OTLML2WHG1",
+          "skuId": "MC9NHL2UJW",
+          "quantityDescription": "100 g",
+          "displayName": "Milky Mist Table Salted Butter",
+          "brandName": "Milky Mist",
+          "price": {
+            "mrp": 85,
+            "offerPrice": 83,
+            "unitLevelPrice": "83/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/668c2512-5d54-4167-87c2-7dc0f5a87e4b_OTLML2WHG1_MN_17122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "QBGR68YOIG",
+          "skuId": "14R7QY0NRT",
+          "quantityDescription": "100 g x 5",
+          "displayName": "Milky Mist Table Salted Butter",
+          "brandName": "Milky Mist",
+          "price": {
+            "mrp": 425,
+            "offerPrice": 415,
+            "unitLevelPrice": "83/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/668c2512-5d54-4167-87c2-7dc0f5a87e4b_OTLML2WHG1_MN_17122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        },
+        {
+          "spinId": "CX35EPGUIS",
+          "skuId": "XXY0THQMJ3",
+          "quantityDescription": "100 g x 4",
+          "displayName": "Milky Mist Table Salted Butter",
+          "brandName": "Milky Mist",
+          "price": {
+            "mrp": 340,
+            "offerPrice": 332,
+            "unitLevelPrice": "83/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/668c2512-5d54-4167-87c2-7dc0f5a87e4b_OTLML2WHG1_MN_17122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        },
+        {
+          "spinId": "NNPTQD2ONR",
+          "skuId": "NBS0523CMU",
+          "quantityDescription": "100 g x 3",
+          "displayName": "Milky Mist Table Salted Butter",
+          "brandName": "Milky Mist",
+          "price": {
+            "mrp": 255,
+            "offerPrice": 249,
+            "unitLevelPrice": "83/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/668c2512-5d54-4167-87c2-7dc0f5a87e4b_OTLML2WHG1_MN_17122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "VR0BXVSR52",
+      "parentProductId": "RHHG9EVW6H",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Amul Cheese Cubes",
+      "brand": "Amul",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "LS2J20B2NL",
+          "skuId": "OR1PX9VBZC",
+          "quantityDescription": "200 g x 2",
+          "displayName": "Amul Cheese Cubes",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 280,
+            "offerPrice": 280,
+            "unitLevelPrice": "70/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/14c19e85-e2d2-4490-8c1e-a7c10316a05a_C32IEXMFJG_MN_16122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "45.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "C32IEXMFJG",
+          "skuId": "ABG321PQA3",
+          "quantityDescription": "200 g",
+          "displayName": "Amul Cheese Cubes",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 140,
+            "offerPrice": 140,
+            "unitLevelPrice": "70/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/14c19e85-e2d2-4490-8c1e-a7c10316a05a_C32IEXMFJG_MN_16122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "45.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 31,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "2PM9RI6CY0",
+      "parentProductId": "OB3VHO9MXY",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Wibs White Bread",
+      "brand": "Wibs",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "DP7B2SYOCR",
+          "skuId": "S9MW0VKW7I",
+          "quantityDescription": "400 g",
+          "displayName": "Wibs White Bread",
+          "brandName": "Wibs",
+          "price": {
+            "mrp": 45,
+            "offerPrice": 45,
+            "unitLevelPrice": "11.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/sgacr3msneyllgjx3mty",
+          "rating": {
+            "value": "4.5",
+            "count": "26.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 11,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "OYAXUOEQ0D",
+      "parentProductId": "QGA9QTQL1Z",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Amul Fresh Cream",
+      "brand": "Amul",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "PSOCTCPGQV",
+          "skuId": "GWYOGV9PHM",
+          "quantityDescription": "250 ml",
+          "displayName": "Amul Fresh Cream",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 75,
+            "offerPrice": 75,
+            "unitLevelPrice": "30/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/14f2fdd3-7a13-4b31-8357-02603858381f_PSOCTCPGQV_MN_16122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "57.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "NM9MG19DMD",
+      "parentProductId": "K2F2NJFSO5",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Amul Diced Cheese Blend Mozzarella Cheddar",
+      "brand": "Amul",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "FJ9EQ8DVI9",
+          "skuId": "0W7GYX7TON",
+          "quantityDescription": "200 g x 3",
+          "displayName": "Amul Diced Cheese Blend Mozzarella Cheddar",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 390,
+            "offerPrice": 369,
+            "unitLevelPrice": "61.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/fff18402-2c62-4b55-bb32-683d4b941567_G455OH4Q2V_MN_17122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "55k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "H7ADS0K6CT",
+          "skuId": "MIT7U6F85O",
+          "quantityDescription": "200 g x 2",
+          "displayName": "Amul Diced Cheese Blend Mozzarella Cheddar",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 260,
+            "offerPrice": 248,
+            "unitLevelPrice": "62/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/fff18402-2c62-4b55-bb32-683d4b941567_G455OH4Q2V_MN_17122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "55k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "G455OH4Q2V",
+          "skuId": "XKRYXFTPS6",
+          "quantityDescription": "200 g",
+          "displayName": "Amul Diced Cheese Blend Mozzarella Cheddar",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 130,
+            "offerPrice": 124,
+            "unitLevelPrice": "62/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/fff18402-2c62-4b55-bb32-683d4b941567_G455OH4Q2V_MN_17122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "55k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 13,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "OFNF3HJ088",
+      "parentProductId": "42ZMSDLIGQ",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Delicious Fat Spread",
+      "brand": "Delicious",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "N78F4JQKIW",
+          "skuId": "DC5YSP78O1",
+          "quantityDescription": "100 g",
+          "displayName": "Delicious Fat Spread",
+          "brandName": "Delicious",
+          "price": {
+            "mrp": 25,
+            "offerPrice": 25,
+            "unitLevelPrice": "25/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/251a88fd-ae14-45d3-aa3b-861a87b009a4_SNYQWRPHJ1_MN_16122025.png",
+          "rating": {
+            "value": "4.4",
+            "count": "23.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "JPDMW37HVG",
+          "skuId": "59L182D31Y",
+          "quantityDescription": "100 g x 5",
+          "displayName": "Delicious Fat Spread",
+          "brandName": "Delicious",
+          "price": {
+            "mrp": 125,
+            "offerPrice": 125,
+            "unitLevelPrice": "25/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/251a88fd-ae14-45d3-aa3b-861a87b009a4_SNYQWRPHJ1_MN_16122025.png",
+          "rating": {
+            "value": "4.4",
+            "count": "23.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        },
+        {
+          "spinId": "AFHWQ087F3",
+          "skuId": "44LDOBTS2O",
+          "quantityDescription": "100 g x 2",
+          "displayName": "Delicious Fat Spread",
+          "brandName": "Delicious",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 50,
+            "unitLevelPrice": "25/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/251a88fd-ae14-45d3-aa3b-861a87b009a4_SNYQWRPHJ1_MN_16122025.png",
+          "rating": {
+            "value": "4.4",
+            "count": "23.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "XDND5ECKUO",
+      "parentProductId": "B95PAUDRC5",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Amul Fresh Paneer",
+      "brand": "Amul",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "KHSF7TL2EE",
+          "skuId": "AI52M6USIS",
+          "quantityDescription": "200 g x 2",
+          "displayName": "Amul Fresh Paneer",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 190,
+            "offerPrice": 190,
+            "unitLevelPrice": "47.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/8/de2e7a8d-4721-4d54-bb37-d1dc8a98a1a1_2844_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "188k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "2C6V5PBANE",
+          "skuId": "Q6MASMXIZK",
+          "quantityDescription": "200 g",
+          "displayName": "Amul Fresh Paneer",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 95,
+            "offerPrice": 95,
+            "unitLevelPrice": "47.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/8/de2e7a8d-4721-4d54-bb37-d1dc8a98a1a1_2844_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "188k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 31,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "IX8H30PL2E",
+      "parentProductId": "4IP9IG1X1L",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Britannia Sandwich White Bread",
+      "brand": "Britannia",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "X6AUML16MP",
+          "skuId": "6U0IDCXMCF",
+          "quantityDescription": "350 g",
+          "displayName": "Britannia Sandwich White Bread",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 40,
+            "unitLevelPrice": "11.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/d917f7af-c6d1-4ab7-b9e0-d05b0c40a51d_X6AUML16MP_MN_16122025.png",
+          "rating": {
+            "value": "4.4",
+            "count": "21k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "EB7S4KFO6K",
+      "parentProductId": "BLW2033U1S",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Nutralite Doodhshakti Probiotic Butter Spread",
+      "brand": "Nutralite",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "CK0YAGFBNR",
+          "skuId": "KYQYCF28CS",
+          "quantityDescription": "500 g",
+          "displayName": "Nutralite Doodhshakti Probiotic Butter Spread",
+          "brandName": "Nutralite",
+          "price": {
+            "mrp": 335,
+            "offerPrice": 325,
+            "unitLevelPrice": "65/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/18/311b024d-1a61-4b3e-b1eb-bdf8f4ed0a64_25124_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "4.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "W83CA24F54",
+          "skuId": "VVGUG3CQW2",
+          "quantityDescription": "100 g x 3",
+          "displayName": "Nutralite Doodhshakti Probiotic Butter Spread",
+          "brandName": "Nutralite",
+          "price": {
+            "mrp": 204,
+            "offerPrice": 198,
+            "unitLevelPrice": "66/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/18/278c77c7-c1a1-40dc-9748-f1169929cdcb_25123_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "4.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "O6UC11IJGW",
+          "skuId": "IQSZDSIFMX",
+          "quantityDescription": "100 g x 2",
+          "displayName": "Nutralite Doodhshakti Probiotic Butter Spread",
+          "brandName": "Nutralite",
+          "price": {
+            "mrp": 136,
+            "offerPrice": 132,
+            "unitLevelPrice": "66/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/18/278c77c7-c1a1-40dc-9748-f1169929cdcb_25123_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "4.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "CM3GVINYDV",
+          "skuId": "A08F92P3J7",
+          "quantityDescription": "100 g",
+          "displayName": "Nutralite Doodhshakti Probiotic Butter Spread",
+          "brandName": "Nutralite",
+          "price": {
+            "mrp": 68,
+            "offerPrice": 66,
+            "unitLevelPrice": "66/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/18/278c77c7-c1a1-40dc-9748-f1169929cdcb_25123_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "4.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "SAQ3YOC1O2",
+          "skuId": "F8Y10L7GCV",
+          "quantityDescription": "100 g x 5",
+          "displayName": "Nutralite Doodhshakti Probiotic Butter Spread",
+          "brandName": "Nutralite",
+          "price": {
+            "mrp": 340,
+            "offerPrice": 330,
+            "unitLevelPrice": "66/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/18/278c77c7-c1a1-40dc-9748-f1169929cdcb_25123_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "4.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "OKSKU2ZZ94",
+      "parentProductId": "EVGVNZ1NO3",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Mother Dairy Salted Butter",
+      "brand": "Mother Dairy",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "NSXFV2Q7BP",
+          "skuId": "7Z2QPL3QY9",
+          "quantityDescription": "500 g x 2",
+          "displayName": "Mother Dairy Salted Butter",
+          "brandName": "Mother Dairy",
+          "price": {
+            "mrp": 650,
+            "offerPrice": 618,
+            "unitLevelPrice": "61.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/281cd37e-d115-45f3-b951-cff6208b51f1_A2CULKBUMM_MN_16122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "983"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "A2CULKBUMM",
+          "skuId": "GFDCXDIZVB",
+          "quantityDescription": "500 g",
+          "displayName": "Mother Dairy Salted Butter",
+          "brandName": "Mother Dairy",
+          "price": {
+            "mrp": 325,
+            "offerPrice": 309,
+            "unitLevelPrice": "61.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/281cd37e-d115-45f3-b951-cff6208b51f1_A2CULKBUMM_MN_16122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "983"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "OFDKY6L558",
+      "parentProductId": "6IP65HZBO9",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Milky Mist Table Butter Salted Tub",
+      "brand": "Milky Mist",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "PKBXG9GL1T",
+          "skuId": "VX5UQZ56LG",
+          "quantityDescription": "200 g",
+          "displayName": "Milky Mist Table Butter Salted Tub",
+          "brandName": "Milky Mist",
+          "price": {
+            "mrp": 170,
+            "offerPrice": 161,
+            "unitLevelPrice": "80.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/10/10/5676778f-b8a6-4a36-a965-aa4aaac08b3c_NPI-045440_1_20251010_102058.png",
+          "rating": {
+            "value": "4.6",
+            "count": "206"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "BFF03PJNOU",
+      "parentProductId": "94T3NNILB1",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Milky Mist Cooking Unsalted Butter",
+      "brand": "Milky Mist",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ZHS5EKUW22",
+          "skuId": "XGBSXQKG5G",
+          "quantityDescription": "100 g",
+          "displayName": "Milky Mist Cooking Unsalted Butter",
+          "brandName": "Milky Mist",
+          "price": {
+            "mrp": 85,
+            "offerPrice": 83,
+            "unitLevelPrice": "83/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/3488a6fd-f83f-4e2c-a243-cf3d9e8101a4_ZHS5EKUW22_MN_16122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "8.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "TW68YRO6KZ",
+          "skuId": "G980GZB1V0",
+          "quantityDescription": "100 g x 5",
+          "displayName": "Milky Mist Cooking Unsalted Butter",
+          "brandName": "Milky Mist",
+          "price": {
+            "mrp": 425,
+            "offerPrice": 415,
+            "unitLevelPrice": "83/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/3488a6fd-f83f-4e2c-a243-cf3d9e8101a4_ZHS5EKUW22_MN_16122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "8.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        },
+        {
+          "spinId": "YP4NYRRXF3",
+          "skuId": "3BL2K7OCLT",
+          "quantityDescription": "100 g x 4",
+          "displayName": "Milky Mist Cooking Unsalted Butter",
+          "brandName": "Milky Mist",
+          "price": {
+            "mrp": 340,
+            "offerPrice": 332,
+            "unitLevelPrice": "83/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/3488a6fd-f83f-4e2c-a243-cf3d9e8101a4_ZHS5EKUW22_MN_16122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "8.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        },
+        {
+          "spinId": "2QJX33Q5SQ",
+          "skuId": "XRPADD5W4K",
+          "quantityDescription": "100 g x 3",
+          "displayName": "Milky Mist Cooking Unsalted Butter",
+          "brandName": "Milky Mist",
+          "price": {
+            "mrp": 255,
+            "offerPrice": 249,
+            "unitLevelPrice": "83/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/3488a6fd-f83f-4e2c-a243-cf3d9e8101a4_ZHS5EKUW22_MN_16122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "8.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        },
+        {
+          "spinId": "564N6JTZFF",
+          "skuId": "Q92DVVX64B",
+          "quantityDescription": "100 g x 2",
+          "displayName": "Milky Mist Cooking Unsalted Butter",
+          "brandName": "Milky Mist",
+          "price": {
+            "mrp": 170,
+            "offerPrice": 166,
+            "unitLevelPrice": "83/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/3488a6fd-f83f-4e2c-a243-cf3d9e8101a4_ZHS5EKUW22_MN_16122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "8.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "FI7KCN5KMG",
+      "parentProductId": "HXRU4REZT6",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Mother Dairy Pasteurized Butter Chiplet",
+      "brand": "Mother Dairy",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "CMRGX3AD0U",
+          "skuId": "GM4BOFO8KI",
+          "quantityDescription": "100 g",
+          "displayName": "Mother Dairy Pasteurized Butter Chiplet",
+          "brandName": "Mother Dairy",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 78,
+            "unitLevelPrice": "78/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/d5007a9e-25dd-4994-980d-f1ca5ba20684_N1_653f6211-d258-46d7-9d27-680d32266c59.png",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "6QH17W6D34",
+      "parentProductId": "AJFTCCIU7K",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Amul Pouch Probiotic Buttermilk",
+      "brand": "Amul",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "8Q8C5WVZQX",
+          "skuId": "T2QOQPKGO0",
+          "quantityDescription": "500 ml",
+          "displayName": "Amul Pouch Probiotic Buttermilk",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 20,
+            "unitLevelPrice": "4/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/11/90b825df-429f-497a-8fd1-ff6f058bdb32_NPI-133575_1_20260511_034803.png",
+          "rating": {
+            "value": "4.5",
+            "count": "5.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "HUM4V7TYX8",
+      "parentProductId": "SL5T98LXS0",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Amul A+ Cheese Slices",
+      "brand": "Amul",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "JD2I7B7P8H",
+          "skuId": "XGQ6T2KJX6",
+          "quantityDescription": "200 g x 4",
+          "displayName": "Amul A+ Cheese Slices",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 680,
+            "offerPrice": 420,
+            "unitLevelPrice": "52.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/1dcba529-c533-45e4-bd71-2ff1602f05d0_DIPID3BPYX_MN_16122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "4.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "VKJ62GI2W2",
+          "skuId": "VWYK1CQP4Y",
+          "quantityDescription": "200 g x 3",
+          "displayName": "Amul A+ Cheese Slices",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 510,
+            "offerPrice": 315,
+            "unitLevelPrice": "52.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/1dcba529-c533-45e4-bd71-2ff1602f05d0_DIPID3BPYX_MN_16122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "4.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "Z3J4I18UCA",
+          "skuId": "F752VFMIUB",
+          "quantityDescription": "200 g x 2",
+          "displayName": "Amul A+ Cheese Slices",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 340,
+            "offerPrice": 210,
+            "unitLevelPrice": "52.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/1dcba529-c533-45e4-bd71-2ff1602f05d0_DIPID3BPYX_MN_16122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "4.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "DIPID3BPYX",
+          "skuId": "706V5ZIB7I",
+          "quantityDescription": "200 g",
+          "displayName": "Amul A+ Cheese Slices",
+          "brandName": "Amul",
+          "price": {
+            "mrp": 170,
+            "offerPrice": 105,
+            "unitLevelPrice": "52.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/1dcba529-c533-45e4-bd71-2ff1602f05d0_DIPID3BPYX_MN_16122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "4.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 7,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "3WEZ3IBF1L",
+      "parentProductId": "H09RDXV9H9",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Highland Farms Flavoured Garlic & Herbs Butter",
+      "brand": "Highland Farms",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "UT484DT9ZD",
+          "skuId": "7AYLR842S7",
+          "quantityDescription": "200 g",
+          "displayName": "Highland Farms Flavoured Garlic & Herbs Butter",
+          "brandName": "Highland Farms",
+          "price": {
+            "mrp": 370,
+            "offerPrice": 370,
+            "unitLevelPrice": "185/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/14/1cab3acd-50fa-478c-81c0-c9d4eaea74ec_NPI-145790_1_20260619_074224.png",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "TA3BVPENDQ",
+      "parentProductId": "1DCNAVLYDO",
+      "isPromoted": false
+    }
+  ]
+}

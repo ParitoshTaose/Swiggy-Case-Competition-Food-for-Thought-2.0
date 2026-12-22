@@ -1,0 +1,2213 @@
+{
+  "query": "nescafe coffee",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "NESCAFÉ Classic Coffee",
+      "brand": "Nescafe",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "9ACAHDLX71",
+          "skuId": "7B6P460VW5",
+          "quantityDescription": "24 g x 2",
+          "displayName": "NESCAFÉ Classic Coffee",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 248,
+            "offerPrice": 246,
+            "unitLevelPrice": "512.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/23/682a84a6-2ba7-4496-a3d2-9b79dbdc7d71_1.FOP_MN_bb82311d-165e-453e-a5c2-0ca4feb39b53.png",
+          "rating": {
+            "value": "4.6",
+            "count": "18.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "G71JM2XSG3",
+          "skuId": "JV5ZLH80WG",
+          "quantityDescription": "24 g",
+          "displayName": "NESCAFÉ Classic Coffee",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 124,
+            "offerPrice": 124,
+            "unitLevelPrice": "516.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/23/682a84a6-2ba7-4496-a3d2-9b79dbdc7d71_1.FOP_MN_bb82311d-165e-453e-a5c2-0ca4feb39b53.png",
+          "rating": {
+            "value": "4.6",
+            "count": "18.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "BWQTEA2LD6",
+      "parentProductId": "CIFP9SAYLD",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Bru Instant Coffee",
+      "brand": "Bru",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "K4T2OH6M0X",
+          "skuId": "Z25WWJ8G0R",
+          "quantityDescription": "200 g x 2",
+          "displayName": "Bru Instant Coffee",
+          "brandName": "Bru",
+          "price": {
+            "mrp": 1040,
+            "offerPrice": 810,
+            "unitLevelPrice": "202.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/27/01be5a51-07bf-49a8-b64d-e440101b8b0e_80180swiggy_MN_53f022c8-cee1-44c0-9a73-84f202ce8a48.jpg",
+          "rating": {
+            "value": "4.7",
+            "count": "6.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "FOJA4S1C8Z",
+          "skuId": "XCVI3URN75",
+          "quantityDescription": "200 g",
+          "displayName": "Bru Instant Coffee",
+          "brandName": "Bru",
+          "price": {
+            "mrp": 520,
+            "offerPrice": 410,
+            "unitLevelPrice": "205/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/27/01be5a51-07bf-49a8-b64d-e440101b8b0e_80180swiggy_MN_53f022c8-cee1-44c0-9a73-84f202ce8a48.jpg",
+          "rating": {
+            "value": "4.7",
+            "count": "6.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "KOZDYCIH9Z",
+      "parentProductId": "O63S5DS5IP",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "NESCAFÉ Classic Coffee",
+      "brand": "Nescafe",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "96FCI9KVT8",
+          "skuId": "IL65M8PR8C",
+          "quantityDescription": "45 g x 2",
+          "displayName": "NESCAFÉ Classic Coffee",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 420,
+            "offerPrice": 414,
+            "unitLevelPrice": "460/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/23/2bfa8598-57fb-490b-91eb-b29c7331a376_1.FOP_MN_7d05ebc0-bc0b-4e54-ad4f-d90b3fa25917.png",
+          "rating": {
+            "value": "4.7",
+            "count": "8.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "IV29Z1S831",
+          "skuId": "N2U4K5BJW2",
+          "quantityDescription": "45 g",
+          "displayName": "NESCAFÉ Classic Coffee",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 210,
+            "offerPrice": 209,
+            "unitLevelPrice": "464.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/23/2bfa8598-57fb-490b-91eb-b29c7331a376_1.FOP_MN_7d05ebc0-bc0b-4e54-ad4f-d90b3fa25917.png",
+          "rating": {
+            "value": "4.7",
+            "count": "8.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "9RSCNQ4TWO",
+      "parentProductId": "CARKO50J72",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Bru Instant Coffee Pouch",
+      "brand": "Bru",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "6735JWLOXV",
+          "skuId": "JRLVTK19A6",
+          "quantityDescription": "50 g x 2",
+          "displayName": "Bru Instant Coffee Pouch",
+          "brandName": "Bru",
+          "price": {
+            "mrp": 280,
+            "offerPrice": 249,
+            "unitLevelPrice": "249/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/27/cf89603a-c685-42b7-a5af-0e799bd78280_80179swiggy_MN_84cab3e8-5437-4679-b1c2-31062b046319.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "17.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "LLJK7X0R0V",
+          "skuId": "GT98MUJC2G",
+          "quantityDescription": "50 g",
+          "displayName": "Bru Instant Coffee Pouch",
+          "brandName": "Bru",
+          "price": {
+            "mrp": 140,
+            "offerPrice": 126,
+            "unitLevelPrice": "252/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/27/cf89603a-c685-42b7-a5af-0e799bd78280_80179swiggy_MN_84cab3e8-5437-4679-b1c2-31062b046319.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "17.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "1A9L1WYJH3",
+      "parentProductId": "O63S5DS5IP",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "NESCAFÉ Classic Coffee",
+      "brand": "Nescafe",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ETHPBEEDFZ",
+          "skuId": "HJUXNMWF7K",
+          "quantityDescription": "45 g",
+          "displayName": "NESCAFÉ Classic Coffee",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 230,
+            "offerPrice": 190,
+            "unitLevelPrice": "422.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/23/fd4678b8-278b-4095-a0ac-b06d439ab1a6_1.FOP_MN_dc475eb5-34e6-4b48-a554-d133cd0a640a.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 8,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "2VWDG1NYJE",
+      "parentProductId": "Y14FPYM22E",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Bru Gold Freeze Dried Hazelnut",
+      "brand": "Bru",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "RCK5SKQ7CF",
+          "skuId": "63VT9D828H",
+          "quantityDescription": "55 g",
+          "displayName": "Bru Gold Freeze Dried Hazelnut",
+          "brandName": "Bru",
+          "price": {
+            "mrp": 350,
+            "offerPrice": 291,
+            "unitLevelPrice": "529.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/11/04919fa1-8310-4c90-9b31-5dc6556d8cbc_78871_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "267"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "LRJ145KXO6",
+      "parentProductId": "C03YWMTWEH",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Nescafé Ready to Drink Cold Coffee Can, Iced Latte",
+      "brand": "Nescafe",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "0XAYQ3RHDP",
+          "skuId": "KPM6V5BCD5",
+          "quantityDescription": "170 ml x 3",
+          "displayName": "Nescafé Ready to Drink Cold Coffee Can, Iced Latte",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 150,
+            "offerPrice": 118,
+            "unitLevelPrice": "23.1/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/8/3fc339db-3749-4c0e-a238-852bf123722e_00.MainFOP_MN_06d5f97b-17ed-4ae1-ae78-285e3e3a12d4.png",
+          "rating": {
+            "value": "4.3",
+            "count": "103.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "NJYOXA0V5Q",
+          "skuId": "K5L4NFR0K7",
+          "quantityDescription": "170 ml x 2",
+          "displayName": "Nescafé Ready to Drink Cold Coffee Can, Iced Latte",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 89,
+            "unitLevelPrice": "26.2/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/8/3fc339db-3749-4c0e-a238-852bf123722e_00.MainFOP_MN_06d5f97b-17ed-4ae1-ae78-285e3e3a12d4.png",
+          "rating": {
+            "value": "4.3",
+            "count": "103.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 8,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "TKUVNU3W03",
+          "skuId": "QUS89YD649",
+          "quantityDescription": "170 ml",
+          "displayName": "Nescafé Ready to Drink Cold Coffee Can, Iced Latte",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 47,
+            "unitLevelPrice": "27.6/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/8/3fc339db-3749-4c0e-a238-852bf123722e_00.MainFOP_MN_06d5f97b-17ed-4ae1-ae78-285e3e3a12d4.png",
+          "rating": {
+            "value": "4.3",
+            "count": "103.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 16,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "9D1V72V6P8",
+      "parentProductId": "U9WRHSC6RE",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Rage Silk Blend Classic Instant Coffee",
+      "brand": "Rage Coffee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "QQ6PLNNTIL",
+          "skuId": "4GFFD38L9T",
+          "quantityDescription": "60 g",
+          "displayName": "Rage Silk Blend Classic Instant Coffee",
+          "brandName": "Rage Coffee",
+          "price": {
+            "mrp": 249,
+            "offerPrice": 149,
+            "unitLevelPrice": "248.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/18/57296719-b45c-4290-9d13-fc65fd7bbc96_QQ6PLNNTIL_1_d9073ea8-6d55-43aa-9c7d-0df1f3cd6945.png",
+          "rating": {
+            "value": "4.4",
+            "count": "715"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "I7M3031PTU",
+      "parentProductId": "0CRKQ64FW7",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "NESCAFÉ Black Roast Coffee",
+      "brand": "Nescafe",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "A7L3TMXM4N",
+          "skuId": "SMFD2009GD",
+          "quantityDescription": "90 g",
+          "displayName": "NESCAFÉ Black Roast Coffee",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 470,
+            "offerPrice": 470,
+            "unitLevelPrice": "522.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/23/bc030063-22d5-4132-9949-c1084bf984b6_1.FOP_AL1_0ca3ee5c-0a25-404e-9420-a21d8f0963dd.png",
+          "rating": {
+            "value": "4.7",
+            "count": "2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "JS8EMG00H4",
+      "parentProductId": "EJLOK4NF0T",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Rage Silk Blend Creamy Hazelnut Instant Coffee",
+      "brand": "Rage Coffee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "8VLSBNQT37",
+          "skuId": "NO64VOC7HC",
+          "quantityDescription": "60 g",
+          "displayName": "Rage Silk Blend Creamy Hazelnut Instant Coffee",
+          "brandName": "Rage Coffee",
+          "price": {
+            "mrp": 249,
+            "offerPrice": 199,
+            "unitLevelPrice": "331.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/14/00d7b48e-cb97-4d4c-bba2-c23629457867_mn_bg_removed_AL7_f91860de-73a0-408a-a128-e175b63c0062.png",
+          "rating": {
+            "value": "4.4",
+            "count": "344"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "N4E27SES6I",
+      "parentProductId": "EH8JRYTL75",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "NESCAFÉ Classic Coffee, Jar with Vibe Seeker Mug",
+      "brand": "Nescafe",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "254EZZYMLZ",
+          "skuId": "L7OC4JGHJD",
+          "quantityDescription": "180 g",
+          "displayName": "NESCAFÉ Classic Coffee, Jar with Vibe Seeker Mug",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 820,
+            "offerPrice": 755,
+            "unitLevelPrice": "419.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/23/58e6ea1e-f0c7-4a5f-aa39-aa6b6eab57cf_11_8cd1b941-8ae1-473c-bf30-6990bd70fa3d.png",
+          "rating": {
+            "value": "4.5",
+            "count": "230"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "0FB60AJEUQ",
+      "parentProductId": "CIFP9SAYLD",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Rage Irish Hazelnut Freeze Dried 100 % Arabica Instant Coffee",
+      "brand": "Rage Coffee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "5RO74KD98V",
+          "skuId": "FP8C082WV2",
+          "quantityDescription": "50 g x 2",
+          "displayName": "Rage Irish Hazelnut Freeze Dried 100 % Arabica Instant Coffee",
+          "brandName": "Rage Coffee",
+          "price": {
+            "mrp": 798,
+            "offerPrice": 490,
+            "unitLevelPrice": "490/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/26/c9e2a63d-1a42-43ef-bfd2-6f678bbb9262_mn_bg_removed_AL7_43d6bb1d-7481-45f7-ba0d-7da7e82cb035.png",
+          "rating": {
+            "value": "4.3",
+            "count": "677"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "G9Z3J0SY96",
+          "skuId": "3YNUT3BHK0",
+          "quantityDescription": "100 g",
+          "displayName": "Rage Irish Hazelnut Freeze Dried 100 % Arabica Instant Coffee",
+          "brandName": "Rage Coffee",
+          "price": {
+            "mrp": 649,
+            "offerPrice": 499,
+            "unitLevelPrice": "499/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/14/3d3666fc-88ce-4754-9369-120cbd9fb0aa_mn_bg_removed_AL7_7aa3ee65-679e-482e-a801-3c1040762471.png",
+          "rating": {
+            "value": "4.3",
+            "count": "677"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "G1RWOBHKBX",
+          "skuId": "YQVA7C12V4",
+          "quantityDescription": "50 g",
+          "displayName": "Rage Irish Hazelnut Freeze Dried 100 % Arabica Instant Coffee",
+          "brandName": "Rage Coffee",
+          "price": {
+            "mrp": 399,
+            "offerPrice": 249,
+            "unitLevelPrice": "498/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/26/c9e2a63d-1a42-43ef-bfd2-6f678bbb9262_mn_bg_removed_AL7_43d6bb1d-7481-45f7-ba0d-7da7e82cb035.png",
+          "rating": {
+            "value": "4.3",
+            "count": "677"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "1WULARJ6QD",
+      "parentProductId": "1ECMCB6ZLW",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Nescafé Ready to Drink Cold Coffee, Intense Café, Tetra Pack",
+      "brand": "Nescafe",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "TVBBUUW26M",
+          "skuId": "BLRO4CH4DR",
+          "quantityDescription": "180 ml x 3",
+          "displayName": "Nescafé Ready to Drink Cold Coffee, Intense Café, Tetra Pack",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 135,
+            "offerPrice": 135,
+            "unitLevelPrice": "25/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/c4d41f93-46c6-4923-842f-a75dc81509f5_1.FOP_AL1_779b2953-786f-4f9f-a516-025b92921234.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "Y98KVY5JYV",
+          "skuId": "YALOYN1ZB6",
+          "quantityDescription": "180 ml x 2",
+          "displayName": "Nescafé Ready to Drink Cold Coffee, Intense Café, Tetra Pack",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 90,
+            "unitLevelPrice": "25/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/c4d41f93-46c6-4923-842f-a75dc81509f5_1.FOP_AL1_779b2953-786f-4f9f-a516-025b92921234.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "0H75YXJ581",
+          "skuId": "WMYDQDR1VM",
+          "quantityDescription": "180 ml",
+          "displayName": "Nescafé Ready to Drink Cold Coffee, Intense Café, Tetra Pack",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 45,
+            "offerPrice": 45,
+            "unitLevelPrice": "25/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/c4d41f93-46c6-4923-842f-a75dc81509f5_1.FOP_AL1_779b2953-786f-4f9f-a516-025b92921234.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 11,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "E3U8DKPX66",
+      "parentProductId": "06QQVJ1O07",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Rage Dark Chocolate Flavour Freeze Dried Instant Coffee",
+      "brand": "Rage Coffee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "A5MB6LFK2D",
+          "skuId": "GLZTHZL45G",
+          "quantityDescription": "100 g",
+          "displayName": "Rage Dark Chocolate Flavour Freeze Dried Instant Coffee",
+          "brandName": "Rage Coffee",
+          "price": {
+            "mrp": 649,
+            "offerPrice": 449,
+            "unitLevelPrice": "449/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/26/9867cbd5-fb0a-4695-a33c-05278ae8839b_mn_bg_removed_AL6_55779eca-696c-4958-ab48-602b22aaeefa.png",
+          "rating": {
+            "value": "4.3",
+            "count": "324"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "FGCXSRDFYX",
+          "skuId": "T5O6UT7ODQ",
+          "quantityDescription": "50 g",
+          "displayName": "Rage Dark Chocolate Flavour Freeze Dried Instant Coffee",
+          "brandName": "Rage Coffee",
+          "price": {
+            "mrp": 399,
+            "offerPrice": 259,
+            "unitLevelPrice": "518/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/26/e5c7d90b-03d6-45a7-a1bf-c76e3b684b23_mn_bg_removed_AL8_8dce1f80-d765-4837-8f70-c23764f20f55.png",
+          "rating": {
+            "value": "4.3",
+            "count": "324"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "MQZ4OJ2T32",
+      "parentProductId": "PNONSFIL1C",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Nescafé Ready to Drink Cold Coffee Can, Iced Frappé",
+      "brand": "Nescafe",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ADRG3D2H9Y",
+          "skuId": "MCG4YK6NJH",
+          "quantityDescription": "170 ml",
+          "displayName": "Nescafé Ready to Drink Cold Coffee Can, Iced Frappé",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 47,
+            "unitLevelPrice": "27.6/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/15/c6365848-7791-450f-aa55-e58304457744_310429_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "55.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "09J8C67VMD",
+          "skuId": "QT0KZQ0KB0",
+          "quantityDescription": "170 ml x 3",
+          "displayName": "Nescafé Ready to Drink Cold Coffee Can, Iced Frappé",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 150,
+            "offerPrice": 118,
+            "unitLevelPrice": "23.1/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/15/c6365848-7791-450f-aa55-e58304457744_310429_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "55.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        },
+        {
+          "spinId": "I67WXI5ML0",
+          "skuId": "JO85KKRRDD",
+          "quantityDescription": "170 ml x 2",
+          "displayName": "Nescafé Ready to Drink Cold Coffee Can, Iced Frappé",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 89,
+            "unitLevelPrice": "26.2/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/15/c6365848-7791-450f-aa55-e58304457744_310429_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "55.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "LSX21VS4RT",
+      "parentProductId": "2V6NHXRESL",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Nescafé Ready to Drink Cold Coffee Can, Choco Latte",
+      "brand": "Nescafe",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "FCABC2G0OE",
+          "skuId": "1K967IAPCN",
+          "quantityDescription": "200 ml x 3",
+          "displayName": "Nescafé Ready to Drink Cold Coffee Can, Choco Latte",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 225,
+            "offerPrice": 181,
+            "unitLevelPrice": "30.2/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/15/716788e0-cc18-4f5a-b046-8870f7a2d0af_984548_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "9.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "F5ALMJKXNY",
+          "skuId": "M271VJ5FL3",
+          "quantityDescription": "200 ml x 2",
+          "displayName": "Nescafé Ready to Drink Cold Coffee Can, Choco Latte",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 150,
+            "offerPrice": 132,
+            "unitLevelPrice": "33/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/15/716788e0-cc18-4f5a-b046-8870f7a2d0af_984548_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "9.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "F4HMEKEZUY",
+          "skuId": "J8TMYL74SK",
+          "quantityDescription": "200 ml",
+          "displayName": "Nescafé Ready to Drink Cold Coffee Can, Choco Latte",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 75,
+            "offerPrice": 70,
+            "unitLevelPrice": "35/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/15/716788e0-cc18-4f5a-b046-8870f7a2d0af_984548_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "9.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 12,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "H6GQA1L59J",
+      "parentProductId": "H6H5ZQKGIB",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Nescafé Ready to Drink Cold Coffee, Choco Mocha, Tetra Pack",
+      "brand": "Nescafe",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "871PC6VF8U",
+          "skuId": "NZ9N69ZF2Q",
+          "quantityDescription": "180 ml x 3",
+          "displayName": "Nescafé Ready to Drink Cold Coffee, Choco Mocha, Tetra Pack",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 135,
+            "offerPrice": 135,
+            "unitLevelPrice": "25/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/3fb124c3-266c-46b8-ad18-d40e343fd4e5_1.FOP_MN_1eb9d3b9-bda1-42bf-93a8-62558e5532d4.png",
+          "rating": {
+            "value": "4.4",
+            "count": "5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "J4VMKH4O5G",
+          "skuId": "B5QNY0FPNQ",
+          "quantityDescription": "180 ml x 2",
+          "displayName": "Nescafé Ready to Drink Cold Coffee, Choco Mocha, Tetra Pack",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 90,
+            "unitLevelPrice": "25/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/3fb124c3-266c-46b8-ad18-d40e343fd4e5_1.FOP_MN_1eb9d3b9-bda1-42bf-93a8-62558e5532d4.png",
+          "rating": {
+            "value": "4.4",
+            "count": "5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "GI63VG6J34",
+          "skuId": "VTQFD1PU33",
+          "quantityDescription": "180 ml",
+          "displayName": "Nescafé Ready to Drink Cold Coffee, Choco Mocha, Tetra Pack",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 45,
+            "offerPrice": 45,
+            "unitLevelPrice": "25/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/3fb124c3-266c-46b8-ad18-d40e343fd4e5_1.FOP_MN_1eb9d3b9-bda1-42bf-93a8-62558e5532d4.png",
+          "rating": {
+            "value": "4.4",
+            "count": "5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 16,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "GLFDRTX7SL",
+      "parentProductId": "U3PJH7PQIT",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Nescafé Ready to Drink Cold Coffee Can, Vietnamese Latte",
+      "brand": "Nescafe",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "SRBZ1ZK4U8",
+          "skuId": "3BDA1Z74NT",
+          "quantityDescription": "200 ml x 3",
+          "displayName": "Nescafé Ready to Drink Cold Coffee Can, Vietnamese Latte",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 225,
+            "offerPrice": 181,
+            "unitLevelPrice": "30.2/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/8/8bc594a2-70ed-4737-a2a3-bb9cbd7fddd0_00.MainFOP_MN_e6037ceb-6bf1-4fa1-aa1c-3ebd9123de12.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "1U58M10T10",
+          "skuId": "60C56ZK7A5",
+          "quantityDescription": "200 ml x 2",
+          "displayName": "Nescafé Ready to Drink Cold Coffee Can, Vietnamese Latte",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 150,
+            "offerPrice": 132,
+            "unitLevelPrice": "33/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/8/8bc594a2-70ed-4737-a2a3-bb9cbd7fddd0_00.MainFOP_MN_e6037ceb-6bf1-4fa1-aa1c-3ebd9123de12.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "B3P28JAAGE",
+          "skuId": "0LD7X6JNK2",
+          "quantityDescription": "200 ml",
+          "displayName": "Nescafé Ready to Drink Cold Coffee Can, Vietnamese Latte",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 75,
+            "offerPrice": 70,
+            "unitLevelPrice": "35/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/8/8bc594a2-70ed-4737-a2a3-bb9cbd7fddd0_00.MainFOP_MN_e6037ceb-6bf1-4fa1-aa1c-3ebd9123de12.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "VIQRZNWHYR",
+      "parentProductId": "X45LEQ1XCP",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Nescafe Black Roast Rich & Strong Instant Coffee Powder & Nestle KitKat Dark Minis Sharebag",
+      "brand": "Nescafe",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "RXZ3GQQ2W0",
+          "skuId": "WIRPP50UQW",
+          "quantityDescription": "1 Combo",
+          "displayName": "Nescafe Black Roast Rich & Strong Instant Coffee Powder & Nestle KitKat Dark Minis Sharebag",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 690,
+            "offerPrice": 690
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/6/a7ced4c3-e4ba-4164-8bac-d62227f7ff8c_418760_1.png",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "ZUKF4UM6UC",
+      "parentProductId": "T1DWLI953G",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Nescafé Ready to Drink Cold Coffee Can, Caramel Latte",
+      "brand": "Nescafe",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "NJ64YSIT24",
+          "skuId": "HM48D2S5X2",
+          "quantityDescription": "200 ml x 3",
+          "displayName": "Nescafé Ready to Drink Cold Coffee Can, Caramel Latte",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 225,
+            "offerPrice": 181,
+            "unitLevelPrice": "30.2/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/8/12b4d4d9-5797-4432-8aaa-849fddc4f999_00.MainFOP_MN_a4940c4c-16ad-49f1-ba26-5540cdabfc56.png",
+          "rating": {
+            "value": "4.5",
+            "count": "5.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "8BOGUCHHR8",
+          "skuId": "8BL7J81SVI",
+          "quantityDescription": "200 ml x 2",
+          "displayName": "Nescafé Ready to Drink Cold Coffee Can, Caramel Latte",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 150,
+            "offerPrice": 132,
+            "unitLevelPrice": "33/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/8/12b4d4d9-5797-4432-8aaa-849fddc4f999_00.MainFOP_MN_a4940c4c-16ad-49f1-ba26-5540cdabfc56.png",
+          "rating": {
+            "value": "4.5",
+            "count": "5.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "U2Y75PR2E3",
+          "skuId": "26SY9SVHAD",
+          "quantityDescription": "200 ml",
+          "displayName": "Nescafé Ready to Drink Cold Coffee Can, Caramel Latte",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 75,
+            "offerPrice": 70,
+            "unitLevelPrice": "35/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/8/12b4d4d9-5797-4432-8aaa-849fddc4f999_00.MainFOP_MN_a4940c4c-16ad-49f1-ba26-5540cdabfc56.png",
+          "rating": {
+            "value": "4.5",
+            "count": "5.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "56QY6L2CXR",
+      "parentProductId": "C6M129DT7P",
+      "isPromoted": false
+    }
+  ],
+  "similarProducts": [
+    {
+      "displayName": "Bru Gold Edition 100% Pure Coffee Sachet Box",
+      "brand": "Bru",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "BTPFLNHXYK",
+          "skuId": "YAW3TRG66M",
+          "quantityDescription": "22.5 g",
+          "displayName": "Bru Gold Edition 100% Pure Coffee Sachet Box",
+          "brandName": "Bru",
+          "price": {
+            "mrp": 99,
+            "offerPrice": 99,
+            "unitLevelPrice": "440/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/11/3c4ef1c1-266c-4a25-93c0-b89a562bff09_956651_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "450"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "9RCHCRBCL1",
+      "parentProductId": "H28OHM1DXA",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Continental Speciale 100% Pure Instant Coffee",
+      "brand": "Continental",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "57NKP8VOSI",
+          "skuId": "9YVSVJPIC9",
+          "quantityDescription": "20 Pieces",
+          "displayName": "Continental Speciale 100% Pure Instant Coffee",
+          "brandName": "Continental",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 100,
+            "unitLevelPrice": "5/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/30/acb59fa1-e2d6-4933-a224-ef251ce65f9f_57NKP8VOSI_1_8aba8062-9c88-41c0-9119-f85246e6c23c.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "LSWV9B73ZZ",
+      "parentProductId": "57EPKNK6I2",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Nescafe Cappuccino Instant Coffee Premix Sachet",
+      "brand": "Nescafe",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "9RK6H0JYJC",
+          "skuId": "5TLF0TIW9W",
+          "quantityDescription": "125 g x 2",
+          "displayName": "Nescafe Cappuccino Instant Coffee Premix Sachet",
+          "brandName": "Nescafe",
+          "price": {
+            "mrp": 440,
+            "offerPrice": 436,
+            "unitLevelPrice": "174.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/5/31/53edb4ba-32cc-455c-b272-2cc413602b86_4513_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "1.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "O5J9IYUU3Z",
+          "skuId": "22AI6GHGZ4",
+          "quantityDescription": "125 g",
+          "displayName": "Nescafe Cappuccino Instant Coffee Premix Sachet",
+          "brandName": "Nescafe Cappuccino",
+          "price": {
+            "mrp": 220,
+            "offerPrice": 220,
+            "unitLevelPrice": "176/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/23/01126c01-cc10-4115-a067-0f2a60a66dfb_4513_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "1.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "MYO3CQXQ5N",
+      "parentProductId": "YMQ0L1HN2R",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Colombian Brew Coffee Original Instant Coffee Sachet",
+      "brand": "Colombian Brew Coffee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "MK95J9R8NZ",
+          "skuId": "BIZU64C3MA",
+          "quantityDescription": "40 g",
+          "displayName": "Colombian Brew Coffee Original Instant Coffee Sachet",
+          "brandName": "Colombian Brew Coffee",
+          "price": {
+            "mrp": 99,
+            "offerPrice": 59,
+            "unitLevelPrice": "147.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/10/233b474d-ce1f-4812-b852-8b984f537068_380479_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "4.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "Y98GKNM6CG",
+      "parentProductId": "5BCAOOGTHH",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Nescafe Choco Mocha Instant Coffee Premix Sachet",
+      "brand": "Nescafe Cappuccino",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "OKMOMFNFCF",
+          "skuId": "TXLAMGYON0",
+          "quantityDescription": "125 g x 2",
+          "displayName": "Nescafe Choco Mocha Instant Coffee Premix Sachet",
+          "brandName": "Nescafe Cappuccino",
+          "price": {
+            "mrp": 440,
+            "offerPrice": 436,
+            "unitLevelPrice": "174.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/23/047e7aaf-2e65-4913-8438-529c42d414ba_4512_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "528"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "658EWLHWDW",
+          "skuId": "5H5N6XLL61",
+          "quantityDescription": "125 g",
+          "displayName": "Nescafe Choco Mocha Instant Coffee Premix Sachet",
+          "brandName": "Nescafe Cappuccino",
+          "price": {
+            "mrp": 220,
+            "offerPrice": 220,
+            "unitLevelPrice": "176/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/23/047e7aaf-2e65-4913-8438-529c42d414ba_4512_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "528"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "T22VCBR3UM",
+      "parentProductId": "P56S9CJSU3",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Continental Xtra Instant Coffee Pouch",
+      "brand": "Continental",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "7360L7YIVI",
+          "skuId": "RZAM583JSX",
+          "quantityDescription": "50 g",
+          "displayName": "Continental Xtra Instant Coffee Pouch",
+          "brandName": "Continental",
+          "price": {
+            "mrp": 140,
+            "offerPrice": 99,
+            "unitLevelPrice": "198/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/883639a4-ba78-4abf-a325-f006e5bbb22a_7360L7YIVI_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "25.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 9,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "W0JREEP1HO",
+      "parentProductId": "UMH8WN7VG2",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Bru Instant Coffee Jar",
+      "brand": "Bru",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "J3HFU6ZAG4",
+          "skuId": "ZZO64590A6",
+          "quantityDescription": "150 g",
+          "displayName": "Bru Instant Coffee Jar",
+          "brandName": "Bru",
+          "price": {
+            "mrp": 420,
+            "offerPrice": 336,
+            "unitLevelPrice": "224/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/16/98e322fe-15f7-440f-84fa-b29336e6cf05_403035_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "600"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "ORQWFIQCUT",
+      "parentProductId": "BOXJVK1CBN",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Sleepy Owl Assorted Pack of 10 Instant Coffee Travel Pack",
+      "brand": "Sleepy Owl",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "WQEIQCDLLG",
+          "skuId": "1RBUD70VUU",
+          "quantityDescription": "20 g",
+          "displayName": "Sleepy Owl Assorted Pack of 10 Instant Coffee Travel Pack",
+          "brandName": "Sleepy Owl",
+          "price": {
+            "mrp": 140,
+            "offerPrice": 99,
+            "unitLevelPrice": "495/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/14/d5ea9f94-42e8-4892-847e-a380b117ad36_978304_.png",
+          "rating": {
+            "value": "4.6",
+            "count": "4.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "0ZWKRKZCZ2",
+      "parentProductId": "10UHHIDLGZ",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Bru Gold Flavoured Coffee Assorted Stick Sachets",
+      "brand": "Bru",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "BKO36J42KG",
+          "skuId": "MGUD5KPDAS",
+          "quantityDescription": "22.5 g",
+          "displayName": "Bru Gold Flavoured Coffee Assorted Stick Sachets",
+          "brandName": "Bru",
+          "price": {
+            "mrp": 105,
+            "offerPrice": 92,
+            "unitLevelPrice": "408.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/16/3fb4f800-32d2-4dce-a0e6-8bb083b27c81_288762_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "79"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "D644O306XJ",
+      "parentProductId": "F5CUPIABVG",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Sleepy Owl Hazelnut Instant Coffee - 10 Sachets",
+      "brand": "Sleepy Owl",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "U635Y582XC",
+          "skuId": "4ZGDMOXPP5",
+          "quantityDescription": "20 g",
+          "displayName": "Sleepy Owl Hazelnut Instant Coffee - 10 Sachets",
+          "brandName": "Sleepy Owl",
+          "price": {
+            "mrp": 150,
+            "offerPrice": 99,
+            "unitLevelPrice": "495/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/14/b8dcb51a-e997-4de2-9779-e7784b2c5682_644821_.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "K5YFRZ1KD0",
+      "parentProductId": "CUEFNTATXL",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Bevzilla 20 Assorted Instant Coffee Powder Sachets",
+      "brand": "Bevzilla",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "I0DQQWB59D",
+          "skuId": "D2V7FLTNNJ",
+          "quantityDescription": "30 g",
+          "displayName": "Bevzilla 20 Assorted Instant Coffee Powder Sachets",
+          "brandName": "Bevzilla",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 90,
+            "unitLevelPrice": "300/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/4/e0dedf5c-be44-4d33-a2b5-16cb71de0ffd_1_MN_8c48b48f-d8b7-4aa1-987f-30feef649dca.png",
+          "rating": {
+            "value": "4.4",
+            "count": "7.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "819KY1NYL5",
+      "parentProductId": "1XNT2ZHCVB",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Tata Coffee Classic Instant Coffee, Chicory Mix With Strong Taste & Rich Aroma",
+      "brand": "TATA Coffee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "K7LG0MKU4B",
+          "skuId": "4D819W40TK",
+          "quantityDescription": "50 g x 2",
+          "displayName": "Tata Coffee Classic Instant Coffee, Chicory Mix With Strong Taste & Rich Aroma",
+          "brandName": "TATA Coffee",
+          "price": {
+            "mrp": 280,
+            "offerPrice": 195,
+            "unitLevelPrice": "195/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/7ef1386a-8c06-40be-9a57-2c56d36e9910_3DUUGNMJKY_MN_18022026.png",
+          "rating": {
+            "value": "4.7",
+            "count": "6.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "3DUUGNMJKY",
+          "skuId": "LX1DMXKDNC",
+          "quantityDescription": "50 g",
+          "displayName": "Tata Coffee Classic Instant Coffee, Chicory Mix With Strong Taste & Rich Aroma",
+          "brandName": "TATA Coffee",
+          "price": {
+            "mrp": 140,
+            "offerPrice": 99,
+            "unitLevelPrice": "198/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/7ef1386a-8c06-40be-9a57-2c56d36e9910_3DUUGNMJKY_MN_18022026.png",
+          "rating": {
+            "value": "4.7",
+            "count": "6.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "9TA61FA5N5",
+      "parentProductId": "SJ32XYWQTQ",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Bru Instant Coffee Powder",
+      "brand": "Bru",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "1J8DU3LR2G",
+          "skuId": "LQY8JRVDD6",
+          "quantityDescription": "100 g x 2",
+          "displayName": "Bru Instant Coffee Powder",
+          "brandName": "Bru",
+          "price": {
+            "mrp": 540,
+            "offerPrice": 471,
+            "unitLevelPrice": "235.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/27/014e63a7-af25-4dc4-be5e-271ecd7232e8_65005swiggy_MN_b6345872-2954-4bdd-98ac-0c899d19e6b3.jpg",
+          "rating": {
+            "value": "4.7",
+            "count": "7.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "8WPFTOXKW4",
+          "skuId": "XY99OITAZG",
+          "quantityDescription": "100 g",
+          "displayName": "Bru Instant Coffee Powder",
+          "brandName": "Bru",
+          "price": {
+            "mrp": 270,
+            "offerPrice": 238,
+            "unitLevelPrice": "238/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/27/014e63a7-af25-4dc4-be5e-271ecd7232e8_65005swiggy_MN_b6345872-2954-4bdd-98ac-0c899d19e6b3.jpg",
+          "rating": {
+            "value": "4.7",
+            "count": "7.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "DSLUQVRV8F",
+      "parentProductId": "G393Z5IYLP",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Sleepy Owl French Vanilla Instant Coffee - 10 Sachets",
+      "brand": "Sleepy Owl",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "39INXUU49I",
+          "skuId": "1XGQ9UMXAZ",
+          "quantityDescription": "20 g",
+          "displayName": "Sleepy Owl French Vanilla Instant Coffee - 10 Sachets",
+          "brandName": "Sleepy Owl",
+          "price": {
+            "mrp": 150,
+            "offerPrice": 89,
+            "unitLevelPrice": "445/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/14/5da4baf5-ea65-41c2-9e4d-ac6451f87799_682658_.png",
+          "rating": {
+            "value": "4.6",
+            "count": "747"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "SA2N15QO32",
+      "parentProductId": "17BRVQO54F",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Sleepy Owl Original 100% Arabica Instant Coffee",
+      "brand": "Sleepy Owl",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "SNU3K9X91I",
+          "skuId": "RDQYG1JHV7",
+          "quantityDescription": "100 g x 2",
+          "displayName": "Sleepy Owl Original 100% Arabica Instant Coffee",
+          "brandName": "Sleepy Owl",
+          "price": {
+            "mrp": 1330,
+            "offerPrice": 985,
+            "unitLevelPrice": "492.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/6f13a656-e59c-472a-8d01-903fd157c5be_8UU6H03AVA_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "857"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "8UU6H03AVA",
+          "skuId": "JO6ICSMFBF",
+          "quantityDescription": "100 g",
+          "displayName": "Sleepy Owl Original 100% Arabica Instant Coffee",
+          "brandName": "Sleepy Owl",
+          "price": {
+            "mrp": 665,
+            "offerPrice": 499,
+            "unitLevelPrice": "499/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/6f13a656-e59c-472a-8d01-903fd157c5be_8UU6H03AVA_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "857"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "CEHISEPIS7",
+      "parentProductId": "JMP0BKNR0Z",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Davidoff Rich Aroma Instant Coffee 10/12 Intensity – 100% Arabica, 3.53 oz / 100g, Granules",
+      "brand": "Davidoff",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "H4YC1ORPK2",
+          "skuId": "0XHZ3U6H7O",
+          "quantityDescription": "100 g x 2",
+          "displayName": "Davidoff Rich Aroma Instant Coffee 10/12 Intensity – 100% Arabica, 3.53 oz / 100g, Granules",
+          "brandName": "Davidoff",
+          "price": {
+            "mrp": 2598,
+            "offerPrice": 1658,
+            "unitLevelPrice": "829/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/10/15/a65a1461-9398-4d21-8e58-d774e9b25d48_1978.jpg",
+          "rating": {
+            "value": "4.7",
+            "count": "5.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "7X4E7IPJO4",
+          "skuId": "L6511JOLAI",
+          "quantityDescription": "100 g",
+          "displayName": "Davidoff Rich Aroma Instant Coffee 10/12 Intensity – 100% Arabica, 3.53 oz / 100g, Granules",
+          "brandName": "Davidoff",
+          "price": {
+            "mrp": 1299,
+            "offerPrice": 842,
+            "unitLevelPrice": "842/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/10/15/a65a1461-9398-4d21-8e58-d774e9b25d48_1978.jpg",
+          "rating": {
+            "value": "4.7",
+            "count": "5.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 10,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "KCCH8Q3Z4U",
+      "parentProductId": "M63D7G3S94",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_GOURMET",
+          "text": "Gourmet",
+          "backgroundColor": "#F9CF69"
+        }
+      ]
+    },
+    {
+      "displayName": "Bru Gold Premium Freeze Dried Coffee",
+      "brand": "Bru",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "61QCO79M5L",
+          "skuId": "OT6OAR9RV4",
+          "quantityDescription": "100 g",
+          "displayName": "Bru Gold Premium Freeze Dried Coffee",
+          "brandName": "Bru",
+          "price": {
+            "mrp": 540,
+            "offerPrice": 475,
+            "unitLevelPrice": "475/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/11/937ea0a3-3b6d-4807-8516-118d82f3bea5_29640_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "1.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "UFD93GZJTM",
+      "parentProductId": "NVENK5EECT",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Colombian Brew Coffee Pure Instant Coffee Strong",
+      "brand": "Colombian Brew Coffee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "R0PATASM6P",
+          "skuId": "9RT82CWAYO",
+          "quantityDescription": "45 g x 2",
+          "displayName": "Colombian Brew Coffee Pure Instant Coffee Strong",
+          "brandName": "Colombian Brew Coffee",
+          "price": {
+            "mrp": 300,
+            "offerPrice": 147,
+            "unitLevelPrice": "163.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/22/7686c047-57d3-4c3e-b055-04c8739e9bad_14985_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "1.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "6OJKMNI53Y",
+          "skuId": "CBJRPPJP7T",
+          "quantityDescription": "45 g",
+          "displayName": "Colombian Brew Coffee Pure Instant Coffee Strong",
+          "brandName": "Colombian Brew Coffee",
+          "price": {
+            "mrp": 150,
+            "offerPrice": 75,
+            "unitLevelPrice": "166.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/22/7686c047-57d3-4c3e-b055-04c8739e9bad_14985_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "1.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "XCYGWWTU5P",
+      "parentProductId": "PNLUMFQOM2",
+      "isPromoted": false
+    }
+  ]
+}

@@ -1,0 +1,1755 @@
+{
+  "query": "head and shoulders shampoo",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "Head & Shoulders Anti Dandruff , Anti Hairfall Shampoo",
+      "brand": "Head & Shoulders",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "BTA5AX3SVB",
+          "skuId": "ILGYJF638A",
+          "quantityDescription": "180 ml",
+          "displayName": "Head & Shoulders Anti Dandruff , Anti Hairfall Shampoo",
+          "brandName": "Head & Shoulders",
+          "price": {
+            "mrp": 218,
+            "offerPrice": 157,
+            "unitLevelPrice": "87.2/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/e160553e-9e79-4e51-a0e5-1857b7a0d228_BTA5AX3SVB_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.4k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "IMMVISB27F",
+      "parentProductId": "BG6NETMDID",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Head & Shoulders Anti Dandruff Shampoo Smooth & Silky",
+      "brand": "Head & Shoulders",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "0V77P5PG26",
+          "skuId": "4FT2JBAD20",
+          "quantityDescription": "340 ml x 2",
+          "displayName": "Head & Shoulders Anti Dandruff Shampoo Smooth & Silky",
+          "brandName": "Head & Shoulders",
+          "price": {
+            "mrp": 954,
+            "offerPrice": 782,
+            "unitLevelPrice": "115/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/c7183fe7-984d-46ae-be61-017c5ccd4db3_HIN12X7G87_MN_11022026.png",
+          "rating": {
+            "value": "4.4",
+            "count": "1.5k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "HIN12X7G87",
+          "skuId": "B0V4F5OL75",
+          "quantityDescription": "340 ml",
+          "displayName": "Head & Shoulders Anti Dandruff Shampoo Smooth & Silky",
+          "brandName": "Head & Shoulders",
+          "price": {
+            "mrp": 477,
+            "offerPrice": 391,
+            "unitLevelPrice": "115/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/c7183fe7-984d-46ae-be61-017c5ccd4db3_HIN12X7G87_MN_11022026.png",
+          "rating": {
+            "value": "4.4",
+            "count": "1.5k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "ZE6RZ0IM62",
+      "parentProductId": "NPO8SMLFAE",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Head & Shoulders Anti Dandruff Cool Menthol Shampoo",
+      "brand": "Head & Shoulders",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "217XSPLNC7",
+          "skuId": "PMGA5RH079",
+          "quantityDescription": "180 ml x 2",
+          "displayName": "Head & Shoulders Anti Dandruff Cool Menthol Shampoo",
+          "brandName": "Head & Shoulders",
+          "price": {
+            "mrp": 436,
+            "offerPrice": 305,
+            "unitLevelPrice": "84.7/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/c15b255d-cf41-4e76-a1c0-71c62ebeaa22_PC8Q7OAFBM_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3.3k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "PC8Q7OAFBM",
+          "skuId": "WZMV9FJQ9Y",
+          "quantityDescription": "180 ml",
+          "displayName": "Head & Shoulders Anti Dandruff Cool Menthol Shampoo",
+          "brandName": "Head & Shoulders",
+          "price": {
+            "mrp": 218,
+            "offerPrice": 157,
+            "unitLevelPrice": "87.2/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/c15b255d-cf41-4e76-a1c0-71c62ebeaa22_PC8Q7OAFBM_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3.3k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "WDXNP2D0U6",
+      "parentProductId": "QFFN9AK9S9",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Head & Shoulders Deep Cleanse Dandruff Shampoo For Oily Scalp & Dandruff",
+      "brand": "Head & Shoulders",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "CLW18K0BB1",
+          "skuId": "1951X8109X",
+          "quantityDescription": "72 ml",
+          "displayName": "Head & Shoulders Deep Cleanse Dandruff Shampoo For Oily Scalp & Dandruff",
+          "brandName": "Head & Shoulders",
+          "price": {
+            "mrp": 79,
+            "offerPrice": 52,
+            "unitLevelPrice": "72.2/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/29/711277cb-2b47-40dd-b2b8-f9d73e62c619_49871762906491_MN_b7ea835d-da32-42a6-8e24-44b24018056f.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "6.2k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "3QKGCCQHU7",
+      "parentProductId": "MTDSE7PD9O",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Head & Shoulders Anti-Hairfall Anti-Dandruff Shampoo",
+      "brand": "Head & Shoulders",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "RQSUZVYWRX",
+          "skuId": "K78L9T32VD",
+          "quantityDescription": "72 ml",
+          "displayName": "Head & Shoulders Anti-Hairfall Anti-Dandruff Shampoo",
+          "brandName": "Head & Shoulders",
+          "price": {
+            "mrp": 79,
+            "offerPrice": 72,
+            "unitLevelPrice": "100/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/9b30a681-8c96-4d35-a88b-73c2f692125d_91306_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "IZPJ9DLWBF",
+      "parentProductId": "OSNL76DCUQ",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Head & Shoulders 7in1 Anti-dandruff Shampoo | Multi-action formula, For Men & Women",
+      "brand": "Head & Shoulders",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "J2YZGIOI9B",
+          "skuId": "FLVTWTMQUA",
+          "quantityDescription": "180 ml",
+          "displayName": "Head & Shoulders 7in1 Anti-dandruff Shampoo | Multi-action formula, For Men & Women",
+          "brandName": "Head & Shoulders",
+          "price": {
+            "mrp": 258,
+            "offerPrice": 186,
+            "unitLevelPrice": "103.3/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/0be021d2-24c3-401e-bf1f-908f83020b80_228045_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "666"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "G7D8ME1A8J",
+      "parentProductId": "WUSWI9U0QX",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        }
+      ]
+    },
+    {
+      "displayName": "Head & Shoulders Cool Menthol Anti Dandruff Shampoo",
+      "brand": "Head & Shoulders",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "8IAQQ1O5OU",
+          "skuId": "9OSC2HVTR4",
+          "quantityDescription": "650 ml",
+          "displayName": "Head & Shoulders Cool Menthol Anti Dandruff Shampoo",
+          "brandName": "Head & Shoulders",
+          "price": {
+            "mrp": 1207,
+            "offerPrice": 676,
+            "unitLevelPrice": "104/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/69214c7c-8951-4f98-9df0-74912234038d_8IAQQ1O5OU_MN_11022026.png",
+          "rating": {
+            "value": "4.4",
+            "count": "432"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "OI0DHE65LX",
+      "parentProductId": "QFFN9AK9S9",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Head & Shoulders BARE Anti-Dandruff Shampoo, Soothing Hydration, Gentle Shampoo",
+      "brand": "Head & Shoulders",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "82NAVSSB69",
+          "skuId": "S9XW283H39",
+          "quantityDescription": "400 ml",
+          "displayName": "Head & Shoulders BARE Anti-Dandruff Shampoo, Soothing Hydration, Gentle Shampoo",
+          "brandName": "Head & Shoulders",
+          "price": {
+            "mrp": 578,
+            "offerPrice": 462,
+            "unitLevelPrice": "115.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/262fc847-3bfb-464a-8ef3-93b5a0519a05_82NAVSSB69_MN_11022026.png",
+          "rating": {
+            "value": "4.0",
+            "count": "260"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "9F5IH6FJT9",
+      "parentProductId": "BZRJ2FRIM5",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Head & Shoulders Anti Dandruff , Anti Hairfall Shampoo",
+      "brand": "Head & Shoulders",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "A85KCS5GCZ",
+          "skuId": "KVQQAR5C1W",
+          "quantityDescription": "650 ml x 2",
+          "displayName": "Head & Shoulders Anti Dandruff , Anti Hairfall Shampoo",
+          "brandName": "Head & Shoulders",
+          "price": {
+            "mrp": 2414,
+            "offerPrice": 1204,
+            "unitLevelPrice": "92.6/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/7556224d-f2e0-4a18-9ffa-e670ccc1c86c_GFMUZTDVL1_MN_11022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "946"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "GFMUZTDVL1",
+          "skuId": "8IK07QZ7K6",
+          "quantityDescription": "650 ml",
+          "displayName": "Head & Shoulders Anti Dandruff , Anti Hairfall Shampoo",
+          "brandName": "Head & Shoulders",
+          "price": {
+            "mrp": 1207,
+            "offerPrice": 602,
+            "unitLevelPrice": "92.6/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/7556224d-f2e0-4a18-9ffa-e670ccc1c86c_GFMUZTDVL1_MN_11022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "946"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "MTXZOQO1OH",
+      "parentProductId": "BG6NETMDID",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Head & Shoulders Smooth And Silky Anti Dandruff Shampoo",
+      "brand": "Head & Shoulders",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "7UCWPYYJT3",
+          "skuId": "4MZZBU1S0Q",
+          "quantityDescription": "650 ml x 2",
+          "displayName": "Head & Shoulders Smooth And Silky Anti Dandruff Shampoo",
+          "brandName": "Head & Shoulders",
+          "price": {
+            "mrp": 2414,
+            "offerPrice": 1352,
+            "unitLevelPrice": "104/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/bd068da1-aa44-41ce-84ed-03af976d6ad0_K55J1QLMF7_MN_11022026.png",
+          "rating": {
+            "value": "4.4",
+            "count": "1.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "K55J1QLMF7",
+          "skuId": "BRKD8ZWXLA",
+          "quantityDescription": "650 ml",
+          "displayName": "Head & Shoulders Smooth And Silky Anti Dandruff Shampoo",
+          "brandName": "Head & Shoulders",
+          "price": {
+            "mrp": 1207,
+            "offerPrice": 676,
+            "unitLevelPrice": "104/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/bd068da1-aa44-41ce-84ed-03af976d6ad0_K55J1QLMF7_MN_11022026.png",
+          "rating": {
+            "value": "4.4",
+            "count": "1.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "590BMAXD89",
+      "parentProductId": "NPO8SMLFAE",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_TRENDING",
+          "text": "Trending",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Head & Shoulders Cool Menthol Anti Dandruff Shampoo",
+      "brand": "Head & Shoulders",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "PO2R14QZ8S",
+          "skuId": "5251CY5UQB",
+          "quantityDescription": "340 ml",
+          "displayName": "Head & Shoulders Cool Menthol Anti Dandruff Shampoo",
+          "brandName": "Head & Shoulders",
+          "price": {
+            "mrp": 477,
+            "offerPrice": 391,
+            "unitLevelPrice": "115/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/fd269aff-6503-4735-8e68-009526c2d29a_14719_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "917"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "88DHFX18E8",
+      "parentProductId": "QFFN9AK9S9",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Head & Shoulders Anti Hair Fall Shampoo",
+      "brand": "Head & Shoulders",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "BPDKBTOWMJ",
+          "skuId": "LKRWJP1F9S",
+          "quantityDescription": "340 ml",
+          "displayName": "Head & Shoulders Anti Hair Fall Shampoo",
+          "brandName": "Head & Shoulders",
+          "price": {
+            "mrp": 450,
+            "offerPrice": 369,
+            "unitLevelPrice": "108.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/f92d22a1-6c43-41a7-a3be-98bc99ce215f_1430_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "871"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "VJTQZUFLUG",
+      "parentProductId": "I1LS3CJC4V",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Head & Shoulders Silky Black Anti Dandruff Shampoo",
+      "brand": "Head & Shoulders",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "DC50I9HSX0",
+          "skuId": "KJ5H7S2NUO",
+          "quantityDescription": "340 ml",
+          "displayName": "Head & Shoulders Silky Black Anti Dandruff Shampoo",
+          "brandName": "Head & Shoulders",
+          "price": {
+            "mrp": 395,
+            "offerPrice": 324,
+            "unitLevelPrice": "95.3/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/a50c7def-8ecc-42d7-af6b-d71cd30f1af4_89975_1.png",
+          "rating": {
+            "value": "4.0",
+            "count": "412"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "9KQHC6213R",
+          "skuId": "1VV3Y1MQJM",
+          "quantityDescription": "650 ml",
+          "displayName": "Head & Shoulders Silky Black Anti Dandruff Shampoo",
+          "brandName": "Head & Shoulders",
+          "price": {
+            "mrp": 999,
+            "offerPrice": 609,
+            "unitLevelPrice": "93.7/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/6b634c69-4715-498d-9a13-f3b3227663c2_9KQHC6213R_MN_11022026.png",
+          "rating": {
+            "value": "4.0",
+            "count": "412"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "VN28J32KF7",
+      "parentProductId": "6ECQOVXIQ5",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Head & Shoulders BARE Anti-Dandruff Shampoo, Pure Clean, Dye-Free, Gentle Shampoo",
+      "brand": "Head & Shoulders",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "NNLFV1EJ03",
+          "skuId": "FYWH01LIMG",
+          "quantityDescription": "400 ml",
+          "displayName": "Head & Shoulders BARE Anti-Dandruff Shampoo, Pure Clean, Dye-Free, Gentle Shampoo",
+          "brandName": "Head & Shoulders",
+          "price": {
+            "mrp": 578,
+            "offerPrice": 462,
+            "unitLevelPrice": "115.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/60f14ae7-7410-41e6-ac59-38618b8e9be1_NNLFV1EJ03_MN_11022026.png",
+          "rating": {
+            "value": "4.1",
+            "count": "136"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "OEQZZ4H8GF",
+      "parentProductId": "NCC04PSRAJ",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Head & Shoulders Anti Hair Fall Shampoo (340ml)",
+      "brand": "Head & Shoulders",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "W2W6A63PJM",
+          "skuId": "RWHWRU723K",
+          "quantityDescription": "340 ml x 2",
+          "displayName": "Head & Shoulders Anti Hair Fall Shampoo (340ml)",
+          "brandName": "Head & Shoulders",
+          "price": {
+            "mrp": 900,
+            "offerPrice": 738,
+            "unitLevelPrice": "108.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/ee2b06a1-8974-4e59-99ed-00c466547941_BPDKBTOWMJ_MN_11022026.png",
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "HZ7O7HEAC3",
+      "parentProductId": "I1LS3CJC4V",
+      "isPromoted": false
+    }
+  ],
+  "similarProducts": [
+    {
+      "displayName": "Parachute Pure Coconut Oil",
+      "brand": "Parachute",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "B7SBVPX9B3",
+          "skuId": "1W3MPG5Q4D",
+          "quantityDescription": "100 ml",
+          "displayName": "Parachute Pure Coconut Oil",
+          "brandName": "Parachute",
+          "price": {
+            "mrp": 65,
+            "offerPrice": 58,
+            "unitLevelPrice": "0.6/ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/4f6ac3bc-bac0-4670-bdbd-164143431b5d_B7SBVPX9B3_MN_11022026.png",
+          "rating": {
+            "value": "4.4",
+            "count": "24.6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "1283HKNFGM",
+      "parentProductId": "W9ZB61S3VF",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Dabur Vatika Ayurvedic Shampoo",
+      "brand": "Dabur",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "YAK317BBU3",
+          "skuId": "ZF0YS028ZD",
+          "quantityDescription": "340 ml",
+          "displayName": "Dabur Vatika Ayurvedic Shampoo",
+          "brandName": "Dabur",
+          "price": {
+            "mrp": 320,
+            "offerPrice": 192,
+            "unitLevelPrice": "56.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/045e8107-81bc-4105-b0c7-43e83b7ada96_40177540_0_MN_28d61e5a-3db5-47c7-812d-84c379e94e40.png",
+          "rating": {
+            "value": "4.3",
+            "count": "2.5k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "C9TESII76Q",
+      "parentProductId": "B3HQVAXSB1",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Scalpe Pro Anti Dandruff Shampoo",
+      "brand": "Scalpe Pro",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "LV9AF9T2PS",
+          "skuId": "A8BKNFXSVU",
+          "quantityDescription": "100 ml",
+          "displayName": "Scalpe Pro Anti Dandruff Shampoo",
+          "brandName": "Scalpe Pro",
+          "price": {
+            "mrp": 199,
+            "offerPrice": 189,
+            "unitLevelPrice": "189/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/29/4215564b-21d9-4eda-bd97-7cd9a4a008d7_mn_bg_removed_AL7_297b89cb-8339-4cd1-9fed-fcb57a546efd.png",
+          "rating": {
+            "value": "4.6",
+            "count": "6.9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 7,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "K1QQH4JAJY",
+      "parentProductId": "I90YUZWWLG",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Sebamed Anti-Dandruff Shampoo",
+      "brand": "Sebamed",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "030CCS9CB1",
+          "skuId": "JGGQ90M5U4",
+          "quantityDescription": "200 ml x 2",
+          "displayName": "Sebamed Anti-Dandruff Shampoo",
+          "brandName": "Sebamed",
+          "price": {
+            "mrp": 1298,
+            "offerPrice": 1298,
+            "unitLevelPrice": "324.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/11/b236c276-7185-42d1-a034-1721c645a29f_5835_1.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "1.3k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "X3NRB8UAW2",
+          "skuId": "16VKIJBIV1",
+          "quantityDescription": "200 ml",
+          "displayName": "Sebamed Anti-Dandruff Shampoo",
+          "brandName": "Sebamed",
+          "price": {
+            "mrp": 649,
+            "offerPrice": 649,
+            "unitLevelPrice": "324.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/11/b236c276-7185-42d1-a034-1721c645a29f_5835_1.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "1.3k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "O5498ROP9Y",
+      "parentProductId": "Y7CAW76P61",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Naturali Anti-Dandruff Shampoo with Superfood Hemp Oil & Sage Extract",
+      "brand": "Naturali",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "PC20GSXS9Z",
+          "skuId": "20SHBSJ8KX",
+          "quantityDescription": "200 ml",
+          "displayName": "Naturali Anti-Dandruff Shampoo with Superfood Hemp Oil & Sage Extract",
+          "brandName": "Naturali",
+          "price": {
+            "mrp": 339,
+            "offerPrice": 279,
+            "unitLevelPrice": "139.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/9/20/eeb20243-dbec-4783-8067-98385a3e18ab_859071_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "507"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "TKB3HDIFGC",
+          "skuId": "HC6GT9ALF8",
+          "quantityDescription": "370 ml",
+          "displayName": "Naturali Anti-Dandruff Shampoo with Superfood Hemp Oil & Sage Extract",
+          "brandName": "Naturali",
+          "price": {
+            "mrp": 533,
+            "offerPrice": 449,
+            "unitLevelPrice": "121.4/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/9/20/3b710f26-89d8-43d2-952d-6d16a9112b20_210091_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "507"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "O6CWKZVHKJ",
+      "parentProductId": "IFHI5FU0KK",
+      "isPromoted": false
+    },
+    {
+      "displayName": "DOVE DAILY SHINE SHAMPOO",
+      "brand": "Dove",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "VF7XSWCP83",
+          "skuId": "2THSYVM0K2",
+          "quantityDescription": "650 ml x 2",
+          "displayName": "DOVE DAILY SHINE SHAMPOO",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 2164,
+            "offerPrice": 1082,
+            "unitLevelPrice": "83.2/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/11/9025571c-b0af-43be-8c86-08bd6b0e25ad_8919_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "4G8KZAGGAB",
+          "skuId": "DUX4F8ZKIJ",
+          "quantityDescription": "650 ml",
+          "displayName": "DOVE DAILY SHINE SHAMPOO",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 1082,
+            "offerPrice": 541,
+            "unitLevelPrice": "83.2/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/11/9025571c-b0af-43be-8c86-08bd6b0e25ad_8919_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "5WETA7BU5Z",
+      "parentProductId": "IVR0R0UY7Z",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Tresemme Keratin Smooth Shampoo",
+      "brand": "Tresemme",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "UCJHB8RF5O",
+          "skuId": "AUMY0AG1SO",
+          "quantityDescription": "580 ml x 2",
+          "displayName": "Tresemme Keratin Smooth Shampoo",
+          "brandName": "Tresemme",
+          "price": {
+            "mrp": 1932,
+            "offerPrice": 798,
+            "unitLevelPrice": "68.8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/1/d508b497-3953-4248-8897-9305b0865da4_8939_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.5k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "DV9LM5NRGD",
+          "skuId": "6GGBKCC904",
+          "quantityDescription": "580 ml",
+          "displayName": "Tresemme Keratin Smooth Shampoo",
+          "brandName": "Tresemme",
+          "price": {
+            "mrp": 966,
+            "offerPrice": 399,
+            "unitLevelPrice": "68.8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/1/d508b497-3953-4248-8897-9305b0865da4_8939_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.5k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "AW68HTYA5V",
+      "parentProductId": "Q491VHQ2LB",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Clinic Plus Strong & Long Shampoo with Milk Proteins and Multivitamins",
+      "brand": "Clinic Plus",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "8V65H7J69S",
+          "skuId": "KG7S1TCJZF",
+          "quantityDescription": "350 ml",
+          "displayName": "Clinic Plus Strong & Long Shampoo with Milk Proteins and Multivitamins",
+          "brandName": "Clinic Plus",
+          "price": {
+            "mrp": 350,
+            "offerPrice": 192,
+            "unitLevelPrice": "54.9/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/19/1998fd97-896a-48fc-8f65-5f339bcfd9f7_94021_MN_17802d91-7782-4008-9545-0daf9fb7beed.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "X76CZXNU16",
+      "parentProductId": "7S5JUTSO35",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Bare Anatomy Anti Dandruff Shampoo | Salicylic Acid | Shampoo for Dry and Frizzy Hair",
+      "brand": "Bare Anatomy",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "6LG6QQ0XYD",
+          "skuId": "P5ZT1BI04B",
+          "quantityDescription": "250 ml x 2",
+          "displayName": "Bare Anatomy Anti Dandruff Shampoo | Salicylic Acid | Shampoo for Dry and Frizzy Hair",
+          "brandName": "Bare Anatomy",
+          "price": {
+            "mrp": 968,
+            "offerPrice": 725,
+            "unitLevelPrice": "145/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/17/a93a0f68-95a6-4079-b7c9-4a72e510fb8f_47269_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "D4K8TIQZG8",
+          "skuId": "BSDY5RLC20",
+          "quantityDescription": "250 ml",
+          "displayName": "Bare Anatomy Anti Dandruff Shampoo | Salicylic Acid | Shampoo for Dry and Frizzy Hair",
+          "brandName": "Bare Anatomy",
+          "price": {
+            "mrp": 484,
+            "offerPrice": 469,
+            "unitLevelPrice": "187.6/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/17/a93a0f68-95a6-4079-b7c9-4a72e510fb8f_47269_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "P7FJHZSSAU",
+      "parentProductId": "762LBESZWQ",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Tresemme Keratin Smooth Shampoo",
+      "brand": "Tresemme",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "1FT4J556B3",
+          "skuId": "7CR7P2W67I",
+          "quantityDescription": "180 ml x 2",
+          "displayName": "Tresemme Keratin Smooth Shampoo",
+          "brandName": "Tresemme",
+          "price": {
+            "mrp": 378,
+            "offerPrice": 378,
+            "unitLevelPrice": "105/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/31/240c79d0-0a82-4fb5-8344-607d32f50306_11873_H1_MN_31d62131-1dc5-44ad-8f85-ce4449679443.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "6.6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "RBVNOKK50L",
+          "skuId": "ZL5AQOGNYQ",
+          "quantityDescription": "180 ml",
+          "displayName": "Tresemme Keratin Smooth Shampoo",
+          "brandName": "Tresemme",
+          "price": {
+            "mrp": 189,
+            "offerPrice": 189,
+            "unitLevelPrice": "105/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/31/240c79d0-0a82-4fb5-8344-607d32f50306_11873_H1_MN_31d62131-1dc5-44ad-8f85-ce4449679443.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "6.6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "JRFCOMB9RQ",
+      "parentProductId": "Q491VHQ2LB",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Scalpe Pro Anti Dandruff Shampoo",
+      "brand": "Scalpe Pro",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "3KBGGXO3FM",
+          "skuId": "LV46UDYZ19",
+          "quantityDescription": "200 ml",
+          "displayName": "Scalpe Pro Anti Dandruff Shampoo",
+          "brandName": "Scalpe Pro",
+          "price": {
+            "mrp": 338,
+            "offerPrice": 304,
+            "unitLevelPrice": "152/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/29/8363b9af-311a-451e-9cbe-9822fc21078e_mn_bg_removed_AL7_48f1437c-f513-4f65-b6c8-c867f5fbd580.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.3k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "R7RAMBPL87",
+      "parentProductId": "I90YUZWWLG",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Plum Coconut Milk & Peptides Strength & Shine Shampoo",
+      "brand": "Plum",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "RN1DSRJLAV",
+          "skuId": "6CQ4D7CH3C",
+          "quantityDescription": "500 ml",
+          "displayName": "Plum Coconut Milk & Peptides Strength & Shine Shampoo",
+          "brandName": "Plum",
+          "price": {
+            "mrp": 595,
+            "offerPrice": 500,
+            "unitLevelPrice": "100/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/5/9/faa5f1f3-a13d-4b13-83dc-7585a41d5c77_406318_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "UI2QGYVH7C",
+          "skuId": "J3SIAFQ19V",
+          "quantityDescription": "250 ml x 2",
+          "displayName": "Plum Coconut Milk & Peptides Strength & Shine Shampoo",
+          "brandName": "Plum",
+          "price": {
+            "mrp": 730,
+            "offerPrice": 619,
+            "unitLevelPrice": "123.8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/17/86b2e50f-1751-49cf-8ade-605a491ea0f1_32524_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "CNWFADRHA4",
+          "skuId": "CGVVUK1A9N",
+          "quantityDescription": "250 ml",
+          "displayName": "Plum Coconut Milk & Peptides Strength & Shine Shampoo",
+          "brandName": "Plum",
+          "price": {
+            "mrp": 365,
+            "offerPrice": 328,
+            "unitLevelPrice": "131.2/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/17/86b2e50f-1751-49cf-8ade-605a491ea0f1_32524_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 10,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "86NMN0XR5B",
+      "parentProductId": "2T4TZT7Z6H",
+      "isPromoted": false
+    },
+    {
+      "displayName": "DOVE HAIR FALL RESCUE SHAMPOO",
+      "brand": "Dove",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "KMC55WBVQJ",
+          "skuId": "8QN7PHCOTK",
+          "quantityDescription": "180 ml x 2",
+          "displayName": "DOVE HAIR FALL RESCUE SHAMPOO",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 378,
+            "offerPrice": 378,
+            "unitLevelPrice": "105/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/17/458bce56-16f1-460c-a25e-fc97c5a8ef01_1883_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "OSRQ4QNSOZ",
+          "skuId": "1ZYC23DM9G",
+          "quantityDescription": "180 ml",
+          "displayName": "DOVE HAIR FALL RESCUE SHAMPOO",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 189,
+            "offerPrice": 189,
+            "unitLevelPrice": "105/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/17/458bce56-16f1-460c-a25e-fc97c5a8ef01_1883_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "7E90F7GLQD",
+      "parentProductId": "JVPN7GZNU3",
+      "isPromoted": false
+    },
+    {
+      "displayName": "DOVE HAIR FALL RESCUE SHAMPOO",
+      "brand": "Dove",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "D8N8PMF9CO",
+          "skuId": "UX7O40IVA4",
+          "quantityDescription": "650 ml",
+          "displayName": "DOVE HAIR FALL RESCUE SHAMPOO",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 1082,
+            "offerPrice": 483,
+            "unitLevelPrice": "74.3/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/17/081af9b3-3884-45eb-b893-d4adbb21cca6_16970_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "JOZ613YFCQ",
+      "parentProductId": "JVPN7GZNU3",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Clinic Plus Strong & Long Shampoo with Milk Proteins and Multivitamins 80ml & Mysore Sandal Soap 75g",
+      "brand": "Clinic Plus",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "NJQ78BV299",
+          "skuId": "545D0KXH3A",
+          "quantityDescription": "1 combo",
+          "displayName": "Clinic Plus Strong & Long Shampoo with Milk Proteins and Multivitamins 80ml & Mysore Sandal Soap 75g",
+          "brandName": "Clinic Plus",
+          "price": {
+            "mrp": 91,
+            "offerPrice": 91
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/16/2da2b25d-e47b-4043-96e8-c189a2d116ef_NJQ78BV299.png",
+          "rating": {
+            "value": "4.4",
+            "count": "11.2k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "DWXARF819H",
+          "skuId": "BRJXLR3ZOZ",
+          "quantityDescription": "80 ml",
+          "displayName": "Clinic Plus Strong & Long Shampoo with Milk Proteins and Multivitamins 80ml & Mysore Sandal Soap 75g",
+          "brandName": "Clinic Plus",
+          "price": {
+            "mrp": 49,
+            "offerPrice": 49,
+            "unitLevelPrice": "61.3/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/9/6718ef44-66d8-4900-8b11-94636e3ae475_42663_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "11.2k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "82P4Q6EI1G",
+      "parentProductId": "JBL8ADZ9JV",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Himalaya anti-dandruff tea tree shampoo",
+      "brand": "Himalaya",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "4OHXXKXVW8",
+          "skuId": "ISZZ9PTFRP",
+          "quantityDescription": "1 ltr",
+          "displayName": "Himalaya anti-dandruff tea tree shampoo",
+          "brandName": "Himalaya",
+          "price": {
+            "mrp": 1059,
+            "offerPrice": 847,
+            "unitLevelPrice": "84.7/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/17/c9538e0c-44b0-4752-b4cf-5bbe6dfb54c3_88387_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "171"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "340AXE7DPH",
+      "parentProductId": "W2EBRINAGA",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Dove Dandruff Care Shampoo 180ml & Dove Intense Repair Conditioner 175ml",
+      "brand": "Dove",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "DWK2645VDE",
+          "skuId": "C2FB6OGK14",
+          "quantityDescription": "1 combo",
+          "displayName": "Dove Dandruff Care Shampoo 180ml & Dove Intense Repair Conditioner 175ml",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 502,
+            "offerPrice": 364
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/16/f59d336a-cc2f-4e37-b836-40011af3a4b6_DWK2645VDE.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3.5k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "DB89I8IMG6",
+          "skuId": "FJQBJ8IFZI",
+          "quantityDescription": "180 ml",
+          "displayName": "Dove Dandruff Care Shampoo 180ml & Dove Intense Repair Conditioner 175ml",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 189,
+            "offerPrice": 170,
+            "unitLevelPrice": "94.4/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/5649e711-f063-4892-ab76-9a53f637a3d7_DB89I8IMG6_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3.5k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "DYYFVN5IS2",
+      "parentProductId": "S9DHUJL7GL",
+      "isPromoted": false
+    },
+    {
+      "displayName": "DOVE DAILY SHINE SHAMPOO",
+      "brand": "Dove",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "EOPIT17Z14",
+          "skuId": "ZQ9UDMAOSA",
+          "quantityDescription": "180 ml",
+          "displayName": "DOVE DAILY SHINE SHAMPOO",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 189,
+            "offerPrice": 174,
+            "unitLevelPrice": "96.7/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/11/86cee708-70b2-4a21-874d-a690ea049a41_971836_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.3k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "GUNRX15ATK",
+      "parentProductId": "DBY32854VC",
+      "isPromoted": false
+    },
+    {
+      "displayName": "L’Oréal Paris Hyaluron Pure 72H purifying shampoo for fresh scalp & hydrated hair",
+      "brand": "L'Oreal Paris",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "JGGHIXBSYU",
+          "skuId": "VHJTQNJFLZ",
+          "quantityDescription": "200 ml x 2",
+          "displayName": "L’Oréal Paris Hyaluron Pure 72H purifying shampoo for fresh scalp & hydrated hair",
+          "brandName": "L'Oreal Paris",
+          "price": {
+            "mrp": 460,
+            "offerPrice": 392,
+            "unitLevelPrice": "98/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/25/3d5c04e3-c66a-494b-8655-9bb92847ead4_977702_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "6.5k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "K8DT4VFXE2",
+          "skuId": "ISXLW14RD9",
+          "quantityDescription": "200 ml",
+          "displayName": "L’Oréal Paris Hyaluron Pure 72H purifying shampoo for fresh scalp & hydrated hair",
+          "brandName": "L'Oreal Paris",
+          "price": {
+            "mrp": 230,
+            "offerPrice": 196,
+            "unitLevelPrice": "98/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/25/3d5c04e3-c66a-494b-8655-9bb92847ead4_977702_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "6.5k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "M67UYUYSN5",
+      "parentProductId": "07DWKTU09C",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Dove Hair Fall Rescue Shampoo and Conditioner Combo",
+      "brand": "Dove",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "SPUXGCGCJV",
+          "skuId": "WF1ZOIVJ33",
+          "quantityDescription": "1 combo",
+          "displayName": "Dove Hair Fall Rescue Shampoo and Conditioner Combo",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 1395,
+            "offerPrice": 687
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2024/10/4/8624f50b-a266-48c9-9f1a-0792fa5d788e_622430.png",
+          "rating": {
+            "value": "4.6",
+            "count": "195"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "1UEF3KG96N",
+      "parentProductId": "2BCJWFP428",
+      "isPromoted": false
+    }
+  ]
+}

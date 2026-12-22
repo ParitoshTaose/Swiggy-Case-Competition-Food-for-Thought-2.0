@@ -1,0 +1,5 @@
+Instamart read-only pull log
+Tool: instamart/search_products (readOnlyHint=true). Address: saved NMIMS Vile Parle West address (id withheld).
+Started 2026-12-20T10:17:36Z, finished 2026-12-20T10:28:19Z (UTC). 29 of 36 queries returned data.
+Failed (HTTP 429 rate limit, retried once 12 s apart, still limited): bisleri water, britannia cake, coca cola, hide and seek, instant poha, mtr ready to eat, pringles
+Prices are a single snapshot at one dark store. Not a market dataset.

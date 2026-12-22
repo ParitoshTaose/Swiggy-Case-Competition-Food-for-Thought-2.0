@@ -1,0 +1,2522 @@
+{
+  "query": "parle g",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "Parle Parle-G Original Glucose Biscuits",
+      "brand": "Parle",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "TPNU4B4XLM",
+          "skuId": "1OOW2LLW9Q",
+          "quantityDescription": "800 g",
+          "displayName": "Parle Parle-G Original Glucose Biscuits",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 85,
+            "unitLevelPrice": "10.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/3524c9af-12c6-4b25-82be-9031402197e4_TPNU4B4XLM_MN_17122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "32.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "J3KK52U9CR",
+      "parentProductId": "5YFZRAUIJK",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Parle G Glucose",
+      "brand": "Parle",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "M1SXT2OSAQ",
+          "skuId": "11P29OF5F0",
+          "quantityDescription": "250 g x 3",
+          "displayName": "Parle G Glucose",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 90,
+            "unitLevelPrice": "12/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/f7221a27-c8dd-4281-8046-a8f746a4a337_P7K39U3YI8_MN_17122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "62.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "1C5752WBWG",
+          "skuId": "338MGZZ7IH",
+          "quantityDescription": "250 g x 2",
+          "displayName": "Parle G Glucose",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 60,
+            "unitLevelPrice": "12/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/f7221a27-c8dd-4281-8046-a8f746a4a337_P7K39U3YI8_MN_17122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "62.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "P7K39U3YI8",
+          "skuId": "7YUJOQGB4N",
+          "quantityDescription": "250 g",
+          "displayName": "Parle G Glucose",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 30,
+            "unitLevelPrice": "12/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/f7221a27-c8dd-4281-8046-a8f746a4a337_P7K39U3YI8_MN_17122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "62.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "ZE2KPMKAAQ",
+      "parentProductId": "JESYZC8O9T",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Parle Parle-G Gold Biscuits",
+      "brand": "Parle",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "HEDSJ4MV73",
+          "skuId": "8XY9ZYNGI5",
+          "quantityDescription": "475 g",
+          "displayName": "Parle Parle-G Gold Biscuits",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 75,
+            "offerPrice": 75,
+            "unitLevelPrice": "15.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/f32e2bf5-96eb-472e-b732-70153306008c_HEDSJ4MV73_MN_17122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "8.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "RG6DHALPC0",
+      "parentProductId": "37TWUEGUU8",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Parle Parle G Gold Biscuits Pouch",
+      "brand": "Parle",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "KUO1FM00DU",
+          "skuId": "XHSZN94D0J",
+          "quantityDescription": "1 kg x 2",
+          "displayName": "Parle Parle G Gold Biscuits Pouch",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 320,
+            "offerPrice": 254,
+            "unitLevelPrice": "12.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/2277be58-0a41-4cf5-86ae-13a38639263c_VLM5FL917H_MN_17122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "13.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "VLM5FL917H",
+          "skuId": "JNC5Y4LP9I",
+          "quantityDescription": "1 kg",
+          "displayName": "Parle Parle G Gold Biscuits Pouch",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 160,
+            "offerPrice": 127,
+            "unitLevelPrice": "12.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/2277be58-0a41-4cf5-86ae-13a38639263c_VLM5FL917H_MN_17122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "13.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "089I96SOF0",
+      "parentProductId": "KKKG1UR102",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Parle Krack Jack Sweet & Salty Crackers",
+      "brand": "Parle",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "NP7Y5CUNKN",
+          "skuId": "GB9WB3UXB7",
+          "quantityDescription": "176.4 g x 3",
+          "displayName": "Parle Krack Jack Sweet & Salty Crackers",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 105,
+            "offerPrice": 102,
+            "unitLevelPrice": "19.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/23dd359d-f715-4b8e-b04e-005c920ce118_5B2P55K9EZ_MN_17122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "42.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "K155TU9PWS",
+          "skuId": "RNLQ52SLYB",
+          "quantityDescription": "176.4 g x 2",
+          "displayName": "Parle Krack Jack Sweet & Salty Crackers",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 68,
+            "unitLevelPrice": "19.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/23dd359d-f715-4b8e-b04e-005c920ce118_5B2P55K9EZ_MN_17122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "42.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "5B2P55K9EZ",
+          "skuId": "XJV18HGCII",
+          "quantityDescription": "176.4 g",
+          "displayName": "Parle Krack Jack Sweet & Salty Crackers",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 35,
+            "offerPrice": 34,
+            "unitLevelPrice": "19.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/23dd359d-f715-4b8e-b04e-005c920ce118_5B2P55K9EZ_MN_17122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "42.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "J3GWAIJ2VK",
+      "parentProductId": "NI0KWU5N6B",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Parle Monaco Crispy Light Salty Snack",
+      "brand": "Parle",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "7ERPJ1RHWT",
+          "skuId": "1G2CW20AHX",
+          "quantityDescription": "185.6 g",
+          "displayName": "Parle Monaco Crispy Light Salty Snack",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 35,
+            "offerPrice": 34,
+            "unitLevelPrice": "18.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/1/d8285ad4-e8dc-449d-8528-4430ef91ce8a_193_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "46.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "3XMNSFU7K8",
+          "skuId": "7Q7BITNR13",
+          "quantityDescription": "185.6 g x 4",
+          "displayName": "Parle Monaco Crispy Light Salty Snack",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 140,
+            "offerPrice": 136,
+            "unitLevelPrice": "18.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/1/d8285ad4-e8dc-449d-8528-4430ef91ce8a_193_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "46.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "NU62BW11L0",
+          "skuId": "F7GDXV8AF4",
+          "quantityDescription": "185.6 g x 2",
+          "displayName": "Parle Monaco Crispy Light Salty Snack",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 68,
+            "unitLevelPrice": "18.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/1/d8285ad4-e8dc-449d-8528-4430ef91ce8a_193_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "46.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "LC5H133PPK",
+          "skuId": "4GMT4GQXG5",
+          "quantityDescription": "185.6 g x 3",
+          "displayName": "Parle Monaco Crispy Light Salty Snack",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 105,
+            "offerPrice": 102,
+            "unitLevelPrice": "18.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/1/d8285ad4-e8dc-449d-8528-4430ef91ce8a_193_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "46.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "SDKNOPST2Z",
+      "parentProductId": "0Z3POC871Y",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Parle Krack Jack Sweet & Salty Crackers",
+      "brand": "Parle",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "VONO6X9ZUM",
+          "skuId": "KX58130DYF",
+          "quantityDescription": "352.8 g x 2",
+          "displayName": "Parle Krack Jack Sweet & Salty Crackers",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 140,
+            "offerPrice": 118,
+            "unitLevelPrice": "16.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/217025a6-4f95-4c4d-886c-073cdc9bb8ac_89LKZ7QJF7_MN_17122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "9.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "89LKZ7QJF7",
+          "skuId": "FWTVDZXRZ1",
+          "quantityDescription": "352.8 g",
+          "displayName": "Parle Krack Jack Sweet & Salty Crackers",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 59,
+            "unitLevelPrice": "16.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/217025a6-4f95-4c4d-886c-073cdc9bb8ac_89LKZ7QJF7_MN_17122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "9.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "MEB9M3E7U5",
+      "parentProductId": "NI0KWU5N6B",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Parle Monaco Classic Salty Biscuits",
+      "brand": "Parle",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "S1Y99L98BC",
+          "skuId": "QXF3C2TA80",
+          "quantityDescription": "371.2 g",
+          "displayName": "Parle Monaco Classic Salty Biscuits",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 57,
+            "unitLevelPrice": "15.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/30/081aaaea-7759-49d2-a000-3a0901cb9696_2780_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "8.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "OO83XTR529",
+          "skuId": "5ZTIODGDAP",
+          "quantityDescription": "371.2 g x 2",
+          "displayName": "Parle Monaco Classic Salty Biscuits",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 140,
+            "offerPrice": 114,
+            "unitLevelPrice": "15.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/30/081aaaea-7759-49d2-a000-3a0901cb9696_2780_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "8.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "S5F1SRE2JH",
+      "parentProductId": "TSXYFKUH4V",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Parle Monaco Classic",
+      "brand": "Parle",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "OYR8Z5OQ9T",
+          "skuId": "BQ0Z0J5OWA",
+          "quantityDescription": "696 g",
+          "displayName": "Parle Monaco Classic",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 135,
+            "offerPrice": 124,
+            "unitLevelPrice": "17.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/8/f52cab26-4d0d-4327-bffc-efd1ccc37106_98284_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "H70Y362BA9",
+      "parentProductId": "ED8NW8PVHL",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Parle Monaco Classic Salty Biscuits 371.20g",
+      "brand": "Parle",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "YFFTQ17IZH",
+          "skuId": "JVMKLGFT3T",
+          "quantityDescription": "371.2 g x 3",
+          "displayName": "Parle Monaco Classic Salty Biscuits 371.20g",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 210,
+            "offerPrice": 171,
+            "unitLevelPrice": "15.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/30/081aaaea-7759-49d2-a000-3a0901cb9696_2780_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "74"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "Y88UHZLS0E",
+      "parentProductId": "TSXYFKUH4V",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Parle G Dark",
+      "brand": "Parle",
+      "inStock": false,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "1JO46ONAIP",
+          "skuId": "WTL4QB0C6W",
+          "quantityDescription": "120 g",
+          "displayName": "Parle G Dark",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 17,
+            "offerPrice": 16,
+            "unitLevelPrice": "13.3/100 g"
+          },
+          "isInStockAndAvailable": false,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/5/cdd8c341-49e4-4025-82d8-ebb410c38640_112316_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "Z13B03QGAG",
+      "parentProductId": "2BCFQKLFTO",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Parle Milk Shakti Pouch",
+      "brand": "Parle",
+      "inStock": false,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "VGJUVZ3TFO",
+          "skuId": "3JA99T8RQO",
+          "quantityDescription": "350 g x 2",
+          "displayName": "Parle Milk Shakti Pouch",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 200,
+            "offerPrice": 114,
+            "unitLevelPrice": "16.3/100 g"
+          },
+          "isInStockAndAvailable": false,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/1/e86b1104-8bef-430e-aa5a-a644507f89cb_19878_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "7.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        },
+        {
+          "spinId": "IVLIL7ZRU2",
+          "skuId": "9IMW0ICNY1",
+          "quantityDescription": "350 g",
+          "displayName": "Parle Milk Shakti Pouch",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 57,
+            "unitLevelPrice": "16.3/100 g"
+          },
+          "isInStockAndAvailable": false,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/1/e86b1104-8bef-430e-aa5a-a644507f89cb_19878_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "7.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "9P2GQLCG9X",
+      "parentProductId": "9SF7EIFB38",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Parle 20-20 Nice",
+      "brand": "Parle",
+      "inStock": false,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "PYDF0F5NHU",
+          "skuId": "LLAXSXLXT1",
+          "quantityDescription": "300 g",
+          "displayName": "Parle 20-20 Nice",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 45,
+            "unitLevelPrice": "15/100 g"
+          },
+          "isInStockAndAvailable": false,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/fed63c55-8076-4e32-a07c-28b02da807a2_PYDF0F5NHU_MN_17122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "248"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "CSHNDIOKQZ",
+      "parentProductId": "LQWXZIEUW0",
+      "isPromoted": false
+    }
+  ],
+  "similarProducts": [
+    {
+      "displayName": "Sunfeast Nice Sugar Sprinkled Biscuits",
+      "brand": "Sunfeast",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "V2RMXJKYKI",
+          "skuId": "VFTPOUIIT4",
+          "quantityDescription": "52.8 g",
+          "displayName": "Sunfeast Nice Sugar Sprinkled Biscuits",
+          "brandName": "Sunfeast",
+          "price": {
+            "mrp": 10,
+            "offerPrice": 9,
+            "unitLevelPrice": "17/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/23/21bac1a5-911b-48f6-999e-d15f4ca381ac_10155_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "57.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "KVGX0YAOTU",
+          "skuId": "BBLQFXUO7Q",
+          "quantityDescription": "52.8 g x 3",
+          "displayName": "Sunfeast Nice Sugar Sprinkled Biscuits",
+          "brandName": "Sunfeast",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 27,
+            "unitLevelPrice": "17/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/23/21bac1a5-911b-48f6-999e-d15f4ca381ac_10155_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "57.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "JECT8B3VP2",
+      "parentProductId": "J6TAX5QQIO",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Britannia Marie Gold Biscuits",
+      "brand": "Britannia",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "U9RRKXRGXV",
+          "skuId": "DQ1N859JSI",
+          "quantityDescription": "250 g x 4",
+          "displayName": "Britannia Marie Gold Biscuits",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 160,
+            "offerPrice": 152,
+            "unitLevelPrice": "15.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/c2e6ec0d-75bf-4985-af79-7a6ce190fd18_OVGDUAIX92_MN_17122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "80k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "8I3AFC6YZX",
+          "skuId": "Q30RG3UAX0",
+          "quantityDescription": "250 g x 3",
+          "displayName": "Britannia Marie Gold Biscuits",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 114,
+            "unitLevelPrice": "15.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/c2e6ec0d-75bf-4985-af79-7a6ce190fd18_OVGDUAIX92_MN_17122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "80k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "J6823WOUTL",
+          "skuId": "ACCYHUFW4V",
+          "quantityDescription": "250 g x 2",
+          "displayName": "Britannia Marie Gold Biscuits",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 76,
+            "unitLevelPrice": "15.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/c2e6ec0d-75bf-4985-af79-7a6ce190fd18_OVGDUAIX92_MN_17122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "80k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "OVGDUAIX92",
+          "skuId": "Z08X2NK7PY",
+          "quantityDescription": "250 g",
+          "displayName": "Britannia Marie Gold Biscuits",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 38,
+            "unitLevelPrice": "15.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/c2e6ec0d-75bf-4985-af79-7a6ce190fd18_OVGDUAIX92_MN_17122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "80k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "VKK5730QIE",
+      "parentProductId": "9C17O2WV5L",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Britannia The Original Bourbon - Creme Biscuit with Chocolate | Chocolatey Indulgence in Every Layer",
+      "brand": "Britannia",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "6OSDKHC6SG",
+          "skuId": "R4MVO961PQ",
+          "quantityDescription": "120 g x 3",
+          "displayName": "Britannia The Original Bourbon - Creme Biscuit with Chocolate | Chocolatey Indulgence in Every Layer",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 105,
+            "offerPrice": 51,
+            "unitLevelPrice": "14.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/10/d273cb25-4cf0-4fd8-964d-2ad1609f3452_E2ZNDNUI5F_cbb35611-56ea-4d26-9122-11d7f27f6ebd.png",
+          "rating": {
+            "value": "4.5",
+            "count": "51.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "XG0B6S912J",
+          "skuId": "QBN9F9GBNW",
+          "quantityDescription": "120 g x 2",
+          "displayName": "Britannia The Original Bourbon - Creme Biscuit with Chocolate | Chocolatey Indulgence in Every Layer",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 34,
+            "unitLevelPrice": "14.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/10/d273cb25-4cf0-4fd8-964d-2ad1609f3452_E2ZNDNUI5F_cbb35611-56ea-4d26-9122-11d7f27f6ebd.png",
+          "rating": {
+            "value": "4.5",
+            "count": "51.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "E2ZNDNUI5F",
+          "skuId": "T3URNZSMYT",
+          "quantityDescription": "120 g",
+          "displayName": "Britannia The Original Bourbon - Creme Biscuit with Chocolate | Chocolatey Indulgence in Every Layer",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 35,
+            "offerPrice": 16,
+            "unitLevelPrice": "13.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/10/d273cb25-4cf0-4fd8-964d-2ad1609f3452_E2ZNDNUI5F_cbb35611-56ea-4d26-9122-11d7f27f6ebd.png",
+          "rating": {
+            "value": "4.5",
+            "count": "51.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "40PPBUH7MT",
+      "parentProductId": "EBH4WWW03S",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Britannia Good Day Cashew Cookies",
+      "brand": "Britannia",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "FOIKGEWL68",
+          "skuId": "6C8GJUMJP4",
+          "quantityDescription": "82.7 g",
+          "displayName": "Britannia Good Day Cashew Cookies",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 20,
+            "unitLevelPrice": "24.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/6/862e5aa6-c589-4661-bce7-d84df92e4c58_908_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "56.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "9XEII7VYN9",
+          "skuId": "TF6WSO61V3",
+          "quantityDescription": "82.7 g x 3",
+          "displayName": "Britannia Good Day Cashew Cookies",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 60,
+            "unitLevelPrice": "24.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/6/862e5aa6-c589-4661-bce7-d84df92e4c58_908_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "56.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "XDZODWGYQT",
+          "skuId": "GKA6MPW77V",
+          "quantityDescription": "82.7 g x 2",
+          "displayName": "Britannia Good Day Cashew Cookies",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 40,
+            "unitLevelPrice": "24.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/6/862e5aa6-c589-4661-bce7-d84df92e4c58_908_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "56.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "WJ61N5HZ02",
+          "skuId": "IUJ3WXPRAJ",
+          "quantityDescription": "82.7 g x 4",
+          "displayName": "Britannia Good Day Cashew Cookies",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 80,
+            "unitLevelPrice": "24.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/6/862e5aa6-c589-4661-bce7-d84df92e4c58_908_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "56.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "OJOK74TNS7",
+      "parentProductId": "AODDJBLLY9",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Britannia Milk Bikis Biscuits | 100% Atta",
+      "brand": "Britannia",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "730AM6ZNMK",
+          "skuId": "RSR1HBY839",
+          "quantityDescription": "190.5 g",
+          "displayName": "Britannia Milk Bikis Biscuits | 100% Atta",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 30,
+            "unitLevelPrice": "15.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/22/ede7cd90-030f-41bb-9ad0-9a681b714bf2_B12_9a4f572a-da70-4579-9de7-1ea7487df73e.png",
+          "rating": {
+            "value": "4.4",
+            "count": "23.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "UNIKWXR1TI",
+          "skuId": "J20ACSAFC8",
+          "quantityDescription": "190.5 g x 4",
+          "displayName": "Britannia Milk Bikis Biscuits | 100% Atta",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 120,
+            "unitLevelPrice": "15.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/22/ede7cd90-030f-41bb-9ad0-9a681b714bf2_B12_9a4f572a-da70-4579-9de7-1ea7487df73e.png",
+          "rating": {
+            "value": "4.4",
+            "count": "23.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "R6R1YH8WSP",
+          "skuId": "LP5R8Z39U9",
+          "quantityDescription": "190.5 g x 3",
+          "displayName": "Britannia Milk Bikis Biscuits | 100% Atta",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 90,
+            "unitLevelPrice": "15.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/22/ede7cd90-030f-41bb-9ad0-9a681b714bf2_B12_9a4f572a-da70-4579-9de7-1ea7487df73e.png",
+          "rating": {
+            "value": "4.4",
+            "count": "23.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "H507X2Z726",
+          "skuId": "4GPF1O8SMY",
+          "quantityDescription": "190.5 g x 2",
+          "displayName": "Britannia Milk Bikis Biscuits | 100% Atta",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 60,
+            "unitLevelPrice": "15.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/22/ede7cd90-030f-41bb-9ad0-9a681b714bf2_B12_9a4f572a-da70-4579-9de7-1ea7487df73e.png",
+          "rating": {
+            "value": "4.4",
+            "count": "23.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "SYHX7R7SAD",
+      "parentProductId": "42OU290I4J",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Sunfeast Bourbon Dark Fantasy Biscuit",
+      "brand": "Sunfeast Dark Fantasy",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "2ZLN7LQX4O",
+          "skuId": "8AFFO6JQOT",
+          "quantityDescription": "99 g",
+          "displayName": "Sunfeast Bourbon Dark Fantasy Biscuit",
+          "brandName": "Sunfeast Dark Fantasy",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 15,
+            "unitLevelPrice": "15.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/25/17ce8a43-f814-44bb-8384-559314710019_33929_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "309k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "YI28PVW4VI",
+      "parentProductId": "J7BG0X9KEP",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Parle Hide & Seek Cafe Mocha Cookies",
+      "brand": "Parle",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "5KSRQLI3B6",
+          "skuId": "TCS6YHGUN0",
+          "quantityDescription": "100 g x 4",
+          "displayName": "Parle Hide & Seek Cafe Mocha Cookies",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 68,
+            "unitLevelPrice": "17/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/h2up8s7nv5gl7hnukdhp",
+          "rating": {
+            "value": "4.5",
+            "count": "52.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "72KIMYUDB7",
+          "skuId": "F9I73T2W9H",
+          "quantityDescription": "100 g x 2",
+          "displayName": "Parle Hide & Seek Cafe Mocha Cookies",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 34,
+            "unitLevelPrice": "17/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/22/07337280-0c6b-40fd-95a1-79b334845a11_2769_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "52.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "BKUKX4DMDN",
+          "skuId": "1Z7F5C2OG8",
+          "quantityDescription": "100 g",
+          "displayName": "Parle Hide & Seek Cafe Mocha Cookies",
+          "brandName": "Hide & Seek",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 17,
+            "unitLevelPrice": "17/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/22/07337280-0c6b-40fd-95a1-79b334845a11_2769_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "52.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "QKE0Z930HY",
+      "parentProductId": "FRL7G7T2LZ",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+      "brand": "Hide & Seek",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "UTLYHN1BBA",
+          "skuId": "52YI7LMTQ9",
+          "quantityDescription": "100 g x 3",
+          "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+          "brandName": "Hide & Seek",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 75,
+            "unitLevelPrice": "25/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/23/936f461c-0286-4126-9092-7f67b530efe2_192_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "110.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "FZC5CGB9GH",
+          "skuId": "DKCJ4WGF60",
+          "quantityDescription": "100 g x 2",
+          "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+          "brandName": "Hide & Seek",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 50,
+            "unitLevelPrice": "25/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/23/936f461c-0286-4126-9092-7f67b530efe2_192_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "110.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "HEX2TREK64",
+          "skuId": "ZLOG0281SN",
+          "quantityDescription": "100 g",
+          "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+          "brandName": "Hide & Seek",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 25,
+            "unitLevelPrice": "25/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/23/936f461c-0286-4126-9092-7f67b530efe2_192_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "110.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "8RWTUPOJ9U",
+      "parentProductId": "2M5D5XEHYB",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Britannia 5050 Maska Chaska Biscuits",
+      "brand": "Britannia",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "L9B7QYXT56",
+          "skuId": "FSYI2AB328",
+          "quantityDescription": "110 g x 4",
+          "displayName": "Britannia 5050 Maska Chaska Biscuits",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 112,
+            "unitLevelPrice": "25.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/30/5ad5e1f7-8c11-4782-96d0-9e20bf082f75_89_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "107.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "VBWMYLVYA3",
+          "skuId": "BGX0VWJSBH",
+          "quantityDescription": "110 g x 2",
+          "displayName": "Britannia 5050 Maska Chaska Biscuits",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 56,
+            "unitLevelPrice": "25.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/30/5ad5e1f7-8c11-4782-96d0-9e20bf082f75_89_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "107.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "G68W0HD7SN",
+          "skuId": "S10QSC4TKM",
+          "quantityDescription": "110 g",
+          "displayName": "Britannia 5050 Maska Chaska Biscuits",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 28,
+            "unitLevelPrice": "25.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/30/5ad5e1f7-8c11-4782-96d0-9e20bf082f75_89_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "107.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "LW05NY04ZW",
+      "parentProductId": "Y0THO8NKMV",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Britannia Nice Time Sugar Showered Coconut Biscuits",
+      "brand": "Britannia",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "BLH63WPD8Z",
+          "skuId": "3ANJFGFAFF",
+          "quantityDescription": "138 g x 4",
+          "displayName": "Britannia Nice Time Sugar Showered Coconut Biscuits",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 100,
+            "unitLevelPrice": "18.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/30/ed8e2488-47d0-4049-81d5-964b6da590a3_445_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "39.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "ZXOEURC52V",
+          "skuId": "08PMSHIGRV",
+          "quantityDescription": "138 g x 3",
+          "displayName": "Britannia Nice Time Sugar Showered Coconut Biscuits",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 75,
+            "offerPrice": 75,
+            "unitLevelPrice": "18.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/30/ed8e2488-47d0-4049-81d5-964b6da590a3_445_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "39.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "2MFKIYDAJB",
+          "skuId": "O3WQLQAQMZ",
+          "quantityDescription": "138 g x 2",
+          "displayName": "Britannia Nice Time Sugar Showered Coconut Biscuits",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 50,
+            "unitLevelPrice": "18.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/30/ed8e2488-47d0-4049-81d5-964b6da590a3_445_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "39.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "IEMCM5P3YK",
+          "skuId": "LASND4314Q",
+          "quantityDescription": "138 g",
+          "displayName": "Britannia Nice Time Sugar Showered Coconut Biscuits",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 25,
+            "offerPrice": 25,
+            "unitLevelPrice": "18.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/30/ed8e2488-47d0-4049-81d5-964b6da590a3_445_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "39.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "5Q8UBXDEZ6",
+      "parentProductId": "3FPBRSK3UD",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_TRENDING",
+          "text": "Trending",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+      "brand": "Hide & Seek",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "7551BH7XIN",
+          "skuId": "93JMWUG8QX",
+          "quantityDescription": "200 g x 2",
+          "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+          "brandName": "Hide & Seek",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 80,
+            "unitLevelPrice": "20/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/22/9fac9e61-be27-43d3-a649-5ccf4d309e6e_828_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "57.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "U2TOWZQEHS",
+          "skuId": "JLJBVYQV3X",
+          "quantityDescription": "200 g",
+          "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+          "brandName": "Hide & Seek",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 40,
+            "unitLevelPrice": "20/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/22/9fac9e61-be27-43d3-a649-5ccf4d309e6e_828_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "57.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "6BT7ZBJUJH",
+      "parentProductId": "2M5D5XEHYB",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_DEFAULT",
+          "text": "Xmas Picks",
+          "backgroundColor": "#B83217"
+        }
+      ]
+    },
+    {
+      "displayName": "Britannia Biscuits Vita Marie Gold",
+      "brand": "Britannia",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "U09KWJ1N0K",
+          "skuId": "RWU8WNT78S",
+          "quantityDescription": "248 g x 3",
+          "displayName": "Britannia Biscuits Vita Marie Gold",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 135,
+            "offerPrice": 132,
+            "unitLevelPrice": "17.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/30/f74dfb83-faee-4d23-a448-2d430ed8cc29_21264_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "50.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "LSF6GB95MD",
+          "skuId": "IWCNU23T9P",
+          "quantityDescription": "248 g x 2",
+          "displayName": "Britannia Biscuits Vita Marie Gold",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 88,
+            "unitLevelPrice": "17.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/30/f74dfb83-faee-4d23-a448-2d430ed8cc29_21264_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "50.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "XAW2YUKPS7",
+          "skuId": "HYXQMPCK1S",
+          "quantityDescription": "248 g",
+          "displayName": "Britannia Biscuits Vita Marie Gold",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 45,
+            "offerPrice": 44,
+            "unitLevelPrice": "17.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/30/f74dfb83-faee-4d23-a448-2d430ed8cc29_21264_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "50.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "ZZ5SYQRAAT",
+      "parentProductId": "OW2GVXX7XL",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Parle Premium Real Elaichi Rusk",
+      "brand": "Parle",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "XS18W3HL53",
+          "skuId": "IC04QP2ZZD",
+          "quantityDescription": "291.2 g x 2",
+          "displayName": "Parle Premium Real Elaichi Rusk",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 102,
+            "unitLevelPrice": "17.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/1/07ed76f6-c323-46f3-acc6-a17d5e944ff9_2785_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "16.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "PMIP8GVRRV",
+          "skuId": "GT7LU7AVI5",
+          "quantityDescription": "291.2 g",
+          "displayName": "Parle Premium Real Elaichi Rusk",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 51,
+            "unitLevelPrice": "17.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/1/07ed76f6-c323-46f3-acc6-a17d5e944ff9_2785_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "16.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "6KXM62HBWW",
+      "parentProductId": "Z7DB1R7FYV",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Lotus Biscoff Original Caramelized Cookie",
+      "brand": "Lotus Biscoff",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "O2L0ES6IMP",
+          "skuId": "RYH804GL34",
+          "quantityDescription": "75 g x 3",
+          "displayName": "Lotus Biscoff Original Caramelized Cookie",
+          "brandName": "Lotus Biscoff",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 90,
+            "unitLevelPrice": "40/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/18/3498f7b3-84c6-4a7b-944d-463e47573261_520277_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "19k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "SPUOJ2QMFL",
+          "skuId": "3JRBS1B06K",
+          "quantityDescription": "75 g x 2",
+          "displayName": "Lotus Biscoff Original Caramelized Cookie",
+          "brandName": "Lotus Biscoff",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 60,
+            "unitLevelPrice": "40/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/18/3498f7b3-84c6-4a7b-944d-463e47573261_520277_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "19k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "YLWT6UT8QJ",
+          "skuId": "67AFA2GPQY",
+          "quantityDescription": "75 g",
+          "displayName": "Lotus Biscoff Original Caramelized Cookie",
+          "brandName": "Lotus Biscoff",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 30,
+            "unitLevelPrice": "40/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/18/3498f7b3-84c6-4a7b-944d-463e47573261_520277_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "19k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "GC75PLXS1U",
+      "parentProductId": "T27ZR8QZPJ",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Parle Hide & Seek Milano Cookies",
+      "brand": "Parle",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "8DTUCV7KIP",
+          "skuId": "KRTWVF43P1",
+          "quantityDescription": "120 g",
+          "displayName": "Parle Hide & Seek Milano Cookies",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 48,
+            "unitLevelPrice": "40/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/22/f1137291-1433-472a-a259-7dbcd095b072_24371_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "20k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "GMYDUMBYM3",
+      "parentProductId": "HX5BL43CCB",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Cadbury Oreo Strawberry  Flavour Crème Sandwich Biscuit",
+      "brand": "Cadbury",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "XCVH7ZWGL0",
+          "skuId": "6Z5O7D6LXH",
+          "quantityDescription": "41.75 g x 2",
+          "displayName": "Cadbury Oreo Strawberry  Flavour Crème Sandwich Biscuit",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 20,
+            "unitLevelPrice": "24/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/4ecd6e30-54f5-44d7-8982-a18fd258d906_1_8aaa2aa7-dfc6-4b03-a901-014acdbc6fb2.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "71.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "ALXNOZUU9D",
+          "skuId": "ZPJRIY76UX",
+          "quantityDescription": "41.75 g",
+          "displayName": "Cadbury Oreo Strawberry  Flavour Crème Sandwich Biscuit",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 10,
+            "offerPrice": 10,
+            "unitLevelPrice": "24/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/4ecd6e30-54f5-44d7-8982-a18fd258d906_1_8aaa2aa7-dfc6-4b03-a901-014acdbc6fb2.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "71.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "TXD77WZYY9",
+      "parentProductId": "FJZC8J88GP",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Britannia Jim Jam Biscuits-The OG Biscuit with Vanilla Creme & Jammy Center",
+      "brand": "Britannia",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "KCLTCCNN00",
+          "skuId": "9AQ9IBHRCN",
+          "quantityDescription": "138 g x 3",
+          "displayName": "Britannia Jim Jam Biscuits-The OG Biscuit with Vanilla Creme & Jammy Center",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 114,
+            "unitLevelPrice": "27.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/30/cb5ab5b7-9936-4c6e-8ae0-3ef483fb1cca_1773_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "20.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "A17327LVOA",
+          "skuId": "UJ0QJIXPKT",
+          "quantityDescription": "138 g x 2",
+          "displayName": "Britannia Jim Jam Biscuits-The OG Biscuit with Vanilla Creme & Jammy Center",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 76,
+            "unitLevelPrice": "27.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/30/cb5ab5b7-9936-4c6e-8ae0-3ef483fb1cca_1773_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "20.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "0E0BBPZZW9",
+          "skuId": "ZOCGPPPX2N",
+          "quantityDescription": "138 g",
+          "displayName": "Britannia Jim Jam Biscuits-The OG Biscuit with Vanilla Creme & Jammy Center",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 38,
+            "unitLevelPrice": "27.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/30/cb5ab5b7-9936-4c6e-8ae0-3ef483fb1cca_1773_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "20.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "6CUU7GD473",
+      "parentProductId": "IOTMGGR5GX",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Parle Marie",
+      "brand": "Parle",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "AU945T4RDY",
+          "skuId": "B1P7CNW54T",
+          "quantityDescription": "800 g x 2",
+          "displayName": "Parle Marie",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 410,
+            "offerPrice": 198,
+            "unitLevelPrice": "12.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/99d50da1-d23d-4fe4-be98-63e4b9fd5632_UJ41V98Z5Q_MN_17122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "10.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "UJ41V98Z5Q",
+          "skuId": "4BW0O9PCLI",
+          "quantityDescription": "800 g",
+          "displayName": "Parle Marie",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 205,
+            "offerPrice": 99,
+            "unitLevelPrice": "12.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/99d50da1-d23d-4fe4-be98-63e4b9fd5632_UJ41V98Z5Q_MN_17122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "10.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "D63LL9QEC8",
+      "parentProductId": "J39IWCRZDT",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit",
+      "brand": "Cadbury",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "YX0WBM15CD",
+          "skuId": "OI1NOHCUJX",
+          "quantityDescription": "41.75 g x 2",
+          "displayName": "Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 20,
+            "unitLevelPrice": "24/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/0062e101-cfdb-4e86-ab0f-afa825cc8c0d_1_MN_6489f499-8c56-46d1-98a7-b8231cd89c52.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "73.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "UFXMH9RRI6",
+          "skuId": "BFI0FAZNRS",
+          "quantityDescription": "41.75 g",
+          "displayName": "Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 10,
+            "offerPrice": 10,
+            "unitLevelPrice": "24/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/0062e101-cfdb-4e86-ab0f-afa825cc8c0d_1_MN_6489f499-8c56-46d1-98a7-b8231cd89c52.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "73.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "WF2YNQZQ84",
+      "parentProductId": "2ZC3M28GDW",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Britannia Nutrichoice Hi-Fibre Digestive Biscuits",
+      "brand": "Britannia",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "987CAV1F8K",
+          "skuId": "2HC5TUVWH6",
+          "quantityDescription": "116 g x 4",
+          "displayName": "Britannia Nutrichoice Hi-Fibre Digestive Biscuits",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 100,
+            "unitLevelPrice": "21.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/13/991f2e26-47ee-4ccf-8e27-496a9b118df1_1577_1_MN_c70008b4-d36b-4ec3-9455-a1d61cd80289.png",
+          "rating": {
+            "value": "4.5",
+            "count": "53.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "AU7S5AS5ZQ",
+          "skuId": "5I36BBDBGK",
+          "quantityDescription": "116 g x 3",
+          "displayName": "Britannia Nutrichoice Hi-Fibre Digestive Biscuits",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 75,
+            "offerPrice": 75,
+            "unitLevelPrice": "21.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/13/991f2e26-47ee-4ccf-8e27-496a9b118df1_1577_1_MN_c70008b4-d36b-4ec3-9455-a1d61cd80289.png",
+          "rating": {
+            "value": "4.5",
+            "count": "53.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "LTXGVG61KI",
+          "skuId": "YR8KLN94G1",
+          "quantityDescription": "116 g x 2",
+          "displayName": "Britannia Nutrichoice Hi-Fibre Digestive Biscuits",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 50,
+            "unitLevelPrice": "21.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/13/991f2e26-47ee-4ccf-8e27-496a9b118df1_1577_1_MN_c70008b4-d36b-4ec3-9455-a1d61cd80289.png",
+          "rating": {
+            "value": "4.5",
+            "count": "53.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "93NDEHIXC9",
+          "skuId": "PSOCTBRNFR",
+          "quantityDescription": "116 g",
+          "displayName": "Britannia Nutrichoice Hi-Fibre Digestive Biscuits",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 25,
+            "offerPrice": 25,
+            "unitLevelPrice": "21.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/13/991f2e26-47ee-4ccf-8e27-496a9b118df1_1577_1_MN_c70008b4-d36b-4ec3-9455-a1d61cd80289.png",
+          "rating": {
+            "value": "4.5",
+            "count": "53.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "I42H9J79TZ",
+      "parentProductId": "ODHVJRYL89",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    }
+  ]
+}

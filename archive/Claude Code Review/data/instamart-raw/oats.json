@@ -1,0 +1,1061 @@
+{
+  "query": "oats",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "Quaker Rolled High Protein Instant Oats Breakfast Cereal",
+      "brand": "Quaker",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "3LOAOAV52B",
+          "skuId": "Z7072106L0",
+          "quantityDescription": "1 kg x 4",
+          "shortDescription": "Protein 11.8g per 100g",
+          "displayName": "Quaker Rolled High Protein Instant Oats Breakfast Cereal",
+          "brandName": "Quaker",
+          "price": {
+            "mrp": 840,
+            "offerPrice": 703,
+            "unitLevelPrice": "17.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/11/e708b607-67fa-40fb-8100-ec17008fbf00_1.Quaker base oats primary_MN_40d7fa04-7309-4770-8fd2-07c1cb9bc413.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "33k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "UYQ33FK13A",
+          "skuId": "W0QQTO6FQ0",
+          "quantityDescription": "1 kg x 2",
+          "shortDescription": "Protein 11.8g per 100g",
+          "displayName": "Quaker Rolled High Protein Instant Oats Breakfast Cereal",
+          "brandName": "Quaker",
+          "price": {
+            "mrp": 420,
+            "offerPrice": 360,
+            "unitLevelPrice": "18/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/11/e708b607-67fa-40fb-8100-ec17008fbf00_1.Quaker base oats primary_MN_40d7fa04-7309-4770-8fd2-07c1cb9bc413.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "33k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "8XMBWETKJA",
+          "skuId": "IBG0AZQULF",
+          "quantityDescription": "1 kg",
+          "shortDescription": "Protein 11.8g per 100g",
+          "displayName": "Quaker Rolled High Protein Instant Oats Breakfast Cereal",
+          "brandName": "Quaker",
+          "price": {
+            "mrp": 210,
+            "offerPrice": 182,
+            "unitLevelPrice": "18.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/11/e708b607-67fa-40fb-8100-ec17008fbf00_1.Quaker base oats primary_MN_40d7fa04-7309-4770-8fd2-07c1cb9bc413.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "33k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "S5IOPVX6GN",
+      "parentProductId": "7FWR2HRCJP",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Saffola Instant Rolled Oats - 13g High Protein, 10g High Fibre",
+      "brand": "Saffola",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "LH0XMGJWOF",
+          "skuId": "UYMGRU4C2G",
+          "quantityDescription": "460 g x 4",
+          "shortDescription": "Protein 12.6g per 100g",
+          "displayName": "Saffola Instant Rolled Oats - 13g High Protein, 10g High Fibre",
+          "brandName": "Saffola",
+          "price": {
+            "mrp": 400,
+            "offerPrice": 348,
+            "unitLevelPrice": "18.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/24/3dec5890-b629-464e-90f6-f6aaf6ba514f_8704_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "8.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "S6CD06WFPM",
+          "skuId": "VTDZ17Q96N",
+          "quantityDescription": "460 g x 2",
+          "shortDescription": "Protein 12.6g per 100g",
+          "displayName": "Saffola Instant Rolled Oats - 13g High Protein, 10g High Fibre",
+          "brandName": "Saffola",
+          "price": {
+            "mrp": 200,
+            "offerPrice": 178,
+            "unitLevelPrice": "19.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/24/3dec5890-b629-464e-90f6-f6aaf6ba514f_8704_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "8.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "MCNIWG4OC3",
+          "skuId": "MBLPIG43HB",
+          "quantityDescription": "460 g",
+          "shortDescription": "Protein 12.6g per 100g",
+          "displayName": "Saffola Instant Rolled Oats - 13g High Protein, 10g High Fibre",
+          "brandName": "Saffola",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 90,
+            "unitLevelPrice": "19.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/24/3dec5890-b629-464e-90f6-f6aaf6ba514f_8704_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "8.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "OJ0AR6FPWJ",
+          "skuId": "I4251XLW4D",
+          "quantityDescription": "200 g",
+          "shortDescription": "Protein 12.6g per 100g",
+          "displayName": "Saffola Instant Rolled Oats - 13g High Protein, 10g High Fibre",
+          "brandName": "Saffola",
+          "price": {
+            "mrp": 62,
+            "offerPrice": 62,
+            "unitLevelPrice": "31/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/39f6a092-906b-49fa-97d4-04b06e630f54_OJ0AR6FPWJ_MN_18022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "8.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "HBFKMRU9NZ",
+      "parentProductId": "NQ8Y3JAWOW",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Pintola High Protein Oats Dark Chocolate with Almonds Raisin Pumpkin and Chia Seeds",
+      "brand": "Pintola",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "QJBGNFY9LE",
+          "skuId": "XL1HSPSASK",
+          "quantityDescription": "1 kg",
+          "shortDescription": "Protein 26g per 100g",
+          "displayName": "Pintola High Protein Oats Dark Chocolate with Almonds Raisin Pumpkin and Chia Seeds",
+          "brandName": "Pintola",
+          "price": {
+            "mrp": 620,
+            "offerPrice": 549,
+            "unitLevelPrice": "54.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/22/a0790f8e-e486-4834-ab30-5abae85217eb_1_MN_9a2ab2cb-708f-4b6d-b4bc-88f0a545c092.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "17.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "NLFPJK4J6D",
+      "parentProductId": "2D46AE6CW6",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Saffola Oats Instant Rolled, Soft & Creamy, Power of Protein, Iron & Fibre",
+      "brand": "Saffola",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "S1D83K2IWW",
+          "skuId": "O4C4CB8X9G",
+          "quantityDescription": "1 kg x 2",
+          "shortDescription": "Protein 12.6g per 100g",
+          "displayName": "Saffola Oats Instant Rolled, Soft & Creamy, Power of Protein, Iron & Fibre",
+          "brandName": "Saffola",
+          "price": {
+            "mrp": 410,
+            "offerPrice": 314,
+            "unitLevelPrice": "15.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/946c11ed-626c-4fef-8591-a75c70188c97_GFLU1LJH2V_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "10.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "GFLU1LJH2V",
+          "skuId": "XTFAV25F52",
+          "quantityDescription": "1 kg",
+          "shortDescription": "Protein 12.6g per 100g",
+          "displayName": "Saffola Oats Instant Rolled, Soft & Creamy, Power of Protein, Iron & Fibre",
+          "brandName": "Saffola",
+          "price": {
+            "mrp": 205,
+            "offerPrice": 159,
+            "unitLevelPrice": "15.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/946c11ed-626c-4fef-8591-a75c70188c97_GFLU1LJH2V_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "10.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "2NCUMUI91B",
+          "skuId": "XUT316S33M",
+          "quantityDescription": "1 kg x 4",
+          "shortDescription": "Protein 12.6g per 100g",
+          "displayName": "Saffola Oats Instant Rolled, Soft & Creamy, Power of Protein, Iron & Fibre",
+          "brandName": "Saffola",
+          "price": {
+            "mrp": 820,
+            "offerPrice": 611,
+            "unitLevelPrice": "15.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/946c11ed-626c-4fef-8591-a75c70188c97_GFLU1LJH2V_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "10.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "7FPJM95JIU",
+      "parentProductId": "EOVNY2G3VX",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Quaker Rolled High Protein Instant Oats Breakfast Cereal",
+      "brand": "Quaker",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "XOQFM6ZOCV",
+          "skuId": "JW1AX6XWXC",
+          "quantityDescription": "400 g x 2",
+          "shortDescription": "Protein 11.8g per 100g",
+          "displayName": "Quaker Rolled High Protein Instant Oats Breakfast Cereal",
+          "brandName": "Quaker",
+          "price": {
+            "mrp": 172,
+            "offerPrice": 170,
+            "unitLevelPrice": "21.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/11/e708b607-67fa-40fb-8100-ec17008fbf00_1.Quaker base oats primary_MN_40d7fa04-7309-4770-8fd2-07c1cb9bc413.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "21.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "UUU62HXTSA",
+          "skuId": "LP2BLFQ70P",
+          "quantityDescription": "400 g",
+          "shortDescription": "Protein 11.8g per 100g",
+          "displayName": "Quaker Rolled High Protein Instant Oats Breakfast Cereal",
+          "brandName": "Quaker",
+          "price": {
+            "mrp": 86,
+            "offerPrice": 86,
+            "unitLevelPrice": "21.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/11/e708b607-67fa-40fb-8100-ec17008fbf00_1.Quaker base oats primary_MN_40d7fa04-7309-4770-8fd2-07c1cb9bc413.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "21.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 7,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "AFKFDH6CRE",
+      "parentProductId": "NTWBD6HPGM",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Saffola Rolled Jumbo Oats Jar - 13g High Protein, 10g High Fibre",
+      "brand": "Saffola",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "5C5KTRG0FZ",
+          "skuId": "HVJ8R1CLF4",
+          "quantityDescription": "1 kg",
+          "shortDescription": "Protein 12.6g per 100g",
+          "displayName": "Saffola Rolled Jumbo Oats Jar - 13g High Protein, 10g High Fibre",
+          "brandName": "Saffola",
+          "price": {
+            "mrp": 299,
+            "offerPrice": 227,
+            "unitLevelPrice": "22.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/24/8e0152fe-bdda-48ab-9166-c77bd2d60f38_510898_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "509"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "QVUE6TJIXI",
+      "parentProductId": "ASA57R91IF",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Yoga Bar Rolled Oats Premium Golden Oats; Gluten Free; High Fibre",
+      "brand": "Yogabar",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "6NXVHXI1Y3",
+          "skuId": "UK7NWII3PW",
+          "quantityDescription": "1 kg",
+          "shortDescription": "Protein 12.6g per 100g",
+          "displayName": "Yoga Bar Rolled Oats Premium Golden Oats; Gluten Free; High Fibre",
+          "brandName": "Yogabar",
+          "price": {
+            "mrp": 490,
+            "offerPrice": 294,
+            "unitLevelPrice": "29.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/19/5e183159-df8a-4b02-9661-acccb585e6eb_22830_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "F95Z996MP5",
+      "parentProductId": "3ZIDGPBS9G",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Pro.Fitness High Protein choco Oats",
+      "brand": "Pro.Fitness",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "I05A4XSRX4",
+          "skuId": "NVKX5O15KY",
+          "quantityDescription": "900 g",
+          "shortDescription": "Protein 27g per 100g",
+          "displayName": "Pro.Fitness High Protein choco Oats",
+          "brandName": "Pro.Fitness",
+          "price": {
+            "mrp": 649,
+            "offerPrice": 649,
+            "unitLevelPrice": "72.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/6/4e362190-b7f1-4d4b-806a-5c8c3a2fe720_NPI-095537_1_20260206_173410.png",
+          "rating": {
+            "value": "4.5",
+            "count": "139"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "9UPCGTKB81",
+      "parentProductId": "4G7WQ11CPL",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Yoga Bar 26% High Protein Oats, Dark Chocolate, No Added Sugar, High Fibre, Added Probiotics",
+      "brand": "Yogabar",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "6HQY9GYH11",
+          "skuId": "ZA2V70TIP0",
+          "quantityDescription": "1 kg",
+          "displayName": "Yoga Bar 26% High Protein Oats, Dark Chocolate, No Added Sugar, High Fibre, Added Probiotics",
+          "brandName": "Yogabar",
+          "price": {
+            "mrp": 490,
+            "offerPrice": 407,
+            "unitLevelPrice": "40.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/15/745f2d27-d833-4edb-824a-e1f0450d5624_237218_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "7.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "HWG428LGLW",
+      "parentProductId": "JNYYURZVNJ",
+      "isPromoted": false
+    },
+    {
+      "displayName": "True Elements 100% Rolled Oats",
+      "brand": "True Elements",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "KDYRCJ7QH2",
+          "skuId": "NL0H05812T",
+          "quantityDescription": "500 g",
+          "shortDescription": "Protein 13.1g per 100g",
+          "displayName": "True Elements 100% Rolled Oats",
+          "brandName": "True Elements",
+          "price": {
+            "mrp": 210,
+            "offerPrice": 122,
+            "unitLevelPrice": "24.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/10/df89ebe0-4cf6-4208-9da6-1557ffed5216_17010_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "4.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "H1QJGIQ3Z6",
+      "parentProductId": "2BARPNE9Q9",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Yogabar Wholegrain Instant Oats, Gluten Free 1 kg",
+      "brand": "Yogabar",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "04WGCSGFSI",
+          "skuId": "YXCFIDT1CR",
+          "quantityDescription": "1 kg",
+          "shortDescription": "Protein 10.9g per 100g",
+          "displayName": "Yogabar Wholegrain Instant Oats, Gluten Free 1 kg",
+          "brandName": "Yogabar",
+          "price": {
+            "mrp": 299,
+            "offerPrice": 179,
+            "unitLevelPrice": "17.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/11/78ef0580-66e7-4afc-ae1a-6c5c8c3faeed_69823_1(1).png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "9JF69L67CW",
+      "parentProductId": "MLPUNULXZ5",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Bagrry's White Oats- Made from Whole Grain Oats",
+      "brand": "Bagrry's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "PVYUW4VPX4",
+          "skuId": "00N47TSAVK",
+          "quantityDescription": "1 kg",
+          "shortDescription": "Protein 12.6g per 100g",
+          "displayName": "Bagrry's White Oats- Made from Whole Grain Oats",
+          "brandName": "Bagrry's",
+          "price": {
+            "mrp": 228,
+            "offerPrice": 186,
+            "unitLevelPrice": "18.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/22/f2a83c92-3903-43c8-93a1-e4424e6a6829_Copyof258053_1_MN_c0ebbf00-7f0e-4335-81f6-f65397222e9d.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "2.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "ZPU7FBD3LD",
+      "parentProductId": "28CH73J60I",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Pintola High Protein Oats Dark Chocolate With Almond Raisin Pumpkin Chia Seeds",
+      "brand": "Pintola",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "IT5O0GSWSS",
+          "skuId": "6QIZZLCS0G",
+          "quantityDescription": "400 g",
+          "shortDescription": "Protein 25g per 100g",
+          "displayName": "Pintola High Protein Oats Dark Chocolate With Almond Raisin Pumpkin Chia Seeds",
+          "brandName": "Pintola",
+          "price": {
+            "mrp": 310,
+            "offerPrice": 275,
+            "unitLevelPrice": "68.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/22/3ea63814-b014-4a26-9770-b3e36aa964ba_1_MN_d557780e-68d9-4ddc-9438-f354f23ff820.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "11.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "4760KD0XEL",
+      "parentProductId": "5JJUYIPLOT",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Yoga Bar Dark Chocolate Oats, High Protein and Fibre, Raisins, Pumpkin, Chia Seeds, Omega -3",
+      "brand": "Yogabar",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "X2HMGX8RGT",
+          "skuId": "HXOHBV9V1X",
+          "quantityDescription": "400 g",
+          "shortDescription": "Protein 10.8g per 100g",
+          "displayName": "Yoga Bar Dark Chocolate Oats, High Protein and Fibre, Raisins, Pumpkin, Chia Seeds, Omega -3",
+          "brandName": "Yogabar",
+          "price": {
+            "mrp": 220,
+            "offerPrice": 198,
+            "unitLevelPrice": "49.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/11/10e18d5f-4777-4a33-ba8b-c3e6589cfd3a_6722_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "1.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "HWKWO9PZ3A",
+      "parentProductId": "TJIL81DEQL",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Yoga Bar Premium Golden Rolled Oats, 10g Dietary Fibre, 12g Protein, Gluten Free, No Added Sugar",
+      "brand": "Yogabar",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "CHWQGUJ049",
+          "skuId": "BNXUUNA7D9",
+          "quantityDescription": "400 g",
+          "shortDescription": "Protein 12.6g per 100g",
+          "displayName": "Yoga Bar Premium Golden Rolled Oats, 10g Dietary Fibre, 12g Protein, Gluten Free, No Added Sugar",
+          "brandName": "Yogabar",
+          "price": {
+            "mrp": 199,
+            "offerPrice": 149,
+            "unitLevelPrice": "37.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/11/bccb17d3-ea50-4fff-b358-b6d0b72efd30_13064_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "5VYUA460XQ",
+      "parentProductId": "3ZIDGPBS9G",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Bagrry's White Oats- Made from Whole Grain Oats",
+      "brand": "Bagrry's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "9WZCF83QHA",
+          "skuId": "OX6TO4Q4R0",
+          "quantityDescription": "2 kg",
+          "shortDescription": "Protein 12.6g per 100g",
+          "displayName": "Bagrry's White Oats- Made from Whole Grain Oats",
+          "brandName": "Bagrry's",
+          "price": {
+            "mrp": 428,
+            "offerPrice": 368,
+            "unitLevelPrice": "18.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/21/ba99857c-92d1-4c57-891c-71006d61b2ec_1_MN_1c814c7b-184e-4db9-bec0-2f033d93b894.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "1.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "UX2E3EP3SG",
+      "parentProductId": "28CH73J60I",
+      "isPromoted": false
+    },
+    {
+      "displayName": "ALPINO 25g High Protein Super Oats Chocolate | Zero Added Sugar |",
+      "brand": "Alpino",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "WFCHLR2N65",
+          "skuId": "1FAVTS1IN0",
+          "quantityDescription": "1 kg",
+          "shortDescription": "Protein 25g per 100g",
+          "displayName": "ALPINO 25g High Protein Super Oats Chocolate | Zero Added Sugar |",
+          "brandName": "Alpino",
+          "price": {
+            "mrp": 549,
+            "offerPrice": 522,
+            "unitLevelPrice": "52.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/14/05089aa0-5da0-491b-bc8d-e00f546fe668_48359_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "MQ0VXM00OJ",
+      "parentProductId": "ELG4O19RL9",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Quaker Multigrain Rolled High Protein Oats Breakfast Cereal",
+      "brand": "Quaker",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "S35D1HQZIF",
+          "skuId": "N5O2SNOADT",
+          "quantityDescription": "600 g",
+          "shortDescription": "Protein 11.1g per 100g",
+          "displayName": "Quaker Multigrain Rolled High Protein Oats Breakfast Cereal",
+          "brandName": "Quaker",
+          "price": {
+            "mrp": 192,
+            "offerPrice": 157,
+            "unitLevelPrice": "26.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/9/608c3ac2-75c3-40d5-906c-7c4896574d9f_77096_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "GFZJNLV478",
+      "parentProductId": "LPA7PGHZ7S",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Saffola Instant Rolled Oats - 13g High Protein, 10g High Fibre",
+      "brand": "Saffola",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "OCIL1NU4AM",
+          "skuId": "A2YBKWDLLO",
+          "quantityDescription": "1.3 kg",
+          "shortDescription": "Protein 12.6g per 100g",
+          "displayName": "Saffola Instant Rolled Oats - 13g High Protein, 10g High Fibre",
+          "brandName": "Saffola",
+          "price": {
+            "mrp": 252,
+            "offerPrice": 227,
+            "unitLevelPrice": "17.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/ed27e3d3-0198-48e0-a8a2-5babd2e31966_OCIL1NU4AM_MN_18022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "GW74D4K4AK",
+      "parentProductId": "690CN77YSI",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Saffola Classic Masala Oats",
+      "brand": "Saffola",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "04X4OUT8V7",
+          "skuId": "NF8VJNRTIR",
+          "quantityDescription": "38 g x 4",
+          "shortDescription": "Protein 8.8g per 100g",
+          "displayName": "Saffola Classic Masala Oats",
+          "brandName": "Saffola",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 78,
+            "unitLevelPrice": "51.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/8/2/3853cb50-9453-4695-8a89-ecda6b06a061_3121_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "21k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "XXAMT2F27X",
+          "skuId": "19WLPYCFP0",
+          "quantityDescription": "38 g x 2",
+          "shortDescription": "Protein 8.8g per 100g",
+          "displayName": "Saffola Classic Masala Oats",
+          "brandName": "Saffola",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 40,
+            "unitLevelPrice": "52.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/8/2/3853cb50-9453-4695-8a89-ecda6b06a061_3121_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "21k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "8Z8RDASJZJ",
+          "skuId": "A537IVK7SI",
+          "quantityDescription": "38 g",
+          "shortDescription": "Protein 8.8g per 100g",
+          "displayName": "Saffola Classic Masala Oats",
+          "brandName": "Saffola",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 20,
+            "unitLevelPrice": "52.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/8/2/3853cb50-9453-4695-8a89-ecda6b06a061_3121_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "21k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 18,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "1GN0JHH8GO",
+      "parentProductId": "CVLCA7W3CI",
+      "isPromoted": false
+    }
+  ]
+}

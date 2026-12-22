@@ -1,0 +1,147 @@
+Idea,Vertical,Row_Type,Category,Metric_or_Parameter,Unit,Pessimistic,Base,Optimistic,Scale_10_Campuses_Base,Scale_1000_Campuses_Base,Evidence_Basis_or_Formula
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,INPUT,Scale Parameter,campuses,campuses,100,100,100,10,1000,"Hypothetical (100-campus Yr-1 pilot; Swiggy Campus Streaks covers 4,800 verified)"
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,INPUT,Addressable Base,clubs_per_campus,clubs/campus,20,30,40,30,30,Proxy (typical Tier-1/2 college 20-40 active clubs)
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,INPUT,Funnel,eligible_pct,ratio,0.6,0.7,0.8,0.7,0.7,Hypothetical
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,INPUT,Funnel,adoption_pct,ratio,0.15,0.3,0.45,0.3,0.3,Hypothetical
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,INPUT,Funnel,activation_pct,ratio,0.6,0.75,0.85,0.75,0.75,Hypothetical
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,INPUT,Funnel,retention_6m_pct,ratio,0.5,0.65,0.75,0.65,0.65,Hypothetical
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,INPUT,Frequency,events_per_club_yr,orders/club/yr,4,6,9,6,6,Hypothetical (to be validated via club treasurer audit)
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,INPUT,AOV Driver,avg_pax,pax/event,50,65,80,65,65,Hypothetical (benchmarked to 65-pax team example)
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,INPUT,AOV Driver,price_per_pax,INR/pax,140,165,185,165,165,Proxy (pivoted from unviable ₹100 to realistic ₹140-185)
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,INPUT,Economics,cannibalisation_pct,ratio,0.1,0.05,0.02,0.05,0.05,"Hypothetical (verified low for offline catering, high for Instamart/Dineout)"
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,INPUT,Revenue,take_rate_pct,ratio,0.1,0.12,0.14,0.12,0.12,Proxy (negotiated B2B bulk vs 18-30% retail Food commission)
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,INPUT,Revenue,xl_delivery_fee_charged,INR/order,200,250,300,250,250,Hypothetical (Swiggy XL Fleet exists; fee estimated)
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,INPUT,Fulfilment Cost,xl_fleet_cost,INR/order,400,350,300,350,350,Proxy (single XL-van/3-wheeler trip vs 3-4 bikes)
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,INPUT,Fulfilment Cost,pg_cost_pct,ratio,0.018,0.018,0.015,0.018,0.018,Verified Industry Proxy (~1.8% PG/collection fee)
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,INPUT,Fulfilment Cost,ops_support_per_order,INR/order,150,100,75,100,100,Hypothetical (bulk order QA/dispatch support)
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,INPUT,Fulfilment Cost,sla_refund_pct,ratio,0.025,0.015,0.01,0.015,0.015,Hypothetical (late/missing box credit buffer)
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,INPUT,Subsidy,incentive_pct,ratio,0.03,0.01,0.0,0.01,0.01,Hypothetical
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,INPUT,Fixed Cost,fixed_tech_ops_annual,INR/yr,7000000,5000000,4000000,5000000,5000000,Hypothetical
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,INPUT,Fixed Cost,fixed_campus_acct_mgmt,INR/campus/yr,15000,5000,2000,5000,5000,Hypothetical
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,OUTPUT,Addressable Base,addressable_units,units (clubs or students),2000,3000,4000,300,30000,Formula: campuses * units_per_campus
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,OUTPUT,Addressable Base,eligible_units,units,1200,2100,3200,210,21000,Formula: addressable_units * eligible_pct
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,OUTPUT,Funnel Output,adopted_units,units,180,630,1440,63,6300,Formula: eligible_units * adoption_pct
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,OUTPUT,Funnel Output,active_retained_units,units,54,307,918,31,3071,Formula: adopted_units * activation_pct * retention_6m_pct
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,OUTPUT,Volume Output,annual_orders,orders/yr,216,1843,8262,184,18428,Formula: active_retained_units * annual_frequency (adjusted by group_size where applicable)
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,OUTPUT,Unit Economics,aov,INR/order,7000,10725,14800,10725,10725,Formula: pax_or_group * price_per_head (or blended_aov)
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,OUTPUT,Top-Line Output,gross_gmv_cr,INR Crore/yr,0.15,1.98,12.23,0.2,19.76,Formula: annual_orders * aov / 1e7
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,OUTPUT,Top-Line Output,inc_gmv_cr,INR Crore/yr,0.14,1.88,11.98,0.19,18.78,Formula: gross_gmv * (1 - cannibalisation_pct) / 1e7
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,OUTPUT,Unit Economics,rev_per_order,INR/order,900.0,1537.0,2372.0,1537.0,1537.0,Formula: aov * take_rate_pct + fixed_order_fee
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,OUTPUT,Unit Economics,var_cost_per_order,INR/order,851.0,803.92,745.0,803.92,803.92,Formula: fulfilment_cost + aov * pg_pct + ops_support
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,OUTPUT,Unit Economics,incentive_per_order,INR/order,210.0,107.25,0.0,107.25,107.25,Formula: aov * incentive_pct
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,OUTPUT,Unit Economics,cm_per_order,INR/order,-161.0,625.83,1627.0,625.83,625.83,Formula: rev_per_order - var_cost_per_order - incentive_per_order
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,OUTPUT,Profitability,cm_pct_gmv,% of Inc GMV,-2.67,5.66,10.93,5.66,5.66,Formula: inc_cm / inc_gmv * 100
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,OUTPUT,Revenue Output,inc_rev_cr,INR Crore/yr,0.02,0.27,1.92,0.03,2.69,Formula: inc_orders * rev_per_order (+ float_income) / 1e7
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,OUTPUT,Profitability,inc_cm_cr,INR Crore/yr,-0.0,0.11,1.31,0.01,1.06,Formula: inc_orders * cm_per_order - cannib_drag (+ float/PG savings) / 1e7
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,OUTPUT,Fixed Costs,fixed_ops_cr,INR Crore/yr,0.85,0.55,0.42,0.51,1.0,Formula: (fixed_tech + campuses * fixed_per_campus) / 1e7
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,OUTPUT,Bottom Line,net_ebitda_cr,INR Crore/yr,-0.85,-0.44,0.89,-0.49,0.06,Formula: inc_cm_cr - fixed_ops_cr
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,OUTPUT,Break-Even,be_adoption_pct,% adoption required,,143.08,14.06,1313.69,26.01,Formula: adoption_pct where inc_cm == fixed_ops
+Swiggy Campus Bulk (Refined Society Orders),Food Delivery / Swiggy for Work + XL Fleet,OUTPUT,Break-Even,be_freq_per_yr,orders or visits/yr,,28.62,2.81,262.74,5.2,Formula: annual frequency where inc_cm == fixed_ops
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),INPUT,Scale Parameter,campuses,campuses,100,100,100,10,1000,"Hypothetical (100-campus Yr-1 pilot; Swiggy Campus Streaks covers 4,800 verified)"
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),INPUT,Addressable Base,students_per_campus,students/campus,3500,4500,5500,4500,4500,Proxy (large residential/urban campus avg)
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),INPUT,Funnel,outstation_eligible_pct,ratio,0.45,0.55,0.65,0.55,0.55,"Proxy (AISHE/CBRE ~25% national outstation, 45-65% at target residential campuses)"
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),INPUT,Funnel,adoption_pct,ratio,0.04,0.1,0.18,0.1,0.1,Hypothetical
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),INPUT,Funnel,activation_pct,ratio,0.6,0.72,0.8,0.72,0.72,Hypothetical
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),INPUT,Funnel,retention_6m_pct,ratio,0.5,0.65,0.75,0.65,0.65,Hypothetical
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),INPUT,Frequency,wallet_orders_per_month,orders/student/mo,6,9,12,9,9,Proxy (student micro-surveys: 2-4 orders/wk = 8-16/mo)
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),INPUT,AOV Driver,blended_aov,INR/order,320,360,410,360,360,Proxy (student food surveys ₹300-600; Instamart FY26 AOV ₹700)
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),INPUT,Economics,cannibalisation_pct,ratio,0.65,0.5,0.35,0.5,0.5,"Hypothetical (verified low for offline catering, high for Instamart/Dineout)"
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),INPUT,Revenue,blended_take_rate_pct,ratio,0.19,0.2,0.215,0.2,0.2,Proxy (60% Food ~22% + 40% Instamart ~17% blended)
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),INPUT,Fulfilment Cost,blended_var_cost_pct,ratio,0.165,0.16,0.155,0.16,0.16,Proxy (calibrated to Swiggy FY26 Q4 Food +3.3% EBITDA & Instamart -1.8% CM)
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),INPUT,Subsidy,incentive_pct,ratio,0.015,0.005,0.0,0.005,0.005,Hypothetical
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),INPUT,Wallet Float,monthly_load_inr,INR/student/mo,2500,3500,4500,3500,3500,"Proxy (student survey moderate spend ₹2,000-4,500/mo)"
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),INPUT,Wallet Float,float_yield_pct,annual ratio,0.04,0.045,0.05,0.045,0.045,Proxy (short-term treasury/escrow yield)
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),INPUT,Wallet Float,wallet_pg_saving_pct,ratio,0.004,0.004,0.005,0.004,0.004,Proxy (UPI/card PG savings on Swiggy Money balance)
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),INPUT,Fixed Cost,fixed_tech_ppi_compliance_annual,INR/yr,12000000,10000000,9000000,10000000,10000000,Hypothetical
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),INPUT,Fixed Cost,fixed_campus_acq_annual,INR/campus/yr,35000,25000,20000,25000,25000,Hypothetical
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),OUTPUT,Addressable Base,addressable_units,units (clubs or students),350000,450000,550000,45000,4500000,Formula: campuses * units_per_campus
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),OUTPUT,Addressable Base,eligible_units,units,157500,247500,357500,24750,2475000,Formula: addressable_units * eligible_pct
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),OUTPUT,Funnel Output,adopted_units,units,6300,24750,64350,2475,247500,Formula: eligible_units * adoption_pct
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),OUTPUT,Funnel Output,active_retained_units,units,1890,11583,38610,1158,115830,Formula: adopted_units * activation_pct * retention_6m_pct
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),OUTPUT,Volume Output,annual_orders,orders/yr,136080,1250964,5559840,125096,12509640,Formula: active_retained_units * annual_frequency (adjusted by group_size where applicable)
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),OUTPUT,Unit Economics,aov,INR/order,320,360,410,360,360,Formula: pax_or_group * price_per_head (or blended_aov)
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),OUTPUT,Top-Line Output,gross_gmv_cr,INR Crore/yr,4.35,45.03,227.95,4.5,450.35,Formula: annual_orders * aov / 1e7
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),OUTPUT,Top-Line Output,inc_gmv_cr,INR Crore/yr,1.52,22.52,148.17,2.25,225.17,Formula: gross_gmv * (1 - cannibalisation_pct) / 1e7
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),OUTPUT,Unit Economics,rev_per_order,INR/order,60.8,72.0,88.15,72.0,72.0,Formula: aov * take_rate_pct + fixed_order_fee
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),OUTPUT,Unit Economics,var_cost_per_order,INR/order,52.8,57.6,63.55,57.6,57.6,Formula: fulfilment_cost + aov * pg_pct + ops_support
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),OUTPUT,Unit Economics,incentive_per_order,INR/order,4.8,1.8,0.0,1.8,1.8,Formula: aov * incentive_pct
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),OUTPUT,Unit Economics,cm_per_order,INR/order,3.2,12.6,24.6,12.6,12.6,Formula: rev_per_order - var_cost_per_order - incentive_per_order
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),OUTPUT,Profitability,cm_pct_gmv,% of Inc GMV,-0.48,3.76,6.53,3.76,3.76,Formula: inc_cm / inc_gmv * 100
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),OUTPUT,Revenue Output,inc_rev_cr,INR Crore/yr,0.3,4.59,32.25,0.46,45.86,Formula: inc_orders * rev_per_order (+ float_income) / 1e7
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),OUTPUT,Profitability,inc_cm_cr,INR Crore/yr,-0.01,0.85,9.68,0.08,8.48,Formula: inc_orders * cm_per_order - cannib_drag (+ float/PG savings) / 1e7
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),OUTPUT,Fixed Costs,fixed_ops_cr,INR Crore/yr,1.55,1.25,1.1,1.02,3.5,Formula: (fixed_tech + campuses * fixed_per_campus) / 1e7
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),OUTPUT,Bottom Line,net_ebitda_cr,INR Crore/yr,-1.56,-0.4,8.58,-0.94,4.98,Formula: inc_cm_cr - fixed_ops_cr
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),OUTPUT,Break-Even,be_adoption_pct,% adoption required,,14.75,2.05,120.92,4.13,Formula: adoption_pct where inc_cm == fixed_ops
+Swiggy Care Wallet (Parent-Funded Allowance),Cross-Vertical Swiggy Money (Food + Instamart),OUTPUT,Break-Even,be_freq_per_yr,orders or visits/yr,2562.83,85.65,11.58,702.32,23.98,Formula: annual frequency where inc_cm == fixed_ops
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),INPUT,Scale Parameter,campuses,campuses,100,100,100,10,1000,"Hypothetical (100-campus Yr-1 pilot; Swiggy Campus Streaks covers 4,800 verified)"
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),INPUT,Addressable Base,students_per_campus,students/campus,3500,4500,5500,4500,4500,Proxy (large residential/urban campus avg)
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),INPUT,Funnel,urban_walkable_eligible_pct,ratio,0.3,0.45,0.6,0.45,0.45,"Proxy (live NMIMS audit showed 0/10 cafes <1km, 1/10 <2km)"
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),INPUT,Funnel,adoption_pct,ratio,0.05,0.1,0.16,0.1,0.1,Hypothetical
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),INPUT,Funnel,activation_pct,ratio,0.55,0.65,0.75,0.65,0.65,Hypothetical
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),INPUT,Funnel,retention_6m_pct,ratio,0.4,0.55,0.65,0.55,0.55,Hypothetical
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),INPUT,Frequency,visits_per_student_mo,visits/student/mo,0.8,1.3,2.0,1.3,1.3,Hypothetical
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),INPUT,AOV Driver,avg_group_size,students/table,4,4,4.5,4,4,Hypothetical
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),INPUT,AOV Driver,price_per_head,INR/head,199,219,249,219,219,Hypothetical (team's ₹199-₹249 proposal)
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),INPUT,Economics,cannibalisation_pct,ratio,0.35,0.2,0.12,0.2,0.2,"Hypothetical (verified low for offline catering, high for Instamart/Dineout)"
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),INPUT,Revenue,dineout_take_rate_pct,ratio,0.06,0.075,0.09,0.075,0.075,Verified Industry Range (5-10% Dineout commission)
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),INPUT,Fulfilment Cost,pg_cost_pct,ratio,0.018,0.018,0.016,0.018,0.018,Verified Industry Proxy (~1.8% PG/collection fee)
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),INPUT,Fulfilment Cost,support_per_booking,INR/booking,12,8,6,8,8,Hypothetical
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),INPUT,Subsidy,incentive_pct,ratio,0.03,0.01,0.0,0.01,0.01,Hypothetical
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),INPUT,Fixed Cost,fixed_tech_annual,INR/yr,6000000,5000000,4500000,5000000,5000000,Hypothetical
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),INPUT,Fixed Cost,fixed_merchant_bd_per_campus,INR/campus/yr,60000,45000,35000,45000,45000,Hypothetical
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),OUTPUT,Addressable Base,addressable_units,units (clubs or students),350000,450000,550000,45000,4500000,Formula: campuses * units_per_campus
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),OUTPUT,Addressable Base,eligible_units,units,105000,202500,330000,20250,2025000,Formula: addressable_units * eligible_pct
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),OUTPUT,Funnel Output,adopted_units,units,5250,20250,52800,2025,202500,Formula: eligible_units * adoption_pct
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),OUTPUT,Funnel Output,active_retained_units,units,1155,7239,25740,724,72394,Formula: adopted_units * activation_pct * retention_6m_pct
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),OUTPUT,Volume Output,annual_orders,orders/yr,2772,28234,137280,2823,282336,Formula: active_retained_units * annual_frequency (adjusted by group_size where applicable)
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),OUTPUT,Unit Economics,aov,INR/order,796,876,1120.5,876,876,Formula: pax_or_group * price_per_head (or blended_aov)
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),OUTPUT,Top-Line Output,gross_gmv_cr,INR Crore/yr,0.22,2.47,15.38,0.25,24.73,Formula: annual_orders * aov / 1e7
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),OUTPUT,Top-Line Output,inc_gmv_cr,INR Crore/yr,0.14,1.98,13.54,0.2,19.79,Formula: gross_gmv * (1 - cannibalisation_pct) / 1e7
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),OUTPUT,Unit Economics,rev_per_order,INR/order,47.76,65.7,100.84,65.7,65.7,Formula: aov * take_rate_pct + fixed_order_fee
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),OUTPUT,Unit Economics,var_cost_per_order,INR/order,26.33,23.77,23.93,23.77,23.77,Formula: fulfilment_cost + aov * pg_pct + ops_support
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),OUTPUT,Unit Economics,incentive_per_order,INR/order,23.88,8.76,0.0,8.76,8.76,Formula: aov * incentive_pct
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),OUTPUT,Unit Economics,cm_per_order,INR/order,-2.45,33.17,76.92,33.17,33.17,Formula: rev_per_order - var_cost_per_order - incentive_per_order
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),OUTPUT,Profitability,cm_pct_gmv,% of Inc GMV,-2.19,2.91,6.39,2.91,2.91,Formula: inc_cm / inc_gmv * 100
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),OUTPUT,Revenue Output,inc_rev_cr,INR Crore/yr,0.01,0.15,1.22,0.01,1.48,Formula: inc_orders * rev_per_order (+ float_income) / 1e7
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),OUTPUT,Profitability,inc_cm_cr,INR Crore/yr,-0.0,0.06,0.86,0.01,0.58,Formula: inc_orders * cm_per_order - cannib_drag (+ float/PG savings) / 1e7
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),OUTPUT,Fixed Costs,fixed_ops_cr,INR Crore/yr,1.2,0.95,0.8,0.55,5.0,Formula: (fixed_tech + campuses * fixed_per_campus) / 1e7
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),OUTPUT,Bottom Line,net_ebitda_cr,INR Crore/yr,-1.2,-0.89,0.06,-0.54,-4.42,Formula: inc_cm_cr - fixed_ops_cr
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),OUTPUT,Break-Even,be_adoption_pct,% adoption required,,126.79,13.78,727.39,66.73,Formula: adoption_pct where inc_cm == fixed_ops
+Dineout Campus Hours (Off-Peak Squad Menus),Swiggy Dineout (Out-of-Home),OUTPUT,Break-Even,be_freq_per_yr,orders or visits/yr,,197.8,20.66,1134.73,104.1,Formula: annual frequency where inc_cm == fixed_ops
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),INPUT,Scale Parameter,campuses,campuses,100,100,100,10,1000,"Hypothetical (100-campus Yr-1 pilot; Swiggy Campus Streaks covers 4,800 verified)"
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),INPUT,Addressable Base,students_per_campus,students/campus,3500,4500,5500,4500,4500,Proxy (large residential/urban campus avg)
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),INPUT,Funnel,hostel_eligible_pct,ratio,0.45,0.55,0.65,0.55,0.55,Proxy (target residential hostel campuses)
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),INPUT,Funnel,adoption_pct,ratio,0.03,0.06,0.12,0.06,0.06,Hypothetical
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),INPUT,Funnel,activation_pct,ratio,0.4,0.5,0.65,0.5,0.5,Hypothetical
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),INPUT,Funnel,retention_6m_pct,ratio,0.25,0.35,0.5,0.35,0.35,Hypothetical
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),INPUT,AOV Driver,group_size,students/group,4,4,4,4,4,Hypothetical (HTML 4-roommate model)
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),INPUT,Frequency,orders_per_mo,group orders/mo,1.0,1.5,2.5,1.5,1.5,Hypothetical
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),INPUT,AOV Driver,group_aov,INR/order,750,850,980,850,850,Proxy (live NMIMS realistic 6-item basket ₹892)
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),INPUT,Economics,cannibalisation_pct,ratio,0.75,0.65,0.45,0.65,0.65,"Hypothetical (verified low for offline catering, high for Instamart/Dineout)"
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),INPUT,Revenue,fmcg_gross_margin_pct,ratio,0.115,0.13,0.145,0.13,0.13,Proxy (FMCG multipack staples gross margin 11.5-14.5%)
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),INPUT,Revenue,handling_fee,INR/order,10,10,10,10,10,"Verified Range (₹6-₹15 Instamart handling fee, midpoint ₹10)"
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),INPUT,Fulfilment Cost,fulfilment_delivery_cost,INR/order,105,95,85,95,95,Proxy (dark-store pick/pack + last-mile rider cost ~₹85-105)
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),INPUT,Fulfilment Cost,pg_shrinkage_pct,ratio,0.025,0.02,0.018,0.02,0.02,Proxy (PG + dark-store damage/shrinkage)
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),INPUT,Subsidy,incentive_pct,ratio,0.02,0.01,0.0,0.01,0.01,Hypothetical
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),INPUT,Cannibalisation,net_cannib_fee_margin_loss,INR/order,35,25,15,25,25,Proxy (lost duplicate handling/delivery fees + 3.1% live multipack give-up)
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),INPUT,Fixed Cost,fixed_tech_annual,INR/yr,7000000,6000000,5000000,6000000,6000000,Hypothetical
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),INPUT,Fixed Cost,fixed_campus_promo,INR/campus/yr,25000,20000,15000,20000,20000,Hypothetical
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),OUTPUT,Addressable Base,addressable_units,units (clubs or students),350000,450000,550000,45000,4500000,Formula: campuses * units_per_campus
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),OUTPUT,Addressable Base,eligible_units,units,157500,247500,357500,24750,2475000,Formula: addressable_units * eligible_pct
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),OUTPUT,Funnel Output,adopted_units,units,4725,14850,42900,1485,148500,Formula: eligible_units * adoption_pct
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),OUTPUT,Funnel Output,active_retained_units,units,472,2599,13942,260,25988,Formula: adopted_units * activation_pct * retention_6m_pct
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),OUTPUT,Volume Output,annual_orders,orders/yr,1418,11694,104569,1169,116944,Formula: active_retained_units * annual_frequency (adjusted by group_size where applicable)
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),OUTPUT,Unit Economics,aov,INR/order,750,850,980,850,850,Formula: pax_or_group * price_per_head (or blended_aov)
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),OUTPUT,Top-Line Output,gross_gmv_cr,INR Crore/yr,0.11,0.99,10.25,0.1,9.94,Formula: annual_orders * aov / 1e7
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),OUTPUT,Top-Line Output,inc_gmv_cr,INR Crore/yr,0.03,0.35,5.64,0.03,3.48,Formula: gross_gmv * (1 - cannibalisation_pct) / 1e7
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),OUTPUT,Unit Economics,rev_per_order,INR/order,96.25,120.5,152.1,120.5,120.5,Formula: aov * take_rate_pct + fixed_order_fee
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),OUTPUT,Unit Economics,var_cost_per_order,INR/order,123.75,112.0,102.64,112.0,112.0,Formula: fulfilment_cost + aov * pg_pct + ops_support
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),OUTPUT,Unit Economics,incentive_per_order,INR/order,15.0,8.5,0.0,8.5,8.5,Formula: aov * incentive_pct
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),OUTPUT,Unit Economics,cm_per_order,INR/order,-42.5,0.0,49.46,0.0,0.0,Formula: rev_per_order - var_cost_per_order - incentive_per_order
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),OUTPUT,Profitability,cm_pct_gmv,% of Inc GMV,-19.67,-5.46,3.79,-5.46,-5.46,Formula: inc_cm / inc_gmv * 100
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),OUTPUT,Revenue Output,inc_rev_cr,INR Crore/yr,0.0,0.05,0.87,0.0,0.49,Formula: inc_orders * rev_per_order (+ float_income) / 1e7
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),OUTPUT,Profitability,inc_cm_cr,INR Crore/yr,-0.01,-0.02,0.21,-0.0,-0.19,Formula: inc_orders * cm_per_order - cannib_drag (+ float/PG savings) / 1e7
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),OUTPUT,Fixed Costs,fixed_ops_cr,INR Crore/yr,0.95,0.8,0.65,0.62,2.6,Formula: (fixed_tech + campuses * fixed_per_campus) / 1e7
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),OUTPUT,Bottom Line,net_ebitda_cr,INR Crore/yr,-0.96,-0.82,-0.44,-0.62,-2.79,Formula: inc_cm_cr - fixed_ops_cr
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),OUTPUT,Break-Even,be_adoption_pct,% adoption required,,,,,,Formula: adoption_pct where inc_cm == fixed_ops
+Instamart Bulk Buy (Audited Killed Baseline),Swiggy Instamart (Quick Commerce),OUTPUT,Break-Even,be_freq_per_yr,orders or visits/yr,,,,,,Formula: annual frequency where inc_cm == fixed_ops

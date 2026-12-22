@@ -1,0 +1,1274 @@
+{
+  "query": "colgate toothpaste",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "Colgate Total Advanced Health Antibacterial Toothpaste",
+      "brand": "Colgate",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "W32BNPY3MQ",
+          "skuId": "2Q25HAY9X0",
+          "quantityDescription": "80 g",
+          "displayName": "Colgate Total Advanced Health Antibacterial Toothpaste",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 90,
+            "unitLevelPrice": "112.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/3/5/3b9df737-79ff-41ad-b4bb-9389d86006ef_mn_bg_removed_AL8_6e3f8e2a-85b8-4673-8363-971e057e5797.png",
+          "rating": {
+            "value": "4.6",
+            "count": "19.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "U8R0PO7KTH",
+      "parentProductId": "OGIC42H1O6",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_PREVIOUSLY_BOUGHT",
+          "text": "Previously Bought",
+          "backgroundColor": "#262626"
+        }
+      ]
+    },
+    {
+      "displayName": "Pepsodent 2 In 1 Cavity Protection Toothpaste",
+      "brand": "Pepsodent",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "QPB6R9UZ35",
+          "skuId": "11DMTWBHD7",
+          "quantityDescription": "150 g",
+          "displayName": "Pepsodent 2 In 1 Cavity Protection Toothpaste",
+          "brandName": "Pepsodent",
+          "price": {
+            "mrp": 125,
+            "offerPrice": 84,
+            "unitLevelPrice": "56/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/28/7c4fa7c9-40be-4436-b85b-c2ab2a1ebf9c_1573_mainimage_04419a7a-7085-442a-8b3b-2e3061bb2186",
+          "rating": {
+            "value": "4.6",
+            "count": "8.8k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "R7FKFBT7CS",
+      "parentProductId": "F7QSOM0NIF",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Colgate Strong Teeth Indias No.1 Toothpaste Box",
+      "brand": "Colgate",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "PR72YY6XG1",
+          "skuId": "42GDZ5UU64",
+          "quantityDescription": "150 g",
+          "displayName": "Colgate Strong Teeth Indias No.1 Toothpaste Box",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 108,
+            "offerPrice": 104,
+            "unitLevelPrice": "69.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/16/d9d39de3-9a3d-46e6-b376-d0f9f27c355d_20405_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "28.2k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 12,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "GYVUOCUD9J",
+      "parentProductId": "KKFHB9KGOU",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Colgate Visible White Purple Toothpaste",
+      "brand": "Colgate",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "GTCX1AFBHR",
+          "skuId": "799IGXIXBH",
+          "quantityDescription": "120 g",
+          "displayName": "Colgate Visible White Purple Toothpaste",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 210,
+            "offerPrice": 161,
+            "unitLevelPrice": "134.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/16/a8ec0f10-8aa1-4688-ad7e-2b7ed390dfa5_502317_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "15.2k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "ILDBJWRVIS",
+      "parentProductId": "FBXJY4B82Q",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Colgate Strong Teeth Toothpaste",
+      "brand": "Colgate",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "T8R3VYXA4Q",
+          "skuId": "0PNYR2380Y",
+          "quantityDescription": "200 g x 4",
+          "displayName": "Colgate Strong Teeth Toothpaste",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 568,
+            "offerPrice": 568,
+            "unitLevelPrice": "71/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/18/f2e1bfc7-a66d-4368-81d3-cc6783926229_20405_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "6.4k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "QTTSHGS221",
+          "skuId": "71PYQ1VU9P",
+          "quantityDescription": "200 g x 3",
+          "displayName": "Colgate Strong Teeth Toothpaste",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 426,
+            "offerPrice": 426,
+            "unitLevelPrice": "71/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/18/f2e1bfc7-a66d-4368-81d3-cc6783926229_20405_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "6.4k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "UDEGNYA05J",
+          "skuId": "8UOB4Z69UI",
+          "quantityDescription": "200 g",
+          "displayName": "Colgate Strong Teeth Toothpaste",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 142,
+            "offerPrice": 142,
+            "unitLevelPrice": "71/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/18/f2e1bfc7-a66d-4368-81d3-cc6783926229_20405_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "6.4k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 7,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "3DLCTC9R6F",
+      "parentProductId": "IU8SBW4UKM",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Closeup White Now - Purple Color Corrector toothpaste",
+      "brand": "Close Up",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "SZYRO7UD25",
+          "skuId": "RXUDGBH1DV",
+          "quantityDescription": "100 g",
+          "displayName": "Closeup White Now - Purple Color Corrector toothpaste",
+          "brandName": "Close Up",
+          "price": {
+            "mrp": 170,
+            "offerPrice": 121,
+            "unitLevelPrice": "121/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/31/745fd92c-c3bc-44d2-8774-6bd59211fe1d_621531_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "6.4k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "YII1AT3Q4D",
+      "parentProductId": "JWVMWUT13Q",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Colgate Strong Teeth Indias No.1 Toothpaste Anticavity Toothpaste",
+      "brand": "Colgate",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "UYRZUL7OWM",
+          "skuId": "1LYW8IQCNT",
+          "quantityDescription": "500 g",
+          "displayName": "Colgate Strong Teeth Indias No.1 Toothpaste Anticavity Toothpaste",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 325,
+            "offerPrice": 263,
+            "unitLevelPrice": "52.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/9/a80fca30-675c-43ee-a204-55dfd144d4e5_13613_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "5.6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "SKJMWNVW77",
+      "parentProductId": "7RPSN68BLD",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Pepsodent Gum Care Expert Protection Toothpaste 140 G",
+      "brand": "Pepsodent",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "UHPB71YULW",
+          "skuId": "B8C2IX50JR",
+          "quantityDescription": "140 g",
+          "displayName": "Pepsodent Gum Care Expert Protection Toothpaste 140 G",
+          "brandName": "Pepsodent",
+          "price": {
+            "mrp": 125,
+            "offerPrice": 100,
+            "unitLevelPrice": "71.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/28/cb37fde3-22fe-4705-b32b-5458e9e77233_690577_Mainimage_MN_af4f61e1-8a95-4345-a67a-b79a6d665d3f.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "2.6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "60I4AQNLJ5",
+      "parentProductId": "LCP2LO6S3Z",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Colgate Total Advanced Health Antibacterial Toothpaste",
+      "brand": "Colgate",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "Y39JDX5LH3",
+          "skuId": "1TUZS0OO78",
+          "quantityDescription": "25 g",
+          "displayName": "Colgate Total Advanced Health Antibacterial Toothpaste",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 50,
+            "unitLevelPrice": "200/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/27/f735eeb9-f586-412e-9da7-ec25d82936cd_NPI-153442_1_20260727_064401.png",
+          "rating": {
+            "value": "4.4",
+            "count": "691"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "K32TT1X99J",
+      "parentProductId": "OGIC42H1O6",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Colgate Total Advanced Health Antibacterial Toothpaste",
+      "brand": "Colgate",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "U05QMK48XY",
+          "skuId": "LJ729SQKUO",
+          "quantityDescription": "150 g",
+          "displayName": "Colgate Total Advanced Health Antibacterial Toothpaste",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 199,
+            "offerPrice": 179,
+            "unitLevelPrice": "119.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/7/fb925eae-2908-430f-8d5d-814f2d1a7da4_85791_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "WS5TSIJXYC",
+      "parentProductId": "ITV6CMN39A",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Colgate MaxFresh Toothpaste, Blue Gel Paste with Menthol for Super Fresh Breath (Peppermint Ice)",
+      "brand": "Colgate",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "JNUQRM5LWL",
+          "skuId": "THPDKVOYVF",
+          "quantityDescription": "150 g x 4",
+          "displayName": "Colgate MaxFresh Toothpaste, Blue Gel Paste with Menthol for Super Fresh Breath (Peppermint Ice)",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 640,
+            "offerPrice": 576,
+            "unitLevelPrice": "96/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/13/bd663fb4-4e6c-473c-b4f1-7390ca37f0ff_2355_1_MN_a38e1ee6-c463-40c0-9b16-8ea8613589bc.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "3.5k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "0GCSHNAI6O",
+          "skuId": "T34LKSNWOP",
+          "quantityDescription": "150 g x 2",
+          "displayName": "Colgate MaxFresh Toothpaste, Blue Gel Paste with Menthol for Super Fresh Breath (Peppermint Ice)",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 320,
+            "offerPrice": 288,
+            "unitLevelPrice": "96/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/13/bd663fb4-4e6c-473c-b4f1-7390ca37f0ff_2355_1_MN_a38e1ee6-c463-40c0-9b16-8ea8613589bc.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "3.5k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "TCEXF1YEY1",
+          "skuId": "25W0YM36WQ",
+          "quantityDescription": "150 g",
+          "displayName": "Colgate MaxFresh Toothpaste, Blue Gel Paste with Menthol for Super Fresh Breath (Peppermint Ice)",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 160,
+            "offerPrice": 144,
+            "unitLevelPrice": "96/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/13/bd663fb4-4e6c-473c-b4f1-7390ca37f0ff_2355_1_MN_a38e1ee6-c463-40c0-9b16-8ea8613589bc.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "3.5k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "DFAL961MAF",
+      "parentProductId": "L8J08JUHVY",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Colgate MaxFresh Peppermint Ice Blue Gel Toothpaste",
+      "brand": "Colgate",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ZA2BVRMIVP",
+          "skuId": "H8GROPGCSV",
+          "quantityDescription": "300 g",
+          "displayName": "Colgate MaxFresh Peppermint Ice Blue Gel Toothpaste",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 299,
+            "offerPrice": 209,
+            "unitLevelPrice": "69.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/9/2402cb54-04cc-48a0-a8ce-f5f6e0f26822_4396_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.8k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 11,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "7M163ZM93Y",
+      "parentProductId": "L8J08JUHVY",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Colgate MaxFresh Spicy Fresh Red Gel Toothpaste",
+      "brand": "Colgate",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "56ZCGKD8ZD",
+          "skuId": "SQU6VYYYLZ",
+          "quantityDescription": "300 g x 2",
+          "displayName": "Colgate MaxFresh Spicy Fresh Red Gel Toothpaste",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 594,
+            "offerPrice": 384,
+            "unitLevelPrice": "64/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/9/8a75f6f0-fc57-435f-81e2-7c445f4ad8a1_4395_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "9.3k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "ETR5IMH3VS",
+          "skuId": "BVD6ABB2RW",
+          "quantityDescription": "300 g",
+          "displayName": "Colgate MaxFresh Spicy Fresh Red Gel Toothpaste",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 297,
+            "offerPrice": 192,
+            "unitLevelPrice": "64/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/9/8a75f6f0-fc57-435f-81e2-7c445f4ad8a1_4395_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "9.3k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 7,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "ZYSJKKSYX1",
+      "parentProductId": "4970GB7Q48",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Colgate Kids Batman Anticavity Toothpaste (6+ Years)",
+      "brand": "Colgate",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "TZPT7Z81ND",
+          "skuId": "L1FU39QI61",
+          "quantityDescription": "80 g",
+          "displayName": "Colgate Kids Batman Anticavity Toothpaste (6+ Years)",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 190,
+            "offerPrice": 152,
+            "unitLevelPrice": "190/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/846c536e-79da-4b00-8c14-1a8f5c4eca7a_TZPT7Z81ND_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "888"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "70KVY4FS0U",
+      "parentProductId": "VULQ85KIX7",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Colgate Kids Natural Strawberry Toothpaste (3-5 Years)",
+      "brand": "Colgate",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "X7CZZOTYKP",
+          "skuId": "7LQ19CBNJ4",
+          "quantityDescription": "80 g",
+          "displayName": "Colgate Kids Natural Strawberry Toothpaste (3-5 Years)",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 248,
+            "offerPrice": 193,
+            "unitLevelPrice": "241.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/d0639807-135f-4e07-94c1-b8705a9d4897_X7CZZOTYKP_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "627"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "AYC3LD36NQ",
+      "parentProductId": "822IBU5AMI",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Colgate Harry Potter Kids Toothpaste For 6+ Years, Bubble Fruit Flavour",
+      "brand": "Colgate",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "IS0CI3SYU4",
+          "skuId": "WXLOJW908I",
+          "quantityDescription": "80 g",
+          "displayName": "Colgate Harry Potter Kids Toothpaste For 6+ Years, Bubble Fruit Flavour",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 190,
+            "offerPrice": 171
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/6/92931e93-6278-45bb-acb3-3f803a81f532_NPI-149981_1_20260706_140130.png",
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "IYB2T2E8AC",
+      "parentProductId": "TEBG589F93",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Colgate Active Salt Toothpaste",
+      "brand": "Colgate",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "R5ZBDPBOKI",
+          "skuId": "1VHBSHVLLO",
+          "quantityDescription": "200 g x 2",
+          "displayName": "Colgate Active Salt Toothpaste",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 300,
+            "offerPrice": 300,
+            "unitLevelPrice": "75/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/31/d8ab6163-614d-4f29-9e72-ce06330ea61d_Copyof1395_1_MN_c8004495-bf30-45c1-ae18-f1035bfa7d90.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "4.6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "RP4MASRHW8",
+          "skuId": "WD4JUZRW2C",
+          "quantityDescription": "200 g",
+          "displayName": "Colgate Active Salt Toothpaste",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 150,
+            "offerPrice": 150,
+            "unitLevelPrice": "75/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/31/d8ab6163-614d-4f29-9e72-ce06330ea61d_Copyof1395_1_MN_c8004495-bf30-45c1-ae18-f1035bfa7d90.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "4.6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "Q82PAGFKOQ",
+      "parentProductId": "B1N4BGCIAG",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Colgate Total Plaque Release Toothpaste, 3X More Effective at Fighting Plaque, Antibacterial",
+      "brand": "Colgate",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "WDZ44TBD5M",
+          "skuId": "PLM7FWWLCP",
+          "quantityDescription": "80 g",
+          "displayName": "Colgate Total Plaque Release Toothpaste, 3X More Effective at Fighting Plaque, Antibacterial",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 329,
+            "offerPrice": 270,
+            "unitLevelPrice": "337.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/16/eeca95cc-4b07-4b47-84bb-48ecd83fcf4b_162727_1.png",
+          "rating": {
+            "value": "4.7",
+            "count": "638"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "UEHID6QNB7",
+      "parentProductId": "MFKHE7YDMF",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Colgate MaxFresh Spicy Fresh Red Gel Toothpaste",
+      "brand": "Colgate",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ML4EUPU6A3",
+          "skuId": "LGYB8BJ2WM",
+          "quantityDescription": "150 g",
+          "displayName": "Colgate MaxFresh Spicy Fresh Red Gel Toothpaste",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 150,
+            "offerPrice": 142,
+            "unitLevelPrice": "94.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/16/fe2aab0b-1585-4861-a39c-d4388c9cee06_144_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "4.2k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "C0BAU3CQPT",
+      "parentProductId": "4970GB7Q48",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Colgate Kids Toothpaste, Fun Squeezy Bottle, Watermelon Flavor, Safe, Paraben-Free, Age 2-6yr",
+      "brand": "Colgate",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "8A931LGX55",
+          "skuId": "AR022M2M4H",
+          "quantityDescription": "100 ml",
+          "displayName": "Colgate Kids Toothpaste, Fun Squeezy Bottle, Watermelon Flavor, Safe, Paraben-Free, Age 2-6yr",
+          "brandName": "Colgate",
+          "price": {
+            "mrp": 229,
+            "offerPrice": 183,
+            "unitLevelPrice": "183/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/18/a2653c8c-fd3b-4817-84a1-7fe0450501c3_249107_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "233"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "Q8EJF5XC97",
+      "parentProductId": "PDFI6L7E9Y",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    }
+  ],
+  "similarProducts": [
+    {
+      "displayName": "Dabur Red Toothpaste Ayurvedic Paste",
+      "brand": "Dabur",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "XK18FSW475",
+          "skuId": "ZNDJ2A1S4Z",
+          "quantityDescription": "100 g x 2",
+          "displayName": "Dabur Red Toothpaste Ayurvedic Paste",
+          "brandName": "Dabur",
+          "price": {
+            "mrp": 156,
+            "offerPrice": 148,
+            "unitLevelPrice": "74/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/16/208ae4a3-34d0-40e8-9f9b-eef062cb81a2_1548_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "19.6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "XG5RZ9SINJ",
+          "skuId": "B1I5IXGFPJ",
+          "quantityDescription": "100 g",
+          "displayName": "Dabur Red Toothpaste Ayurvedic Paste",
+          "brandName": "Dabur",
+          "price": {
+            "mrp": 78,
+            "offerPrice": 74,
+            "unitLevelPrice": "74/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/16/208ae4a3-34d0-40e8-9f9b-eef062cb81a2_1548_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "19.6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "R6EHRB07YE",
+      "parentProductId": "6U8Y0LID7H",
+      "isPromoted": false
+    },
+    {
+      "displayName": "CLOSEUP TOOTHPASTE | LONG LASTING 18 HOURS OF FRESH BREATH & WHITE TEETH",
+      "brand": "Close Up",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "TX2ZL0O71V",
+          "skuId": "CGT5BF5ITQ",
+          "quantityDescription": "300 g",
+          "displayName": "CLOSEUP TOOTHPASTE | LONG LASTING 18 HOURS OF FRESH BREATH & WHITE TEETH",
+          "brandName": "Close Up",
+          "price": {
+            "mrp": 250,
+            "offerPrice": 157,
+            "unitLevelPrice": "52.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/8/58c47570-4edc-4ca7-bbde-2d58c8216c68_16994_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "4.7k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "PS6C698N0W",
+      "parentProductId": "8O6MS06Q6K",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Oral-B Pro Clean Sensitive Extra Soft Toothbrush",
+      "brand": "Oral-B",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "MHPAU7CD5J",
+          "skuId": "64BVG4T0DY",
+          "quantityDescription": "1 Piece",
+          "displayName": "Oral-B Pro Clean Sensitive Extra Soft Toothbrush",
+          "brandName": "Oral-B",
+          "price": {
+            "mrp": 55,
+            "offerPrice": 52,
+            "unitLevelPrice": "52/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/15/91192708-80e0-4de6-b88f-9d430c42ed3d_4987176232632  (1)_0c4589d4-2cad-4e8c-822d-5ebb49b4e7a2.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "27.3k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "OVYOWOKA8O",
+      "parentProductId": "HB6BHTZGS2",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Close Up White Now - Purple Color Corrector toothpaste for teeth whitening",
+      "brand": "Close Up",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "NI0MPBW43W",
+          "skuId": "4TLPFZAU54",
+          "quantityDescription": "200 g",
+          "displayName": "Close Up White Now - Purple Color Corrector toothpaste for teeth whitening",
+          "brandName": "Close Up",
+          "price": {
+            "mrp": 320,
+            "offerPrice": 192,
+            "unitLevelPrice": "96/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/5/258638dd-f66d-48f7-9c16-f383fe89d380_967601_1_MN_2091ec61-6996-4682-a1a9-6f0227551a88.png",
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "Q59BMEQACM",
+      "parentProductId": "BNBHYGCM2S",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Patanjali Dant Kanti Medicated Oral Gel 100 g",
+      "brand": "Patanjali",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "I4MG8HIG4I",
+          "skuId": "ZPR0O017KH",
+          "quantityDescription": "100 g",
+          "displayName": "Patanjali Dant Kanti Medicated Oral Gel 100 g",
+          "brandName": "Patanjali",
+          "price": {
+            "mrp": 53,
+            "offerPrice": 50,
+            "unitLevelPrice": "50/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/16/07192099-1b49-4feb-ba76-8c71f31381b3_235438_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "3.3k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "OA2RVR0CDG",
+      "parentProductId": "IVD0Z7SG2W",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Sensodyne Sensitive Soft Toothbrush",
+      "brand": "Sensodyne",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "81B9OWZHL8",
+          "skuId": "HF16JS2ONJ",
+          "quantityDescription": "3 pieces x 2",
+          "displayName": "Sensodyne Sensitive Soft Toothbrush",
+          "brandName": "Sensodyne",
+          "price": {
+            "mrp": 260,
+            "offerPrice": 208,
+            "unitLevelPrice": "34.7/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/23/c7d91baa-e308-4fec-95cb-4bc250a11ae9_FOP_47854b27-444c-49d7-b668-74827b0f65db.png",
+          "rating": {
+            "value": "4.6",
+            "count": "11.9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "06NT8K4D7B",
+          "skuId": "T2USO69A51",
+          "quantityDescription": "3 pieces",
+          "displayName": "Sensodyne Sensitive Soft Toothbrush",
+          "brandName": "Sensodyne",
+          "price": {
+            "mrp": 130,
+            "offerPrice": 104,
+            "unitLevelPrice": "34.7/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/23/c7d91baa-e308-4fec-95cb-4bc250a11ae9_FOP_47854b27-444c-49d7-b668-74827b0f65db.png",
+          "rating": {
+            "value": "4.6",
+            "count": "11.9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 9,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "CKKYY3EGMT",
+      "parentProductId": "TOUV8OE1Z8",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    }
+  ]
+}

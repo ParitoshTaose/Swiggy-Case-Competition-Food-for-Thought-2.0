@@ -1,0 +1,2482 @@
+{
+  "query": "red bull",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "Red Bull Energy Drink, 250 ml",
+      "brand": "Red Bull",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "N0KO7KQUD0",
+          "skuId": "L311KZO0MY",
+          "quantityDescription": "250 ml",
+          "displayName": "Red Bull Energy Drink, 250 ml",
+          "brandName": "Red Bull",
+          "price": {
+            "mrp": 125,
+            "offerPrice": 125,
+            "unitLevelPrice": "50/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/13/b0ce03c9-1d6e-4920-b312-99c298056747_N0KO7KQUD0_tagged.png",
+          "rating": {
+            "value": "4.4",
+            "count": "33.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "RUR8E3DZ69",
+      "parentProductId": "378Q7UAKRH",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Red Bull Energy Drink, 250 ml (Pack of 4)",
+      "brand": "Red Bull",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "AN8IDON9N9",
+          "skuId": "X7T3NO2SP7",
+          "quantityDescription": "4 Pieces x 2",
+          "displayName": "Red Bull Energy Drink, 250 ml (Pack of 4)",
+          "brandName": "Red Bull",
+          "price": {
+            "mrp": 960,
+            "offerPrice": 920
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/4/a85adf82-2918-4aba-8fe3-1ec5cc419940_OMIHXE8TAL.png",
+          "rating": {
+            "value": "4.6",
+            "count": "10.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "OMIHXE8TAL",
+          "skuId": "VI8BVVQPFO",
+          "quantityDescription": "4 Pieces",
+          "displayName": "Red Bull Energy Drink, 250 ml (Pack of 4)",
+          "brandName": "Red Bull",
+          "price": {
+            "mrp": 480,
+            "offerPrice": 480
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/4/a85adf82-2918-4aba-8fe3-1ec5cc419940_OMIHXE8TAL.png",
+          "rating": {
+            "value": "4.6",
+            "count": "10.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "1NR1CLGWO9",
+      "parentProductId": "CASFZTFP00",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Red Bull Energy Drink - Sugar Free, 250 ml",
+      "brand": "Red Bull",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "D3PZVO9WNX",
+          "skuId": "FHYDZXIKWC",
+          "quantityDescription": "250 ml x 6",
+          "displayName": "Red Bull Energy Drink - Sugar Free, 250 ml",
+          "brandName": "Red Bull",
+          "price": {
+            "mrp": 750,
+            "offerPrice": 750,
+            "unitLevelPrice": "50/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/13/c4690f3a-b691-4daa-bd12-1a83e27ab010_EPH8DEOJPU_tagged.png",
+          "rating": {
+            "value": "4.5",
+            "count": "8.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "G2LN4UB9DO",
+          "skuId": "WAWTA0UFY0",
+          "quantityDescription": "250 ml x 4",
+          "displayName": "Red Bull Energy Drink - Sugar Free, 250 ml",
+          "brandName": "Red Bull",
+          "price": {
+            "mrp": 500,
+            "offerPrice": 432,
+            "unitLevelPrice": "43.2/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/13/c4690f3a-b691-4daa-bd12-1a83e27ab010_EPH8DEOJPU_tagged.png",
+          "rating": {
+            "value": "4.5",
+            "count": "8.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "EPH8DEOJPU",
+          "skuId": "UNLDXNC2OB",
+          "quantityDescription": "250 ml",
+          "displayName": "Red Bull Energy Drink - Sugar Free, 250 ml",
+          "brandName": "Red Bull",
+          "price": {
+            "mrp": 125,
+            "offerPrice": 125,
+            "unitLevelPrice": "50/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/13/c4690f3a-b691-4daa-bd12-1a83e27ab010_EPH8DEOJPU_tagged.png",
+          "rating": {
+            "value": "4.5",
+            "count": "8.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "PKGH8JLDJ3",
+      "parentProductId": "G1AS3FRC30",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "NGL Hydration & Electrolytes | Low Calories - Watermelon Swerve",
+      "brand": "NGL",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "I6N0BCEE1F",
+          "skuId": "10I5XUP2G1",
+          "quantityDescription": "300 ml",
+          "displayName": "NGL Hydration & Electrolytes | Low Calories - Watermelon Swerve",
+          "brandName": "NGL",
+          "price": {
+            "mrp": 79,
+            "offerPrice": 79,
+            "unitLevelPrice": "26.3/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/9/6f60cbe6-087a-4938-bfd8-fb5f6a25f1df_833724_1.png",
+          "rating": {
+            "value": "4.0",
+            "count": "565"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "WFLWS7EMZN",
+      "parentProductId": "2Y1RNVPF4C",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Red Bull Energy Drink, 355 ml",
+      "brand": "Red Bull",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "MIV37NUOAL",
+          "skuId": "GKQ2N2CD1A",
+          "quantityDescription": "355 ml x 2",
+          "displayName": "Red Bull Energy Drink, 355 ml",
+          "brandName": "Red Bull",
+          "price": {
+            "mrp": 330,
+            "offerPrice": 300,
+            "unitLevelPrice": "42.3/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/13/e20f0a23-41b5-4646-bdec-abdc4144f2d9_EL67JFKA1O_tagged.png",
+          "rating": {
+            "value": "4.5",
+            "count": "6.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "EL67JFKA1O",
+          "skuId": "NISFBRY1TQ",
+          "quantityDescription": "355 ml",
+          "displayName": "Red Bull Energy Drink, 355 ml",
+          "brandName": "Red Bull",
+          "price": {
+            "mrp": 165,
+            "offerPrice": 165,
+            "unitLevelPrice": "46.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/13/e20f0a23-41b5-4646-bdec-abdc4144f2d9_EL67JFKA1O_tagged.png",
+          "rating": {
+            "value": "4.5",
+            "count": "6.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "34YR6RKXE8",
+      "parentProductId": "378Q7UAKRH",
+      "isPromoted": false
+    },
+    {
+      "displayName": "28 BLACK Gummibar Energy Drink",
+      "brand": "28 BLACK",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "QWGN4WJ5OJ",
+          "skuId": "8HKHR8N1DA",
+          "quantityDescription": "330 ml",
+          "displayName": "28 BLACK Gummibar Energy Drink",
+          "brandName": "28 BLACK",
+          "price": {
+            "mrp": 205,
+            "offerPrice": 199,
+            "unitLevelPrice": "60.3/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/8/27/d10a7819-2aee-4e61-8d61-6c5bb75035d8_128BLACKEnergyDrinkGummibrCan_MN_9c646c86-2cf0-4d8e-abaf-dcae7781ad76.jpg",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "IOD3LIZ8KE",
+      "parentProductId": "Q0MBG2A0S1",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Red Bull Energy Drink, 250 ml (Pack of 6)",
+      "brand": "Red Bull",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "4Q980BLNNJ",
+          "skuId": "1H3AFZBAJ6",
+          "quantityDescription": "6 Pieces",
+          "displayName": "Red Bull Energy Drink, 250 ml (Pack of 6)",
+          "brandName": "Red Bull",
+          "price": {
+            "mrp": 700,
+            "offerPrice": 648
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/19/b2c3b6bb-eff7-4b58-80b2-f891c85eca37_4875_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "4.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "RPQN1OCJFW",
+      "parentProductId": "CASFZTFP00",
+      "isPromoted": false
+    },
+    {
+      "displayName": "28 BLACK Acai Energy Drink",
+      "brand": "28 BLACK",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "AJIEN0WAKK",
+          "skuId": "RYUMTSDUVP",
+          "quantityDescription": "330 ml",
+          "displayName": "28 BLACK Acai Energy Drink",
+          "brandName": "28 BLACK",
+          "price": {
+            "mrp": 205,
+            "offerPrice": 199,
+            "unitLevelPrice": "60.3/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/8/27/6d9a5a3e-58e9-4ac0-84b5-3c2901e305e4_128BLACKEnergyDrinkAcaiCan_MN_4b8ae26a-0027-4bd8-be35-fd91d84dbc6e.jpg",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "D65QHL21YD",
+      "parentProductId": "9DLQ14E97A",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Red Bull Energy Drink, The Pink Edition",
+      "brand": "Red Bull",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "0HMI4NR7E7",
+          "skuId": "TKF5A26UWI",
+          "quantityDescription": "250 ml",
+          "displayName": "Red Bull Energy Drink, The Pink Edition",
+          "brandName": "Red Bull",
+          "price": {
+            "mrp": 125,
+            "offerPrice": 125,
+            "unitLevelPrice": "50/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/1/23/941bc539-bd09-42de-85bf-cabcb681410d_NPI-088343_1_20260123_074033.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "UO0UO043DQ",
+      "parentProductId": "J1WSYH2ISV",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Zapp Energy Shot Lime (Pack of 6)",
+      "brand": "ZAPP",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "M7HJNHW5SJ",
+          "skuId": "BJCZYWU4QA",
+          "quantityDescription": "57 ml",
+          "displayName": "Zapp Energy Shot Lime (Pack of 6)",
+          "brandName": "ZAPP",
+          "price": {
+            "mrp": 540,
+            "offerPrice": 540,
+            "unitLevelPrice": "947.4/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/04f43acd-4e72-4eb6-835a-b1b49168a9ab_M7HJNHW5SJ_MN_11022026.png",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "1ZL9WAY9QJ",
+      "parentProductId": "RJIBHTGXEM",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Red Bull Energy Drink - The Red Edition 250 ml",
+      "brand": "Red Bull",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "4MPCOCXBKD",
+          "skuId": "XZO5V02IK3",
+          "quantityDescription": "250 ml",
+          "displayName": "Red Bull Energy Drink - The Red Edition 250 ml",
+          "brandName": "Red Bull",
+          "price": {
+            "mrp": 125,
+            "offerPrice": 125,
+            "unitLevelPrice": "50/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/22/4a6b414c-7de3-482d-9005-b72624f9229a_14687_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "4.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "M9QXZYJMLV",
+      "parentProductId": "22EKFZ1GZP",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Red Bull Energy Drink & Bingo Mad Angles Achari Masti Combo",
+      "brand": "Red Bull",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "FYKLBNYUOO",
+          "skuId": "AI49MFMHXT",
+          "quantityDescription": "1 Combo",
+          "displayName": "Red Bull Energy Drink & Bingo Mad Angles Achari Masti Combo",
+          "brandName": "Red Bull",
+          "price": {
+            "mrp": 145,
+            "offerPrice": 128
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/9b8e13aac54ccec9d99cdb6b23ebd863",
+          "rating": {
+            "value": "4.4",
+            "count": "329"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "FAM05Z997E",
+      "parentProductId": "O3GU62JUKM",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Red Bull Energy Drink & Snickers Peanut Chocolate Bar",
+      "brand": "Red Bull",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "9DA5D29QJJ",
+          "skuId": "JHB9FIRZSA",
+          "quantityDescription": "1 Combo",
+          "displayName": "Red Bull Energy Drink & Snickers Peanut Chocolate Bar",
+          "brandName": "Red Bull",
+          "price": {
+            "mrp": 170,
+            "offerPrice": 157
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/c3342763a7275f2cc9366a03865ac1ee",
+          "rating": {
+            "value": "4.0",
+            "count": "97"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "QWXDD3L01B",
+      "parentProductId": "JWP4I0Y1Q7",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Red Bull Energy Drink & Pringles Sour Cream & Onion Flavour Potato Crips Combo",
+      "brand": "Red Bull",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "7ADIQUKB03",
+          "skuId": "XZ4LTPMA9A",
+          "quantityDescription": "1 Combo",
+          "displayName": "Red Bull Energy Drink & Pringles Sour Cream & Onion Flavour Potato Crips Combo",
+          "brandName": "Red Bull",
+          "price": {
+            "mrp": 235,
+            "offerPrice": 201
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/e0eb04fef779887b3ef34b73d5c01aa9",
+          "rating": {
+            "value": "4.3",
+            "count": "71"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "VXR4DTPLY2",
+      "parentProductId": "CRLCIRCTDZ",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Red Bull Sugar Free Energy Drink 250ml and Sprite Zero Can 300ml",
+      "brand": "Red Bull",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ZL0YFZEQO8",
+          "skuId": "YB3DQY60GQ",
+          "quantityDescription": "1 Combo",
+          "displayName": "Red Bull Sugar Free Energy Drink 250ml and Sprite Zero Can 300ml",
+          "brandName": "Red Bull",
+          "price": {
+            "mrp": 165,
+            "offerPrice": 154
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/4/9332f804-2abc-4a14-956d-5d93a0131b9d_NPIC-004513_20251204_075431.png",
+          "rating": {
+            "value": "4.5",
+            "count": "75"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "JLS5S3NM0W",
+      "parentProductId": "6HG6FMZQZN",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Red Bull Sugar Free Energy Drink 250ml SUPERYOU Strawberry Protein Wafer Bar 40g",
+      "brand": "Red Bull",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "1FWQQ3A1WF",
+          "skuId": "LYIH0FF6HT",
+          "quantityDescription": "1 Combo",
+          "displayName": "Red Bull Sugar Free Energy Drink 250ml SUPERYOU Strawberry Protein Wafer Bar 40g",
+          "brandName": "Red Bull",
+          "price": {
+            "mrp": 185,
+            "offerPrice": 151
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/11/18/1986da67-4632-44dc-ac8a-57fc535009cb_NPIC-004018_20251118_064625.png",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "TQCO3RE5LP",
+      "parentProductId": "UBL7X1P35T",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Red Bull Sugar Free Energy Drink 250ml RiteBite Max Protein Daily Choco Almond 10g Protein Bar 50g",
+      "brand": "Red Bull",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "55U18PZ3RD",
+          "skuId": "8GO8Q0SHGW",
+          "quantityDescription": "1 Combo",
+          "displayName": "Red Bull Sugar Free Energy Drink 250ml RiteBite Max Protein Daily Choco Almond 10g Protein Bar 50g",
+          "brandName": "Red Bull",
+          "price": {
+            "mrp": 205,
+            "offerPrice": 191
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/11/5/cc882665-81e3-47c7-b0f9-812e8fa4e3d5_NPIC-004017_20251105_122812.png",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "6Z9EH18QCD",
+      "parentProductId": "BT6OZLJAJJ",
+      "isPromoted": false
+    }
+  ],
+  "similarProducts": [
+    {
+      "displayName": "Monster Energy Ultra Zero Sugar",
+      "brand": "Monster",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "QX5PJVM47J",
+          "skuId": "MAWXWCVU5Q",
+          "quantityDescription": "350 ml x 4",
+          "displayName": "Monster Energy Ultra Zero Sugar",
+          "brandName": "Monster",
+          "price": {
+            "mrp": 500,
+            "offerPrice": 450,
+            "unitLevelPrice": "32.1/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/13/b3019797-ad7f-4ce8-b60b-9afc1d82ad9b_0SXHO8DZHO_tagged.png",
+          "rating": {
+            "value": "4.5",
+            "count": "38.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "YHGJS4LY93",
+          "skuId": "2Q8RM8ZB9G",
+          "quantityDescription": "350 ml x 2",
+          "displayName": "Monster Energy Ultra Zero Sugar",
+          "brandName": "Monster",
+          "price": {
+            "mrp": 250,
+            "offerPrice": 227,
+            "unitLevelPrice": "32.4/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/13/b3019797-ad7f-4ce8-b60b-9afc1d82ad9b_0SXHO8DZHO_tagged.png",
+          "rating": {
+            "value": "4.5",
+            "count": "38.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "0SXHO8DZHO",
+          "skuId": "0PPJPY66XJ",
+          "quantityDescription": "350 ml",
+          "displayName": "Monster Energy Ultra Zero Sugar",
+          "brandName": "Monster",
+          "price": {
+            "mrp": 125,
+            "offerPrice": 115,
+            "unitLevelPrice": "32.9/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/13/b3019797-ad7f-4ce8-b60b-9afc1d82ad9b_0SXHO8DZHO_tagged.png",
+          "rating": {
+            "value": "4.5",
+            "count": "38.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "IO28VUP6DE",
+      "parentProductId": "PIYW2MY6YA",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Coca Cola Diet Coke Can, Sparkling Soft Drink",
+      "brand": "Coca Cola",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "DXWHP5CAKC",
+          "skuId": "B9BZ1Y7WD9",
+          "quantityDescription": "330 ml x 6",
+          "displayName": "Coca Cola Diet Coke Can, Sparkling Soft Drink",
+          "brandName": "Coca Cola",
+          "price": {
+            "mrp": 300,
+            "offerPrice": 288,
+            "unitLevelPrice": "14.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/21/4c47c3d9-9ecc-46e2-88f5-ee9be75c21c6_AJDCUBTHJR.png",
+          "rating": {
+            "value": "4.4",
+            "count": "41.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "Q5GZT05FR1",
+          "skuId": "8IQVHSRFB5",
+          "quantityDescription": "330 ml x 4",
+          "displayName": "Coca Cola Diet Coke Can, Sparkling Soft Drink",
+          "brandName": "Coca Cola",
+          "price": {
+            "mrp": 200,
+            "offerPrice": 194,
+            "unitLevelPrice": "14.7/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/21/4c47c3d9-9ecc-46e2-88f5-ee9be75c21c6_AJDCUBTHJR.png",
+          "rating": {
+            "value": "4.4",
+            "count": "41.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "EBOXOLKFSL",
+          "skuId": "ZX26QLRHG5",
+          "quantityDescription": "330 ml x 3",
+          "displayName": "Coca Cola Diet Coke Can, Sparkling Soft Drink",
+          "brandName": "Coca Cola",
+          "price": {
+            "mrp": 150,
+            "offerPrice": 147,
+            "unitLevelPrice": "14.8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/21/4c47c3d9-9ecc-46e2-88f5-ee9be75c21c6_AJDCUBTHJR.png",
+          "rating": {
+            "value": "4.4",
+            "count": "41.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "AJDCUBTHJR",
+          "skuId": "OSM8XP2PNI",
+          "quantityDescription": "330 ml x 2",
+          "displayName": "Coca Cola Diet Coke Can, Sparkling Soft Drink",
+          "brandName": "Coca Cola",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 100,
+            "unitLevelPrice": "15.2/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/21/4c47c3d9-9ecc-46e2-88f5-ee9be75c21c6_AJDCUBTHJR.png",
+          "rating": {
+            "value": "4.4",
+            "count": "41.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "RLGSD7HNLT",
+          "skuId": "N05L3579GT",
+          "quantityDescription": "330 ml",
+          "displayName": "Coca Cola Diet Coke Can, Sparkling Soft Drink",
+          "brandName": "Coca Cola",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 50,
+            "unitLevelPrice": "15.2/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/16/fc037247-1fb8-4202-88dd-9583af399767_973416_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "41.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "ESO83PE1OK",
+      "parentProductId": "ECARNG1K2X",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_PREVIOUSLY_BOUGHT",
+          "text": "Previously Bought",
+          "backgroundColor": "#262626"
+        }
+      ]
+    },
+    {
+      "displayName": "Monster Pipeline Punch",
+      "brand": "Monster",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "9F1TKTFIWO",
+          "skuId": "PU4JHWAPUV",
+          "quantityDescription": "350 ml",
+          "displayName": "Monster Pipeline Punch",
+          "brandName": "Monster",
+          "price": {
+            "mrp": 125,
+            "offerPrice": 125,
+            "unitLevelPrice": "35.7/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/1/22/ebd11f7d-e531-43b4-a408-c04cf75c4d38_NPI-084757_1_20260115_075147.png",
+          "rating": {
+            "value": "4.6",
+            "count": "1.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "JOZCP0BPIR",
+      "parentProductId": "HPGPF3QVP1",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_TRENDING",
+          "text": "Trending",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "HELL ENERGY Drink Classic",
+      "brand": "HELL ENERGY",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "4G82URPSSR",
+          "skuId": "HO0V319BI9",
+          "quantityDescription": "250 ml x 6",
+          "displayName": "HELL ENERGY Drink Classic",
+          "brandName": "HELL ENERGY",
+          "price": {
+            "mrp": 360,
+            "offerPrice": 360,
+            "unitLevelPrice": "24/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/21/e7262c3f-e058-4b9e-ad83-eded6e0d8bba_2ZW3U1QZIS.png",
+          "rating": {
+            "value": "4.5",
+            "count": "45.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "DWJ9L5LHDH",
+          "skuId": "MOGZMMPLHO",
+          "quantityDescription": "250 ml x 2",
+          "displayName": "HELL ENERGY Drink Classic",
+          "brandName": "HELL ENERGY",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 120,
+            "unitLevelPrice": "24/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/21/e7262c3f-e058-4b9e-ad83-eded6e0d8bba_2ZW3U1QZIS.png",
+          "rating": {
+            "value": "4.5",
+            "count": "45.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "2ZW3U1QZIS",
+          "skuId": "Z0NFJC7ZWV",
+          "quantityDescription": "250 ml",
+          "displayName": "HELL ENERGY Drink Classic",
+          "brandName": "HELL ENERGY",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 60,
+            "unitLevelPrice": "24/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/21/e7262c3f-e058-4b9e-ad83-eded6e0d8bba_2ZW3U1QZIS.png",
+          "rating": {
+            "value": "4.5",
+            "count": "45.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "W9OWLK6TP4",
+      "parentProductId": "WIR0XATELD",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Coca-Cola Zero Sugar Can - Cola Sparkling Soft Drink",
+      "brand": "Coca Cola",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "NMPLK66AH5",
+          "skuId": "82OY9ZV4FR",
+          "quantityDescription": "300 ml x 6",
+          "displayName": "Coca-Cola Zero Sugar Can - Cola Sparkling Soft Drink",
+          "brandName": "Coca Cola",
+          "price": {
+            "mrp": 270,
+            "offerPrice": 262,
+            "unitLevelPrice": "14.6/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/19/ba26552e-1a55-4de1-b736-b45f69702947_WPVGNOESM1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "47k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "9ZLUVC9K65",
+          "skuId": "5HP221THB0",
+          "quantityDescription": "300 ml x 4",
+          "displayName": "Coca-Cola Zero Sugar Can - Cola Sparkling Soft Drink",
+          "brandName": "Coca Cola",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 176,
+            "unitLevelPrice": "14.7/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/19/ba26552e-1a55-4de1-b736-b45f69702947_WPVGNOESM1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "47k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "JAT8AIZADY",
+          "skuId": "VCAQZP1G56",
+          "quantityDescription": "300 ml x 2",
+          "displayName": "Coca-Cola Zero Sugar Can - Cola Sparkling Soft Drink",
+          "brandName": "Coca Cola",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 90,
+            "unitLevelPrice": "15/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/19/ba26552e-1a55-4de1-b736-b45f69702947_WPVGNOESM1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "47k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "WPVGNOESM1",
+          "skuId": "FKNAHSGRBH",
+          "quantityDescription": "300 ml",
+          "displayName": "Coca-Cola Zero Sugar Can - Cola Sparkling Soft Drink",
+          "brandName": "Coca Cola",
+          "price": {
+            "mrp": 45,
+            "offerPrice": 45,
+            "unitLevelPrice": "15/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/19/ba26552e-1a55-4de1-b736-b45f69702947_WPVGNOESM1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "47k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "UE7D3XQCRR",
+      "parentProductId": "0Y83CG7PEY",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Coca-Cola Zero Sugar PET - Cola Sparkling Soft Drink",
+      "brand": "Coca Cola",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "UPRIFAL2RH",
+          "skuId": "FD414INX40",
+          "quantityDescription": "750 ml x 4",
+          "displayName": "Coca-Cola Zero Sugar PET - Cola Sparkling Soft Drink",
+          "brandName": "Coca Cola",
+          "price": {
+            "mrp": 160,
+            "offerPrice": 124,
+            "unitLevelPrice": "4.1/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/43d6cd9e-7e06-4bb3-a5f7-ddac5e2547f0_Coca_Cola_Zero_750ml_1200x1286_px01_MN_ff4608e5-31e0-4569-9bec-51712a238064.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "105.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "FPYZCWB3HW",
+          "skuId": "ZI6LQGQ57Q",
+          "quantityDescription": "750 ml x 3",
+          "displayName": "Coca-Cola Zero Sugar PET - Cola Sparkling Soft Drink",
+          "brandName": "Coca Cola",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 93,
+            "unitLevelPrice": "4.1/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/43d6cd9e-7e06-4bb3-a5f7-ddac5e2547f0_Coca_Cola_Zero_750ml_1200x1286_px01_MN_ff4608e5-31e0-4569-9bec-51712a238064.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "105.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "JIJ36WKTQV",
+          "skuId": "6Y7G0NL5SN",
+          "quantityDescription": "750 ml x 2",
+          "displayName": "Coca-Cola Zero Sugar PET - Cola Sparkling Soft Drink",
+          "brandName": "Coca Cola",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 64,
+            "unitLevelPrice": "4.3/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/43d6cd9e-7e06-4bb3-a5f7-ddac5e2547f0_Coca_Cola_Zero_750ml_1200x1286_px01_MN_ff4608e5-31e0-4569-9bec-51712a238064.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "105.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "SJDTDSZQ0D",
+          "skuId": "6HADJFVNTQ",
+          "quantityDescription": "750 ml",
+          "displayName": "Coca-Cola Zero Sugar PET - Cola Sparkling Soft Drink",
+          "brandName": "Coca Cola",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 37,
+            "unitLevelPrice": "4.9/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/43d6cd9e-7e06-4bb3-a5f7-ddac5e2547f0_Coca_Cola_Zero_750ml_1200x1286_px01_MN_ff4608e5-31e0-4569-9bec-51712a238064.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "105.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "EMY915RZMD",
+      "parentProductId": "415ZNWKJE0",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_PREVIOUSLY_BOUGHT",
+          "text": "Previously Bought",
+          "backgroundColor": "#262626"
+        }
+      ]
+    },
+    {
+      "displayName": "HELL ENERGY Drink Watermelon",
+      "brand": "HELL ENERGY",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "TTJ0HKZH26",
+          "skuId": "MZJITF97J1",
+          "quantityDescription": "250 ml x 6",
+          "displayName": "HELL ENERGY Drink Watermelon",
+          "brandName": "HELL ENERGY",
+          "price": {
+            "mrp": 360,
+            "offerPrice": 342,
+            "unitLevelPrice": "22.8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/588f2a27-7595-4c3f-af1f-073ccc6c0366_43OSTINIB3_MN_11022026.png",
+          "rating": {
+            "value": "4.4",
+            "count": "4.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "TQ0JSXHO4N",
+          "skuId": "W0VJK61JC3",
+          "quantityDescription": "250 ml x 4",
+          "displayName": "HELL ENERGY Drink Watermelon",
+          "brandName": "HELL ENERGY",
+          "price": {
+            "mrp": 240,
+            "offerPrice": 228,
+            "unitLevelPrice": "22.8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/588f2a27-7595-4c3f-af1f-073ccc6c0366_43OSTINIB3_MN_11022026.png",
+          "rating": {
+            "value": "4.4",
+            "count": "4.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "UV8NCUXBC1",
+          "skuId": "O2B3ULTO3B",
+          "quantityDescription": "250 ml x 2",
+          "displayName": "HELL ENERGY Drink Watermelon",
+          "brandName": "HELL ENERGY",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 114,
+            "unitLevelPrice": "22.8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/588f2a27-7595-4c3f-af1f-073ccc6c0366_43OSTINIB3_MN_11022026.png",
+          "rating": {
+            "value": "4.4",
+            "count": "4.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "43OSTINIB3",
+          "skuId": "LNPKQICZGB",
+          "quantityDescription": "250 ml",
+          "displayName": "HELL ENERGY Drink Watermelon",
+          "brandName": "HELL ENERGY",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 57,
+            "unitLevelPrice": "22.8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/588f2a27-7595-4c3f-af1f-073ccc6c0366_43OSTINIB3_MN_11022026.png",
+          "rating": {
+            "value": "4.4",
+            "count": "4.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "BAOBM6TM37",
+      "parentProductId": "O5FTLMSW4U",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Gatorade Blue Bolt Zero Sugar",
+      "brand": "Gatorade",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "WBWWQMKZHQ",
+          "skuId": "UC1V6NNCHK",
+          "quantityDescription": "250 ml x 6",
+          "displayName": "Gatorade Blue Bolt Zero Sugar",
+          "brandName": "Gatorade",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 116,
+            "unitLevelPrice": "7.7/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/4524c235-4ca4-4382-8b45-195a25ecf8e1_5Z0ONNKCGJ_MN_11022026.png",
+          "rating": {
+            "value": "4.4",
+            "count": "12.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "VNMACWG6ER",
+          "skuId": "HBAJ80UZU2",
+          "quantityDescription": "250 ml x 4",
+          "displayName": "Gatorade Blue Bolt Zero Sugar",
+          "brandName": "Gatorade",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 78,
+            "unitLevelPrice": "7.8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/4524c235-4ca4-4382-8b45-195a25ecf8e1_5Z0ONNKCGJ_MN_11022026.png",
+          "rating": {
+            "value": "4.4",
+            "count": "12.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "H1GWVWUQJ2",
+          "skuId": "JUF59XKF8G",
+          "quantityDescription": "250 ml x 2",
+          "displayName": "Gatorade Blue Bolt Zero Sugar",
+          "brandName": "Gatorade",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 40,
+            "unitLevelPrice": "8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/4524c235-4ca4-4382-8b45-195a25ecf8e1_5Z0ONNKCGJ_MN_11022026.png",
+          "rating": {
+            "value": "4.4",
+            "count": "12.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "5Z0ONNKCGJ",
+          "skuId": "P7JP0VPIXC",
+          "quantityDescription": "250 ml",
+          "displayName": "Gatorade Blue Bolt Zero Sugar",
+          "brandName": "Gatorade",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 20,
+            "unitLevelPrice": "8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/4524c235-4ca4-4382-8b45-195a25ecf8e1_5Z0ONNKCGJ_MN_11022026.png",
+          "rating": {
+            "value": "4.4",
+            "count": "12.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "6S5Q41HX0R",
+      "parentProductId": "TDQNXURB9N",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Monster Ultra Fiesta Mango High Caffeinated Drink (Zero Sugar)",
+      "brand": "Monster",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "Z2V4G7TZQC",
+          "skuId": "GZ01TFQ5HJ",
+          "quantityDescription": "500 ml",
+          "displayName": "Monster Ultra Fiesta Mango High Caffeinated Drink (Zero Sugar)",
+          "brandName": "Monster",
+          "price": {
+            "mrp": 370,
+            "offerPrice": 370,
+            "unitLevelPrice": "74/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/8/31/54599abb-f49e-4d4d-b414-f09d99881703_1_MN_2a5c0251-6ad7-4f9b-a5a2-de48874e2ece.png",
+          "rating": {
+            "value": "4.7",
+            "count": "58"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "XO9SH3CIUY",
+      "parentProductId": "S7W0PLL8AU",
+      "isPromoted": false
+    },
+    {
+      "displayName": "HELL ENERGY Drink Lemon Pink Grapefruit",
+      "brand": "HELL ENERGY",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "1Z5V022KS2",
+          "skuId": "YRY5G26A25",
+          "quantityDescription": "250 ml x 4",
+          "displayName": "HELL ENERGY Drink Lemon Pink Grapefruit",
+          "brandName": "HELL ENERGY",
+          "price": {
+            "mrp": 260,
+            "offerPrice": 248,
+            "unitLevelPrice": "24.8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/15/97b8b56a-3b52-473d-b46b-e8b7223d1c53_NPI-125836_1_20260415_080049.png",
+          "rating": {
+            "value": "4.3",
+            "count": "812"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "GW8C0D18E6",
+          "skuId": "OKO08MACA3",
+          "quantityDescription": "250 ml x 2",
+          "displayName": "HELL ENERGY Drink Lemon Pink Grapefruit",
+          "brandName": "HELL ENERGY",
+          "price": {
+            "mrp": 130,
+            "offerPrice": 124,
+            "unitLevelPrice": "24.8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/15/97b8b56a-3b52-473d-b46b-e8b7223d1c53_NPI-125836_1_20260415_080049.png",
+          "rating": {
+            "value": "4.3",
+            "count": "812"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "S8DAS1MJF4",
+          "skuId": "BOPUNUZDZY",
+          "quantityDescription": "250 ml",
+          "displayName": "HELL ENERGY Drink Lemon Pink Grapefruit",
+          "brandName": "HELL ENERGY",
+          "price": {
+            "mrp": 65,
+            "offerPrice": 62,
+            "unitLevelPrice": "24.8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/15/97b8b56a-3b52-473d-b46b-e8b7223d1c53_NPI-125836_1_20260415_080049.png",
+          "rating": {
+            "value": "4.3",
+            "count": "812"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "DRZ4KN8KYI",
+          "skuId": "9IVC0BY6X9",
+          "quantityDescription": "250 ml x 6",
+          "displayName": "HELL ENERGY Drink Lemon Pink Grapefruit",
+          "brandName": "HELL ENERGY",
+          "price": {
+            "mrp": 390,
+            "offerPrice": 372,
+            "unitLevelPrice": "24.8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/15/97b8b56a-3b52-473d-b46b-e8b7223d1c53_NPI-125836_1_20260415_080049.png",
+          "rating": {
+            "value": "4.3",
+            "count": "812"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "40PLL117EK",
+      "parentProductId": "E9QBE4EE7F",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Hell Energy Zero White Peach Energy Drink",
+      "brand": "HELL ENERGY",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "GWS81VWQQ1",
+          "skuId": "5OW7WAKNSG",
+          "quantityDescription": "250 ml x 4",
+          "displayName": "Hell Energy Zero White Peach Energy Drink",
+          "brandName": "HELL ENERGY",
+          "price": {
+            "mrp": 260,
+            "offerPrice": 243,
+            "unitLevelPrice": "24.3/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/8/11/cc98e95d-b478-485d-afed-fc46c315644c_NPI-157414_1_20260807_044413.png",
+          "rating": {
+            "value": "4.6",
+            "count": "127"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "FSHBOND8ME",
+          "skuId": "8QGK87FB0X",
+          "quantityDescription": "250 ml x 2",
+          "displayName": "Hell Energy Zero White Peach Energy Drink",
+          "brandName": "HELL ENERGY",
+          "price": {
+            "mrp": 130,
+            "offerPrice": 124,
+            "unitLevelPrice": "24.8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/8/11/cc98e95d-b478-485d-afed-fc46c315644c_NPI-157414_1_20260807_044413.png",
+          "rating": {
+            "value": "4.6",
+            "count": "127"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "NFEEOPG38T",
+          "skuId": "A7YFJ1WGK2",
+          "quantityDescription": "250 ml",
+          "displayName": "Hell Energy Zero White Peach Energy Drink",
+          "brandName": "HELL ENERGY",
+          "price": {
+            "mrp": 65,
+            "offerPrice": 62,
+            "unitLevelPrice": "24.8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/8/11/cc98e95d-b478-485d-afed-fc46c315644c_NPI-157414_1_20260807_044413.png",
+          "rating": {
+            "value": "4.6",
+            "count": "127"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "APMDOCVQ3H",
+      "parentProductId": "A8IP32LQ58",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Gatorade Blue Bolt Zero Sugar",
+      "brand": "Gatorade",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "S6ISLCVN81",
+          "skuId": "3FG6NVMCR3",
+          "quantityDescription": "500 ml x 6",
+          "displayName": "Gatorade Blue Bolt Zero Sugar",
+          "brandName": "Gatorade",
+          "price": {
+            "mrp": 300,
+            "offerPrice": 291,
+            "unitLevelPrice": "9.7/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/3794c96c-c054-4ee4-bb31-56c0d2bf3a21_Y77DFSJ6XR_MN_11022026.png",
+          "rating": {
+            "value": "4.7",
+            "count": "4.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "49A5SWT24A",
+          "skuId": "8VL11SF6QF",
+          "quantityDescription": "500 ml x 4",
+          "displayName": "Gatorade Blue Bolt Zero Sugar",
+          "brandName": "Gatorade",
+          "price": {
+            "mrp": 200,
+            "offerPrice": 196,
+            "unitLevelPrice": "9.8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/3794c96c-c054-4ee4-bb31-56c0d2bf3a21_Y77DFSJ6XR_MN_11022026.png",
+          "rating": {
+            "value": "4.7",
+            "count": "4.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "XR6AD53SKU",
+          "skuId": "TR664Y3Z0K",
+          "quantityDescription": "500 ml x 2",
+          "displayName": "Gatorade Blue Bolt Zero Sugar",
+          "brandName": "Gatorade",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 100,
+            "unitLevelPrice": "10/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/3794c96c-c054-4ee4-bb31-56c0d2bf3a21_Y77DFSJ6XR_MN_11022026.png",
+          "rating": {
+            "value": "4.7",
+            "count": "4.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "Y77DFSJ6XR",
+          "skuId": "Z5FY1JUFJW",
+          "quantityDescription": "500 ml",
+          "displayName": "Gatorade Blue Bolt Zero Sugar",
+          "brandName": "Gatorade",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 50,
+            "unitLevelPrice": "10/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/3794c96c-c054-4ee4-bb31-56c0d2bf3a21_Y77DFSJ6XR_MN_11022026.png",
+          "rating": {
+            "value": "4.7",
+            "count": "4.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "FTDBP910UT",
+      "parentProductId": "TDQNXURB9N",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Monster Energy Ultra Zero Sugar350ml, Coca-Cola Zero Soft Drink Can300ml",
+      "brand": "Monster",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "YDK7M2P258",
+          "skuId": "NZR2N8DNBA",
+          "quantityDescription": "1 Combo",
+          "displayName": "Monster Energy Ultra Zero Sugar350ml, Coca-Cola Zero Soft Drink Can300ml",
+          "brandName": "Monster",
+          "price": {
+            "mrp": 170,
+            "offerPrice": 160
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/8/18/83137f35-b765-44bc-b4d8-ebc22f9f6422_NPIC-001110_20250814_120417.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "D4XCOMIFUL",
+      "parentProductId": "CEWPNVC2QP",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_TRENDING",
+          "text": "Trending",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Sprite Zero Can - Lemon-Lime Sparkling Soft Drink (Zero Sugar)",
+      "brand": "Sprite",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "TGUKRHBZ28",
+          "skuId": "LSY62C6GNJ",
+          "quantityDescription": "300 ml x 6",
+          "displayName": "Sprite Zero Can - Lemon-Lime Sparkling Soft Drink (Zero Sugar)",
+          "brandName": "Sprite",
+          "price": {
+            "mrp": 240,
+            "offerPrice": 233,
+            "unitLevelPrice": "12.9/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/4/2b4e20d9-25af-4e48-abf3-20fcfe469a54_PBUC9IDZTT.png",
+          "rating": {
+            "value": "4.4",
+            "count": "24k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "JQJN5OYW3V",
+          "skuId": "285702KBIH",
+          "quantityDescription": "300 ml x 4",
+          "displayName": "Sprite Zero Can - Lemon-Lime Sparkling Soft Drink (Zero Sugar)",
+          "brandName": "Sprite",
+          "price": {
+            "mrp": 160,
+            "offerPrice": 157,
+            "unitLevelPrice": "13.1/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/4/2b4e20d9-25af-4e48-abf3-20fcfe469a54_PBUC9IDZTT.png",
+          "rating": {
+            "value": "4.4",
+            "count": "24k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "NPQMDIKSL4",
+          "skuId": "9C7FZSM5CC",
+          "quantityDescription": "300 ml x 2",
+          "displayName": "Sprite Zero Can - Lemon-Lime Sparkling Soft Drink (Zero Sugar)",
+          "brandName": "Sprite",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 80,
+            "unitLevelPrice": "13.3/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/4/2b4e20d9-25af-4e48-abf3-20fcfe469a54_PBUC9IDZTT.png",
+          "rating": {
+            "value": "4.4",
+            "count": "24k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "PBUC9IDZTT",
+          "skuId": "1CWLG0GFAQ",
+          "quantityDescription": "300 ml",
+          "displayName": "Sprite Zero Can - Lemon-Lime Sparkling Soft Drink (Zero Sugar)",
+          "brandName": "Sprite",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 40,
+            "unitLevelPrice": "13.3/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/4/2b4e20d9-25af-4e48-abf3-20fcfe469a54_PBUC9IDZTT.png",
+          "rating": {
+            "value": "4.4",
+            "count": "24k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "JRCK30K6OV",
+      "parentProductId": "B5RY8OYNOT",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Pepsi Zero Sugar Soft Drink",
+      "brand": "Pepsi",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "TUO2UR4OFX",
+          "skuId": "XIJRBNV813",
+          "quantityDescription": "300 ml x 4",
+          "displayName": "Pepsi Zero Sugar Soft Drink",
+          "brandName": "Pepsi",
+          "price": {
+            "mrp": 200,
+            "offerPrice": 200,
+            "unitLevelPrice": "16.7/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/13/65e089e7-8131-4a83-aef7-80e6b2521798_MVNFVI0KMO_tagged.png",
+          "rating": {
+            "value": "4.4",
+            "count": "48.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "TYQ28QUIXT",
+          "skuId": "JHS0GTK0J2",
+          "quantityDescription": "300 ml x 2",
+          "displayName": "Pepsi Zero Sugar Soft Drink",
+          "brandName": "Pepsi",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 98,
+            "unitLevelPrice": "16.3/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/13/65e089e7-8131-4a83-aef7-80e6b2521798_MVNFVI0KMO_tagged.png",
+          "rating": {
+            "value": "4.4",
+            "count": "48.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "MVNFVI0KMO",
+          "skuId": "PJHGJJFU54",
+          "quantityDescription": "300 ml",
+          "displayName": "Pepsi Zero Sugar Soft Drink",
+          "brandName": "Pepsi",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 50,
+            "unitLevelPrice": "16.7/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/13/65e089e7-8131-4a83-aef7-80e6b2521798_MVNFVI0KMO_tagged.png",
+          "rating": {
+            "value": "4.4",
+            "count": "48.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "54ZJRDYZYL",
+      "parentProductId": "QBCYFBI28T",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Pepsi Zero Sugar Soft Drink",
+      "brand": "Pepsi",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "FAHAAY6SYO",
+          "skuId": "B0ULY1OBDZ",
+          "quantityDescription": "400 ml x 3",
+          "displayName": "Pepsi Zero Sugar Soft Drink",
+          "brandName": "Pepsi",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 59,
+            "unitLevelPrice": "4.9/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/18/bcd6d9ee-328c-4942-8f9b-3769ab5242db_991697_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "30.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "5ZV9YCK40S",
+          "skuId": "ZB9F83NCYZ",
+          "quantityDescription": "400 ml",
+          "displayName": "Pepsi Zero Sugar Soft Drink",
+          "brandName": "Pepsi",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 20,
+            "unitLevelPrice": "5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/18/bcd6d9ee-328c-4942-8f9b-3769ab5242db_991697_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "30.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "646B6LQQC0",
+      "parentProductId": "XH0QYL7JEH",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Monster The Doctor High Caffeinated Drink",
+      "brand": "Monster",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "BDRIJVBM04",
+          "skuId": "RBO3CRVUN4",
+          "quantityDescription": "500 ml",
+          "displayName": "Monster The Doctor High Caffeinated Drink",
+          "brandName": "Monster",
+          "price": {
+            "mrp": 370,
+            "offerPrice": 370,
+            "unitLevelPrice": "74/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/8/31/de8b5920-d1f3-4bf8-8a68-d0e4d851171a_1_MN_4537787a-a7de-4cac-9140-60656e57583c.png",
+          "rating": {
+            "value": "4.4",
+            "count": "417"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "8D4TOIYGWR",
+      "parentProductId": "CHP3NMVASB",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Gatorade Lemon Zero Sugar",
+      "brand": "Gatorade",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "16GJ8Z9WTJ",
+          "skuId": "AD15BFU2NM",
+          "quantityDescription": "250 ml x 6",
+          "displayName": "Gatorade Lemon Zero Sugar",
+          "brandName": "Gatorade",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 118,
+            "unitLevelPrice": "7.9/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/ea036ae0-0581-4f8d-8f7c-c97c8556ec6f_YCGGJGJ37I_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "6.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "HJBF77D4Q8",
+          "skuId": "36LI7TDWI0",
+          "quantityDescription": "250 ml x 4",
+          "displayName": "Gatorade Lemon Zero Sugar",
+          "brandName": "Gatorade",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 79,
+            "unitLevelPrice": "7.9/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/ea036ae0-0581-4f8d-8f7c-c97c8556ec6f_YCGGJGJ37I_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "6.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "YCGGJGJ37I",
+          "skuId": "JYVGS0CFFC",
+          "quantityDescription": "250 ml",
+          "displayName": "Gatorade Lemon Zero Sugar",
+          "brandName": "Gatorade",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 20,
+            "unitLevelPrice": "8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/ea036ae0-0581-4f8d-8f7c-c97c8556ec6f_YCGGJGJ37I_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "6.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "S2JJ89NVQT",
+      "parentProductId": "7Z3TF20NMF",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Monster Ultra Peachy Keen High Caffeinated Zero Sugar Drink",
+      "brand": "Monster",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "F8UVC6A3AI",
+          "skuId": "FPN7FC73FC",
+          "quantityDescription": "500 ml",
+          "displayName": "Monster Ultra Peachy Keen High Caffeinated Zero Sugar Drink",
+          "brandName": "Monster",
+          "price": {
+            "mrp": 370,
+            "offerPrice": 370,
+            "unitLevelPrice": "74/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/8/31/7068b0a7-dd4c-457a-bfc3-bb1bc4010b29_Untitleddesign19_MN_63918c83-0097-41e8-9f5f-5d57dd5a2eec.png",
+          "rating": {
+            "value": "4.4",
+            "count": "50"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "NY4KEF0S7Y",
+      "parentProductId": "WGN6ZUASKM",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Monster Energy Ultra Zero Sugar 350ml, Lay's Potato Chips - Chile Limon 48g",
+      "brand": "Monster",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "FU74GHIHTV",
+          "skuId": "FGFRB22IAG",
+          "quantityDescription": "1 Combo",
+          "displayName": "Monster Energy Ultra Zero Sugar 350ml, Lay's Potato Chips - Chile Limon 48g",
+          "brandName": "Monster",
+          "price": {
+            "mrp": 150,
+            "offerPrice": 136
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/8/18/8cd9a0a7-0850-4354-b2b2-78f87a4d1dd0_NPIC-001111_20250814_121838.png",
+          "rating": {
+            "value": "4.5",
+            "count": "556"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "D78TYR2SFI",
+      "parentProductId": "J1WPIXBBFL",
+      "isPromoted": false
+    }
+  ]
+}

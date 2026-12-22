@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Campus Bulk · Brief and Direction</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+:root{--ink:#1f2420;--muted:#586058;--line:#e3dfd6;--bg:#fbf9f4;--card:#fff;--orange:#e8500e;--orange-soft:#ffeadb;--green:#176544;--green-soft:#e2f2e8;--amber:#8a5a00;--amber-soft:#fff2c9;--red:#b3261e;--red-soft:#fde8e6;--blue:#2c5d9c;--blue-soft:#e6eefa}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif}
+main,.bar-in{width:min(1080px,92%);margin:auto}
+.bar{position:sticky;top:0;z-index:10;background:rgba(251,249,244,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar-in{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:56px;flex-wrap:wrap}
+.bar b{font-size:15px}
+.bar nav{display:flex;gap:16px;flex-wrap:wrap}
+.bar a{font-size:13px;font-weight:700;text-decoration:none;color:var(--ink)}
+.bar a:hover{color:var(--orange)}
+button{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--ink);background:transparent;border-radius:20px;padding:6px 14px;cursor:pointer;color:var(--ink)}
+button:hover{background:var(--ink);color:#fff}
+h1,h2,h3,h4,p{margin:0}
+h1{font-size:clamp(34px,5vw,58px);line-height:1.04;letter-spacing:-.04em;margin:14px 0}
+h2{font-size:clamp(26px,3.2vw,38px);line-height:1.1;letter-spacing:-.03em;margin:8px 0 14px}
+h3{font-size:19px;letter-spacing:-.01em;margin:22px 0 8px}
+h4{font-size:15px;margin:0 0 4px}
+p{color:var(--muted);max-width:75ch}
+p+p{margin-top:10px}
+em{color:var(--orange);font-style:normal}
+.eyebrow{font:700 12px/1.4 'Courier New',monospace;letter-spacing:1.4px;text-transform:uppercase;color:#b63c07}
+.hero{padding:44px 0 30px}
+.hero p.lead{font-size:19px;color:#2e362f;max-width:60ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{display:inline-block;border-radius:20px;padding:2px 10px;font:700 11px/1.7 'Courier New',monospace;text-transform:uppercase;letter-spacing:.5px;white-space:nowrap}
+.c-live{background:var(--green-soft);color:var(--green)}
+.c-sim{background:var(--blue-soft);color:var(--blue)}
+.c-hyp{background:var(--amber-soft);color:var(--amber)}
+.c-out{background:var(--red-soft);color:var(--red)}
+.c-neutral{background:#eceee7;color:#2e382f}
+section{padding:42px 0;border-top:1px solid var(--line)}
+.part{display:inline-block;background:var(--ink);color:#fff;border-radius:6px;padding:3px 10px;font:700 12px 'Courier New',monospace;letter-spacing:1px;margin-bottom:8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.statement{background:var(--ink);color:#fff;border-radius:20px;padding:28px;border-left:8px solid var(--orange)}
+.statement p{color:#e8eee8;font-size:18px;max-width:none}
+.statement .eyebrow{color:#ffb98c}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.tile.o{background:var(--orange-soft);border-color:#f5d0b5}
+.tile.g{background:var(--green-soft);border-color:#bfe0cb}
+.tile.a{background:var(--amber-soft);border-color:#ecd78c}
+.tile p{font-size:14.5px}
+ul{margin:8px 0 0;padding-left:20px;color:var(--muted);font-size:14.5px}
+li{margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--card)}
+th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 11px/1.4 'Courier New',monospace;text-transform:uppercase;letter-spacing:1px;background:#f6f3ea;color:#3a423b}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+.scroll table{min-width:640px}
+.story{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:14px}
+.story div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;font-size:14px;color:var(--muted)}
+.story b{display:block;color:var(--ink);font:700 11px 'Courier New',monospace;letter-spacing:1px;text-transform:uppercase;margin-bottom:4px}
+.story .pain{background:var(--red-soft);border-color:#f3bcb7}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0 8px}
+.flow span.s{background:var(--orange-soft);border:1px solid #f5d0b5;border-radius:10px;padding:8px 14px;font-weight:700}
+.flow span.a{color:var(--orange);font-weight:700}
+.rule{border-left:5px solid var(--orange);background:var(--orange-soft);border-radius:0 12px 12px 0;padding:12px 16px;margin-top:16px;color:#3a281d;font-size:15px}
+.rule p{color:#3a281d}
+.ev{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr 130px;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.ev:last-child{border-bottom:none}
+.ev input,.ev select{width:100%;padding:7px 9px;border:1px solid #c8cdc0;border-radius:8px;font:inherit;background:#fff}
+.ev .hd{font:700 11px 'Courier New',monospace;text-transform:uppercase;letter-spacing:1px;color:#3a423b}
+.ev small{display:block;color:var(--muted);font-size:12px}
+.badge{display:inline-block;text-align:center;border-radius:20px;padding:3px 10px;font:700 11px 'Courier New',monospace;text-transform:uppercase;letter-spacing:.5px}
+.b-pass{background:var(--green);color:#fff}.b-kill{background:var(--red);color:#fff}.b-pend{background:#dfe2d9;color:#3a423b}.b-mid{background:var(--amber);color:#fff}
+#verdict{margin-top:16px;border-radius:14px;padding:16px 18px;font-weight:700}
+#verdict.v-pend{background:#eceee7;color:#2e382f}
+#verdict.v-pass{background:var(--green-soft);color:var(--green)}
+#verdict.v-kill{background:var(--red-soft);color:var(--red)}
+#verdict.v-mid{background:var(--amber-soft);color:var(--amber)}
+footer{padding:28px 0 50px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+@media(max-width:900px){.grid2,.grid3,.grid4,.story{grid-template-columns:1fr 1fr}.ev{grid-template-columns:1fr 1fr}.ev .hd.h{display:none}}
+@media(max-width:560px){.grid2,.grid3,.grid4,.story,.ev{grid-template-columns:1fr}.bar nav{display:none}}
+@media print{body{font-size:11.5px;print-color-adjust:exact;-webkit-print-color-adjust:exact;background:#fff}.bar{position:static}.bar nav,.bar button{display:none}section{padding:18px 0;break-inside:auto}.card,.tile,.statement,.rule,table{break-inside:avoid}h1{font-size:34px}h2{font-size:24px}}
+</style>
+</head>
+<body>
+
+<div class="bar"><div class="bar-in"><b>Swiggy Campus Bulk · Brief and Direction</b>
+<nav><a href="#brief">2. Brief</a><a href="#direction">3. Direction</a><a href="#gate">Evidence gate</a><button type="button" onclick="window.print()">Print / PDF</button></nav></div></div>
+
+<main>
+
+<div class="hero">
+  <div class="eyebrow">Food for Thought 2.0 · Working document · 21 Dec 2026</div>
+  <h1>Campus Bulk,<br>priced on <em>idle kitchens</em>.</h1>
+  <p class="lead">A student society needs food for 65 people by 4 pm. Today that means phone calls, personal money and a reimbursement fight. We turn it into one request, one approved quote and one scheduled delivery.</p>
+  <div class="chips">
+    <span class="chip c-live">Live MCP data</span>
+    <span class="chip c-sim">Simulated in demo</span>
+    <span class="chip c-hyp">Hypothesis to validate</span>
+    <span class="chip c-out">Out of scope</span>
+  </div>
+  <p style="margin-top:14px;font-size:14px">Every number and claim here is a hypothesis until the evidence gate at the bottom is filled with real receipts, calls and quotes. Nothing in this page is a research finding.</p>
+</div>
+
+<!-- ======================= STEP 2: BRIEF ======================= -->
+<section id="brief">
+  <span class="part">STEP 2</span>
+  <div class="eyebrow">The brief</div>
+  <h2>Define the problem, who it is for, what we are solving.</h2>
+
+  <div class="statement">
+    <div class="eyebrow">Problem statement</div>
+    <p>Student societies feed 30 to 150 people several times a semester on a fixed budget, but the organiser carries the whole burden: finding a vendor, fronting the money, chasing a GST invoice and absorbing head-count changes. Meanwhile, restaurants near campus have trained staff and unused kitchen capacity in the quiet afternoon hours. Nobody connects the two.</p>
+  </div>
+
+  <h3>What happens today <span class="chip c-hyp">Hypothesis</span></h3>
+  <div class="story">
+    <div><b>1 · Find</b>Organiser phones 2 to 3 caterers or the canteen. No comparison.</div>
+    <div><b>2 · Confirm</b>Head count and veg split change. Vendor refuses a late +10.</div>
+    <div class="pain"><b>3 · Pay</b>Organiser pays from own pocket or waits for an advance.</div>
+    <div class="pain"><b>4 · Deliver</b>Late or wrong food at the event. No tracking.</div>
+    <div class="pain"><b>5 · Claim</b>Needs an invoice in the society's name. Reimbursement takes weeks.</div>
+  </div>
+  <p style="margin-top:10px;font-size:14px">The red steps are where we think the real pain sits. Interviews decide whether that is true.</p>
+
+  <h3>Who it is for</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Who</th><th>What they need</th><th>What they get</th><th>Role</th></tr></thead>
+    <tbody>
+      <tr><td><b>Organiser</b><br>treasurer, event head</td><td>A reliable meal plan inside budget, no personal cash float, an invoice that gets reimbursed</td><td>One request, 2 to 3 priced options, a shareable quote, head-count flexibility until a cutoff</td><td><span class="chip c-neutral">Primary user</span></td></tr>
+      <tr><td><b>Approver</b><br>faculty coordinator, accounts</td><td>A transparent quote and billing documents they can accept</td><td>One approval link: budget, kitchen, price, billing details</td><td><span class="chip c-neutral">Gatekeeper</span></td></tr>
+      <tr><td><b>Restaurant partner</b></td><td>Predictable bulk orders in quiet hours, at a price that still pays</td><td>Declares slots, capacity and a bulk price. Gets scheduled orders, not walk-ins</td><td><span class="chip c-neutral">Supply</span></td></tr>
+      <tr><td><b>Swiggy</b></td><td>Incremental orders that make money, not subsidised ones</td><td>Offline institutional spend moved onto the platform, with an early habit among future alumni</td><td><span class="chip c-neutral">Platform</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>What we are solving</h3>
+  <div class="grid4">
+    <div class="tile o"><h4>1 · Cash float</h4><p>The organiser should not pay personally. Society or college funds the order, where college policy allows.</p></div>
+    <div class="tile o"><h4>2 · Paperwork</h4><p>Approval and billing documents are built into the flow, not chased afterwards.</p></div>
+    <div class="tile o"><h4>3 · Reliability</h4><p>Quotes only from kitchens that declared enough capacity, with head-count changes handled before a cutoff.</p></div>
+    <div class="tile o"><h4>4 · Idle capacity</h4><p>A fixed bulk price in quiet hours that a kitchen can fund itself, so Swiggy does not.</p></div>
+  </div>
+
+  <h3>The idle-kitchen thesis <span class="chip c-hyp">Core hypothesis</span></h3>
+  <div class="card">
+    <p>At about 3 to 6 pm many restaurants are staffed but underused. An extra order in that window only has to cover ingredients, packaging, labour at the margin and the platform fee. That is why a kitchen might accept a bulk price below its peak menu price without Swiggy paying for a discount.</p>
+    <p><b>How we test it:</b> call 5 restaurants and ask, "What is the lowest per-head price you would accept for 60 meals at 4:30 pm on a weekday?" If most quote at or near peak price, the off-peak claim is dropped and the pitch stays on procurement (see decision rules).</p>
+  </div>
+
+  <h3>Why Swiggy should solve this</h3>
+  <div class="grid3">
+    <div class="tile"><h4>It has the supply</h4><p>Restaurant breadth, menu data and a delivery network already exist.</p></div>
+    <div class="tile"><h4>It has related building blocks</h4><p>Multi-restaurant carts, a bulk-order fleet and company billing (Bill-to-Company) are described in our research files. <span class="chip c-hyp">Verify before citing</span></p></div>
+    <div class="tile"><h4>The campus gap is the workflow</h4><p>Budget, approval and society billing are not covered. Swiggy for Work targets corporates, not student societies.</p></div>
+  </div>
+
+  <h3>What already exists, and where we differ <span class="chip c-hyp">Verify dates and details</span></h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Existing product</th><th>What it does</th><th>What it does not do for a society</th></tr></thead>
+    <tbody>
+      <tr><td><b>Swiggy group ordering</b> (2024)</td><td>Friends share one cart and pay their parts</td><td>Built for a few friends, not a 65-person event with a budget, approver and invoice</td></tr>
+      <tr><td><b>Swiggy multi-restaurant cart</b> (up to 5, 2024)</td><td>One checkout across restaurants for parties</td><td>No per-head budget, no capacity check, no approval step</td></tr>
+      <tr><td><b>Swiggy bulk fleet</b> (EV, 2024)</td><td>Delivers large orders in one drop</td><td>Delivery only. Does not plan the meal or handle society billing</td></tr>
+      <tr><td><b>Zomato Large Order Fleet</b> (up to 50 people, 2024)</td><td>Party and event delivery</td><td>Not campus-specific: no society approval or billing flow</td></tr>
+      <tr><td><b>Swiggy for Work, Bill-to-Company</b> (2025)</td><td>Corporate billing for meals</td><td>Aimed at companies, not student societies and college finance</td></tr>
+      <tr><td><b>Offline caterers and the canteen</b></td><td>Cheap, familiar, often on credit</td><td>Phone-based, no tracking, no standard invoice, reliability varies. <b>This is the real competitor</b></td></tr>
+    </tbody>
+  </table></div>
+  <p style="margin-top:10px;font-size:14px"><b>Honest read:</b> the delivery and checkout parts already exist. The new part is the campus workflow (budget, capacity-aware matching, approval and society billing). A rival could copy it, so the evidence from real societies is our edge. These rows come from the team's research files, so confirm each one before it goes in the deck.</p>
+
+  <h3>What success looks like</h3>
+  <div class="card">
+    <p><b>North star:</b> monthly fulfilled incremental campus orders with positive contribution.</p>
+    <ul>
+      <li>Orders per active society per semester, and repeat rate</li>
+      <li>Share of orders where the organiser paid nothing upfront</li>
+      <li>On-time delivery rate (target 95% or higher)</li>
+      <li>Quote gap versus the caterer the society used last time</li>
+      <li>Restaurant opt-in rate for off-peak pricing</li>
+      <li>Contribution per order, and orders per campus needed to break even</li>
+    </ul>
+  </div>
+
+  <div class="rule"><p><b>What we are not claiming:</b> that students want this (we test it), that restaurants will discount (we ask them), or that colleges accept platform invoices (we ask finance). Our research notes also model a negative base case after campus costs, about -₹11,000 per campus per year with break-even near 52 orders. Those are model outputs, not facts, and the pilot must show a path to that break-even with self-serve onboarding.</p></div>
+</section>
+
+<!-- ======================= STEP 3: DIRECTION ======================= -->
+<section id="direction">
+  <span class="part">STEP 3</span>
+  <div class="eyebrow">The direction</div>
+  <h2>Our approach, the main flow, what is in and out.</h2>
+
+  <div class="statement">
+    <div class="eyebrow">Approach in one sentence</div>
+    <p>An organiser describes the event once. Swiggy returns only kitchens that can actually do it, priced all-in. The approver signs off from a link. The order is locked, delivered in one scheduled drop, and closed with a billing document in the society's name.</p>
+  </div>
+
+  <h3>Four design decisions</h3>
+  <div class="grid4">
+    <div class="tile g"><h4>Capacity first</h4><p>Hard-filter kitchens by capacity, diet, slot and notice before ranking. A kitchen that cannot serve 65 never appears.</p></div>
+    <div class="tile g"><h4>Approval first</h4><p>Nothing is ordered until the approver says yes. This is the workflow gap competitors do not cover.</p></div>
+    <div class="tile g"><h4>One kitchen per order</h4><p>Simpler to run, track and demo than splitting across restaurants. Multi-kitchen is a later option.</p></div>
+    <div class="tile g"><h4>Simulate honestly</h4><p>Use live menu data where it exists. Label everything else as simulated. Never place a real order.</p></div>
+  </div>
+
+  <h3>Main user flow</h3>
+  <div class="flow"><span class="s">Plan</span><span class="a">→</span><span class="s">Match</span><span class="a">→</span><span class="s">Approve</span><span class="a">→</span><span class="s">Lock</span><span class="a">→</span><span class="s">Deliver</span><span class="a">→</span><span class="s">Close</span></div>
+  <div class="scroll"><table>
+    <thead><tr><th>Step</th><th>Who acts</th><th>What happens</th><th>In the demo</th></tr></thead>
+    <tbody>
+      <tr><td><b>1 · Plan</b></td><td>Organiser</td><td>Enters date, time slot, venue, head count (for example 65), veg and non-veg split, and all-in budget per head.</td><td><span class="chip c-sim">Simulated input</span></td></tr>
+      <tr><td><b>2 · Match</b></td><td>System</td><td>Filters kitchens, shows 2 to 3 single-kitchen options with all-in landed price. Excluded kitchens are listed with the reason (for example "declared capacity 30").</td><td><span class="chip c-live">Live menu data</span> <span class="chip c-sim">Declared capacity simulated</span></td></tr>
+      <tr><td><b>3 · Approve</b></td><td>Approver</td><td>Opens a shareable link showing quote, kitchen, budget and society billing details. Approves or rejects.</td><td><span class="chip c-sim">Simulated</span></td></tr>
+      <tr><td><b>4 · Lock</b></td><td>Organiser</td><td>Head count can change until a cutoff (proposed: 24 hours before). Quote recalculates, and re-approval is needed if the budget is exceeded. Payment comes from society or college funds where policy permits.</td><td><span class="chip c-sim">Simulated</span></td></tr>
+      <tr><td><b>5 · Deliver</b></td><td>Kitchen and rider</td><td>One scheduled bulk drop to the venue with a status timeline.</td><td><span class="chip c-sim">Simulated</span></td></tr>
+      <tr><td><b>6 · Close</b></td><td>System</td><td>Invoice preview in the society's name, clearly marked as a preview and not a tax invoice. The event can be saved as a template for next time.</td><td><span class="chip c-sim">Simulated</span></td></tr>
+      <tr><td><b>Side panel · Merchant</b></td><td>Restaurant</td><td>Declares available slots, meal capacity, minimum notice, diet options and a bulk price per head. Changes update the matching live.</td><td><span class="chip c-sim">Simulated</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Matching logic <span class="chip c-hyp">Proposed design</span></h3>
+  <div class="grid2">
+    <div class="card"><h4>Hard filters (kitchen is removed if it fails)</h4>
+      <ul><li>Declared capacity at least the head count plus a buffer</li><li>Diet split can be met</li><li>Slot and minimum notice fit</li><li>All-in price (food, packaging, delivery, tax) is within budget</li><li>Within delivery range of the venue</li></ul></div>
+    <div class="card"><h4>Ranking (eligible kitchens only)</h4>
+      <ul><li>Landed price: 40%</li><li>Reliability: 25% (shown as "new" when there is no history, never invented)</li><li>Distance: 20%</li><li>Spare capacity buffer: 15%</li></ul>
+      <p style="font-size:13px;margin-top:8px">These weights are our proposal, not tested. The demo must explain every ranking in plain words.</p></div>
+  </div>
+
+  <h3>Scope</h3>
+  <div class="grid3">
+    <div class="tile g"><h4>In scope</h4>
+      <ul><li>Campus societies, clubs and fests</li><li>Organiser and approver journey</li><li>Merchant capacity mini-panel</li><li>Single-kitchen bulk matching</li><li>Read-only live menu data</li><li>Simulated approval, payment, tracking, invoice preview</li><li>10-campus pilot as the business scenario</li></ul></div>
+    <div class="tile"><h4>Out of scope</h4>
+      <ul><li>Real orders, payments or tax invoices</li><li>Credit terms from Swiggy to colleges</li><li>Multi-kitchen batching, dedicated fleet, live GPS</li><li>Dineout, Instamart, wallets, rewards</li><li>AI as the pitch (it can be a helper only)</li><li>Full college ERP integration</li></ul></div>
+    <div class="tile a"><h4>Later (scale path only)</h4>
+      <ul><li>Department and placement-cell hospitality</li><li>Fest ticketing add-on</li><li>Multi-kitchen events above one kitchen's capacity</li><li>Recurring semester calendars</li></ul></div>
+  </div>
+
+  <h3>Prototype and Swiggy MCP use</h3>
+  <div class="card">
+    <ul>
+      <li><b>Live, read-only calls our team has already used:</b> Food <code>search_menu</code> (find dishes and restaurants near the campus address) and Food <code>get_restaurant_menu</code> (full menu and prices for one restaurant). Use these for the match step.</li>
+      <li><b>Optional, read-only:</b> Dineout <code>search_restaurants_dineout</code> to list venues near campus and show distance. Confirm in the docs that it adds value before using it.</li>
+      <li><b>Never call:</b> <code>update_food_cart</code>, <code>place_food_order</code>, Dineout <code>book_table</code>, or any other tool that changes a cart or books anything.</li>
+      <li><b>Calling rules:</b> space calls at least 10 seconds apart and cache every result with a timestamp, because the server rate-limited us on 20 Dec. Record the saved campus address ID once and reuse it.</li>
+      <li><b>Known limits from our notes (confirm in the docs):</b> carts are capped at ₹1,000 and there is no scheduling, so the lock, delivery and invoice steps are simulated and labelled as such.</li>
+      <li><b>Caution:</b> menu prices are not bulk prices and say nothing about spare capacity. Use real quotes for those and show them as quotes.</li>
+    </ul>
+  </div>
+
+  <h3>90-second demo script</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Time</th><th>Show</th></tr></thead>
+    <tbody>
+      <tr><td>0 to 15 s</td><td>Organiser enters: 65 people, 15 veg, 4:30 pm, ₹ budget per head</td></tr>
+      <tr><td>15 to 35 s</td><td>Merchant panel: one kitchen declares 80 meals. Matching excludes a 30-meal kitchen and says why</td></tr>
+      <tr><td>35 to 50 s</td><td>2 to 3 options compared on all-in price, with real menu data behind them</td></tr>
+      <tr><td>50 to 65 s</td><td>Approver link: approve. Organiser changes head count to 70, quote recalculates</td></tr>
+      <tr><td>65 to 80 s</td><td>Simulated delivery timeline and invoice preview (labelled preview)</td></tr>
+      <tr><td>80 to 90 s</td><td>The finding from our research, and the one-line pilot thesis</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Pilot plan, cost and timeline <span class="chip c-hyp">Proposed, costs are assumptions</span></h3>
+  <div class="grid3">
+    <div class="tile"><h4>Weeks 1 to 2 · Validate</h4><p>Collect receipts and restaurant quotes, then fill the evidence gate below. Stop here if a gate kills the idea.</p></div>
+    <div class="tile"><h4>Weeks 3 to 6 · Hand-run pilot at 2 to 3 campuses</h4><p>No new app. Organisers submit a form, the team matches kitchens by hand and tracks delivery. This tests demand, price and reliability cheaply.</p></div>
+    <div class="tile"><h4>Weeks 7 to 8 · Review, then scale</h4><p>Expand to about 10 campuses only if the pilot gates pass, and only with self-serve onboarding for societies and kitchens.</p></div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <ul>
+      <li><b>Estimated cost:</b> our cost model assumes about ₹20,000 per campus per year for onboarding and support, so roughly ₹2 lakh for 10 campuses, plus existing delivery and refund costs on each order. This is an assumption from the team's model, not a quote. Technology is mostly existing Swiggy systems.</li>
+      <li><b>Dependencies:</b> restaurants willing to declare capacity, a college contact who confirms invoice acceptance, and Swiggy ops support for scheduled bulk drops.</li>
+      <li><b>Pilot success metrics (set targets after the H1 result):</b> orders per active society, repeat rate, share of orders with no personal float, on-time rate at 95% or higher, quote gap at 15% or less, refund rate, and contribution per order after refunds.</li>
+      <li><b>Day-60 kill gate:</b> stop or pivot if on-time is under 95%, colleges refuse the invoice, quote gap stays above 25%, or contribution per order is negative with no path to turn it positive.</li>
+    </ul>
+  </div>
+
+  <h3>Risks and how we respond</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Risk</th><th>Early signal</th><th>Response</th></tr></thead>
+    <tbody>
+      <tr><td>Bulk quotes sit well above the caterer price</td><td>Median quote gap above 25%</td><td>Drop the off-peak price claim, narrow to larger events or pitch procurement only</td></tr>
+      <tr><td>Colleges reject platform invoices</td><td>Any finance office refusal</td><td>Do not promise society billing or zero float. Pivot or stop</td></tr>
+      <tr><td>Too few events per society</td><td>Median under 2 food events a year</td><td>The idea is too infrequent. Switch ideas</td></tr>
+      <tr><td>Negative contribution after campus costs</td><td>Break-even needs more orders than a campus can produce</td><td>Self-serve onboarding, event templates, student champions, not field sales</td></tr>
+      <tr><td>Late or cold bulk deliveries</td><td>On-time rate under 95% in the first pilot drops</td><td>Restrict to kitchens with a track record and a longer notice window</td></tr>
+      <tr><td>Food safety: bulk hot food sits in transit or on a table for hours</td><td>Any illness complaint, or food delivered well before the event</td><td>Only licensed kitchens, delivery timed close to serving, a maximum hold time shown to the organiser, and a rule that the kitchen cooks to the delivery slot. Check legal and food-safety requirements before any real pilot</td></tr>
+      <tr><td>Late, wrong or short delivery means refunds and a ruined event</td><td>Refund claims above about 1.5% of orders (the level our cost model assumes), or any on-time miss at an event</td><td>Mandatory buffer before the event start time, a head-count cutoff, a tracked status page, a refund and remake policy agreed with kitchens up front, and refunds counted in every contribution figure</td></tr>
+      <tr><td>A rival copies the delivery part</td><td>Competing large-order feature expands to campuses</td><td>Our edge is the campus approval and billing workflow. State that it is a modest moat</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- ======================= EVIDENCE GATE ======================= -->
+<section id="gate">
+  <div class="eyebrow">Decision gate · live tracker</div>
+  <h2>Fill in what you find. The verdict updates itself.</h2>
+  <p>Enter real numbers from receipts, calls and quotes. Thresholds come from the team's validation plan. Entries are saved in this browser only.</p>
+
+  <div class="card" style="margin-top:16px">
+    <div class="ev hd h"><span class="hd">Hypothesis</span><span class="hd">Your result</span><span class="hd">Pass if</span><span class="hd">Kill if</span><span class="hd">Status</span></div>
+
+    <div class="ev"><div><b>Sample</b><small>Societies you collected receipts from</small></div><div><input type="number" id="n" min="0" placeholder="n ="></div><div>for reporting</div><div>report the true n, including refusals</div><div><span class="badge b-pend" id="s_n">info</span></div></div>
+
+    <div class="ev"><div><b>H1 · Frequency</b><small>Median food events per society per year</small></div><div><input type="number" step="0.5" id="h1" placeholder="e.g. 4"></div><div>4 or more</div><div>under 2</div><div><span class="badge b-pend" id="s_h1">pending</span></div></div>
+
+    <div class="ev"><div><b>H2 · Pain</b><small>% of organisers who fronted money or waited over 14 days</small></div><div><input type="number" id="h2" placeholder="e.g. 60"></div><div>50% or more</div><div>under 20%</div><div><span class="badge b-pend" id="s_h2">pending</span></div></div>
+
+    <div class="ev"><div><b>H3 · Price</b><small>Median restaurant quote vs last caterer price, % above</small></div><div><input type="number" id="h3" placeholder="e.g. 10"></div><div>15% or less</div><div>over 25%</div><div><span class="badge b-pend" id="s_h3">pending</span></div></div>
+
+    <div class="ev"><div><b>H3b · Off-peak</b><small>Restaurants (of 5) willing to quote an off-peak price</small></div><div><input type="number" id="h3b" placeholder="e.g. 2"></div><div>2 or more</div><div>0</div><div><span class="badge b-pend" id="s_h3b">pending</span></div></div>
+
+    <div class="ev"><div><b>H4 · Institution</b><small>Will college finance accept a platform invoice?</small></div><div><select id="h4"><option value="">select</option><option value="yes">Yes</option><option value="cond">Yes, with conditions</option><option value="no">No</option></select></div><div>yes or conditional</div><div>explicit no</div><div><span class="badge b-pend" id="s_h4">pending</span></div></div>
+
+    <div id="verdict" class="v-pend">Waiting for evidence.</div>
+  </div>
+
+  <h3>Decision rules</h3>
+  <div class="grid2">
+    <div class="tile g"><h4>All pass</h4><p>Build exactly this brief and direction. Put the real numbers in the deck with n and method.</p></div>
+    <div class="tile a"><h4>Price or off-peak fails, frequency and pain pass</h4><p>Keep the idea, drop the idle-kitchen price claim and pitch a procurement-only version. Show the failed gate as a risk.</p></div>
+    <div class="tile"><h4>Institution says no</h4><p>Do not promise society billing or zero personal float. Reframe or pivot.</p></div>
+    <div class="tile"><h4>Frequency fails</h4><p>Too few events to build a habit. Switch ideas.</p></div>
+  </div>
+</section>
+
+<footer>
+  <p>Working document for the Food for Thought 2.0 team. Built from the team's validation plan, stress-test notes and the revised brief. No new field research or MCP verification was done in writing this page. Capability claims (bulk fleet, Bill-to-Company, MCP limits) come from the team's files and must be checked against the official docs before citing. Do not publish or share outside the team without Swiggy's approval, per the competition rules.</p>
+</footer>
+</main>
+
+<script>
+const $=id=>document.getElementById(id);
+const ids=['n','h1','h2','h3','h3b','h4'];
+function store(k,v){try{localStorage.setItem('cb_'+k,v)}catch(e){}}
+function load(k){try{return localStorage.getItem('cb_'+k)}catch(e){return null}}
+function setBadge(id,state,label){const b=$(id);b.className='badge '+({pass:'b-pass',kill:'b-kill',mid:'b-mid',pend:'b-pend'}[state]);b.textContent=label}
+function num(id){const v=$(id).value;return v===''?null:parseFloat(v)}
+function judge(){
+  const r={};
+  const n=num('n');
+  setBadge('s_n',n===null?'pend':'mid',n===null?'info':'n = '+n);
+  const rules=[
+    ['h1',v=>v>=4?'pass':v<2?'kill':'mid'],
+    ['h2',v=>v>=50?'pass':v<20?'kill':'mid'],
+    ['h3',v=>v<=15?'pass':v>25?'kill':'mid'],
+    ['h3b',v=>v>=2?'pass':v===0?'kill':'mid']
+  ];
+  rules.forEach(([id,fn])=>{const v=num(id);if(v===null||isNaN(v)){r[id]='pend';setBadge('s_'+id,'pend','pending')}else{r[id]=fn(v);setBadge('s_'+id,r[id],r[id]==='pass'?'pass':r[id]==='kill'?'kill':'unclear')}});
+  const h4=$('h4').value;
+  r.h4=h4===''?'pend':h4==='no'?'kill':'pass';
+  setBadge('s_h4',r.h4,h4===''?'pending':h4==='no'?'kill':h4==='cond'?'pass (cond.)':'pass');
+  const vals=Object.values(r),el=$('verdict');
+  const filled=vals.filter(x=>x!=='pend').length;
+  let cls='v-pend',msg='Waiting for evidence.';
+  if(filled>0){
+    if(r.h1==='kill'){cls='v-kill';msg='Frequency fails: too few events to build a habit. Switch ideas.'}
+    else if(r.h4==='kill'){cls='v-kill';msg='Institution refuses platform invoices: do not promise society billing or zero float. Reframe or pivot.'}
+    else if(r.h3==='kill'||r.h3b==='kill'){cls='v-mid';msg='Price or off-peak fails: drop the idle-kitchen price claim and test a procurement-only version, if frequency and pain hold.'}
+    else if(r.h2==='kill'){cls='v-mid';msg='Little payment pain: reassess how much value the workflow adds.'}
+    else if(filled===vals.length&&vals.every(x=>x==='pass')){cls='v-pass';msg='All gates pass: build this brief and direction. Report the real n and method in the deck.'}
+    else if(vals.includes('mid')){cls='v-mid';msg='Some results are in the unclear zone. Collect more evidence before locking the deck.'}
+    else{cls='v-pend';msg=filled+' of '+vals.length+' gates filled so far. Keep going.'}
+  }
+  el.className=cls;el.id='verdict';el.textContent=msg;
+}
+ids.forEach(id=>{const v=load(id);if(v!==null)$(id).value=v;$(id).addEventListener('input',()=>{store(id,$(id).value);judge()});$(id).addEventListener('change',()=>{store(id,$(id).value);judge()})});
+judge();
+</script>
+</body>
+</html>

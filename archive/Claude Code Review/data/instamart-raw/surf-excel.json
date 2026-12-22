@@ -1,0 +1,1507 @@
+{
+  "query": "surf excel",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "Surf Excel Easy Wash Detergent Powder",
+      "brand": "Surf Excel",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "E3L7P3RPMP",
+          "skuId": "MKFZL9RPH2",
+          "quantityDescription": "970 g",
+          "displayName": "Surf Excel Easy Wash Detergent Powder",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 172,
+            "offerPrice": 172,
+            "unitLevelPrice": "17.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/18/5bf7d2f4-1abe-4777-95a3-6b37e180b9b0_51_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "62.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "R4MS3E4ORA",
+      "parentProductId": "SHHHX2OJOF",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Surf Excel 3 In 1 Smart Shots | (17 U X 21 G)",
+      "brand": "Surf Excel",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "9IZDUVOSAE",
+          "skuId": "MUBG7AIFRJ",
+          "quantityDescription": "17 Pod",
+          "displayName": "Surf Excel 3 In 1 Smart Shots | (17 U X 21 G)",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 355,
+            "offerPrice": 285,
+            "unitLevelPrice": "16.8/pod"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/4/d7d6dd51-5bc2-40df-a1bb-2c598a618a5c_100966_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.8k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "ZMBKN53EUU",
+          "skuId": "Y76X5QFRJ9",
+          "quantityDescription": "17 Pod x 2",
+          "displayName": "Surf Excel 3 In 1 Smart Shots | (17 U X 21 G)",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 710,
+            "offerPrice": 570,
+            "unitLevelPrice": "16.8/pod"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/4/d7d6dd51-5bc2-40df-a1bb-2c598a618a5c_100966_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.8k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "1OGIPDU7FH",
+      "parentProductId": "S7XXFZSVXE",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Surf Excel Matic liquid Top Load New pouch",
+      "brand": "Surf Excel",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "4YYR6OOPNG",
+          "skuId": "C7XX2U06AR",
+          "quantityDescription": "5 kg",
+          "displayName": "Surf Excel Matic liquid Top Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 810,
+            "offerPrice": 634,
+            "unitLevelPrice": "12.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/8/5823e262-180a-4e79-9468-78f5cc15d43c_H1_MN_c702b620-7f20-43a3-9537-02d904dbfefc.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "9T9LTT7PSF",
+          "skuId": "AZ8YL0SL7F",
+          "quantityDescription": "3 ltr",
+          "displayName": "Surf Excel Matic liquid Top Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 505,
+            "offerPrice": 446,
+            "unitLevelPrice": "14.9/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/24/ceed5bf3-a154-4158-ba9a-9832284159d7_31231_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "J6N6FULQT9",
+          "skuId": "JO2NBGKV95",
+          "quantityDescription": "1 ltr x 2",
+          "displayName": "Surf Excel Matic liquid Top Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 470,
+            "offerPrice": 470,
+            "unitLevelPrice": "23.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/24/fb2a6bbc-2c81-4db0-82d3-2326460c9e6e_9787_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "7HRV4MZ6S0",
+          "skuId": "D8R1PS55G7",
+          "quantityDescription": "1 ltr",
+          "displayName": "Surf Excel Matic liquid Top Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 235,
+            "offerPrice": 235,
+            "unitLevelPrice": "23.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/24/fb2a6bbc-2c81-4db0-82d3-2326460c9e6e_9787_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "FPW9MBTFVK",
+          "skuId": "3P0HWPQGQ6",
+          "quantityDescription": "900 g",
+          "displayName": "Surf Excel Matic liquid Top Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 159,
+            "offerPrice": 159
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/25/e33d8ab3-b727-4e35-9913-7654db8f42ea_TopLoad900g_customrendition_MN_f48c7a5d-f98a-43a2-bf8c-55892afdf420.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "3.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "QWF8LX1A52",
+          "skuId": "7UIXB2CD0H",
+          "quantityDescription": "1 ltr x 4",
+          "displayName": "Surf Excel Matic liquid Top Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 940,
+            "offerPrice": 940,
+            "unitLevelPrice": "23.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/24/fb2a6bbc-2c81-4db0-82d3-2326460c9e6e_9787_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        },
+        {
+          "spinId": "DRGKDZCFRV",
+          "skuId": "YMLCQ61KJI",
+          "quantityDescription": "2 kg",
+          "displayName": "Surf Excel Matic liquid Top Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 355,
+            "offerPrice": 319
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/24/b4398f51-d8cc-4b91-a5cd-0b2b852ee9c5_9719_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "NM02PG84G4",
+      "parentProductId": "F56YYBBUA7",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Ariel Perfect Wash Detergent Powder , Removes Tough Stains Like Haldi In 1 Wash",
+      "brand": "Ariel",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "25ADMSZWX4",
+          "skuId": "CZK94KWPFK",
+          "quantityDescription": "1 kg x 2",
+          "displayName": "Ariel Perfect Wash Detergent Powder , Removes Tough Stains Like Haldi In 1 Wash",
+          "brandName": "Ariel",
+          "price": {
+            "mrp": 360,
+            "offerPrice": 352,
+            "unitLevelPrice": "17.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/20/774187ad-9c3a-4573-afbb-9560de19a4a1_mn_bg_removed_AL8_e1c4f87e-dd6e-4d6d-bb12-1b0e5d59b60c.png",
+          "rating": {
+            "value": "4.6",
+            "count": "5.9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "JH9QFOQQK2",
+          "skuId": "ILA2P0TPJ9",
+          "quantityDescription": "1 kg",
+          "displayName": "Ariel Perfect Wash Detergent Powder , Removes Tough Stains Like Haldi In 1 Wash",
+          "brandName": "Ariel",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 176,
+            "unitLevelPrice": "17.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/20/774187ad-9c3a-4573-afbb-9560de19a4a1_mn_bg_removed_AL8_e1c4f87e-dd6e-4d6d-bb12-1b0e5d59b60c.png",
+          "rating": {
+            "value": "4.6",
+            "count": "5.9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "UJPFBMIXCK",
+      "parentProductId": "IX8AME86J8",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Surf Excel Easy Wash Detergent Powder",
+      "brand": "Surf Excel",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "WUOMF6LQQ8",
+          "skuId": "HU3NRNUI2S",
+          "quantityDescription": "7 kg",
+          "displayName": "Surf Excel Easy Wash Detergent Powder",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 999,
+            "offerPrice": 833,
+            "unitLevelPrice": "11.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/0238dd0c-7258-45c4-8880-41cb60017679_WUOMF6LQQ8_MN_18122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "6.9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "Q8YBMU2K7I",
+      "parentProductId": "SHHHX2OJOF",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Tide Deep Clean Detergent Washing Powder",
+      "brand": "Tide",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "M0FXFXLFXB",
+          "skuId": "1SIB93R3NR",
+          "quantityDescription": "970 g",
+          "displayName": "Tide Deep Clean Detergent Washing Powder",
+          "brandName": "Tide",
+          "price": {
+            "mrp": 140,
+            "offerPrice": 137,
+            "unitLevelPrice": "14.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/30/b47523e3-3bef-4988-b350-ca606fa1bb0a_49871764231461_MN_ddbbac95-9010-43ec-b061-fb2da99b01fd.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "15.5k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "4ZTWTK5BR8",
+      "parentProductId": "DORWXYUZUK",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Surf Excel Easy Wash Detergent Powder",
+      "brand": "Surf Excel",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "6PBFQNTJ1U",
+          "skuId": "1G8063U25M",
+          "quantityDescription": "1.5 kg x 2",
+          "displayName": "Surf Excel Easy Wash Detergent Powder",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 500,
+            "offerPrice": 464,
+            "unitLevelPrice": "15.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/11/adef9f57-6485-4155-a3e2-0f164f101039_H1_MN_75f0ef0e-7b54-4949-9c4f-33fa900992f3.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.7k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "UB92U169K5",
+          "skuId": "PJJJFQB2M9",
+          "quantityDescription": "1.5 kg",
+          "displayName": "Surf Excel Easy Wash Detergent Powder",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 250,
+            "offerPrice": 232,
+            "unitLevelPrice": "15.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/11/adef9f57-6485-4155-a3e2-0f164f101039_H1_MN_75f0ef0e-7b54-4949-9c4f-33fa900992f3.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.7k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "7LP5ECILDU",
+      "parentProductId": "SHHHX2OJOF",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Tide Deep Clean Detergent Washing Powder",
+      "brand": "Tide",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "5D4YLOTD6D",
+          "skuId": "MN0D4X9IXG",
+          "quantityDescription": "970 g x 2",
+          "displayName": "Tide Deep Clean Detergent Washing Powder",
+          "brandName": "Tide",
+          "price": {
+            "mrp": 280,
+            "offerPrice": 274,
+            "unitLevelPrice": "14.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/30/930195ae-0467-4847-8f43-9f7a1431ae96_49871764232451_MN_8a191d49-a3f0-41c6-a786-79fa86f0b846.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "5.6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "6L0G04F7BN",
+          "skuId": "7W71H3B4AJ",
+          "quantityDescription": "970 g",
+          "displayName": "Tide Deep Clean Detergent Washing Powder",
+          "brandName": "Tide",
+          "price": {
+            "mrp": 140,
+            "offerPrice": 137,
+            "unitLevelPrice": "14.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/30/930195ae-0467-4847-8f43-9f7a1431ae96_49871764232451_MN_8a191d49-a3f0-41c6-a786-79fa86f0b846.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "5.6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "LEMO1Y0CQP",
+      "parentProductId": "FB0W3N6AFR",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Surf Excel Matic liquid Front Load New pouch",
+      "brand": "Surf Excel",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "RMM2OYUC7R",
+          "skuId": "6918H1U64Y",
+          "quantityDescription": "5 kg",
+          "displayName": "Surf Excel Matic liquid Front Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 970,
+            "offerPrice": 786,
+            "unitLevelPrice": "15.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/24/0e808162-a406-403d-b5f9-c911ba761d90_173007_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "2XG7KS6WQF",
+          "skuId": "K5ZL1YDTLZ",
+          "quantityDescription": "3 ltr",
+          "displayName": "Surf Excel Matic liquid Front Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 620,
+            "offerPrice": 554,
+            "unitLevelPrice": "18.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/24/60bc2369-8e94-4a0e-8835-fe03e2c4ea11_31232_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "N38YS1PSHT",
+          "skuId": "9Y1QAFYKSF",
+          "quantityDescription": "2 kg",
+          "displayName": "Surf Excel Matic liquid Front Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 450,
+            "offerPrice": 404
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/24/546db283-b2e8-443d-9487-5aca03a02bff_3481_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "YFNYTPOZKP",
+          "skuId": "Z62XTULUS0",
+          "quantityDescription": "1 ltr x 2",
+          "displayName": "Surf Excel Matic liquid Front Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 530,
+            "offerPrice": 530,
+            "unitLevelPrice": "26.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/21/80019807-14cd-4357-8712-37cf32e5b2eb_16329_swiggy_MN_be613063-58fd-4ba2-a7e5-005fa8550cfc.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "KSK4CR8BYW",
+          "skuId": "6T2U93T2J4",
+          "quantityDescription": "1 ltr",
+          "displayName": "Surf Excel Matic liquid Front Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 265,
+            "offerPrice": 265,
+            "unitLevelPrice": "26.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/21/80019807-14cd-4357-8712-37cf32e5b2eb_16329_swiggy_MN_be613063-58fd-4ba2-a7e5-005fa8550cfc.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "9X0BZ1US0N",
+      "parentProductId": "T5ZKPH7ZNH",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Surf Excel Matic liquid Top Load New pouch",
+      "brand": "Surf Excel",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "4YYR6OOPNG",
+          "skuId": "C7XX2U06AR",
+          "quantityDescription": "5 kg",
+          "displayName": "Surf Excel Matic liquid Top Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 810,
+            "offerPrice": 634,
+            "unitLevelPrice": "12.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/8/5823e262-180a-4e79-9468-78f5cc15d43c_H1_MN_c702b620-7f20-43a3-9537-02d904dbfefc.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "9T9LTT7PSF",
+          "skuId": "AZ8YL0SL7F",
+          "quantityDescription": "3 ltr",
+          "displayName": "Surf Excel Matic liquid Top Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 505,
+            "offerPrice": 446,
+            "unitLevelPrice": "14.9/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/24/ceed5bf3-a154-4158-ba9a-9832284159d7_31231_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "J6N6FULQT9",
+          "skuId": "JO2NBGKV95",
+          "quantityDescription": "1 ltr x 2",
+          "displayName": "Surf Excel Matic liquid Top Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 470,
+            "offerPrice": 470,
+            "unitLevelPrice": "23.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/24/fb2a6bbc-2c81-4db0-82d3-2326460c9e6e_9787_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "7HRV4MZ6S0",
+          "skuId": "D8R1PS55G7",
+          "quantityDescription": "1 ltr",
+          "displayName": "Surf Excel Matic liquid Top Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 235,
+            "offerPrice": 235,
+            "unitLevelPrice": "23.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/24/fb2a6bbc-2c81-4db0-82d3-2326460c9e6e_9787_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "FPW9MBTFVK",
+          "skuId": "3P0HWPQGQ6",
+          "quantityDescription": "900 g",
+          "displayName": "Surf Excel Matic liquid Top Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 159,
+            "offerPrice": 159
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/25/e33d8ab3-b727-4e35-9913-7654db8f42ea_TopLoad900g_customrendition_MN_f48c7a5d-f98a-43a2-bf8c-55892afdf420.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "3.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "QWF8LX1A52",
+          "skuId": "7UIXB2CD0H",
+          "quantityDescription": "1 ltr x 4",
+          "displayName": "Surf Excel Matic liquid Top Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 940,
+            "offerPrice": 940,
+            "unitLevelPrice": "23.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/24/fb2a6bbc-2c81-4db0-82d3-2326460c9e6e_9787_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        },
+        {
+          "spinId": "DRGKDZCFRV",
+          "skuId": "YMLCQ61KJI",
+          "quantityDescription": "2 kg",
+          "displayName": "Surf Excel Matic liquid Top Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 355,
+            "offerPrice": 319
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/24/b4398f51-d8cc-4b91-a5cd-0b2b852ee9c5_9719_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "NM02PG84G4",
+      "parentProductId": "F56YYBBUA7",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Surf Excel Quick Wash Detergent Powder",
+      "brand": "Surf Excel",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "7NYKG3LV24",
+          "skuId": "LKN3DMQ294",
+          "quantityDescription": "480 g x 3",
+          "displayName": "Surf Excel Quick Wash Detergent Powder",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 369,
+            "offerPrice": 369,
+            "unitLevelPrice": "25.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/12/14/1950e7dc-b6d3-4642-9e49-ea3c149f1d1e_H1_MN_54ad7cf0-3d61-409c-bd5b-55086a104bc3.png",
+          "rating": {
+            "value": "4.6",
+            "count": "11.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "9IZYAQG4L4",
+          "skuId": "W499JPH57N",
+          "quantityDescription": "480 g",
+          "displayName": "Surf Excel Quick Wash Detergent Powder",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 123,
+            "offerPrice": 123,
+            "unitLevelPrice": "25.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/12/14/1950e7dc-b6d3-4642-9e49-ea3c149f1d1e_H1_MN_54ad7cf0-3d61-409c-bd5b-55086a104bc3.png",
+          "rating": {
+            "value": "4.6",
+            "count": "11.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "US4YS7FF8X",
+      "parentProductId": "9Q1GE9JY8E",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Tide Deep Clean Detergent Washing Powder",
+      "brand": "Tide",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "O72ATYTQDL",
+          "skuId": "RXVFSHVALP",
+          "quantityDescription": "10 kg",
+          "displayName": "Tide Deep Clean Detergent Washing Powder",
+          "brandName": "Tide",
+          "price": {
+            "mrp": 1179,
+            "offerPrice": 1026,
+            "unitLevelPrice": "10.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/23/2e6072d3-a085-4572-bb20-0eb99c777ca8_49871764101151.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "7.6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "A9PS957QVK",
+      "parentProductId": "9CHH2YS1DL",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Surf Excel Easy Wash Detergent Powder",
+      "brand": "Surf Excel",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "CK7T6ZC4KA",
+          "skuId": "JUNDUHC7G3",
+          "quantityDescription": "3 kg",
+          "displayName": "Surf Excel Easy Wash Detergent Powder",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 462,
+            "offerPrice": 462,
+            "unitLevelPrice": "15.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/11/00f71347-d2b3-4879-adf2-60f4ea29cf31_H1_MN_6fae20cb-653f-4935-a329-8cc6559e555e.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.4k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "77X100EQFS",
+      "parentProductId": "SHHHX2OJOF",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Tide Deep Clean Detergent Washing Powder",
+      "brand": "Tide",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "TNT2RO5MI1",
+          "skuId": "WJVV1ZY86V",
+          "quantityDescription": "8 kg",
+          "displayName": "Tide Deep Clean Detergent Washing Powder",
+          "brandName": "Tide",
+          "price": {
+            "mrp": 1049,
+            "offerPrice": 881,
+            "unitLevelPrice": "11/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/4/0c11feec-ca94-4a9d-bce5-aa4618d97ac1_9573_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "L5ZVQT9J8W",
+      "parentProductId": "FB0W3N6AFR",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Surf Excel 3In1 Smart Shots | (28U X19.9G)",
+      "brand": "Surf Excel",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "UBMZ0XGEVO",
+          "skuId": "830Y8BDLY5",
+          "quantityDescription": "28 Pod x 2",
+          "displayName": "Surf Excel 3In1 Smart Shots | (28U X19.9G)",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 1240,
+            "offerPrice": 916,
+            "unitLevelPrice": "16.4/pod"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/8/a667d548-2262-42ce-a2bc-2193c4851931_TAUWP3WLW4_14c270ee-13a2-4737-984d-d9a4d2268f93.png",
+          "rating": {
+            "value": "4.6",
+            "count": "1.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "TAUWP3WLW4",
+          "skuId": "SDNMCAWN0V",
+          "quantityDescription": "28 Pod",
+          "displayName": "Surf Excel 3In1 Smart Shots | (28U X19.9G)",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 620,
+            "offerPrice": 458,
+            "unitLevelPrice": "16.4/pod"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/8/a667d548-2262-42ce-a2bc-2193c4851931_TAUWP3WLW4_14c270ee-13a2-4737-984d-d9a4d2268f93.png",
+          "rating": {
+            "value": "4.6",
+            "count": "1.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "9EA01GEXCQ",
+      "parentProductId": "SA6JF56YED",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Surf Excel Matic liquid Front Load New pouch",
+      "brand": "Surf Excel",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "RMM2OYUC7R",
+          "skuId": "6918H1U64Y",
+          "quantityDescription": "5 kg",
+          "displayName": "Surf Excel Matic liquid Front Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 970,
+            "offerPrice": 786,
+            "unitLevelPrice": "15.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/24/0e808162-a406-403d-b5f9-c911ba761d90_173007_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "2XG7KS6WQF",
+          "skuId": "K5ZL1YDTLZ",
+          "quantityDescription": "3 ltr",
+          "displayName": "Surf Excel Matic liquid Front Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 620,
+            "offerPrice": 554,
+            "unitLevelPrice": "18.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/24/60bc2369-8e94-4a0e-8835-fe03e2c4ea11_31232_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "N38YS1PSHT",
+          "skuId": "9Y1QAFYKSF",
+          "quantityDescription": "2 kg",
+          "displayName": "Surf Excel Matic liquid Front Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 450,
+            "offerPrice": 404
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/24/546db283-b2e8-443d-9487-5aca03a02bff_3481_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "YFNYTPOZKP",
+          "skuId": "Z62XTULUS0",
+          "quantityDescription": "1 ltr x 2",
+          "displayName": "Surf Excel Matic liquid Front Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 530,
+            "offerPrice": 530,
+            "unitLevelPrice": "26.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/21/80019807-14cd-4357-8712-37cf32e5b2eb_16329_swiggy_MN_be613063-58fd-4ba2-a7e5-005fa8550cfc.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "KSK4CR8BYW",
+          "skuId": "6T2U93T2J4",
+          "quantityDescription": "1 ltr",
+          "displayName": "Surf Excel Matic liquid Front Load New pouch",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 265,
+            "offerPrice": 265,
+            "unitLevelPrice": "26.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/21/80019807-14cd-4357-8712-37cf32e5b2eb_16329_swiggy_MN_be613063-58fd-4ba2-a7e5-005fa8550cfc.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "9X0BZ1US0N",
+      "parentProductId": "T5ZKPH7ZNH",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Surf Excel Easy Wash Detergent Powder",
+      "brand": "Surf Excel",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "W71A6K0W88",
+          "skuId": "GS5KG3XKO1",
+          "quantityDescription": "5 kg",
+          "displayName": "Surf Excel Easy Wash Detergent Powder",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 780,
+            "offerPrice": 711,
+            "unitLevelPrice": "14.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/68c02c69-f1ad-4f19-a782-294e76737a6b_W71A6K0W88_MN_18122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.7k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "1PBCIYT68O",
+      "parentProductId": "SHHHX2OJOF",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Surf Excel Matic Express Clean & Fresh, Removes Malodour",
+      "brand": "Surf Excel",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ZYZWD8P271",
+          "skuId": "C95ZJCB4U1",
+          "quantityDescription": "2 ltr",
+          "displayName": "Surf Excel Matic Express Clean & Fresh, Removes Malodour",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 448,
+            "offerPrice": 339,
+            "unitLevelPrice": "17/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/11/ae435de6-2116-4691-87c7-89b3e359e88c_FOP_MN_485121ea-e58b-4cc2-84b3-6a274e23f40e.png",
+          "rating": {
+            "value": "4.5",
+            "count": "652"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "R330QVEQF9",
+      "parentProductId": "ERS0W22LYG",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Surf Excel Quick Wash Detergent Powder",
+      "brand": "Surf Excel",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "9KXFIP10CZ",
+          "skuId": "PPAGS34J29",
+          "quantityDescription": "2 kg",
+          "displayName": "Surf Excel Quick Wash Detergent Powder",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 450,
+            "offerPrice": 421,
+            "unitLevelPrice": "21.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/360d67d4-10b4-41a5-aebf-3679e6ce1f8f_9KXFIP10CZ_MN_18122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "802"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "XUROQOYQGX",
+      "parentProductId": "9Q1GE9JY8E",
+      "isPromoted": false
+    },
+    {
+      "displayName": "SURF EXCEL Matic Express Clean & Care 2X Care Action Mega pack",
+      "brand": "Surf Excel",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "OZ3T92UDVN",
+          "skuId": "4P1NP6OFA5",
+          "quantityDescription": "2 ltr",
+          "displayName": "SURF EXCEL Matic Express Clean & Care 2X Care Action Mega pack",
+          "brandName": "Surf Excel",
+          "price": {
+            "mrp": 448,
+            "offerPrice": 339,
+            "unitLevelPrice": "17/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/11/f8a57488-e7e0-4b7b-a321-ec8717fb6850_2_548a3927-6b0e-4841-94c1-1f609f0b62d8.png",
+          "rating": {
+            "value": "4.6",
+            "count": "1.2k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "M2NZPE8G3L",
+      "parentProductId": "JIUVBODVJ0",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    }
+  ]
+}

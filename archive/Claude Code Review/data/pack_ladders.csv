@@ -1,0 +1,171 @@
+query,product,brand,small_variant,small_price,big_variant,big_price,size_ratio,unit_saving_pct,smalls_needed,smalls_cost,rupee_saving_same_qty,exact_multiple,big_max_per_order,base_unit
+bread,The Health Factory Whole Wheat Bread | Zero Maida,The Health Factory,250 g,44,350 g,59,1.4,4.2,2,88.0,,False,11,g
+bread,NOICE Buttery Milk Bread (Freshly made),NOICE,250 g,46,250 g x 2,92,2.0,0.0,2,92.0,0.0,True,2,g
+colgate toothpaste,Colgate Strong Teeth Toothpaste,Colgate,200 g,142,200 g x 4,568,4.0,0.0,4,568.0,0.0,True,1,g
+colgate toothpaste,"Colgate MaxFresh Toothpaste, Blue Gel Paste with Menthol for Super Fresh Breath (Peppermint Ice)",Colgate,150 g,144,150 g x 4,576,4.0,0.0,4,576.0,0.0,True,1,g
+colgate toothpaste,Colgate MaxFresh Spicy Fresh Red Gel Toothpaste,Colgate,300 g,192,300 g x 2,384,2.0,0.0,2,384.0,0.0,True,3,g
+colgate toothpaste,Colgate Active Salt Toothpaste,Colgate,200 g,150,200 g x 2,300,2.0,0.0,2,300.0,0.0,True,2,g
+cup noodles,Nissin Cup Noodles Mazedaar Masala,Nissin,70 g,53,70 g x 2,106,2.0,0.0,2,106.0,0.0,True,1,g
+cup noodles,Nissin Cup Noodles Spiced Chicken,Nissin,70 g,55,70 g x 4,220,4.0,0.0,4,220.0,0.0,True,1,g
+maggi masala,MAGGI Masala Cuppa Noodles,Maggi,70 g,55,70 g x 4,220,4.0,0.0,4,220.0,0.0,True,1,g
+cup noodles,Nissin Cup Noodles Veggi Manchow,Nissin,70 g,53,70 g x 4,212,4.0,0.0,4,212.0,0.0,True,1,g
+cup noodles,Yu Zingy Cheese Instant Cup Noodles,Yu,80 g,47,80 g x 3,141,3.0,0.0,3,141.0,0.0,True,1,g
+cup noodles,Yu Chilli Chicken Instant Cup Noodles,Yu,70 g,45,70 g x 3,135,3.0,0.0,3,135.0,0.0,True,1,g
+cup noodles,Yu 100% Whole Wheat Noodles,Yu,150 g,44,150 g x 3,132,3.0,0.0,3,132.0,0.0,True,1,g
+dark fantasy,Sunfeast Dark fantasy choco fills | Chocolate biscuit pack,Sunfeast Dark Fantasy,69 g,38,69 g x 3,114,3.0,0.0,3,114.0,0.0,True,2,g
+dark fantasy,Yumfills Chocolate Pie by Sunfeast Dark Fantasy,Sunfeast Dark Fantasy,242 g,90,242 g x 3,270,3.0,0.0,3,270.0,0.0,True,1,g
+dark fantasy,Sunfeast Dark Fantasy Swiss Roll,Sunfeast Dark Fantasy,21.6 g,9,21.6 g x 3,27,3.0,0.0,4,36.0,,False,2,g
+dark fantasy,Parle Hide & Seek Creme,Parle,400 g,81,400 g x 2,174,2.0,-7.4,2,162.0,-12.0,True,3,g
+dark fantasy,Sunfeast Dark Fantasy Chocolate Sandwich Cream Biscuits,Sunfeast Dark Fantasy,79 g,14,79 g x 3,42,3.0,0.0,3,42.0,0.0,True,1,g
+dark fantasy,Mocha Vanilla Dual Fills Biscuit by Sunfeast Dark Fantasy,Sunfeast Dark Fantasy,69 g,48,69 g x 3,144,3.0,0.0,3,144.0,0.0,True,,g
+dark fantasy,The Baker's Dozen Chunky Cookies - Gooey Chocolate,The Baker's Dozen,80 g,100,80 g x 2,200,2.0,0.0,2,200.0,0.0,True,2,g
+dark fantasy,Choco Nut Dipped Cookies by Sunfeast Dark Fantasy,Sunfeast Dark Fantasy,100 g,67,100 g x 3,201,3.0,0.0,3,201.0,0.0,True,1,g
+oreo,Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme,Cadbury (Imported),108.55 g,27,108.55 g x 3,77,3.0,4.9,3,81.0,4.0,True,2,g
+oreo,Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit,Cadbury,125.25 g,37,125.25 g x 3,103,3.0,7.2,3,111.0,8.0,True,1,g
+oreo,Cadbury Oreo Vanilla Flavour Crème Sandwich Biscuit,Cadbury,125.25 g,37,125.25 g x 3,111,3.0,0.0,3,111.0,0.0,True,1,g
+dark fantasy,Peanut Butter Choco Dual Fills Biscuit by Sunfeast Dark Fantasy,Sunfeast Dark Fantasy,69 g,47,69 g x 3,141,3.0,0.0,3,141.0,0.0,True,1,g
+oreo,Cadbury Oreo Vanilla Flavour Crème Sandwich Biscuit Family Pack,Cadbury (Imported),275.55 g,71,275.55 g x 3,200,3.0,6.1,4,284.0,,False,2,g
+eggs,NOICE High Protein Eggs (Nut & Bean Feed),NOICE,10 Pieces,108,10 Pieces x 3,324,3.0,0.0,3,324.0,0.0,True,2,pc
+eggs,Eggoz White Farm Fresh Eggs,Eggoz,10 Pieces,147,10 Pieces x 2,294,2.0,0.0,2,294.0,0.0,True,1,pc
+eggs,NOICE High Protein Eggs (Nut & Bean Feed),NOICE,6 Pieces,66,6 Pieces x 3,198,3.0,0.0,3,198.0,0.0,True,2,pc
+eggs,Licious Classic White High Protein Eggs,Licious,6 Pieces,89,6 Pieces x 2,178,2.0,0.0,2,178.0,0.0,True,3,pc
+eggs,Licious Classic White High Protein Eggs,Licious,12 Pieces,172,12 Pieces x 4,688,4.0,0.0,4,688.0,0.0,True,1,pc
+eggs,Farm Made Foods Free Range Eggs,Farm Made,6 Pieces,169,6 Pieces x 2,338,2.0,0.0,2,338.0,0.0,True,3,pc
+eggs,Eggoz White Herbal Feed Eggs,Eggoz,6 Pieces,89,6 Pieces x 2,178,2.0,0.0,2,178.0,0.0,True,1,pc
+eggs,Akshayakalpa Organic Free Range Eggs,Akshayakalpa,6 Pieces,165,6 Pieces x 2,330,2.0,0.0,2,330.0,0.0,True,2,pc
+good day biscuit,Ghee Roasted Cashew and Almond Biscuits By Sunfeast Mom's Magic,Sunfeast,190 g,33,190 g x 3,99,3.0,0.0,3,99.0,0.0,True,1,g
+good day biscuit,Britannia Good Day Cashew Cookies,Britannia,200 g,45,200 g x 4,180,4.0,0.0,4,180.0,0.0,True,1,g
+oreo,Hide & Seek Parle Chocolate Chip Cookies,Hide & Seek,100 g,25,100 g x 3,75,3.0,0.0,3,75.0,0.0,True,2,g
+good day biscuit,Britannia Good Day Cashew Cookies,Britannia,82.7 g,20,82.7 g x 4,80,4.0,0.0,4,80.0,0.0,True,1,g
+oreo,Hide & Seek Parle Chocolate Chip Cookies,Hide & Seek,200 g,40,200 g x 2,80,2.0,0.0,2,80.0,0.0,True,1,g
+good day biscuit,Britannia Good Day Butter Cookies - 25% Extra,Britannia,150 g,25,150 g x 3,75,3.0,0.0,3,75.0,0.0,True,1,g
+good day biscuit,Britannia Good Day Cashew Cookies | Many Smiles Make a Good Day,Britannia,526 g,94,526 g x 2,188,2.0,0.0,2,188.0,0.0,True,1,g
+good day biscuit,Britannia Good Day Chocochip Biscuits - Combo,Britannia,400 g,99,400 g x 2,198,2.0,0.0,2,198.0,0.0,True,2,g
+good day biscuit,"Britannia Good Day Butter Jeera Cookies, Zero Trans Fat",Britannia,450 g,100,450 g x 2,200,2.0,0.0,2,200.0,0.0,True,2,g
+good day biscuit,Britannia Good Day Chunkies Coconut Cookies,Britannia,100 g,46,100 g x 4,184,4.0,0.0,4,184.0,0.0,True,,g
+good knight,Goodknight Flash Liquid Vaporiser - Mosquito Repellent - Machine + 3 Refills (Packaging Might Vary),Goodknight,135 ml,246,135 ml x 4,984,4.0,0.0,4,984.0,0.0,True,1,ml
+good knight,Goodknight 100% Natural Mosquito Repellent Fabric Roll On - Citrus,Goodknight,8 ml,83,8 ml x 3,249,3.0,0.0,3,249.0,0.0,True,,ml
+good knight,Goodknight Mosquito Repellent Fabric Roll-On Mild Bloom Fragrance,Goodknight,8 ml,83,8 ml x 3,249,3.0,0.0,3,249.0,0.0,True,,ml
+haldiram bhujia,"Too Yumm! Bhujia Sev Snacks, 30% Less Saturated Fats",Too Yumm!,125 g,48,125 g x 2,96,2.0,0.0,2,96.0,0.0,True,2,g
+haldiram bhujia,Too Yumm! Crispy Aloo Bhujia Sev Snacks,Too Yumm!,140 g,48,140 g x 3,144,3.0,0.0,3,144.0,0.0,True,2,g
+head and shoulders shampoo,Head & Shoulders Anti Dandruff Shampoo Smooth & Silky,Head & Shoulders,340 ml,391,340 ml x 2,782,2.0,0.0,2,782.0,0.0,True,1,ml
+head and shoulders shampoo,Head & Shoulders Anti Dandruff Cool Menthol Shampoo,Head & Shoulders,180 ml,157,180 ml x 2,305,2.0,2.9,2,314.0,9.0,True,1,ml
+head and shoulders shampoo,"Head & Shoulders Anti Dandruff , Anti Hairfall Shampoo",Head & Shoulders,650 ml,602,650 ml x 2,1204,2.0,0.0,2,1204.0,0.0,True,1,ml
+head and shoulders shampoo,Head & Shoulders Smooth And Silky Anti Dandruff Shampoo,Head & Shoulders,650 ml,676,650 ml x 2,1352,2.0,0.0,2,1352.0,0.0,True,2,ml
+head and shoulders shampoo,Head & Shoulders Silky Black Anti Dandruff Shampoo,Head & Shoulders,340 ml,324,650 ml,609,1.91,1.7,2,648.0,,False,,ml
+kelloggs cornflakes,Kellogg's Corn Flakes Real Almonds & Honey 300g | Power Breakfast | 7 Vitamins & Protein,Kellogg's,300 g,199,300 g x 2,382,2.0,4.0,2,398.0,16.0,True,1,g
+kelloggs cornflakes,Kellogg's Chocos Variety Pack,Kellogg's,156 g,64,156 g x 2,122,2.0,4.7,2,128.0,6.0,True,3,g
+kurkure,Kurkure Namkeen Crunchy Snacks (Masala Munch),Kurkure,80 g,19,80 g x 3,51,3.0,10.5,3,57.0,6.0,True,20,g
+kurkure,Kurkure Namkeen Crunchy Snacks (Chilli Chatka),Kurkure,78.9 g,20,78.9 g x 3,54,3.0,10.0,3,60.0,6.0,True,2,g
+kurkure,Kurkure Namkeen Crunchy Snacks (Masala Munch),Kurkure,39.5 g,10,39.5 g x 2,20,2.0,0.0,2,20.0,0.0,True,10,g
+kurkure,Kurkure Namkeen Twisteez Snacks (Solid Masti Masala),Kurkure,61 g,20,61 g x 2,40,2.0,0.0,2,40.0,0.0,True,3,g
+kurkure,Kurkure Namkeen Crunchy Snacks (Green Chutney Style),Kurkure,78.9 g,20,78.9 g x 3,54,3.0,10.0,3,60.0,6.0,True,1,g
+kurkure,"Red Rock Deli Cheddar & Parmesan Chips | Baked, Not Fried",Red Rock Deli,53 g,36,53 g x 3,108,3.0,0.0,3,108.0,0.0,True,2,g
+kurkure,Kurkure Namkeen Playz Puffcorn (Yummy Cheese) Baked Snacks,Kurkure,52 g,19,52 g x 3,51,3.0,10.5,3,57.0,6.0,True,2,g
+kurkure,Red Rock Deli Popped Chips (Buldak) No Palm Oil Snacks,Red Rock Deli,40 g,42,40 g x 3,126,3.0,0.0,3,126.0,0.0,True,,g
+kurkure,Kurkure Namkeen (Naatu Tomato) Multigrain Snacks,Kurkure,78.9 g,20,78.9 g x 3,54,3.0,10.0,3,60.0,6.0,True,1,g
+kurkure,Crax Crunchy Noodle Puffs Chips Snacks,Crax,67 g,29,67 g x 3,87,3.0,0.0,3,87.0,0.0,True,2,g
+kurkure,Kurkure Namkeen Playz Puffcorn (Yummy Cheese) Baked Snacks,Kurkure,84 g,25,84 g x 3,75,3.0,0.0,3,75.0,0.0,True,1,g
+kurkure,Kurkure Namkeen Chatpata Masala Jowar Puffs | Baked Snacks,Kurkure,56.2 g,17,56.2 g x 3,51,3.0,0.0,4,68.0,,False,2,g
+lays chips,Lay's Crunchy Potato Chips (India's Magic Masala),Lay's,52.9 g,21,52.9 g x 2,42,2.0,0.0,2,42.0,0.0,True,20,g
+lays chips,Bingo Original Style Chilli Sprinkled Potato Chips,Bingo,75 g,33,75 g x 3,84,3.0,15.2,3,99.0,15.0,True,1,g
+lays chips,Lay's (American Style Cream & Onion Flavour) Potato Chips,Lay's,58 g,21,58 g x 2,42,2.0,0.0,2,42.0,0.0,True,20,g
+lays chips,Bingo Mad Angles Achaari Masti Masala Crisps,Bingo,56 g,16,56 g x 3,48,3.0,0.0,3,48.0,0.0,True,1,g
+lays chips,Lay's (West Indies Hot 'n' Sweet Chilli) Potato Chips,Lay's,58 g,21,58 g x 2,42,2.0,0.0,2,42.0,0.0,True,20,g
+lays chips,Bingo Mad Angles Achaari Masti Masala Crisps,Bingo,100 g,30,100 g x 3,75,3.0,16.7,3,90.0,15.0,True,2,g
+lays chips,Pringles Pizza Flavour Potato Chips Crispy Snack,Pringles,100 g,101,100 g x 3,303,3.0,0.0,3,303.0,0.0,True,2,g
+lays chips,Lay's (West Indies Hot 'n' Sweet Chilli) Potato Chips,Lay's,80 g,30,80 g x 3,86,3.0,4.4,3,90.0,4.0,True,2,g
+lays chips,Pringles Scorchin' Red Hot Chilli,Pringles,40 g,51,40 g x 3,153,3.0,0.0,3,153.0,0.0,True,1,g
+lays chips,Lay's Crunchy Potato Chips (India's Magic Masala),Lay's,80 g,30,80 g x 3,89,3.0,1.1,3,90.0,1.0,True,15,g
+lays chips,Lay's (Classic Salted) Crunchy Potato Chips,Lay's,75 g,32,75 g x 2,61,2.0,4.7,2,64.0,3.0,True,1,g
+lays chips,Pringles Scorchin' Red Hot Chilli,Pringles,102 g,101,102 g x 3,303,3.0,0.0,3,303.0,0.0,True,,g
+lays chips,Lay's Potato Chips - Spanish Tomato Tango,Lay's,58 g,25,58 g x 2,50,2.0,0.0,2,50.0,0.0,True,1,g
+lays chips,Too Yumm Hot Spicy Korean Karare Namkeen,Too Yumm!,90 g,26,90 g x 3,78,3.0,0.0,3,78.0,0.0,True,1,g
+lays chips,Lay's Hot Chips Style Asian Fiery Chilli Potato Chips,Lay's,54 g,21,54 g x 2,42,2.0,0.0,2,42.0,0.0,True,1,g
+maggi masala,Maggi Masala-Ae-Magic Mega Pack,Maggi,120 g,99,120 g x 2,196,2.0,1.0,2,198.0,2.0,True,,g
+yippee noodles,"MAGGI 2-Minute Instant Noodles, Made With Quality Spices",Maggi,420 g,79,420 g x 2,156,2.0,1.3,2,158.0,2.0,True,3,g
+yippee noodles,"MAGGI 2-Minute Instant Noodles, Made With Quality Spices",Maggi,280 g,60,280 g x 4,240,4.0,0.0,4,240.0,0.0,True,1,g
+maggi,MAGGI Double Masala Noodles,Maggi,95 g,20,95 g x 6,120,6.0,0.0,6,120.0,0.0,True,1,g
+maggi,Yu Chilli Cheese - Korean Ramen Noodles,Yu,100 g,54,100 g x 3,162,3.0,0.0,3,162.0,0.0,True,1,g
+yippee noodles,"Maggi 2-Minute Instant Noodles, Made With Quality Spices",Maggi,560 g,108,560 g x 2,216,2.0,0.0,2,216.0,0.0,True,1,g
+maggi,"Maggi Nutri-Licious Masala Veg Atta Noodles, Instant Noodles",Maggi Veggie Masala,290 g,107,290 g x 2,214,2.0,0.0,2,214.0,0.0,True,6,g
+maggi masala,"MAGGI Nutri-licious Masala Veg Atta Noodles, Instant Noodles",Maggi Atta,72.5 g,30,72.5 g x 2,60,2.0,0.0,2,60.0,0.0,True,1,g
+maggi,Maggi Pazzta Instant Pasta Cheese Macaroni,Maggi,75 g,35,75 g x 4,140,4.0,0.0,4,140.0,0.0,True,1,g
+maggi,Maggi Pazzta Instant Pasta Masala Penne,Maggi,69.5 g,35,69.5 g x 4,140,4.0,0.0,4,140.0,0.0,True,1,g
+yippee noodles,YiPPee! Tom Yum Tangy Thai Style Flat Noodles,Yippee,73 g,29,73 g x 3,87,3.0,0.0,3,87.0,0.0,True,1,g
+maggi,Maggi Pazzta Instant Pasta Cheesy Tomato Twist,Maggi,68.5 g,35,68.5 g x 4,140,4.0,0.0,4,140.0,0.0,True,1,g
+maggi,Maggi Pichkoo Tomato Ketchup,Maggi,75 g,15,75 g x 2,30,2.0,0.0,2,30.0,0.0,True,3,g
+nescafe coffee,NESCAFÉ Classic Coffee,Nescafe,24 g,124,24 g x 2,246,2.0,0.8,2,248.0,2.0,True,1,g
+nescafe coffee,Bru Instant Coffee,Bru,200 g,410,200 g x 2,810,2.0,1.2,2,820.0,10.0,True,3,g
+nescafe coffee,NESCAFÉ Classic Coffee,Nescafe,45 g,209,45 g x 2,414,2.0,1.0,2,418.0,4.0,True,1,g
+nescafe coffee,Bru Instant Coffee Pouch,Bru,50 g,126,50 g x 2,249,2.0,1.2,2,252.0,3.0,True,1,g
+nescafe coffee,"Nescafé Ready to Drink Cold Coffee Can, Iced Latte",Nescafe,170 ml,47,170 ml x 3,118,3.0,16.3,3,141.0,23.0,True,5,ml
+nescafe coffee,Rage Irish Hazelnut Freeze Dried 100 % Arabica Instant Coffee,Rage Coffee,50 g,249,100 g,499,2.0,-0.2,2,498.0,-1.0,True,2,g
+nescafe coffee,"Nescafé Ready to Drink Cold Coffee, Intense Café, Tetra Pack",Nescafe,180 ml,45,180 ml x 3,135,3.0,0.0,3,135.0,0.0,True,3,ml
+nescafe coffee,Rage Dark Chocolate Flavour Freeze Dried Instant Coffee,Rage Coffee,50 g,259,100 g,449,2.0,13.3,2,518.0,69.0,True,3,g
+nescafe coffee,"Nescafé Ready to Drink Cold Coffee Can, Iced Frappé",Nescafe,170 ml,47,170 ml x 3,118,3.0,16.3,3,141.0,23.0,True,,ml
+nescafe coffee,"Nescafé Ready to Drink Cold Coffee Can, Choco Latte",Nescafe,200 ml,70,200 ml x 3,181,3.0,13.8,3,210.0,29.0,True,4,ml
+nescafe coffee,"Nescafé Ready to Drink Cold Coffee, Choco Mocha, Tetra Pack",Nescafe,180 ml,45,180 ml x 3,135,3.0,0.0,3,135.0,0.0,True,5,ml
+nescafe coffee,"Nescafé Ready to Drink Cold Coffee Can, Vietnamese Latte",Nescafe,200 ml,70,200 ml x 3,181,3.0,13.8,3,210.0,29.0,True,2,ml
+nescafe coffee,"Nescafé Ready to Drink Cold Coffee Can, Caramel Latte",Nescafe,200 ml,70,200 ml x 3,181,3.0,13.8,3,210.0,29.0,True,1,ml
+oats,Quaker Rolled High Protein Instant Oats Breakfast Cereal,Quaker,1 kg,182,1 kg x 4,703,4.0,3.4,4,728.0,25.0,True,1,g
+oats,"Saffola Instant Rolled Oats - 13g High Protein, 10g High Fibre",Saffola,200 g,62,460 g x 4,348,9.2,39.0,10,620.0,,False,1,g
+oats,"Saffola Oats Instant Rolled, Soft & Creamy, Power of Protein, Iron & Fibre",Saffola,1 kg,159,1 kg x 4,611,4.0,3.9,4,636.0,25.0,True,,g
+oats,Quaker Rolled High Protein Instant Oats Breakfast Cereal,Quaker,400 g,86,400 g x 2,170,2.0,1.2,2,172.0,2.0,True,1,g
+oats,Saffola Classic Masala Oats,Saffola,38 g,20,38 g x 4,78,4.0,2.5,4,80.0,2.0,True,1,g
+oreo,Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit,Cadbury,41.75 g,10,41.75 g x 2,20,2.0,0.0,2,20.0,0.0,True,1,g
+oreo,Cadbury Oreo Strawberry  Flavour Crème Sandwich Biscuit,Cadbury,41.75 g,10,41.75 g x 2,20,2.0,0.0,2,20.0,0.0,True,3,g
+oreo,Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit Family Pack,Cadbury (Imported),275.55 g,71,275.55 g x 3,200,3.0,6.1,4,284.0,,False,,g
+oreo,Cadbury Oreo Strawberry Flavour Crème Sandwich Biscuit,Cadbury,108.55 g,30,108.55 g x 2,57,2.0,5.0,2,60.0,3.0,True,,g
+oreo,Cadbury Oreo Vanilla Flavour Crème Sandwich Biscuit Jumbo Pack,Cadbury (Imported),459.25 g,110,459.25 g x 2,191,2.0,13.2,2,220.0,29.0,True,2,g
+oreo,Cadbury Oreo BTS Korean Sweet Pancake Flavour Crème Biscuit Set Of 3,Cadbury,310.5 g,109,310.5 g x 2,205,2.0,6.0,2,218.0,13.0,True,2,g
+oreo,Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme,Cadbury (Imported),275.55 g,71,275.55 g x 3,200,3.0,6.1,4,284.0,,False,1,g
+oreo,Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit Jumbo Pack,Cadbury (Imported),459.25 g,110,459.25 g x 2,191,2.0,13.2,2,220.0,29.0,True,1,g
+parle g,Parle G Glucose,Parle,250 g,30,250 g x 3,90,3.0,0.0,3,90.0,0.0,True,1,g
+parle g,Parle Parle G Gold Biscuits Pouch,Parle,1 kg,127,1 kg x 2,254,2.0,0.0,2,254.0,0.0,True,3,g
+parle g,Parle Krack Jack Sweet & Salty Crackers,Parle,176.4 g,34,176.4 g x 3,102,3.0,0.0,4,136.0,,False,2,g
+parle g,Parle Monaco Crispy Light Salty Snack,Parle,185.6 g,34,185.6 g x 4,136,4.0,0.0,4,136.0,0.0,True,1,g
+parle g,Parle Krack Jack Sweet & Salty Crackers,Parle,352.8 g,59,352.8 g x 2,118,2.0,0.0,2,118.0,0.0,True,1,g
+parle g,Parle Monaco Classic Salty Biscuits,Parle,371.2 g,57,371.2 g x 2,114,2.0,0.0,2,114.0,0.0,True,3,g
+peanut butter,NOICE Crunchy Peanut Butter | 25% Protein (Jaggery Sweetened & No Preservatives),NOICE,250 g,100,250 g x 2,200,2.0,0.0,2,200.0,0.0,True,3,g
+peanut butter,"Pintola All Natural Peanut Butter Crunchy, Unsweetened,Protein, Gluten Free, Vegan, Cholesterol Free",Pintola,350 g,155,350 g x 2,303,2.0,2.3,2,310.0,7.0,True,2,g
+peanut butter,MyFitness 26g Protein Chocolate Peanut Butter Crunchy | Crunchy Peanut Butter Spread with Premium Roasted Peanuts,MyFitness,210 g,139,210 g x 2,278,2.0,0.0,2,278.0,0.0,True,1,g
+peanut butter,The Whole Truth Crunchy Peanut Butter (Unsweetened),The Whole Truth,325 g,197,325 g x 3,578,3.0,2.2,3,591.0,13.0,True,1,g
+peanut butter,NOICE Chocolate Peanut Butter | 22% Protein (Date Sweetened & No Preservatives),NOICE,250 g,151,250 g x 2,302,2.0,0.0,2,302.0,0.0,True,1,g
+peanut butter,NOICE Creamy Peanut Butter | 25% Protein (Jaggery Sweetened & No Preservatives),NOICE,250 g,100,250 g x 2,200,2.0,0.0,2,200.0,0.0,True,1,g
+real fruit juice,Real Fruit Power Mixed Fruit Juice,Real,1 ltr,117,1 ltr x 2,231,2.0,1.3,2,234.0,3.0,True,2,ml
+real fruit juice,Real Fruit Power Activ Mixed Fruit Juice,Real,1 ltr,141,1 ltr x 2,282,2.0,0.0,2,282.0,0.0,True,1,ml
+real fruit juice,Real Masala Mixed Fruit Juice,Real,1 ltr,79,1 ltr x 2,158,2.0,0.0,2,158.0,0.0,True,1,ml
+real fruit juice,"Real Fruit Juice, Alphonso Mango",Real,1 ltr,112,1 ltr x 3,330,3.0,1.8,3,336.0,6.0,True,1,ml
+real fruit juice,Real Fruit Power Litchi Juice (Tetra Pack),Real,1 ltr,110,1 ltr x 2,220,2.0,0.0,2,220.0,0.0,True,2,ml
+real fruit juice,Real Fruit Power Guava Juice (Tetra Pack),Real,1 ltr,106,1 ltr x 2,210,2.0,0.9,2,212.0,2.0,True,2,ml
+real fruit juice,Real Activ Juice Cranberry,Real,1 ltr,160,1 ltr x 2,275,2.0,14.1,2,320.0,45.0,True,5,ml
+real fruit juice,Real Activ Multi Fruit Juice,Real,1 ltr,135,1 ltr x 2,267,2.0,1.1,2,270.0,3.0,True,1,ml
+real fruit juice,Real Fruit Power Cranberry Juice (Tetra Pack),Real,1 ltr,130,1 ltr x 4,520,4.0,0.0,4,520.0,0.0,True,2,ml
+real fruit juice,Real Activ Orange Juice,Real,1 ltr,135,1 ltr x 3,405,3.0,0.0,3,405.0,0.0,True,3,ml
+real fruit juice,"Real Fruit Power Masala Guava Juice, No Added Preservatives",Real,1 ltr,79,1 ltr x 2,155,2.0,1.9,2,158.0,3.0,True,2,ml
+real fruit juice,Real Fruit Power Apple Juice (Tetra Pack),Real,1 ltr,101,1 ltr x 2,202,2.0,0.0,2,202.0,0.0,True,2,ml
+red bull,"Red Bull Energy Drink, 250 ml (Pack of 4)",Red Bull,4 Pieces,480,4 Pieces x 2,920,2.0,4.2,2,960.0,40.0,True,3,pc
+red bull,"Red Bull Energy Drink - Sugar Free, 250 ml",Red Bull,250 ml,125,250 ml x 6,750,6.0,0.0,6,750.0,0.0,True,1,ml
+red bull,"Red Bull Energy Drink, 355 ml",Red Bull,355 ml,165,355 ml x 2,300,2.0,9.1,2,330.0,30.0,True,3,ml
+surf excel,Surf Excel Matic liquid Top Load New pouch,Surf Excel,900 g,159,5 kg,634,5.56,28.2,6,954.0,,False,6,g
+surf excel,Surf Excel Matic liquid Top Load New pouch,Surf Excel,1 ltr,235,1 ltr x 4,940,4.0,0.0,4,940.0,0.0,True,,ml
+surf excel,"Ariel Perfect Wash Detergent Powder , Removes Tough Stains Like Haldi In 1 Wash",Ariel,1 kg,176,1 kg x 2,352,2.0,0.0,2,352.0,0.0,True,1,g
+surf excel,Surf Excel Easy Wash Detergent Powder,Surf Excel,1.5 kg,232,1.5 kg x 2,464,2.0,0.0,2,464.0,0.0,True,1,g
+surf excel,Tide Deep Clean Detergent Washing Powder,Tide,970 g,137,970 g x 2,274,2.0,0.0,2,274.0,0.0,True,3,g
+surf excel,Surf Excel Matic liquid Front Load New pouch,Surf Excel,2 kg,404,5 kg,786,2.5,22.2,3,1212.0,,False,5,g
+surf excel,Surf Excel Matic liquid Front Load New pouch,Surf Excel,1 ltr,265,3 ltr,554,3.0,30.3,3,795.0,241.0,True,4,ml
+surf excel,Surf Excel Quick Wash Detergent Powder,Surf Excel,480 g,123,480 g x 3,369,3.0,0.0,3,369.0,0.0,True,2,g
+tata tea,Tata Tea Gold Premium Assam Tea Rich Taste & Irresistible Aroma,Tata Tea,500 g,265,500 g x 2,524,2.0,1.1,2,530.0,6.0,True,3,g
+tata tea,"Tata Tea Gold Tea, Rich Taste & Irresistible Aroma",Tata Tea,250 g,160,250 g x 2,317,2.0,0.9,2,320.0,3.0,True,1,g
+tata tea,Tata Tea Premium Black Tea Desh Ki Chai Unique Blend Crafted For Chai Lovers,Tata Tea,250 g,155,250 g x 2,307,2.0,1.0,2,310.0,3.0,True,,g
+tata tea,Tata Tea Agni Strong Black Leaf Tea 10% Extra Strong Leaves,Tata Tea,250 g,75,250 g x 2,148,2.0,1.3,2,150.0,2.0,True,1,g
+tata tea,Tata Tea Premium Black Tea Desh Ki Chai Unique Blend Crafted For Chai Lovers,Tata Tea,1.5 kg,547,1.5 kg x 2,1079,2.0,1.4,2,1094.0,15.0,True,1,g
+tata tea,Tata Tea Premium Black Tea Desh Ki Chai Unique Blend Crafted For Chai Lover,Tata Tea,100 g,50,100 g x 2,99,2.0,1.0,2,100.0,1.0,True,1,g
+tata tea,Tata Tea Agni Strong Black Leaf Tea 10% Extra Strong Leaves,Tata Tea,500 g,150,500 g x 2,297,2.0,1.0,2,300.0,3.0,True,1,g
+yippee noodles,Yippee Power Up Atta Noodles- 4 in 1,Yippee,280 g,98,280 g x 2,196,2.0,0.0,2,196.0,0.0,True,1,g
+yippee noodles,Yippee Magic Masala Noodles- 12 in 1,Yippee,840 g,135,840 g x 2,270,2.0,0.0,2,270.0,0.0,True,3,g
+yippee noodles,Yippee Mood Masala Noodles- 4 in 1,Yippee,260 g,85,260 g x 2,164,2.0,3.5,2,170.0,6.0,True,1,g
+yippee noodles,Sunfeast Yippee Korean Noodles Spicy Kimchi,Yippee,75 g,33,75 g x 3,92,3.0,7.1,3,99.0,7.0,True,2,g
+yippee noodles,Sunfeast Yippee Korean Noodles Fiery Hot,Yippee,75 g,33,75 g x 3,99,3.0,0.0,3,99.0,0.0,True,1,g
+yippee noodles,YiPPee! Gochujang Spicy And Tangy Korean Style Noodles,Yippee,73 g,29,73 g x 3,87,3.0,0.0,3,87.0,0.0,True,2,g

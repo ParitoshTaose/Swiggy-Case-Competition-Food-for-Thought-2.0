@@ -1,0 +1,1011 @@
+{
+  "query": "tissue paper",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "10on Paper Napkin (Star Print) - 30 cm",
+      "brand": "10on",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "YIHR2JSLSS",
+          "skuId": "2F7ZDP287H",
+          "quantityDescription": "20 Pulls",
+          "displayName": "10on Paper Napkin (Star Print) - 30 cm",
+          "brandName": "10on",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 29
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/23/75acacb0-5469-4684-8957-758618faead5_5_MN_5c39bc9b-a055-4d54-ac62-4c192c45585a.jpg",
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "R9BEZNCE8J",
+      "parentProductId": "FZ9F6BU09H",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_DEFAULT",
+          "text": "Xmas Picks",
+          "backgroundColor": "#B83217"
+        }
+      ]
+    },
+    {
+      "displayName": "Origami 2 Ply So Soft Facial Tissue Box, 100 Pulls",
+      "brand": "Origami",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "Q68P7S1Z6U",
+          "skuId": "PSRDWW6KWF",
+          "quantityDescription": "100 Pull x 2",
+          "displayName": "Origami 2 Ply So Soft Facial Tissue Box, 100 Pulls",
+          "brandName": "Origami",
+          "price": {
+            "mrp": 200,
+            "offerPrice": 128,
+            "unitLevelPrice": "0.6/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/18/5b615256-5f2a-47a1-906e-3d48d40b55a1_3250_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "12.2k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "C8GK05VWWB",
+          "skuId": "J4DSND5718",
+          "quantityDescription": "100 Pull",
+          "displayName": "Origami 2 Ply So Soft Facial Tissue Box, 100 Pulls",
+          "brandName": "Origami",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 64,
+            "unitLevelPrice": "0.6/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/18/5b615256-5f2a-47a1-906e-3d48d40b55a1_3250_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "12.2k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 18,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "OPD3G848N8",
+      "parentProductId": "X1Q71IXKV6",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Paseo Dolphin 4-Ply Imported Toilet Tissue Roll",
+      "brand": "Paseo",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "FEI7AJA6SL",
+          "skuId": "5H30SGNM8H",
+          "quantityDescription": "2000 Pull",
+          "displayName": "Paseo Dolphin 4-Ply Imported Toilet Tissue Roll",
+          "brandName": "Paseo",
+          "price": {
+            "mrp": 1299,
+            "offerPrice": 844,
+            "unitLevelPrice": "0.4/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/22/86de36c2-7ded-4504-8390-c6c7044fae7c_8993053211467-01_MN_06cc2bdf-5f90-429a-b7d8-d2c54385119c.jpeg",
+          "rating": {
+            "value": "4.8",
+            "count": "88"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "V2KE2QND2N",
+      "parentProductId": "IU80C2GOJK",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        }
+      ]
+    },
+    {
+      "displayName": "Beco Bamboo Super Soft Facial Tissue",
+      "brand": "Beco",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "KDB0D97I19",
+          "skuId": "LO6PVPUGQO",
+          "quantityDescription": "600 Pull",
+          "displayName": "Beco Bamboo Super Soft Facial Tissue",
+          "brandName": "Beco",
+          "price": {
+            "mrp": 270,
+            "offerPrice": 249,
+            "unitLevelPrice": "0.4/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/5/16/d5daf0a0-03e9-479a-bfb3-6b6b94f17220_45675_1.png",
+          "rating": {
+            "value": "4.7",
+            "count": "5.4k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 13,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "NGZPO09HQK",
+      "parentProductId": "ZLPAI0C7YP",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "10on Paper Napkin (Snow Flake Print) - 30 cm",
+      "brand": "10on",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "OHCG2FKH50",
+          "skuId": "I0VISP6R26",
+          "quantityDescription": "20 Pulls",
+          "displayName": "10on Paper Napkin (Snow Flake Print) - 30 cm",
+          "brandName": "10on",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 29
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/23/702096ca-8fc7-4b1c-a35f-6ea16b2e622b_5_MN_683ab18c-3946-4ca6-b23c-6fb19cd9d192.jpg",
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 8,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "JU5PJB3107",
+      "parentProductId": "Y1NCMCL534",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_DEFAULT",
+          "text": "Xmas Picks",
+          "backgroundColor": "#B83217"
+        }
+      ]
+    },
+    {
+      "displayName": "Origami 2 Ply So Soft Facial Tissue Box, 100 Pulls Per Box",
+      "brand": "Origami",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ZU42WL307T",
+          "skuId": "67ZSP3JTTB",
+          "quantityDescription": "400 Pull",
+          "displayName": "Origami 2 Ply So Soft Facial Tissue Box, 100 Pulls Per Box",
+          "brandName": "Origami",
+          "price": {
+            "mrp": 390,
+            "offerPrice": 316,
+            "unitLevelPrice": "0.8/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/18/10e6f959-49b5-4cf5-b4ad-5a8d5fd90eaf_742652_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "1.9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "QDZ4OR7H7Y",
+      "parentProductId": "C1AVAVO55Y",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Paseo Smart Serviettes Napkins 30 x 30 cm",
+      "brand": "Paseo",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "7ORH87RHXN",
+          "skuId": "XV9SU2AC8D",
+          "quantityDescription": "100 Pull x 3",
+          "displayName": "Paseo Smart Serviettes Napkins 30 x 30 cm",
+          "brandName": "Paseo",
+          "price": {
+            "mrp": 270,
+            "offerPrice": 135,
+            "unitLevelPrice": "0.5/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/23/9d93f257-7f75-4f9a-8e8d-193fc446f0b5_680926_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "1.6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "JRKFAWB3KL",
+          "skuId": "JM148PGYH7",
+          "quantityDescription": "100 Pull",
+          "displayName": "Paseo Smart Serviettes Napkins 30 x 30 cm",
+          "brandName": "Paseo",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 45,
+            "unitLevelPrice": "0.5/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/23/9d93f257-7f75-4f9a-8e8d-193fc446f0b5_680926_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "1.6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "Z12QHC4RFI",
+      "parentProductId": "WBRSEVGRU9",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Origami Moisturizing Tissues - 3 Ply",
+      "brand": "Origami",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "QBFBPSUF47",
+          "skuId": "2L5Y3XFMAM",
+          "quantityDescription": "40 Pulls",
+          "displayName": "Origami Moisturizing Tissues - 3 Ply",
+          "brandName": "Origami",
+          "price": {
+            "mrp": 85,
+            "offerPrice": 60
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/3/fe7f4afa-9307-45df-9c6e-1fc9793497e7_NPI-150161_1_20260703_124759.png",
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "W5WYZZM4SI",
+      "parentProductId": "PYXSTDNZ4G",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Origami 2 Ply Kitchen Tissue Rolls, Super Absorbent, 60 Pulls Per Roll",
+      "brand": "Origami",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "D52O8IHG7N",
+          "skuId": "QGOUDINAQQ",
+          "quantityDescription": "240 Pull",
+          "displayName": "Origami 2 Ply Kitchen Tissue Rolls, Super Absorbent, 60 Pulls Per Roll",
+          "brandName": "Origami",
+          "price": {
+            "mrp": 375,
+            "offerPrice": 187,
+            "unitLevelPrice": "0.8/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/24/89220023-9240-4010-b2cb-3905dc09d6f6_5_d0ddacfc-3e3a-4afb-b817-c067bd44521b.png",
+          "rating": {
+            "value": "4.6",
+            "count": "1.6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "MULG8QLOI0",
+      "parentProductId": "DD10XLYH0U",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Origami Klassic Tissue Paper Napkins- 32 X 32 cm - 100 Serviettes",
+      "brand": "Origami",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "D9H3OPSCVI",
+          "skuId": "K9F81RU7GS",
+          "quantityDescription": "100 Pull x 2",
+          "displayName": "Origami Klassic Tissue Paper Napkins- 32 X 32 cm - 100 Serviettes",
+          "brandName": "Origami",
+          "price": {
+            "mrp": 130,
+            "offerPrice": 95,
+            "unitLevelPrice": "0.5/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/23/a2d06195-f42f-4043-84a3-108baad63fde_mn_bg_removed_AL4_323f9a92-a063-421e-8cc4-8b63e402c3e6.png",
+          "rating": {
+            "value": "4.5",
+            "count": "13k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "XG426SD4PB",
+          "skuId": "XV19I7J919",
+          "quantityDescription": "100 Pull",
+          "displayName": "Origami Klassic Tissue Paper Napkins- 32 X 32 cm - 100 Serviettes",
+          "brandName": "Origami",
+          "price": {
+            "mrp": 65,
+            "offerPrice": 49,
+            "unitLevelPrice": "0.5/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/23/a2d06195-f42f-4043-84a3-108baad63fde_mn_bg_removed_AL4_323f9a92-a063-421e-8cc4-8b63e402c3e6.png",
+          "rating": {
+            "value": "4.5",
+            "count": "13k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 11,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "RQ26HZCZVT",
+      "parentProductId": "XNI0PQ7G0E",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Origami Pop-Up Facial Tissue Box Highly Absorbent Made with Recycled Paper - 100 Pulls",
+      "brand": "Origami",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "4ADBM6D0C3",
+          "skuId": "3OAO0PKFBC",
+          "quantityDescription": "100 Pull x 2",
+          "displayName": "Origami Pop-Up Facial Tissue Box Highly Absorbent Made with Recycled Paper - 100 Pulls",
+          "brandName": "Origami",
+          "price": {
+            "mrp": 130,
+            "offerPrice": 103,
+            "unitLevelPrice": "0.5/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/18/ece7207f-937d-450c-b22c-9cb589fcfc95_53334_1.png",
+          "rating": {
+            "value": "3.8",
+            "count": "1.2k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "FAYGCGON9R",
+          "skuId": "CR3A3VDBC2",
+          "quantityDescription": "100 Pull",
+          "displayName": "Origami Pop-Up Facial Tissue Box Highly Absorbent Made with Recycled Paper - 100 Pulls",
+          "brandName": "Origami",
+          "price": {
+            "mrp": 65,
+            "offerPrice": 53,
+            "unitLevelPrice": "0.5/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/18/ece7207f-937d-450c-b22c-9cb589fcfc95_53334_1.png",
+          "rating": {
+            "value": "3.8",
+            "count": "1.2k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 10,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "DCCHOBIEMS",
+      "parentProductId": "KRMW1JB6BX",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Premier Face Tissue Box 100 pulls (2 ply)",
+      "brand": "Premier Tissues",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "UFE0MLUUD9",
+          "skuId": "L7QG5PZ6F4",
+          "quantityDescription": "100 Pull",
+          "displayName": "Premier Face Tissue Box 100 pulls (2 ply)",
+          "brandName": "Premier Tissues",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 75,
+            "unitLevelPrice": "0.8/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/fb484d34-f36e-4e72-bafc-475bdf284a3e_UFE0MLUUD9_MN_18022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "681"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "BQT7FA1FYU",
+      "parentProductId": "6Y2FBB03U9",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Paseo Smart 2-Ply Premium & Soft Facial Tissue Pack - 220+30 Pulls",
+      "brand": "Paseo",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "CPAR9IXD4B",
+          "skuId": "HUZHCABH8P",
+          "quantityDescription": "250 Pull",
+          "displayName": "Paseo Smart 2-Ply Premium & Soft Facial Tissue Pack - 220+30 Pulls",
+          "brandName": "Paseo",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 90,
+            "unitLevelPrice": "0.4/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/17/b376d4aa-9e68-496a-bf47-4a8025f45b1f_197424_1.png",
+          "rating": {
+            "value": "4.2",
+            "count": "162"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "7KVFEJOKPD",
+      "parentProductId": "KHCTT17K5U",
+      "isPromoted": false
+    },
+    {
+      "displayName": "10on Lite Super Cocktail Napkins 100 Pulls",
+      "brand": "10on",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "6IF5TEPPT1",
+          "skuId": "ROJPIZM6G6",
+          "quantityDescription": "100 Pull x 4",
+          "displayName": "10on Lite Super Cocktail Napkins 100 Pulls",
+          "brandName": "10on",
+          "price": {
+            "mrp": 200,
+            "offerPrice": 116,
+            "unitLevelPrice": "0.3/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/5db61afd-08d7-4086-9da2-1b21c7f79166_22HLI1QA98_MN_18022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "4k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "22HLI1QA98",
+          "skuId": "CVJD10MAS1",
+          "quantityDescription": "100 Pull",
+          "displayName": "10on Lite Super Cocktail Napkins 100 Pulls",
+          "brandName": "10on",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 29,
+            "unitLevelPrice": "0.3/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/5db61afd-08d7-4086-9da2-1b21c7f79166_22HLI1QA98_MN_18022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "4k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "DTIBFLG5RX",
+      "parentProductId": "2706482VQ2",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Origami So Soft Plain Paper Napkins Pack of 1 - 100 Pulls Each, 1 Ply",
+      "brand": "Origami",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "K1Z865CQGS",
+          "skuId": "ULFTQC2PRS",
+          "quantityDescription": "100 Pull x 3",
+          "displayName": "Origami So Soft Plain Paper Napkins Pack of 1 - 100 Pulls Each, 1 Ply",
+          "brandName": "Origami",
+          "price": {
+            "mrp": 255,
+            "offerPrice": 189,
+            "unitLevelPrice": "0.6/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/a19f46b6-ca49-479b-9c16-0bc2c96d4270_OSGWUQOAJQ_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "8.4k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "UK5NBRC73U",
+          "skuId": "CF7OTMVZJ4",
+          "quantityDescription": "100 Pull x 2",
+          "displayName": "Origami So Soft Plain Paper Napkins Pack of 1 - 100 Pulls Each, 1 Ply",
+          "brandName": "Origami",
+          "price": {
+            "mrp": 170,
+            "offerPrice": 123,
+            "unitLevelPrice": "0.6/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/a19f46b6-ca49-479b-9c16-0bc2c96d4270_OSGWUQOAJQ_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "8.4k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "OSGWUQOAJQ",
+          "skuId": "34PAGQJ8J9",
+          "quantityDescription": "100 Pull",
+          "displayName": "Origami So Soft Plain Paper Napkins Pack of 1 - 100 Pulls Each, 1 Ply",
+          "brandName": "Origami",
+          "price": {
+            "mrp": 85,
+            "offerPrice": 63,
+            "unitLevelPrice": "0.6/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/a19f46b6-ca49-479b-9c16-0bc2c96d4270_OSGWUQOAJQ_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "8.4k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 7,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "V50DQGJO2X",
+      "parentProductId": "YW2PJFUJ2I",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Premier Face Tissue Box- 100 pulls 4 in 1 Pack (2 ply)",
+      "brand": "Premier Tissues",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "6CVIA1K6C4",
+          "skuId": "M3Q6YIYCVU",
+          "quantityDescription": "400 Pull",
+          "displayName": "Premier Face Tissue Box- 100 pulls 4 in 1 Pack (2 ply)",
+          "brandName": "Premier Tissues",
+          "price": {
+            "mrp": 365,
+            "offerPrice": 237,
+            "unitLevelPrice": "0.6/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/d895eee7-5210-4d38-be98-02e159f61702_6CVIA1K6C4_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "704"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "XVBAJID1VP",
+      "parentProductId": "6Y2FBB03U9",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Honest Home 2 Ply Facial Tissue - 200 Pulls",
+      "brand": "Honest Home",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "XO1256R328",
+          "skuId": "RFSK23XH5T",
+          "quantityDescription": "200 Pull",
+          "displayName": "Honest Home 2 Ply Facial Tissue - 200 Pulls",
+          "brandName": "Honest Home",
+          "price": {
+            "mrp": 195,
+            "offerPrice": 129,
+            "unitLevelPrice": "0.6/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/17/db261259-5476-47d8-b870-af055fecac9f_688993_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "616"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "1JC2P861VS",
+      "parentProductId": "KOBR1SDK4L",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Premier Silky Napkins 90 Pulls",
+      "brand": "Premier Tissues",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "BVUK3T29EK",
+          "skuId": "2J5TY9SFJD",
+          "quantityDescription": "90 Pull",
+          "displayName": "Premier Silky Napkins 90 Pulls",
+          "brandName": "Premier Tissues",
+          "price": {
+            "mrp": 75,
+            "offerPrice": 48,
+            "unitLevelPrice": "0.5/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/a7dbc20f-8790-48f6-a009-766c014e8343_BVUK3T29EK_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "384"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "J564T3U61F",
+      "parentProductId": "GQXNSKF4KS",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Ezee Velwet Tissue Paper Napkins",
+      "brand": "Ezee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "FBWQJSTS1Q",
+          "skuId": "45SCMZCLT9",
+          "quantityDescription": "150 Pull",
+          "displayName": "Ezee Velwet Tissue Paper Napkins",
+          "brandName": "Ezee",
+          "price": {
+            "mrp": 162,
+            "offerPrice": 129,
+            "unitLevelPrice": "0.9/pull"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/897a1bf1-a1c6-45ea-aac0-89c27e8fe719_FBWQJSTS1Q_MN_18022026.png",
+          "rating": {
+            "value": "4.4",
+            "count": "678"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "AQWU6SP1CN",
+      "parentProductId": "EDW3L9N49V",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Premier Tissues Cocktail Napkin Pull",
+      "brand": "Premier Tissues",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "EK7UAJ6P63",
+          "skuId": "CFTKJVLTD1",
+          "quantityDescription": "90 Pull",
+          "displayName": "Premier Tissues Cocktail Napkin Pull",
+          "brandName": "Premier Tissues",
+          "price": {
+            "mrp": 55,
+            "offerPrice": 41
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/21/4bdc9976-1f60-4906-a071-97d9ea787d81_1_15c04cbb-08f8-4a5a-83ac-0cf030101921.png",
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "YFVFYLRJWN",
+      "parentProductId": "DM5CHV46D2",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    }
+  ]
+}

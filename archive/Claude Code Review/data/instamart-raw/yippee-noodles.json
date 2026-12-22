@@ -1,0 +1,2762 @@
+{
+  "query": "yippee noodles",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "Yippee Magic Masala Noodles- 4 in 1",
+      "brand": "Yippee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "R2VT7LNXD7",
+          "skuId": "0KBTO64FKH",
+          "quantityDescription": "272 g",
+          "displayName": "Yippee Magic Masala Noodles- 4 in 1",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 48,
+            "unitLevelPrice": "17.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/11/4177b962-5947-4147-8618-4f504b78eb37_41810_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "71.4k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "EZ7E7HRSPY",
+      "parentProductId": "17DWLWCM2L",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Yippee Power Up Atta Noodles- 4 in 1",
+      "brand": "Yippee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "I66U5CLYM3",
+          "skuId": "FBD2GCB4A5",
+          "quantityDescription": "280 g x 2",
+          "displayName": "Yippee Power Up Atta Noodles- 4 in 1",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 232,
+            "offerPrice": 196,
+            "unitLevelPrice": "35/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/11/f57b1fb0-549a-49bd-a30e-9ee1aa113aba_8652_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.5k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "T7RC8H9GQV",
+          "skuId": "SCIQCWMMD8",
+          "quantityDescription": "280 g",
+          "displayName": "Yippee Power Up Atta Noodles- 4 in 1",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 116,
+            "offerPrice": 98,
+            "unitLevelPrice": "35/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/11/f57b1fb0-549a-49bd-a30e-9ee1aa113aba_8652_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.5k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "E0D4233Q0K",
+      "parentProductId": "8CYUKPIG0F",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Yippee Magic Masala Noodles- 12 in 1",
+      "brand": "Yippee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "QTP7MJXI6C",
+          "skuId": "X6MGB5G5R5",
+          "quantityDescription": "840 g x 2",
+          "displayName": "Yippee Magic Masala Noodles- 12 in 1",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 360,
+            "offerPrice": 270,
+            "unitLevelPrice": "16.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/13/09249c3c-7e0b-4828-8eb1-ba1604af7b38_9293_1_MN_70d3b2aa-a037-4c2a-a029-27fe5207e84f.png",
+          "rating": {
+            "value": "4.6",
+            "count": "15.8k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "YYXN3KRFM7",
+          "skuId": "7WVZRVANS8",
+          "quantityDescription": "840 g",
+          "displayName": "Yippee Magic Masala Noodles- 12 in 1",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 135,
+            "unitLevelPrice": "16.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/13/09249c3c-7e0b-4828-8eb1-ba1604af7b38_9293_1_MN_70d3b2aa-a037-4c2a-a029-27fe5207e84f.png",
+          "rating": {
+            "value": "4.6",
+            "count": "15.8k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "KT9NZ5U8P5",
+      "parentProductId": "64XGFHHOMW",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Sunfeast Yippee Magic Masala Instant Noodles",
+      "brand": "Yippee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "NPTR65F79N",
+          "skuId": "6SC20N13JF",
+          "quantityDescription": "70 g",
+          "displayName": "Sunfeast Yippee Magic Masala Instant Noodles",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 15,
+            "offerPrice": 14,
+            "unitLevelPrice": "20/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/bf13352e-b2aa-4139-aa93-7b4f56645183_NPTR65F79N_MN_18122025.png",
+          "rating": {
+            "value": "4.4",
+            "count": "8.1k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "U0R15XIZXE",
+      "parentProductId": "XJKVWSCZY6",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Yippee Magic Masala Noodles- 6 in 1",
+      "brand": "Yippee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "UXTJSNKHW6",
+          "skuId": "IXKTYLMAWK",
+          "quantityDescription": "408 g",
+          "displayName": "Yippee Magic Masala Noodles- 6 in 1",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 87,
+            "unitLevelPrice": "21.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/11/662b6b54-55aa-42a1-a965-2c24aeec8165_39937_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "11.2k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "UOLV0MSD2M",
+      "parentProductId": "64XGFHHOMW",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Sunfeast Yippee Magic Masala",
+      "brand": "Yippee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "0XIHZV1QLV",
+          "skuId": "R8LAOVMO0K",
+          "quantityDescription": "544 g",
+          "displayName": "Sunfeast Yippee Magic Masala",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 116,
+            "unitLevelPrice": "21.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/11/f65ac9fb-76b5-4530-9962-8c3d53365bc2_20020_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "6.6k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "0GEET10OF4",
+      "parentProductId": "XJKVWSCZY6",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Yippee Mood Masala Noodles- 4 in 1",
+      "brand": "Yippee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "UOY6XLSTX7",
+          "skuId": "T795K99LQ3",
+          "quantityDescription": "260 g x 2",
+          "displayName": "Yippee Mood Masala Noodles- 4 in 1",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 200,
+            "offerPrice": 164,
+            "unitLevelPrice": "31.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/11/9886255b-8381-47e2-81dc-d9b962cc2824_942_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3.3k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "I0WFOGGF2L",
+          "skuId": "QUX6QCX7IK",
+          "quantityDescription": "260 g",
+          "displayName": "Yippee Mood Masala Noodles- 4 in 1",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 85,
+            "unitLevelPrice": "32.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/11/9886255b-8381-47e2-81dc-d9b962cc2824_942_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3.3k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "NPXIJ1Z1PI",
+      "parentProductId": "7OLH6X4EQ7",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Sunfeast Yippee Korean Noodles Spicy Kimchi",
+      "brand": "Yippee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ZN1LVFCJC5",
+          "skuId": "6IY0OBTTIQ",
+          "quantityDescription": "75 g x 3",
+          "displayName": "Sunfeast Yippee Korean Noodles Spicy Kimchi",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 165,
+            "offerPrice": 92,
+            "unitLevelPrice": "40.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/13/7d3e79c8-cd21-406c-b95b-f2a5ba896c29_751066_1_MN_1b2b95ef-cc95-4d9a-8ace-243b94ea994b.png",
+          "rating": {
+            "value": "4.2",
+            "count": "6.4k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "60MATGZR9M",
+          "skuId": "LRGRK248AH",
+          "quantityDescription": "75 g x 2",
+          "displayName": "Sunfeast Yippee Korean Noodles Spicy Kimchi",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 110,
+            "offerPrice": 64,
+            "unitLevelPrice": "42.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/13/7d3e79c8-cd21-406c-b95b-f2a5ba896c29_751066_1_MN_1b2b95ef-cc95-4d9a-8ace-243b94ea994b.png",
+          "rating": {
+            "value": "4.2",
+            "count": "6.4k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "5VPI1ACLOP",
+          "skuId": "R40R6YP5C4",
+          "quantityDescription": "75 g",
+          "displayName": "Sunfeast Yippee Korean Noodles Spicy Kimchi",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 55,
+            "offerPrice": 33,
+            "unitLevelPrice": "44/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/13/7d3e79c8-cd21-406c-b95b-f2a5ba896c29_751066_1_MN_1b2b95ef-cc95-4d9a-8ace-243b94ea994b.png",
+          "rating": {
+            "value": "4.2",
+            "count": "6.4k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "7JKHMHABRK",
+      "parentProductId": "61EQ6LSW5H",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Sunfeast Yippee Korean Noodles Fiery Hot",
+      "brand": "Yippee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "8CQUNW7D1J",
+          "skuId": "UGXP7VG706",
+          "quantityDescription": "75 g x 3",
+          "displayName": "Sunfeast Yippee Korean Noodles Fiery Hot",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 165,
+            "offerPrice": 99,
+            "unitLevelPrice": "44/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/13/0ba11256-16c0-4fc0-95a2-731a8fd554f4_286220_1_MN_f7740605-a1fd-43c4-b26f-b0f31a339998.png",
+          "rating": {
+            "value": "4.0",
+            "count": "11.1k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "FAKB5MCM40",
+          "skuId": "GNJSI6GFAA",
+          "quantityDescription": "75 g x 2",
+          "displayName": "Sunfeast Yippee Korean Noodles Fiery Hot",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 110,
+            "offerPrice": 64,
+            "unitLevelPrice": "42.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/13/0ba11256-16c0-4fc0-95a2-731a8fd554f4_286220_1_MN_f7740605-a1fd-43c4-b26f-b0f31a339998.png",
+          "rating": {
+            "value": "4.0",
+            "count": "11.1k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "GST998VKRO",
+          "skuId": "NTQPZGD1BD",
+          "quantityDescription": "75 g",
+          "displayName": "Sunfeast Yippee Korean Noodles Fiery Hot",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 55,
+            "offerPrice": 33,
+            "unitLevelPrice": "44/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/13/0ba11256-16c0-4fc0-95a2-731a8fd554f4_286220_1_MN_f7740605-a1fd-43c4-b26f-b0f31a339998.png",
+          "rating": {
+            "value": "4.0",
+            "count": "11.1k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "DNCN9H1K5O",
+      "parentProductId": "0VE9E2HV2Z",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Yippee Magic Masala Noodles- 12 in 1",
+      "brand": "Yippee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "QTP7MJXI6C",
+          "skuId": "X6MGB5G5R5",
+          "quantityDescription": "840 g x 2",
+          "displayName": "Yippee Magic Masala Noodles- 12 in 1",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 360,
+            "offerPrice": 270,
+            "unitLevelPrice": "16.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/13/09249c3c-7e0b-4828-8eb1-ba1604af7b38_9293_1_MN_70d3b2aa-a037-4c2a-a029-27fe5207e84f.png",
+          "rating": {
+            "value": "4.6",
+            "count": "15.8k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "YYXN3KRFM7",
+          "skuId": "7WVZRVANS8",
+          "quantityDescription": "840 g",
+          "displayName": "Yippee Magic Masala Noodles- 12 in 1",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 135,
+            "unitLevelPrice": "16.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/13/09249c3c-7e0b-4828-8eb1-ba1604af7b38_9293_1_MN_70d3b2aa-a037-4c2a-a029-27fe5207e84f.png",
+          "rating": {
+            "value": "4.6",
+            "count": "15.8k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "KT9NZ5U8P5",
+      "parentProductId": "64XGFHHOMW",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "YiPPee! Pan Asian Noodles Yaki Udon",
+      "brand": "Yippee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "1A0Y5LFB3J",
+          "skuId": "QGRX4A87H1",
+          "quantityDescription": "73 g",
+          "displayName": "YiPPee! Pan Asian Noodles Yaki Udon",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 29,
+            "unitLevelPrice": "39.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/9/00de8305-3160-4aa7-9dca-2d2fc368c4b8_814133_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "1.4k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "1669FSMTZ4",
+      "parentProductId": "9F0YYNTVXE",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        }
+      ]
+    },
+    {
+      "displayName": "YiPPee! Tom Yum Tangy Thai Style Flat Noodles",
+      "brand": "Yippee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ABGL094Z8X",
+          "skuId": "BOZP7Z05AB",
+          "quantityDescription": "73 g x 3",
+          "displayName": "YiPPee! Tom Yum Tangy Thai Style Flat Noodles",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 87,
+            "unitLevelPrice": "39.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/9/fed8a8aa-ca8f-4411-973e-1881cb523092_645845_1.png",
+          "rating": {
+            "value": "4.2",
+            "count": "1.7k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "RJOT5Q6PS5",
+          "skuId": "FOTC8FKR3D",
+          "quantityDescription": "73 g x 2",
+          "displayName": "YiPPee! Tom Yum Tangy Thai Style Flat Noodles",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 58,
+            "unitLevelPrice": "39.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/9/fed8a8aa-ca8f-4411-973e-1881cb523092_645845_1.png",
+          "rating": {
+            "value": "4.2",
+            "count": "1.7k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "QH860NEKDO",
+          "skuId": "A8APBJ4P3X",
+          "quantityDescription": "73 g",
+          "displayName": "YiPPee! Tom Yum Tangy Thai Style Flat Noodles",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 29,
+            "unitLevelPrice": "39.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/9/fed8a8aa-ca8f-4411-973e-1881cb523092_645845_1.png",
+          "rating": {
+            "value": "4.2",
+            "count": "1.7k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "QSA4T4Z3BI",
+      "parentProductId": "APXS1048QE",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        }
+      ]
+    },
+    {
+      "displayName": "YiPPee! Gochujang Spicy And Tangy Korean Style Noodles",
+      "brand": "Yippee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "TTU6XAWQ83",
+          "skuId": "ZH4IAC161W",
+          "quantityDescription": "73 g x 3",
+          "displayName": "YiPPee! Gochujang Spicy And Tangy Korean Style Noodles",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 87,
+            "unitLevelPrice": "39.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/10/4ca53eb9-7d97-4d20-8e67-0325a2b96921_326171_1.png",
+          "rating": {
+            "value": "4.2",
+            "count": "1.8k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "QIPI8N500N",
+          "skuId": "BO8XSI3CYA",
+          "quantityDescription": "73 g x 2",
+          "displayName": "YiPPee! Gochujang Spicy And Tangy Korean Style Noodles",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 58,
+            "unitLevelPrice": "39.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/10/4ca53eb9-7d97-4d20-8e67-0325a2b96921_326171_1.png",
+          "rating": {
+            "value": "4.2",
+            "count": "1.8k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "E47O9802NF",
+          "skuId": "NQI8V6NLCK",
+          "quantityDescription": "73 g",
+          "displayName": "YiPPee! Gochujang Spicy And Tangy Korean Style Noodles",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 29,
+            "unitLevelPrice": "39.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/10/4ca53eb9-7d97-4d20-8e67-0325a2b96921_326171_1.png",
+          "rating": {
+            "value": "4.2",
+            "count": "1.8k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "CYJTUQJA4Z",
+      "parentProductId": "CESR5QUYOM",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        }
+      ]
+    },
+    {
+      "displayName": "Sunfeast Yippee Power Up Atta Noodles & Aashirvaad Mp Atta Combo",
+      "brand": "Yippee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "K74FBU1BFS",
+          "skuId": "5TSBAIRVY4",
+          "quantityDescription": "1 Combo",
+          "displayName": "Sunfeast Yippee Power Up Atta Noodles & Aashirvaad Mp Atta Combo",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 435,
+            "offerPrice": 372
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ff5c65bff2fb8a5244519e5cdedc5ff6",
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "GW9IT3J44Y",
+      "parentProductId": "V882R7Q30N",
+      "isPromoted": false
+    },
+    {
+      "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+      "brand": "Maggi",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "G0NDI91C09",
+          "skuId": "6YMB90RDXU",
+          "quantityDescription": "420 g x 2",
+          "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 156,
+            "unitLevelPrice": "18.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/6bb1d17e-442a-4309-8cc4-7223a24b9f87_83_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "59.3k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "LCD1BOQPNE",
+          "skuId": "2ZI1G6AUZQ",
+          "quantityDescription": "420 g",
+          "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 79,
+            "unitLevelPrice": "18.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/6bb1d17e-442a-4309-8cc4-7223a24b9f87_83_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "59.3k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "YV7VEW4E8J",
+      "parentProductId": "IOB5ZN4OHQ",
+      "isPromoted": false
+    },
+    {
+      "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+      "brand": "Maggi",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "L5XS0G5W34",
+          "skuId": "V7ONSKUHMJ",
+          "quantityDescription": "280 g x 4",
+          "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 240,
+            "offerPrice": 240,
+            "unitLevelPrice": "21.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/3a55cfee-031d-483a-af80-f0881f447890_82_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "188.6k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "XR43QFU3UY",
+          "skuId": "ZKIDF8ODKP",
+          "quantityDescription": "280 g x 2",
+          "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 120,
+            "unitLevelPrice": "21.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/3a55cfee-031d-483a-af80-f0881f447890_82_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "188.6k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "C065XMRW6S",
+          "skuId": "6R65RO4BTM",
+          "quantityDescription": "280 g",
+          "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 60,
+            "unitLevelPrice": "21.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/3a55cfee-031d-483a-af80-f0881f447890_82_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "188.6k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "PP8VVOYNES",
+      "parentProductId": "DVGN0VN593",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Maggi 2-Minute Instant Noodles, Made With Quality Spices",
+      "brand": "Maggi",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "AS4SBOODS1",
+          "skuId": "DMH4PSV8N4",
+          "quantityDescription": "560 g x 2",
+          "displayName": "Maggi 2-Minute Instant Noodles, Made With Quality Spices",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 240,
+            "offerPrice": 216,
+            "unitLevelPrice": "19.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/7/26/d9447daf-9926-4e46-a7a7-a61cf792d6c5_84_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "15.3k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "E6W0NLRMN7",
+          "skuId": "44GXYOWANM",
+          "quantityDescription": "560 g",
+          "displayName": "Maggi 2-Minute Instant Noodles, Made With Quality Spices",
+          "brandName": "Maggi Special",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 108,
+            "unitLevelPrice": "19.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/4/7fea0daa-ea3f-4ec4-b379-325019c2a174_84_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "15.3k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "KAP49L8WTN",
+      "parentProductId": "H0O4GJ5ZTB",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Maggi 2-Minute Instant Noodles Masala",
+      "brand": "Maggi",
+      "inStock": false,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "G1HFGK5JBT",
+          "skuId": "6K8VSDNUGG",
+          "quantityDescription": "70 g x 4",
+          "displayName": "Maggi 2-Minute Instant Noodles Masala",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 60,
+            "unitLevelPrice": "21.4/100 g"
+          },
+          "isInStockAndAvailable": false,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/df4a52bc-29e1-4698-bf2c-ff3bbdfd1a15_81_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "173.8k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        },
+        {
+          "spinId": "LB4UHNX3P3",
+          "skuId": "57QMH6S45U",
+          "quantityDescription": "70 g x 2",
+          "displayName": "Maggi 2-Minute Instant Noodles Masala",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 30,
+            "unitLevelPrice": "21.4/100 g"
+          },
+          "isInStockAndAvailable": false,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/df4a52bc-29e1-4698-bf2c-ff3bbdfd1a15_81_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "173.8k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        },
+        {
+          "spinId": "AW0023G5R5",
+          "skuId": "2GLALAL10G",
+          "quantityDescription": "70 g",
+          "displayName": "Maggi 2-Minute Instant Noodles Masala",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 15,
+            "offerPrice": 15,
+            "unitLevelPrice": "21.4/100 g"
+          },
+          "isInStockAndAvailable": false,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/df4a52bc-29e1-4698-bf2c-ff3bbdfd1a15_81_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "173.8k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "0BDO718ZFS",
+      "parentProductId": "IOB5ZN4OHQ",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Maggi 2-Minute Instant Masala Noodles",
+      "brand": "Maggi",
+      "inStock": false,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "4TBU0BOLKY",
+          "skuId": "Q72XYJX4S1",
+          "quantityDescription": "840 g x 4",
+          "displayName": "Maggi 2-Minute Instant Masala Noodles",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 720,
+            "offerPrice": 684,
+            "unitLevelPrice": "20.4/100 g"
+          },
+          "isInStockAndAvailable": false,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/15/f1e4481a-33af-4cc5-b9ac-90b56aea3fdd_mn_bg_removed_AL8_aa1a48e4-b098-4f8a-bbb3-fdf55cfb192f.png",
+          "rating": {
+            "value": "4.6",
+            "count": "57.9k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        },
+        {
+          "spinId": "6WPU29PSRY",
+          "skuId": "DV4DPRIYB2",
+          "quantityDescription": "840 g x 2",
+          "displayName": "Maggi 2-Minute Instant Masala Noodles",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 360,
+            "offerPrice": 342,
+            "unitLevelPrice": "20.4/100 g"
+          },
+          "isInStockAndAvailable": false,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/15/f1e4481a-33af-4cc5-b9ac-90b56aea3fdd_mn_bg_removed_AL8_aa1a48e4-b098-4f8a-bbb3-fdf55cfb192f.png",
+          "rating": {
+            "value": "4.6",
+            "count": "57.9k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        },
+        {
+          "spinId": "TNMFP0OWT3",
+          "skuId": "C9GQD6AG9C",
+          "quantityDescription": "840 g",
+          "displayName": "Maggi 2-Minute Instant Masala Noodles",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 171,
+            "unitLevelPrice": "20.4/100 g"
+          },
+          "isInStockAndAvailable": false,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/15/f1e4481a-33af-4cc5-b9ac-90b56aea3fdd_mn_bg_removed_AL8_aa1a48e4-b098-4f8a-bbb3-fdf55cfb192f.png",
+          "rating": {
+            "value": "4.6",
+            "count": "57.9k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "QH63F3YH1O",
+      "parentProductId": "IOB5ZN4OHQ",
+      "isPromoted": false
+    }
+  ],
+  "similarProducts": [
+    {
+      "displayName": "MAGGI Double Masala Noodles",
+      "brand": "Maggi",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "OJ0MEK2XJQ",
+          "skuId": "R9I2MCBT93",
+          "quantityDescription": "95 g x 6",
+          "displayName": "MAGGI Double Masala Noodles",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 120,
+            "unitLevelPrice": "21.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/fed8d4f7-5f24-46cb-ba4f-d225297f7530_519140_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "105.5k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "50JNQMUWQF",
+          "skuId": "UKB4I2LNO6",
+          "quantityDescription": "95 g x 4",
+          "displayName": "MAGGI Double Masala Noodles",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 75,
+            "unitLevelPrice": "19.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/3/28386acc-369c-4125-b3b7-31d29c5cd6a2_402677_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "105.5k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "KWJZ8G1DTX",
+          "skuId": "HACW780Q70",
+          "quantityDescription": "95 g x 3",
+          "displayName": "MAGGI Double Masala Noodles",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 58,
+            "unitLevelPrice": "20.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/3/4a5ced9d-0384-43e7-8325-00fc3a7e5aa4_394442_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "105.5k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "2SNU870SVR",
+          "skuId": "WU3LWQB0XA",
+          "quantityDescription": "95 g x 2",
+          "displayName": "MAGGI Double Masala Noodles",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 40,
+            "unitLevelPrice": "21.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/fed8d4f7-5f24-46cb-ba4f-d225297f7530_519140_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "105.5k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "0K6CQNWRIS",
+          "skuId": "XC3TBFOJDR",
+          "quantityDescription": "95 g",
+          "displayName": "MAGGI Double Masala Noodles",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 20,
+            "unitLevelPrice": "21.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/fed8d4f7-5f24-46cb-ba4f-d225297f7530_519140_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "105.5k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "LLCA5UP70U",
+      "parentProductId": "KCGTFJ94IL",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Maggi Spicy Garlic Noodles, Instant & Easy Snack",
+      "brand": "Maggi",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "2BI817Z99I",
+          "skuId": "VV3L90FQQZ",
+          "quantityDescription": "62 g",
+          "displayName": "Maggi Spicy Garlic Noodles, Instant & Easy Snack",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 25,
+            "offerPrice": 24,
+            "unitLevelPrice": "38.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/12/631fcf45-1d12-421c-baac-098a954cd337_830582_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "9.8k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "0CD2RR05Z4",
+      "parentProductId": "SSXJKAYBIL",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Maggi Pazzta Instant Pasta Cheese Macaroni",
+      "brand": "Maggi",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "2PBZ2H8I5J",
+          "skuId": "Y2QZDWO2S9",
+          "quantityDescription": "75 g x 4",
+          "displayName": "Maggi Pazzta Instant Pasta Cheese Macaroni",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 140,
+            "offerPrice": 140,
+            "unitLevelPrice": "46.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/16/dadeabf1-3be8-48c1-b461-7d60a51b78cd_36316_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "53.6k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "Q1U5XFWLK5",
+          "skuId": "F7WSJDFZ3I",
+          "quantityDescription": "75 g x 2",
+          "displayName": "Maggi Pazzta Instant Pasta Cheese Macaroni",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 70,
+            "unitLevelPrice": "46.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/16/dadeabf1-3be8-48c1-b461-7d60a51b78cd_36316_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "53.6k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "87TMRHAJ9V",
+          "skuId": "Y1UK9690TT",
+          "quantityDescription": "75 g",
+          "displayName": "Maggi Pazzta Instant Pasta Cheese Macaroni",
+          "brandName": "Maggi Pazzta",
+          "price": {
+            "mrp": 35,
+            "offerPrice": 35,
+            "unitLevelPrice": "46.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/cdd8c431-1759-4fc5-9aab-483e4d90364d_36316_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "53.6k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "HLH5PBWR7J",
+      "parentProductId": "DHVW75RFFG",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Top Ramen Noodle Magic Masala",
+      "brand": "Top Ramen",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "XCN4KUQGMB",
+          "skuId": "FUJ28OPHFX",
+          "quantityDescription": "360 g x 2",
+          "displayName": "Top Ramen Noodle Magic Masala",
+          "brandName": "Top Ramen",
+          "price": {
+            "mrp": 160,
+            "offerPrice": 140,
+            "unitLevelPrice": "19.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/a915a4ed-ce07-4264-8f76-e907cf1fe577_DNGNW7V1JK_MN_18122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "8.8k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "DNGNW7V1JK",
+          "skuId": "B2MTL6IN38",
+          "quantityDescription": "360 g",
+          "displayName": "Top Ramen Noodle Magic Masala",
+          "brandName": "Top Ramen",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 70,
+            "unitLevelPrice": "19.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/a915a4ed-ce07-4264-8f76-e907cf1fe577_DNGNW7V1JK_MN_18122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "8.8k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "0XAYQC0UY3",
+      "parentProductId": "OL17XXEUFP",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Ching's Secret Instant Manchow Soup",
+      "brand": "Ching's Secret",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "XTQC3ALBJB",
+          "skuId": "N67SZZASF5",
+          "quantityDescription": "12 g x 10",
+          "displayName": "Ching's Secret Instant Manchow Soup",
+          "brandName": "Ching's Secret",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 80,
+            "unitLevelPrice": "66.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/d262a74f-bb29-4225-95c1-d595a1eaa592_IOKNBJT5QL_MN_18122025.png",
+          "rating": {
+            "value": "4.3",
+            "count": "18.7k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "X6G42OSC05",
+          "skuId": "DVI2RKX7NZ",
+          "quantityDescription": "12 g x 5",
+          "displayName": "Ching's Secret Instant Manchow Soup",
+          "brandName": "Ching's Secret",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 32,
+            "unitLevelPrice": "53.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/d262a74f-bb29-4225-95c1-d595a1eaa592_IOKNBJT5QL_MN_18122025.png",
+          "rating": {
+            "value": "4.3",
+            "count": "18.7k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "IOKNBJT5QL",
+          "skuId": "OB8C9MBJVB",
+          "quantityDescription": "12 g",
+          "displayName": "Ching's Secret Instant Manchow Soup",
+          "brandName": "Ching's Secret",
+          "price": {
+            "mrp": 10,
+            "offerPrice": 8,
+            "unitLevelPrice": "66.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/d262a74f-bb29-4225-95c1-d595a1eaa592_IOKNBJT5QL_MN_18122025.png",
+          "rating": {
+            "value": "4.3",
+            "count": "18.7k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 21,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "X0DR7C6HUC",
+      "parentProductId": "5CS0KA36AJ",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Knorr Hot n Sour Veg Cup-a-Soup",
+      "brand": "Knorr",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "LU4DV5SDWH",
+          "skuId": "58R574QS2I",
+          "quantityDescription": "12 g x 6",
+          "displayName": "Knorr Hot n Sour Veg Cup-a-Soup",
+          "brandName": "Knorr",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 54,
+            "unitLevelPrice": "75/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/a50e13ec-f304-42cb-834e-3a56eff8bfe6_WSSAUL00YA_MN_18122025.png",
+          "rating": {
+            "value": "4.4",
+            "count": "29k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "725GYWBJX8",
+          "skuId": "9ZMIUY6BFM",
+          "quantityDescription": "12 g x 3",
+          "displayName": "Knorr Hot n Sour Veg Cup-a-Soup",
+          "brandName": "Knorr",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 27,
+            "unitLevelPrice": "75/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/a50e13ec-f304-42cb-834e-3a56eff8bfe6_WSSAUL00YA_MN_18122025.png",
+          "rating": {
+            "value": "4.4",
+            "count": "29k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "PMLQTNTOXH",
+          "skuId": "VG94NVKCBT",
+          "quantityDescription": "12 g x 2",
+          "displayName": "Knorr Hot n Sour Veg Cup-a-Soup",
+          "brandName": "Knorr",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 18,
+            "unitLevelPrice": "75/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/a50e13ec-f304-42cb-834e-3a56eff8bfe6_WSSAUL00YA_MN_18122025.png",
+          "rating": {
+            "value": "4.4",
+            "count": "29k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "WSSAUL00YA",
+          "skuId": "X3CLBZX6YP",
+          "quantityDescription": "12 g",
+          "displayName": "Knorr Hot n Sour Veg Cup-a-Soup",
+          "brandName": "Knorr",
+          "price": {
+            "mrp": 10,
+            "offerPrice": 9,
+            "unitLevelPrice": "75/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/a50e13ec-f304-42cb-834e-3a56eff8bfe6_WSSAUL00YA_MN_18122025.png",
+          "rating": {
+            "value": "4.4",
+            "count": "29k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "O6ZWZPB9WI",
+      "parentProductId": "U8I3AS31WB",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Sunfeast Yippee Cheese Instant Pasta",
+      "brand": "Yippee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "33190SSN59",
+          "skuId": "YS8BOGU8JY",
+          "quantityDescription": "65 g x 3",
+          "displayName": "Sunfeast Yippee Cheese Instant Pasta",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 105,
+            "offerPrice": 73,
+            "unitLevelPrice": "37.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/b21706a2-d378-467c-aff0-b757c53d59f3_IWXNKMRJN7_MN_18122025.png",
+          "rating": {
+            "value": "4.4",
+            "count": "7.7k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "F5AV5J2NAN",
+          "skuId": "3SQFUROHMB",
+          "quantityDescription": "65 g x 2",
+          "displayName": "Sunfeast Yippee Cheese Instant Pasta",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 52,
+            "unitLevelPrice": "40/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/b21706a2-d378-467c-aff0-b757c53d59f3_IWXNKMRJN7_MN_18122025.png",
+          "rating": {
+            "value": "4.4",
+            "count": "7.7k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "IWXNKMRJN7",
+          "skuId": "R3IH4BDUVJ",
+          "quantityDescription": "65 g",
+          "displayName": "Sunfeast Yippee Cheese Instant Pasta",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 35,
+            "offerPrice": 28,
+            "unitLevelPrice": "43.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/b21706a2-d378-467c-aff0-b757c53d59f3_IWXNKMRJN7_MN_18122025.png",
+          "rating": {
+            "value": "4.4",
+            "count": "7.7k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "NBTLME25SR",
+      "parentProductId": "4JBAURDBYB",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Knorr Soupy Mast Masala Noodles",
+      "brand": "Knorr",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "D9OF0KWCT6",
+          "skuId": "TYU3DLY15O",
+          "quantityDescription": "280 g",
+          "displayName": "Knorr Soupy Mast Masala Noodles",
+          "brandName": "Knorr",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 80,
+            "unitLevelPrice": "28.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/11/a96e97d4-6b2a-4afd-a86b-d3fe8f0b963b_S1_MN_0d4663a2-f208-41ef-82ca-ade3dfbe55fd.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "6.9k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "UANR30KU2K",
+      "parentProductId": "1R3H06APB8",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Sunfeast YiPPee! 100% Suji Tricolor Masala Pasta",
+      "brand": "Yippee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "CV9CYILBTV",
+          "skuId": "M1SQ8BM16D",
+          "quantityDescription": "65 g x 3",
+          "displayName": "Sunfeast YiPPee! 100% Suji Tricolor Masala Pasta",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 105,
+            "offerPrice": 73,
+            "unitLevelPrice": "37.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/ba86392e-258f-4e79-88dc-39a7845a1f43_5BC3Q2SB4Q_MN_18122025.png",
+          "rating": {
+            "value": "4.2",
+            "count": "7.1k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "C0DRF9HY1L",
+          "skuId": "HD0ICT43Q6",
+          "quantityDescription": "65 g x 2",
+          "displayName": "Sunfeast YiPPee! 100% Suji Tricolor Masala Pasta",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 52,
+            "unitLevelPrice": "40/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/ba86392e-258f-4e79-88dc-39a7845a1f43_5BC3Q2SB4Q_MN_18122025.png",
+          "rating": {
+            "value": "4.2",
+            "count": "7.1k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "5BC3Q2SB4Q",
+          "skuId": "PZWWGAHLS7",
+          "quantityDescription": "65 g",
+          "displayName": "Sunfeast YiPPee! 100% Suji Tricolor Masala Pasta",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 35,
+            "offerPrice": 28,
+            "unitLevelPrice": "43.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/ba86392e-258f-4e79-88dc-39a7845a1f43_5BC3Q2SB4Q_MN_18122025.png",
+          "rating": {
+            "value": "4.2",
+            "count": "7.1k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "XJTWK8QDDV",
+      "parentProductId": "QB38UJNUWL",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Top Ramen Curry Saucy Flat Noodles",
+      "brand": "Top Ramen",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "QXON3HYKFI",
+          "skuId": "6GBIFN00N7",
+          "quantityDescription": "280 g x 2",
+          "displayName": "Top Ramen Curry Saucy Flat Noodles",
+          "brandName": "Top Ramen",
+          "price": {
+            "mrp": 206,
+            "offerPrice": 186,
+            "unitLevelPrice": "33.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/7e0a835d-3541-4297-ae8e-c86f6aa47ddc_ONSDY8KQY3_MN_18122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "6.7k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "ONSDY8KQY3",
+          "skuId": "V8UWHTB3T6",
+          "quantityDescription": "280 g",
+          "displayName": "Top Ramen Curry Saucy Flat Noodles",
+          "brandName": "Top Ramen",
+          "price": {
+            "mrp": 103,
+            "offerPrice": 93,
+            "unitLevelPrice": "33.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/7e0a835d-3541-4297-ae8e-c86f6aa47ddc_ONSDY8KQY3_MN_18122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "6.7k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "SNT7PQXW4S",
+      "parentProductId": "ERPYNUZBNR",
+      "isPromoted": false
+    },
+    {
+      "displayName": "MAGGI Nutri-licious Masala Veg Atta Noodles, Instant Noodles",
+      "brand": "Maggi Atta",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "P9BRU6LCAX",
+          "skuId": "T1WAFGXYPD",
+          "quantityDescription": "72.5 g x 2",
+          "displayName": "MAGGI Nutri-licious Masala Veg Atta Noodles, Instant Noodles",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 60,
+            "unitLevelPrice": "41.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/19/7e0aaebf-d409-4879-b118-55a6a5637664_1_3d4cf778-1e8e-4169-ba53-877fde36d3e3.png",
+          "rating": {
+            "value": "4.5",
+            "count": "12.7k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "1RKN0YUUP1",
+          "skuId": "VGM74PO8R2",
+          "quantityDescription": "72.5 g",
+          "displayName": "MAGGI Nutri-licious Masala Veg Atta Noodles, Instant Noodles",
+          "brandName": "Maggi Atta",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 30,
+            "unitLevelPrice": "41.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/f19cf5df-4bca-4c62-bc4d-4a2ca3efa02b_86_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "12.7k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "R0YOEBG2A4",
+      "parentProductId": "RHQT3XYNRB",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Maggi Pazzta Instant Pasta Masala Penne",
+      "brand": "Maggi",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "I291880TCO",
+          "skuId": "AP2RRIXL8P",
+          "quantityDescription": "69.5 g x 4",
+          "displayName": "Maggi Pazzta Instant Pasta Masala Penne",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 140,
+            "offerPrice": 140,
+            "unitLevelPrice": "50.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/16/06c5d603-8d9d-4e33-86f8-bad428292618_36315_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "19.8k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "UTWYFTF5KS",
+          "skuId": "M4NA1X4ZJ9",
+          "quantityDescription": "69.5 g",
+          "displayName": "Maggi Pazzta Instant Pasta Masala Penne",
+          "brandName": "Maggi Pazzta",
+          "price": {
+            "mrp": 35,
+            "offerPrice": 35,
+            "unitLevelPrice": "50.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/bf9c7198-9186-42b2-bdc7-80f4cde1b119_36315_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "19.8k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "N61VY4SDZU",
+          "skuId": "3JW0BLMFNM",
+          "quantityDescription": "69.5 g x 2",
+          "displayName": "Maggi Pazzta Instant Pasta Masala Penne",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 70,
+            "unitLevelPrice": "50.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/16/06c5d603-8d9d-4e33-86f8-bad428292618_36315_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "19.8k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "KTX0UCQ4UX",
+      "parentProductId": "RUH16ESQ6F",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Nissin Geki Korean Ramen Carbonara Creamy Veg Flavoured Instant Noodles",
+      "brand": "Nissin",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "V2TL7PWB48",
+          "skuId": "CH9T1IV6AO",
+          "quantityDescription": "80 g",
+          "displayName": "Nissin Geki Korean Ramen Carbonara Creamy Veg Flavoured Instant Noodles",
+          "brandName": "Nissin",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 54,
+            "unitLevelPrice": "67.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/19/7d688ec5-601e-4feb-84ab-3de459e8df83_770741_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "8.3k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "7CAV0TBCYZ",
+      "parentProductId": "RE0VV855J2",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Wok Tok By Veeba Masala Instant Noodles",
+      "brand": "Wok Tok by Veeba",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "8614SZQOV1",
+          "skuId": "77N55JCPJ7",
+          "quantityDescription": "66 g",
+          "displayName": "Wok Tok By Veeba Masala Instant Noodles",
+          "brandName": "Wok Tok by Veeba",
+          "price": {
+            "mrp": 15,
+            "offerPrice": 13,
+            "unitLevelPrice": "19.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/b2da9fd6-341c-42d7-b550-919e0238cbc5_8614SZQOV1_MN_18122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3.6k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "Z53VPTFFQ5",
+      "parentProductId": "0S0BK2KAF0",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_TRENDING",
+          "text": "Trending",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Sunfeast YiPPee! 100% Suji Masala Pasta Treat",
+      "brand": "Yippee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "BWXT0O7OZS",
+          "skuId": "OY11GOQD1G",
+          "quantityDescription": "65 g",
+          "displayName": "Sunfeast YiPPee! 100% Suji Masala Pasta Treat",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 35,
+            "offerPrice": 28,
+            "unitLevelPrice": "43.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/6a15d803-9f35-438a-9879-e8dae23a17c5_BWXT0O7OZS_MN_18122025.png",
+          "rating": {
+            "value": "4.4",
+            "count": "6.2k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "7TC95TJHB8",
+          "skuId": "SN3VF5DN7M",
+          "quantityDescription": "65 g x 3",
+          "displayName": "Sunfeast YiPPee! 100% Suji Masala Pasta Treat",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 105,
+            "offerPrice": 73,
+            "unitLevelPrice": "37.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/6a15d803-9f35-438a-9879-e8dae23a17c5_BWXT0O7OZS_MN_18122025.png",
+          "rating": {
+            "value": "4.4",
+            "count": "6.2k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        },
+        {
+          "spinId": "TX1N0682HT",
+          "skuId": "TA32R9G2HQ",
+          "quantityDescription": "65 g x 2",
+          "displayName": "Sunfeast YiPPee! 100% Suji Masala Pasta Treat",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 52,
+            "unitLevelPrice": "40/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/6a15d803-9f35-438a-9879-e8dae23a17c5_BWXT0O7OZS_MN_18122025.png",
+          "rating": {
+            "value": "4.4",
+            "count": "6.2k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "X6SDHQ6P23",
+      "parentProductId": "QAY69C53NA",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Wai Wai Chicken Instant Noodles Pack | Savoury Chicken Masala Flavour",
+      "brand": "Wai Wai",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "DXUIDGSJZ8",
+          "skuId": "D8VUS7XGD6",
+          "quantityDescription": "390 g",
+          "displayName": "Wai Wai Chicken Instant Noodles Pack | Savoury Chicken Masala Flavour",
+          "brandName": "Wai Wai",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 86,
+            "unitLevelPrice": "22.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/eb06fb5c-b749-4858-b336-1496236d315c_DXUIDGSJZ8_MN_18122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "15.2k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "BGKFG8XJ5X",
+      "parentProductId": "95AIRVX90U",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Sunfeast YiPPee! 100% Suji Tricolor Creamy Corn Pasta",
+      "brand": "Yippee",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "NV1UF6A06C",
+          "skuId": "TQAPCD67LO",
+          "quantityDescription": "65 g x 3",
+          "displayName": "Sunfeast YiPPee! 100% Suji Tricolor Creamy Corn Pasta",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 105,
+            "offerPrice": 73,
+            "unitLevelPrice": "37.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/658f07e1-4977-409a-b85d-074573d1f689_42MYKT816K_MN_18122025.png",
+          "rating": {
+            "value": "4.2",
+            "count": "4.2k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "C7312WGLSS",
+          "skuId": "FODA1N1HPB",
+          "quantityDescription": "65 g x 2",
+          "displayName": "Sunfeast YiPPee! 100% Suji Tricolor Creamy Corn Pasta",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 52,
+            "unitLevelPrice": "40/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/658f07e1-4977-409a-b85d-074573d1f689_42MYKT816K_MN_18122025.png",
+          "rating": {
+            "value": "4.2",
+            "count": "4.2k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "42MYKT816K",
+          "skuId": "Z9PUHNFN3X",
+          "quantityDescription": "65 g",
+          "displayName": "Sunfeast YiPPee! 100% Suji Tricolor Creamy Corn Pasta",
+          "brandName": "Yippee",
+          "price": {
+            "mrp": 35,
+            "offerPrice": 28,
+            "unitLevelPrice": "43.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/658f07e1-4977-409a-b85d-074573d1f689_42MYKT816K_MN_18122025.png",
+          "rating": {
+            "value": "4.2",
+            "count": "4.2k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "992JXNIEJN",
+      "parentProductId": "M4P00GM39J",
+      "isPromoted": false
+    },
+    {
+      "displayName": "SAMYANG Carbo Italian Hot Chicken Flavour Ramen",
+      "brand": "Samyang",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "O8KNPBS37B",
+          "skuId": "ZF3DPA0ONM",
+          "quantityDescription": "130 g",
+          "displayName": "SAMYANG Carbo Italian Hot Chicken Flavour Ramen",
+          "brandName": "Samyang",
+          "price": {
+            "mrp": 150,
+            "offerPrice": 150,
+            "unitLevelPrice": "115.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/2/7000b5c3-2a7d-483b-be54-57db4deee1b4_O8KNPBS37B.png",
+          "rating": {
+            "value": "4.5",
+            "count": "10.6k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "N1Y7Q7O291",
+      "parentProductId": "FZNIII8QPI",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_DEFAULT",
+          "text": "Imported",
+          "backgroundColor": "#B83217"
+        }
+      ]
+    },
+    {
+      "displayName": "Maggi Nutri-Licious Masala Veg Atta Noodles, Instant Noodles",
+      "brand": "Maggi Veggie Masala",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "FY521F7BQW",
+          "skuId": "V92CIY9JPS",
+          "quantityDescription": "290 g x 2",
+          "displayName": "Maggi Nutri-Licious Masala Veg Atta Noodles, Instant Noodles",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 232,
+            "offerPrice": 214,
+            "unitLevelPrice": "36.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/19/f65d001b-c3c4-4a7d-b5e6-04237ac0d72f_1_776aeab4-30c3-4234-8a9f-025ec14e6e33.png",
+          "rating": {
+            "value": "4.6",
+            "count": "21k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "8473WCE552",
+          "skuId": "0XFZPTL8GR",
+          "quantityDescription": "290 g",
+          "displayName": "Maggi Nutri-Licious Masala Veg Atta Noodles, Instant Noodles",
+          "brandName": "Maggi Veggie Masala",
+          "price": {
+            "mrp": 116,
+            "offerPrice": 107,
+            "unitLevelPrice": "36.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/b27c6d2b-73f6-4f7d-a10b-59572adb7dba_1665_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "21k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "RBF5A33DES",
+      "parentProductId": "186143MFY8",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Maggi Pazzta Instant Pasta Cheesy Tomato Twist",
+      "brand": "Maggi",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "45M9L75FZH",
+          "skuId": "16B9P5YG5J",
+          "quantityDescription": "68.5 g x 2",
+          "displayName": "Maggi Pazzta Instant Pasta Cheesy Tomato Twist",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 70,
+            "unitLevelPrice": "51.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/28/ac7c6d88-31c1-447e-8880-d3e38483e8e9_36313_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "12k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "HFSB6D1QSA",
+          "skuId": "8O01ZU052H",
+          "quantityDescription": "68.5 g x 3",
+          "displayName": "Maggi Pazzta Instant Pasta Cheesy Tomato Twist",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 105,
+            "offerPrice": 105,
+            "unitLevelPrice": "51.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/28/ac7c6d88-31c1-447e-8880-d3e38483e8e9_36313_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "12k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "CAFKMNWGY0",
+          "skuId": "8ZVJSW95Q3",
+          "quantityDescription": "68.5 g x 4",
+          "displayName": "Maggi Pazzta Instant Pasta Cheesy Tomato Twist",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 140,
+            "offerPrice": 140,
+            "unitLevelPrice": "51.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/28/ac7c6d88-31c1-447e-8880-d3e38483e8e9_36313_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "12k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "45ZX643MCN",
+          "skuId": "SQTRCUBNNY",
+          "quantityDescription": "68.5 g",
+          "displayName": "Maggi Pazzta Instant Pasta Cheesy Tomato Twist",
+          "brandName": "Maggi Pazzta",
+          "price": {
+            "mrp": 35,
+            "offerPrice": 35,
+            "unitLevelPrice": "51.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/d8bdbbf1-c597-4947-af73-60e08d5366b0_36313_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "12k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "42JOOPXN4A",
+      "parentProductId": "V8V28K10SQ",
+      "isPromoted": false
+    }
+  ]
+}

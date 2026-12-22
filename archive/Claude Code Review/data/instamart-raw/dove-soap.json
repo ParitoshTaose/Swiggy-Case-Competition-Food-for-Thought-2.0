@@ -1,0 +1,1368 @@
+{
+  "query": "dove soap",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "Dove Cream Beauty Bathing Bar",
+      "brand": "Dove",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "301Y3POLCZ",
+          "skuId": "BYWDYMM46C",
+          "quantityDescription": "100 g",
+          "displayName": "Dove Cream Beauty Bathing Bar",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 65,
+            "offerPrice": 59,
+            "unitLevelPrice": "59/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/10/b437bc86-9f28-4d97-b443-b7bf6a4a8045_79049_b5073595-7cc0-479e-b3a8-546a0e867fb3.png",
+          "rating": {
+            "value": "4.6",
+            "count": "5.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "ZWIKJLG7Q4",
+      "parentProductId": "7N9O93QFCF",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Dove Serum Bar Hydration Boost with Hyaluronic Acid, 125gx3, 375g",
+      "brand": "Dove",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "MVKIVQX470",
+          "skuId": "RDYNIKOS4A",
+          "quantityDescription": "375 g",
+          "displayName": "Dove Serum Bar Hydration Boost with Hyaluronic Acid, 125gx3, 375g",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 345,
+            "offerPrice": 328,
+            "unitLevelPrice": "87.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/5/c03a13ad-6471-4c43-8407-5ad1f7107c3c_MVKIVQX470_e80eb33d-4d84-4c21-a907-ecbc90e65215.png",
+          "rating": {
+            "value": "4.6",
+            "count": "144"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "GR7CCHUD3V",
+      "parentProductId": "PJPXDWGW32",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Dove Cream Beauty Bathing Bar B4G1 Free",
+      "brand": "Dove",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "19ZW8M4MG3",
+          "skuId": "ZS6KCBVOUC",
+          "quantityDescription": "625 g",
+          "displayName": "Dove Cream Beauty Bathing Bar B4G1 Free",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 519,
+            "offerPrice": 331,
+            "unitLevelPrice": "53/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/10/85f0e6d3-e5db-4a3d-9c60-2f889dc30fe7_19ZW8M4MG3_387fe530-e570-48b9-9a55-cf8defeaafbb.png",
+          "rating": {
+            "value": "4.7",
+            "count": "1.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "BXEMJ0OC3N",
+      "parentProductId": "Q18UU46NIS",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Dove Sandalwood Bar for Glowing Skin with Natural Origin Sandalwood & Saffron Extracts PO3",
+      "brand": "Dove",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "UW1LYL0S25",
+          "skuId": "3P5FJLJ5A8",
+          "quantityDescription": "375 g",
+          "displayName": "Dove Sandalwood Bar for Glowing Skin with Natural Origin Sandalwood & Saffron Extracts PO3",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 330,
+            "offerPrice": 241,
+            "unitLevelPrice": "64.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/6/26/5982e850-a4f6-4359-8ed8-8a97d18f51d2_780515_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "PCRFBFKPKN",
+      "parentProductId": "X6CRRS88L1",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Dove Rosa Beauty Bathing Bar",
+      "brand": "Dove",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "32FI4VM76S",
+          "skuId": "P7B5ACIHMZ",
+          "quantityDescription": "100 g",
+          "displayName": "Dove Rosa Beauty Bathing Bar",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 70,
+            "unitLevelPrice": "70/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/17/b1c5d1a6-f5e7-456c-bfb7-83f968955b67_6899_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "4.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "MMOREJT8J6",
+      "parentProductId": "8ENPS83SMM",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Nat Habit Cold Processed Lavender Moisturising Soap",
+      "brand": "Nat Habit",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "L6ICVP8JCR",
+          "skuId": "R2QWWWU8TM",
+          "quantityDescription": "225 g",
+          "displayName": "Nat Habit Cold Processed Lavender Moisturising Soap",
+          "brandName": "Nat Habit",
+          "price": {
+            "mrp": 270,
+            "offerPrice": 197,
+            "unitLevelPrice": "87.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/7/90f06685-d832-4e94-a89c-fd250277e958_766049_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "371"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "XHTR0XF1RF",
+      "parentProductId": "ICCWSEOWSD",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Dove Cream Beauty Bar",
+      "brand": "Dove",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "3MI4XBZEKT",
+          "skuId": "TS7FN28HDA",
+          "quantityDescription": "375 g",
+          "displayName": "Dove Cream Beauty Bar",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 272,
+            "offerPrice": 220,
+            "unitLevelPrice": "58.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/10/b3c5d0b2-ae68-4090-8ea4-6d4fa6d90927_47_821b42f1-39f9-4065-b5d5-2d4a0eea6eb3.png",
+          "rating": {
+            "value": "4.6",
+            "count": "5.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "GUVE8BWBA4",
+      "parentProductId": "ZR24WBFWR2",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Nat Habit Tomato Basil Soap With Aha Bha For Brightening",
+      "brand": "Nat Habit",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "SAD7QBQ11C",
+          "skuId": "FX30HKU413",
+          "quantityDescription": "125 g",
+          "displayName": "Nat Habit Tomato Basil Soap With Aha Bha For Brightening",
+          "brandName": "Nat Habit",
+          "price": {
+            "mrp": 145,
+            "offerPrice": 129,
+            "unitLevelPrice": "103.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/9/7e04db85-13a2-4d08-837c-87e9749dfa2d_87397_1_95fc76c7-93f7-4629-8ba2-39eca02db5e8.png",
+          "rating": {
+            "value": "4.5",
+            "count": "65"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "YIBXTXON6H",
+      "parentProductId": "CFWOQTT97N",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Dove Serum Bar Hydration Boost with Hyaluronic Acid, 125g",
+      "brand": "Dove",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "FL61Y7B9XG",
+          "skuId": "YB9LI81540",
+          "quantityDescription": "125 g",
+          "displayName": "Dove Serum Bar Hydration Boost with Hyaluronic Acid, 125g",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 115,
+            "offerPrice": 103,
+            "unitLevelPrice": "82.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/5/decdba81-4293-4458-8d21-0f3096ab2431_832539_74085828-e6c4-4667-a561-e1af99b8fab3.png",
+          "rating": {
+            "value": "4.3",
+            "count": "567"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "77A9EBX1O3",
+      "parentProductId": "PJPXDWGW32",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Dove Serum Bar with Sandalwood Oil",
+      "brand": "Dove",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "QGSU9IXE7A",
+          "skuId": "B2RQMUMBT7",
+          "quantityDescription": "125 g",
+          "displayName": "Dove Serum Bar with Sandalwood Oil",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 110,
+            "offerPrice": 110,
+            "unitLevelPrice": "88/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/30/431fc14a-49aa-46cf-81ad-dfc859e581e3_NPI-171029_1_20260930_084912.png",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "NAJYK64MGV",
+      "parentProductId": "9OYQ95DM3N",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Dove Cream Beauty Bathing Bar And Ponds Bright Beauty Facewash",
+      "brand": "Dove",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "PZVBDBV1FP",
+          "skuId": "W00WYGOYRT",
+          "quantityDescription": "1 combo",
+          "displayName": "Dove Cream Beauty Bathing Bar And Ponds Bright Beauty Facewash",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 908,
+            "offerPrice": 622
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/219d5b199a3199e44d0ec4b5ab42bb4a",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "Y4FFYZ7G0H",
+      "parentProductId": "1CV151BW1Q",
+      "isPromoted": false
+    }
+  ],
+  "similarProducts": [
+    {
+      "displayName": "Dove Energising Body Wash With Lemon Scent And Vitamin C",
+      "brand": "Dove",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "HBB0ODFV12",
+          "skuId": "BI1SK70Q6R",
+          "quantityDescription": "825 ml",
+          "displayName": "Dove Energising Body Wash With Lemon Scent And Vitamin C",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 600,
+            "offerPrice": 360,
+            "unitLevelPrice": "43.6/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/9/1/55959d9d-626c-44cd-8582-f77d21f2b70c_35148_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "206"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "ZX9X24VK49",
+      "parentProductId": "AYN7TW9H5U",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Mysore Sandal Soap",
+      "brand": "Mysore Sandal",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "8ZC4Z0SXF9",
+          "skuId": "P7XQF7OHW7",
+          "quantityDescription": "75 g",
+          "displayName": "Mysore Sandal Soap",
+          "brandName": "Mysore Sandal",
+          "price": {
+            "mrp": 42,
+            "offerPrice": 42,
+            "unitLevelPrice": "56/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/ccd6b458-f523-411f-ba8e-9532c569eec4_8ZC4Z0SXF9_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "44.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "NEU72H8Q4L",
+      "parentProductId": "W220RU225W",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Dove Deeply Nourishing Body Wash",
+      "brand": "Dove",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "G4I1LOC13Y",
+          "skuId": "9RFR4UGDYV",
+          "quantityDescription": "825 ml",
+          "displayName": "Dove Deeply Nourishing Body Wash",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 610,
+            "offerPrice": 326,
+            "unitLevelPrice": "39.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/12/9cc42460-6d85-49bb-8b4c-15a78dabc2d5_G4I1LOC13Y_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "5.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 12,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "T6GBS9W4SQ",
+      "parentProductId": "5UGQ61XAXQ",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Dove Deeply Nourishing Body Wash Bottle",
+      "brand": "Dove",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "JKF6ZJKP8V",
+          "skuId": "FCM87MNDZP",
+          "quantityDescription": "300 ml",
+          "displayName": "Dove Deeply Nourishing Body Wash Bottle",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 205,
+            "offerPrice": 178,
+            "unitLevelPrice": "59.3/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/4dffb875-c8b3-4cb7-aa86-6d036bcb6a42_JKF6ZJKP8V_MN_11022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "5.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "JSLSMOY0ZO",
+      "parentProductId": "MCRDA80GR3",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Pears Moisturising Bathing Bar Soap with Glycerine Pure & Gentle - For Golden Glow",
+      "brand": "Pears",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "Y3Y1U9KB4V",
+          "skuId": "TAZM1PZOB3",
+          "quantityDescription": "625 g",
+          "displayName": "Pears Moisturising Bathing Bar Soap with Glycerine Pure & Gentle - For Golden Glow",
+          "brandName": "Pears",
+          "price": {
+            "mrp": 401,
+            "offerPrice": 265,
+            "unitLevelPrice": "42.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/4/5abdcd26-657a-414d-be4b-7c17b7a8553a_16984_1.png",
+          "rating": {
+            "value": "4.7",
+            "count": "3.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "A6GPK013L9",
+      "parentProductId": "0EYYQATS1L",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Parachute Pure Coconut Oil",
+      "brand": "Parachute",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "B7SBVPX9B3",
+          "skuId": "1W3MPG5Q4D",
+          "quantityDescription": "100 ml",
+          "displayName": "Parachute Pure Coconut Oil",
+          "brandName": "Parachute",
+          "price": {
+            "mrp": 65,
+            "offerPrice": 58,
+            "unitLevelPrice": "0.6/ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/4f6ac3bc-bac0-4670-bdbd-164143431b5d_B7SBVPX9B3_MN_11022026.png",
+          "rating": {
+            "value": "4.4",
+            "count": "24.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "1283HKNFGM",
+      "parentProductId": "W9ZB61S3VF",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Pears Pure & Gentle Bathing Bar Pack of 4 X 75g",
+      "brand": "Pears",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "GNGCL8V8QY",
+          "skuId": "3LZFR44I0W",
+          "quantityDescription": "300 g",
+          "displayName": "Pears Pure & Gentle Bathing Bar Pack of 4 X 75g",
+          "brandName": "Pears",
+          "price": {
+            "mrp": 164,
+            "offerPrice": 139,
+            "unitLevelPrice": "46.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/3/60e63024-3169-49f9-ac74-0365a4dd647e_1_4db81117-39a0-4ae6-a2fb-74124b648f19.png",
+          "rating": {
+            "value": "4.6",
+            "count": "9.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "I3C58EIK99",
+      "parentProductId": "WSK6X5SBY1",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Fiama Skin Barrier Strengthening Moisturizing Soap Bar Japanese Hokkaido Milk &Acai Berry",
+      "brand": "Fiama",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "2GDQJ6WK5E",
+          "skuId": "7N4UFDLSAC",
+          "quantityDescription": "125 g",
+          "displayName": "Fiama Skin Barrier Strengthening Moisturizing Soap Bar Japanese Hokkaido Milk &Acai Berry",
+          "brandName": "Fiama",
+          "price": {
+            "mrp": 85,
+            "offerPrice": 72,
+            "unitLevelPrice": "57.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/16/763e5e42-1f18-411b-a61e-3fb19c872524_846799_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "4.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "Y9AFYHCGYH",
+      "parentProductId": "HP2G94WVZN",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Dove 3% Brightening Serum + Vitamin C Glow Recharge Serum",
+      "brand": "Dove",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "CRDOZDV9J2",
+          "skuId": "OY8DQ12FV3",
+          "quantityDescription": "300 ml",
+          "displayName": "Dove 3% Brightening Serum + Vitamin C Glow Recharge Serum",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 399,
+            "offerPrice": 284,
+            "unitLevelPrice": "94.7/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/15/c636542b-a835-4204-a8d5-7f1f6443efcf_852838_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "1.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "MOQZM7I10P",
+      "parentProductId": "3RT052YWKT",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        }
+      ]
+    },
+    {
+      "displayName": "Pears Natural Pomegranate Brightening Bathing Soap Bar",
+      "brand": "Pears",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ZYMS5UA61W",
+          "skuId": "WRUULX8S29",
+          "quantityDescription": "500 g",
+          "displayName": "Pears Natural Pomegranate Brightening Bathing Soap Bar",
+          "brandName": "Pears",
+          "price": {
+            "mrp": 360,
+            "offerPrice": 320,
+            "unitLevelPrice": "64/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/8/e5d9bc3c-8a82-47e7-8f24-d511c0e8d8aa_17578_1_MN_27cc890d-2ad0-4491-966a-d9bc078fb56a.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "PV0QM419RC",
+      "parentProductId": "EJ4O4WU170",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Medimix Ayurvedic Classic 18 Herbs Soap, (4 + 1 Offer Pack)",
+      "brand": "Medimix Ayurvedic",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "HDKLGW6MTB",
+          "skuId": "7XTKBMNTAM",
+          "quantityDescription": "625 g",
+          "displayName": "Medimix Ayurvedic Classic 18 Herbs Soap, (4 + 1 Offer Pack)",
+          "brandName": "Medimix Ayurvedic",
+          "price": {
+            "mrp": 220,
+            "offerPrice": 209,
+            "unitLevelPrice": "33.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/f54eed6e-83aa-43bb-9425-d7ac775bf716_HDKLGW6MTB_MN_11022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "NFQKMQRZB3",
+      "parentProductId": "NFUYBFO98X",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+      "brand": "Dettol",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "UIX6DNQ6A1",
+          "skuId": "8198CBX9Z4",
+          "quantityDescription": "625 g",
+          "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+          "brandName": "Dettol",
+          "price": {
+            "mrp": 312,
+            "offerPrice": 289,
+            "unitLevelPrice": "46.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/bae41491-a856-4d42-b200-823b7155cabe_UIX6DNQ6A1_MN_11022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "1.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "SCDHACRKP7",
+      "parentProductId": "Q8OXHERZ79",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Medimix Classic Ayurvedic Soap | 18 Herbs",
+      "brand": "Medimix Ayurvedic",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "AH3F84FG9V",
+          "skuId": "945ZYQSN3Y",
+          "quantityDescription": "125 g x 3",
+          "displayName": "Medimix Classic Ayurvedic Soap | 18 Herbs",
+          "brandName": "Medimix Ayurvedic",
+          "price": {
+            "mrp": 165,
+            "offerPrice": 156,
+            "unitLevelPrice": "41.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/17/6aaae02b-bff1-4903-97b0-ae1df6ccd39f_570_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "A5UIRHOBWR",
+          "skuId": "03J0TWTSP1",
+          "quantityDescription": "125 g x 2",
+          "displayName": "Medimix Classic Ayurvedic Soap | 18 Herbs",
+          "brandName": "Medimix Ayurvedic",
+          "price": {
+            "mrp": 110,
+            "offerPrice": 104,
+            "unitLevelPrice": "41.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/17/6aaae02b-bff1-4903-97b0-ae1df6ccd39f_570_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "RT1Y4YVXKM",
+          "skuId": "W3A18A5Q5V",
+          "quantityDescription": "125 g",
+          "displayName": "Medimix Classic Ayurvedic Soap | 18 Herbs",
+          "brandName": "Medimix Ayurvedic",
+          "price": {
+            "mrp": 55,
+            "offerPrice": 52,
+            "unitLevelPrice": "41.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/17/6aaae02b-bff1-4903-97b0-ae1df6ccd39f_570_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "VMWKZRWTP9",
+      "parentProductId": "0GQFLBQI5Z",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Mysore Sandal Soap",
+      "brand": "Mysore Sandal",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "Y2JPDUR12M",
+          "skuId": "VDQ8O8UFPY",
+          "quantityDescription": "450 g",
+          "displayName": "Mysore Sandal Soap",
+          "brandName": "Mysore Sandal",
+          "price": {
+            "mrp": 245,
+            "offerPrice": 245,
+            "unitLevelPrice": "54.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/wsil6whaqng7phps6cfw",
+          "rating": {
+            "value": "4.6",
+            "count": "22.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "FH57NUXJCA",
+      "parentProductId": "W220RU225W",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Godrej No.1 Kesar and Milk Cream Bathing Soap, with Natural Ingredients (4+1 Free)",
+      "brand": "Godrej No.1",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "LJ389Z4AGA",
+          "skuId": "ZCXXDSW6PK",
+          "quantityDescription": "500 g",
+          "displayName": "Godrej No.1 Kesar and Milk Cream Bathing Soap, with Natural Ingredients (4+1 Free)",
+          "brandName": "Godrej No.1",
+          "price": {
+            "mrp": 130,
+            "offerPrice": 130,
+            "unitLevelPrice": "26/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/15/2a5de63e-1654-45c7-90a7-c42a19eedfa0_I6VLKNUJNG_1_AL1_0ff342a8-4994-453a-b09b-95574acd1f65.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "3.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "I6VLKNUJNG",
+          "skuId": "3338M5ZYIZ",
+          "quantityDescription": "500 g x 5",
+          "displayName": "Godrej No.1 Kesar and Milk Cream Bathing Soap, with Natural Ingredients (4+1 Free)",
+          "brandName": "Godrej No.1",
+          "price": {
+            "mrp": 650,
+            "offerPrice": 650,
+            "unitLevelPrice": "26/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/15/2a5de63e-1654-45c7-90a7-c42a19eedfa0_I6VLKNUJNG_1_AL1_0ff342a8-4994-453a-b09b-95574acd1f65.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "3.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "01T9HCNKOH",
+      "parentProductId": "B05WI60AQG",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Mysore Sandal Soap",
+      "brand": "Mysore Sandal",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "LYEJKHA2LD",
+          "skuId": "UUW0DC7OS9",
+          "quantityDescription": "125 g",
+          "displayName": "Mysore Sandal Soap",
+          "brandName": "Mysore Sandal",
+          "price": {
+            "mrp": 69,
+            "offerPrice": 69,
+            "unitLevelPrice": "55.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/5c0d5cc2-7cb2-4def-b61a-94a1086e0af4_LYEJKHA2LD_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "11.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "EZJMAQCSRW",
+      "parentProductId": "W220RU225W",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Fiama Bathing Bar Mega Celebration Pack |Unique Soaps For Hydrated Skin|With 30% Body Serum",
+      "brand": "Fiama",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "AN028SYSOQ",
+          "skuId": "R27CIGZ7M9",
+          "quantityDescription": "1 pack",
+          "displayName": "Fiama Bathing Bar Mega Celebration Pack |Unique Soaps For Hydrated Skin|With 30% Body Serum",
+          "brandName": "Fiama",
+          "price": {
+            "mrp": 640,
+            "offerPrice": 416
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/16/1736aecd-6e3e-4151-9ba4-eba5cf0b074c_66551_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "SG3BLUUMV1",
+      "parentProductId": "5B35SFX6GD",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Dove Dandruff Care Shampoo 180ml & Dove Intense Repair Conditioner 175ml",
+      "brand": "Dove",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "DWK2645VDE",
+          "skuId": "C2FB6OGK14",
+          "quantityDescription": "1 combo",
+          "displayName": "Dove Dandruff Care Shampoo 180ml & Dove Intense Repair Conditioner 175ml",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 502,
+            "offerPrice": 364
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/16/f59d336a-cc2f-4e37-b836-40011af3a4b6_DWK2645VDE.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "DB89I8IMG6",
+          "skuId": "FJQBJ8IFZI",
+          "quantityDescription": "180 ml",
+          "displayName": "Dove Dandruff Care Shampoo 180ml & Dove Intense Repair Conditioner 175ml",
+          "brandName": "Dove",
+          "price": {
+            "mrp": 189,
+            "offerPrice": 170,
+            "unitLevelPrice": "94.4/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/5649e711-f063-4892-ab76-9a53f637a3d7_DB89I8IMG6_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "DYYFVN5IS2",
+      "parentProductId": "S9DHUJL7GL",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Dettol Skincare Moisturizing Beauty Bathing Soap",
+      "brand": "Dettol",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "HM3ZIWNSO9",
+          "skuId": "RGQI4Z9NMI",
+          "quantityDescription": "400 g",
+          "displayName": "Dettol Skincare Moisturizing Beauty Bathing Soap",
+          "brandName": "Dettol",
+          "price": {
+            "mrp": 156,
+            "offerPrice": 145,
+            "unitLevelPrice": "36.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/afcc76b8-42f1-44ee-bdcf-3b7a289382b2_HM3ZIWNSO9_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "VYVTRPBVF5",
+      "parentProductId": "FHKBQNUEHI",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Pears Pure & Gentle Bathing Bar",
+      "brand": "Pears",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "F25PGDV8XV",
+          "skuId": "H9CTR1F2SY",
+          "quantityDescription": "375 g",
+          "displayName": "Pears Pure & Gentle Bathing Bar",
+          "brandName": "Pears",
+          "price": {
+            "mrp": 203,
+            "offerPrice": 180,
+            "unitLevelPrice": "48/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/9/718ee016-4102-4096-9d58-19eac3b787b8_3509_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "4.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "P8M0YVD5HH",
+      "parentProductId": "TX0D3GCZVB",
+      "isPromoted": false
+    }
+  ]
+}

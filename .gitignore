@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+Icon?
+._*
+
+# Editors and local tools
+.vscode/
+.idea/
+*.swp
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Private data and secrets: never publish
+.env
+.env*
+*.env
+token*.json
+swiggy-mcp/data/addresses.json

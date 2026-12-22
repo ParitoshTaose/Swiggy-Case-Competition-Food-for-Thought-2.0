@@ -1,0 +1,5817 @@
+{
+  "auditType": "instamart_single_campus_point_in_time_audit",
+  "location": "Vile Parle West / NMIMS Mumbai area (19.1035, 72.8371)",
+  "startedAt": "2026-12-20T15:50:51.723919+05:30",
+  "finishedAt": "2026-12-20T15:55:52.792990+05:30",
+  "queryCount": 14,
+  "queries": [
+    {
+      "category": "Instant Noodles",
+      "query": "maggi",
+      "timestamp": "2026-12-20T15:50:53.305713+05:30",
+      "productCount": 20,
+      "error": null,
+      "products": [
+        {
+          "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+          "brand": "Maggi",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+              "brandName": "Maggi",
+              "quantityDescription": "420 g x 2",
+              "mrp": 180,
+              "offerPrice": 156,
+              "unitLevelPrice": "18.6/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            },
+            {
+              "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+              "brandName": "Maggi",
+              "quantityDescription": "420 g",
+              "mrp": 90,
+              "offerPrice": 79,
+              "unitLevelPrice": "18.8/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Maggi Nutri-Licious Masala Veg Atta Noodles, Instant Noodles",
+          "brand": "Maggi Veggie Masala",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Maggi Nutri-Licious Masala Veg Atta Noodles, Instant Noodles",
+              "brandName": "Maggi",
+              "quantityDescription": "290 g x 2",
+              "mrp": 232,
+              "offerPrice": 214,
+              "unitLevelPrice": "36.9/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            },
+            {
+              "displayName": "Maggi Nutri-Licious Masala Veg Atta Noodles, Instant Noodles",
+              "brandName": "Maggi Veggie Masala",
+              "quantityDescription": "290 g",
+              "mrp": 116,
+              "offerPrice": 107,
+              "unitLevelPrice": "36.9/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+          "brand": "Maggi",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+              "brandName": "Maggi",
+              "quantityDescription": "280 g x 4",
+              "mrp": 240,
+              "offerPrice": 240,
+              "unitLevelPrice": "21.4/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+              "brandName": "Maggi",
+              "quantityDescription": "280 g x 2",
+              "mrp": 120,
+              "offerPrice": 120,
+              "unitLevelPrice": "21.4/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            },
+            {
+              "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+              "brandName": "Maggi",
+              "quantityDescription": "280 g",
+              "mrp": 60,
+              "offerPrice": 60,
+              "unitLevelPrice": "21.4/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Maggi Spicy 2-Minute Spicy Garlic Noodles",
+          "brand": "Maggi Spicy",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Maggi Spicy 2-Minute Spicy Garlic Noodles",
+              "brandName": "Maggi Spicy",
+              "quantityDescription": "248 g",
+              "mrp": 100,
+              "offerPrice": 85,
+              "unitLevelPrice": "34.3/100 g",
+              "inStock": true,
+              "maxQuantity": 5,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "MAGGI Double Masala Noodles",
+          "brand": "Maggi",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "MAGGI Double Masala Noodles",
+              "brandName": "Maggi",
+              "quantityDescription": "95 g x 6",
+              "mrp": 120,
+              "offerPrice": 120,
+              "unitLevelPrice": "21.1/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "MAGGI Double Masala Noodles",
+              "brandName": "Maggi",
+              "quantityDescription": "95 g x 4",
+              "mrp": 80,
+              "offerPrice": 75,
+              "unitLevelPrice": "19.7/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "MAGGI Double Masala Noodles",
+              "brandName": "Maggi",
+              "quantityDescription": "95 g x 3",
+              "mrp": 60,
+              "offerPrice": 58,
+              "unitLevelPrice": "20.4/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            },
+            {
+              "displayName": "MAGGI Double Masala Noodles",
+              "brandName": "Maggi",
+              "quantityDescription": "95 g x 2",
+              "mrp": 40,
+              "offerPrice": 40,
+              "unitLevelPrice": "21.1/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            },
+            {
+              "displayName": "MAGGI Double Masala Noodles",
+              "brandName": "Maggi",
+              "quantityDescription": "95 g",
+              "mrp": 20,
+              "offerPrice": 20,
+              "unitLevelPrice": "21.1/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Yippee Magic Masala Noodles- 4 in 1",
+          "brand": "Yippee",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Yippee Magic Masala Noodles- 4 in 1",
+              "brandName": "Yippee",
+              "quantityDescription": "272 g",
+              "mrp": 60,
+              "offerPrice": 48,
+              "unitLevelPrice": "17.6/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Maggi Spicy Garlic Noodles, Instant & Easy Snack",
+          "brand": "Maggi",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Maggi Spicy Garlic Noodles, Instant & Easy Snack",
+              "brandName": "Maggi",
+              "quantityDescription": "62 g",
+              "mrp": 25,
+              "offerPrice": 24,
+              "unitLevelPrice": "38.7/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+          "brand": "Maggi",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+              "brandName": "Maggi",
+              "quantityDescription": "420 g x 2",
+              "mrp": 180,
+              "offerPrice": 156,
+              "unitLevelPrice": "18.6/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            },
+            {
+              "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+              "brandName": "Maggi",
+              "quantityDescription": "420 g",
+              "mrp": 90,
+              "offerPrice": 79,
+              "unitLevelPrice": "18.8/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Maggi 2-Minute Instant Noodles, Made With Quality Spices",
+          "brand": "Maggi",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Maggi 2-Minute Instant Noodles, Made With Quality Spices",
+              "brandName": "Maggi",
+              "quantityDescription": "560 g x 2",
+              "mrp": 240,
+              "offerPrice": 216,
+              "unitLevelPrice": "19.3/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Maggi 2-Minute Instant Noodles, Made With Quality Spices",
+              "brandName": "Maggi Special",
+              "quantityDescription": "560 g",
+              "mrp": 120,
+              "offerPrice": 108,
+              "unitLevelPrice": "19.3/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "YiPPee! Pan Asian Noodles Yaki Udon",
+          "brand": "Yippee",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "YiPPee! Pan Asian Noodles Yaki Udon",
+              "brandName": "Yippee",
+              "quantityDescription": "73 g",
+              "mrp": 60,
+              "offerPrice": 29,
+              "unitLevelPrice": "39.7/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Maggi Pazzta Instant Pasta Cheese Macaroni",
+          "brand": "Maggi",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Maggi Pazzta Instant Pasta Cheese Macaroni",
+              "brandName": "Maggi",
+              "quantityDescription": "75 g x 4",
+              "mrp": 140,
+              "offerPrice": 140,
+              "unitLevelPrice": "46.7/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Maggi Pazzta Instant Pasta Cheese Macaroni",
+              "brandName": "Maggi",
+              "quantityDescription": "75 g x 2",
+              "mrp": 70,
+              "offerPrice": 70,
+              "unitLevelPrice": "46.7/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Maggi Pazzta Instant Pasta Cheese Macaroni",
+              "brandName": "Maggi Pazzta",
+              "quantityDescription": "75 g",
+              "mrp": 35,
+              "offerPrice": 35,
+              "unitLevelPrice": "46.7/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "WickedGud Whole Wheat Masala Noodles (Pack of 4) | No Maida | No Palm Oil | Source of Protein",
+          "brand": "WickedGud",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "WickedGud Whole Wheat Masala Noodles (Pack of 4) | No Maida | No Palm Oil | Source of Protein",
+              "brandName": "WickedGud",
+              "quantityDescription": "240 g",
+              "mrp": 120,
+              "offerPrice": 56,
+              "unitLevelPrice": "23.3/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Maggi Spicy Green Chilli Noodles, Spicy Green Chilli Flavour, Instant & Easy Snack",
+          "brand": "Maggi",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Maggi Spicy Green Chilli Noodles, Spicy Green Chilli Flavour, Instant & Easy Snack",
+              "brandName": "Maggi",
+              "quantityDescription": "62 g",
+              "mrp": 25,
+              "offerPrice": 25,
+              "unitLevelPrice": "40.3/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "WickedGud Masala Noodles",
+          "brand": "WickedGud",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "WickedGud Masala Noodles",
+              "brandName": "WickedGud",
+              "quantityDescription": "69 g",
+              "mrp": 60,
+              "offerPrice": 22,
+              "unitLevelPrice": "31.9/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "YiPPee! Tom Yum Tangy Thai Style Flat Noodles",
+          "brand": "Yippee",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "YiPPee! Tom Yum Tangy Thai Style Flat Noodles",
+              "brandName": "Yippee",
+              "quantityDescription": "73 g x 3",
+              "mrp": 180,
+              "offerPrice": 87,
+              "unitLevelPrice": "39.7/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "YiPPee! Tom Yum Tangy Thai Style Flat Noodles",
+              "brandName": "Yippee",
+              "quantityDescription": "73 g x 2",
+              "mrp": 120,
+              "offerPrice": 58,
+              "unitLevelPrice": "39.7/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            },
+            {
+              "displayName": "YiPPee! Tom Yum Tangy Thai Style Flat Noodles",
+              "brandName": "Yippee",
+              "quantityDescription": "73 g",
+              "mrp": 60,
+              "offerPrice": 29,
+              "unitLevelPrice": "39.7/100 g",
+              "inStock": true,
+              "maxQuantity": 5,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Wickedgud Instant Masala Cup Noodles",
+          "brand": "WickedGud",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Wickedgud Instant Masala Cup Noodles",
+              "brandName": "WickedGud",
+              "quantityDescription": "67 g",
+              "mrp": 60,
+              "offerPrice": 28,
+              "unitLevelPrice": "41.8/100 g",
+              "inStock": true,
+              "maxQuantity": 4,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Maggi Pazzta Instant Pasta Masala Penne",
+          "brand": "Maggi",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Maggi Pazzta Instant Pasta Masala Penne",
+              "brandName": "Maggi",
+              "quantityDescription": "69.5 g x 2",
+              "mrp": 70,
+              "offerPrice": 70,
+              "unitLevelPrice": "50.4/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Maggi Pazzta Instant Pasta Masala Penne",
+              "brandName": "Maggi",
+              "quantityDescription": "69.5 g x 4",
+              "mrp": 140,
+              "offerPrice": 140,
+              "unitLevelPrice": "50.4/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Maggi Pazzta Instant Pasta Masala Penne",
+              "brandName": "Maggi Pazzta",
+              "quantityDescription": "69.5 g",
+              "mrp": 35,
+              "offerPrice": 35,
+              "unitLevelPrice": "50.4/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Yu Zero Maida Fusilli Pasta Durum Wheat",
+          "brand": "Yu",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Yu Zero Maida Fusilli Pasta Durum Wheat",
+              "brandName": "Yu",
+              "quantityDescription": "400 g",
+              "mrp": 140,
+              "offerPrice": 56,
+              "unitLevelPrice": "14/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Maggi Pazzta Instant Pasta Cheesy Tomato Twist",
+          "brand": "Maggi",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Maggi Pazzta Instant Pasta Cheesy Tomato Twist",
+              "brandName": "Maggi",
+              "quantityDescription": "68.5 g x 2",
+              "mrp": 70,
+              "offerPrice": 70,
+              "unitLevelPrice": "51.1/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Maggi Pazzta Instant Pasta Cheesy Tomato Twist",
+              "brandName": "Maggi",
+              "quantityDescription": "68.5 g x 3",
+              "mrp": 105,
+              "offerPrice": 105,
+              "unitLevelPrice": "51.1/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Maggi Pazzta Instant Pasta Cheesy Tomato Twist",
+              "brandName": "Maggi",
+              "quantityDescription": "68.5 g x 4",
+              "mrp": 140,
+              "offerPrice": 140,
+              "unitLevelPrice": "51.1/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Maggi Pazzta Instant Pasta Cheesy Tomato Twist",
+              "brandName": "Maggi Pazzta",
+              "quantityDescription": "68.5 g",
+              "mrp": 35,
+              "offerPrice": 35,
+              "unitLevelPrice": "51.1/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Yu Chilli Cheese - Korean Ramen Noodles",
+          "brand": "Yu",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Yu Chilli Cheese - Korean Ramen Noodles",
+              "brandName": "Yu",
+              "quantityDescription": "100 g x 3",
+              "mrp": 207,
+              "offerPrice": 162,
+              "unitLevelPrice": "54/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Yu Chilli Cheese - Korean Ramen Noodles",
+              "brandName": "Yu",
+              "quantityDescription": "100 g x 2",
+              "mrp": 138,
+              "offerPrice": 108,
+              "unitLevelPrice": "54/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Yu Chilli Cheese - Korean Ramen Noodles",
+              "brandName": "Yu",
+              "quantityDescription": "100 g",
+              "mrp": 69,
+              "offerPrice": 54,
+              "unitLevelPrice": "54/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Instant Noodles",
+      "query": "yippee noodles",
+      "timestamp": "2026-12-20T15:50:55.454370+05:30",
+      "productCount": 19,
+      "error": null,
+      "products": [
+        {
+          "displayName": "Yippee Magic Masala Noodles- 4 in 1",
+          "brand": "Yippee",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Yippee Magic Masala Noodles- 4 in 1",
+              "brandName": "Yippee",
+              "quantityDescription": "272 g",
+              "mrp": 60,
+              "offerPrice": 48,
+              "unitLevelPrice": "17.6/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Yippee Power Up Atta Noodles- 4 in 1",
+          "brand": "Yippee",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Yippee Power Up Atta Noodles- 4 in 1",
+              "brandName": "Yippee",
+              "quantityDescription": "280 g x 2",
+              "mrp": 232,
+              "offerPrice": 196,
+              "unitLevelPrice": "35/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Yippee Power Up Atta Noodles- 4 in 1",
+              "brandName": "Yippee",
+              "quantityDescription": "280 g",
+              "mrp": 116,
+              "offerPrice": 98,
+              "unitLevelPrice": "35/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Yippee Magic Masala Noodles- 12 in 1",
+          "brand": "Yippee",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Yippee Magic Masala Noodles- 12 in 1",
+              "brandName": "Yippee",
+              "quantityDescription": "840 g x 2",
+              "mrp": 360,
+              "offerPrice": 270,
+              "unitLevelPrice": "16.1/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            },
+            {
+              "displayName": "Yippee Magic Masala Noodles- 12 in 1",
+              "brandName": "Yippee",
+              "quantityDescription": "840 g",
+              "mrp": 180,
+              "offerPrice": 135,
+              "unitLevelPrice": "16.1/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Sunfeast Yippee Magic Masala Instant Noodles",
+          "brand": "Yippee",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Sunfeast Yippee Magic Masala Instant Noodles",
+              "brandName": "Yippee",
+              "quantityDescription": "70 g",
+              "mrp": 15,
+              "offerPrice": 14,
+              "unitLevelPrice": "20/100 g",
+              "inStock": true,
+              "maxQuantity": 5,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Yippee Magic Masala Noodles- 6 in 1",
+          "brand": "Yippee",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Yippee Magic Masala Noodles- 6 in 1",
+              "brandName": "Yippee",
+              "quantityDescription": "408 g",
+              "mrp": 90,
+              "offerPrice": 87,
+              "unitLevelPrice": "21.3/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Sunfeast Yippee Magic Masala",
+          "brand": "Yippee",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Sunfeast Yippee Magic Masala",
+              "brandName": "Yippee",
+              "quantityDescription": "544 g",
+              "mrp": 120,
+              "offerPrice": 116,
+              "unitLevelPrice": "21.3/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Yippee Mood Masala Noodles- 4 in 1",
+          "brand": "Yippee",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Yippee Mood Masala Noodles- 4 in 1",
+              "brandName": "Yippee",
+              "quantityDescription": "260 g x 2",
+              "mrp": 200,
+              "offerPrice": 164,
+              "unitLevelPrice": "31.5/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Yippee Mood Masala Noodles- 4 in 1",
+              "brandName": "Yippee",
+              "quantityDescription": "260 g",
+              "mrp": 100,
+              "offerPrice": 85,
+              "unitLevelPrice": "32.7/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Sunfeast Yippee Korean Noodles Spicy Kimchi",
+          "brand": "Yippee",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Sunfeast Yippee Korean Noodles Spicy Kimchi",
+              "brandName": "Yippee",
+              "quantityDescription": "75 g x 3",
+              "mrp": 165,
+              "offerPrice": 92,
+              "unitLevelPrice": "40.9/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            },
+            {
+              "displayName": "Sunfeast Yippee Korean Noodles Spicy Kimchi",
+              "brandName": "Yippee",
+              "quantityDescription": "75 g x 2",
+              "mrp": 110,
+              "offerPrice": 64,
+              "unitLevelPrice": "42.7/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            },
+            {
+              "displayName": "Sunfeast Yippee Korean Noodles Spicy Kimchi",
+              "brandName": "Yippee",
+              "quantityDescription": "75 g",
+              "mrp": 55,
+              "offerPrice": 33,
+              "unitLevelPrice": "44/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Sunfeast Yippee Korean Noodles Fiery Hot",
+          "brand": "Yippee",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Sunfeast Yippee Korean Noodles Fiery Hot",
+              "brandName": "Yippee",
+              "quantityDescription": "75 g x 3",
+              "mrp": 165,
+              "offerPrice": 99,
+              "unitLevelPrice": "44/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Sunfeast Yippee Korean Noodles Fiery Hot",
+              "brandName": "Yippee",
+              "quantityDescription": "75 g x 2",
+              "mrp": 110,
+              "offerPrice": 64,
+              "unitLevelPrice": "42.7/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            },
+            {
+              "displayName": "Sunfeast Yippee Korean Noodles Fiery Hot",
+              "brandName": "Yippee",
+              "quantityDescription": "75 g",
+              "mrp": 55,
+              "offerPrice": 33,
+              "unitLevelPrice": "44/100 g",
+              "inStock": true,
+              "maxQuantity": 4,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Yippee Magic Masala Noodles- 12 in 1",
+          "brand": "Yippee",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Yippee Magic Masala Noodles- 12 in 1",
+              "brandName": "Yippee",
+              "quantityDescription": "840 g x 2",
+              "mrp": 360,
+              "offerPrice": 270,
+              "unitLevelPrice": "16.1/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            },
+            {
+              "displayName": "Yippee Magic Masala Noodles- 12 in 1",
+              "brandName": "Yippee",
+              "quantityDescription": "840 g",
+              "mrp": 180,
+              "offerPrice": 135,
+              "unitLevelPrice": "16.1/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "YiPPee! Pan Asian Noodles Yaki Udon",
+          "brand": "Yippee",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "YiPPee! Pan Asian Noodles Yaki Udon",
+              "brandName": "Yippee",
+              "quantityDescription": "73 g",
+              "mrp": 60,
+              "offerPrice": 29,
+              "unitLevelPrice": "39.7/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "YiPPee! Tom Yum Tangy Thai Style Flat Noodles",
+          "brand": "Yippee",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "YiPPee! Tom Yum Tangy Thai Style Flat Noodles",
+              "brandName": "Yippee",
+              "quantityDescription": "73 g x 3",
+              "mrp": 180,
+              "offerPrice": 87,
+              "unitLevelPrice": "39.7/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "YiPPee! Tom Yum Tangy Thai Style Flat Noodles",
+              "brandName": "Yippee",
+              "quantityDescription": "73 g x 2",
+              "mrp": 120,
+              "offerPrice": 58,
+              "unitLevelPrice": "39.7/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            },
+            {
+              "displayName": "YiPPee! Tom Yum Tangy Thai Style Flat Noodles",
+              "brandName": "Yippee",
+              "quantityDescription": "73 g",
+              "mrp": 60,
+              "offerPrice": 29,
+              "unitLevelPrice": "39.7/100 g",
+              "inStock": true,
+              "maxQuantity": 5,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "YiPPee! Gochujang Spicy And Tangy Korean Style Noodles",
+          "brand": "Yippee",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "YiPPee! Gochujang Spicy And Tangy Korean Style Noodles",
+              "brandName": "Yippee",
+              "quantityDescription": "73 g x 3",
+              "mrp": 180,
+              "offerPrice": 87,
+              "unitLevelPrice": "39.7/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            },
+            {
+              "displayName": "YiPPee! Gochujang Spicy And Tangy Korean Style Noodles",
+              "brandName": "Yippee",
+              "quantityDescription": "73 g x 2",
+              "mrp": 120,
+              "offerPrice": 58,
+              "unitLevelPrice": "39.7/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            },
+            {
+              "displayName": "YiPPee! Gochujang Spicy And Tangy Korean Style Noodles",
+              "brandName": "Yippee",
+              "quantityDescription": "73 g",
+              "mrp": 60,
+              "offerPrice": 29,
+              "unitLevelPrice": "39.7/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Sunfeast Yippee Power Up Atta Noodles & Aashirvaad Mp Atta Combo",
+          "brand": "Yippee",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Sunfeast Yippee Power Up Atta Noodles & Aashirvaad Mp Atta Combo",
+              "brandName": "Yippee",
+              "quantityDescription": "1 Combo",
+              "mrp": 435,
+              "offerPrice": 372,
+              "unitLevelPrice": null,
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+          "brand": "Maggi",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+              "brandName": "Maggi",
+              "quantityDescription": "420 g x 2",
+              "mrp": 180,
+              "offerPrice": 156,
+              "unitLevelPrice": "18.6/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            },
+            {
+              "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+              "brandName": "Maggi",
+              "quantityDescription": "420 g",
+              "mrp": 90,
+              "offerPrice": 79,
+              "unitLevelPrice": "18.8/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+          "brand": "Maggi",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+              "brandName": "Maggi",
+              "quantityDescription": "280 g x 4",
+              "mrp": 240,
+              "offerPrice": 240,
+              "unitLevelPrice": "21.4/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+              "brandName": "Maggi",
+              "quantityDescription": "280 g x 2",
+              "mrp": 120,
+              "offerPrice": 120,
+              "unitLevelPrice": "21.4/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            },
+            {
+              "displayName": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+              "brandName": "Maggi",
+              "quantityDescription": "280 g",
+              "mrp": 60,
+              "offerPrice": 60,
+              "unitLevelPrice": "21.4/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Maggi 2-Minute Instant Noodles, Made With Quality Spices",
+          "brand": "Maggi",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Maggi 2-Minute Instant Noodles, Made With Quality Spices",
+              "brandName": "Maggi",
+              "quantityDescription": "560 g x 2",
+              "mrp": 240,
+              "offerPrice": 216,
+              "unitLevelPrice": "19.3/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Maggi 2-Minute Instant Noodles, Made With Quality Spices",
+              "brandName": "Maggi Special",
+              "quantityDescription": "560 g",
+              "mrp": 120,
+              "offerPrice": 108,
+              "unitLevelPrice": "19.3/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Maggi 2-Minute Instant Noodles Masala",
+          "brand": "Maggi",
+          "inStock": false,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Maggi 2-Minute Instant Noodles Masala",
+              "brandName": "Maggi",
+              "quantityDescription": "70 g x 4",
+              "mrp": 60,
+              "offerPrice": 60,
+              "unitLevelPrice": "21.4/100 g",
+              "inStock": false,
+              "maxQuantity": null,
+              "sla": "8"
+            },
+            {
+              "displayName": "Maggi 2-Minute Instant Noodles Masala",
+              "brandName": "Maggi",
+              "quantityDescription": "70 g x 2",
+              "mrp": 30,
+              "offerPrice": 30,
+              "unitLevelPrice": "21.4/100 g",
+              "inStock": false,
+              "maxQuantity": null,
+              "sla": "8"
+            },
+            {
+              "displayName": "Maggi 2-Minute Instant Noodles Masala",
+              "brandName": "Maggi",
+              "quantityDescription": "70 g",
+              "mrp": 15,
+              "offerPrice": 15,
+              "unitLevelPrice": "21.4/100 g",
+              "inStock": false,
+              "maxQuantity": null,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Maggi 2-Minute Instant Masala Noodles",
+          "brand": "Maggi",
+          "inStock": false,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Maggi 2-Minute Instant Masala Noodles",
+              "brandName": "Maggi",
+              "quantityDescription": "840 g x 4",
+              "mrp": 720,
+              "offerPrice": 684,
+              "unitLevelPrice": "20.4/100 g",
+              "inStock": false,
+              "maxQuantity": null,
+              "sla": "8"
+            },
+            {
+              "displayName": "Maggi 2-Minute Instant Masala Noodles",
+              "brandName": "Maggi",
+              "quantityDescription": "840 g x 2",
+              "mrp": 360,
+              "offerPrice": 342,
+              "unitLevelPrice": "20.4/100 g",
+              "inStock": false,
+              "maxQuantity": null,
+              "sla": "8"
+            },
+            {
+              "displayName": "Maggi 2-Minute Instant Masala Noodles",
+              "brandName": "Maggi",
+              "quantityDescription": "840 g",
+              "mrp": 180,
+              "offerPrice": 171,
+              "unitLevelPrice": "20.4/100 g",
+              "inStock": false,
+              "maxQuantity": null,
+              "sla": "8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Biscuits & Cookies",
+      "query": "parle g",
+      "timestamp": "2026-12-20T15:50:57.506751+05:30",
+      "productCount": 13,
+      "error": null,
+      "products": [
+        {
+          "displayName": "Parle Parle-G Original Glucose Biscuits",
+          "brand": "Parle",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Parle Parle-G Original Glucose Biscuits",
+              "brandName": "Parle",
+              "quantityDescription": "800 g",
+              "mrp": 100,
+              "offerPrice": 85,
+              "unitLevelPrice": "10.6/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Parle G Glucose",
+          "brand": "Parle",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Parle G Glucose",
+              "brandName": "Parle",
+              "quantityDescription": "250 g x 3",
+              "mrp": 90,
+              "offerPrice": 90,
+              "unitLevelPrice": "12/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Parle G Glucose",
+              "brandName": "Parle",
+              "quantityDescription": "250 g x 2",
+              "mrp": 60,
+              "offerPrice": 60,
+              "unitLevelPrice": "12/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Parle G Glucose",
+              "brandName": "Parle",
+              "quantityDescription": "250 g",
+              "mrp": 30,
+              "offerPrice": 30,
+              "unitLevelPrice": "12/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Parle Parle G Gold Biscuits Pouch",
+          "brand": "Parle",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Parle Parle G Gold Biscuits Pouch",
+              "brandName": "Parle",
+              "quantityDescription": "1 kg x 2",
+              "mrp": 320,
+              "offerPrice": 254,
+              "unitLevelPrice": "12.7/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            },
+            {
+              "displayName": "Parle Parle G Gold Biscuits Pouch",
+              "brandName": "Parle",
+              "quantityDescription": "1 kg",
+              "mrp": 160,
+              "offerPrice": 127,
+              "unitLevelPrice": "12.7/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Parle Parle-G Gold Biscuits",
+          "brand": "Parle",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Parle Parle-G Gold Biscuits",
+              "brandName": "Parle",
+              "quantityDescription": "475 g",
+              "mrp": 75,
+              "offerPrice": 75,
+              "unitLevelPrice": "15.8/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Parle Krack Jack Sweet & Salty Crackers",
+          "brand": "Parle",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Parle Krack Jack Sweet & Salty Crackers",
+              "brandName": "Parle",
+              "quantityDescription": "176.4 g",
+              "mrp": 35,
+              "offerPrice": 34,
+              "unitLevelPrice": "19.3/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            },
+            {
+              "displayName": "Parle Krack Jack Sweet & Salty Crackers",
+              "brandName": "Parle",
+              "quantityDescription": "176.4 g x 3",
+              "mrp": 105,
+              "offerPrice": 102,
+              "unitLevelPrice": "19.3/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            },
+            {
+              "displayName": "Parle Krack Jack Sweet & Salty Crackers",
+              "brandName": "Parle",
+              "quantityDescription": "176.4 g x 2",
+              "mrp": 70,
+              "offerPrice": 68,
+              "unitLevelPrice": "19.3/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Parle Monaco Crispy Light Salty Snack",
+          "brand": "Parle",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Parle Monaco Crispy Light Salty Snack",
+              "brandName": "Parle",
+              "quantityDescription": "185.6 g x 2",
+              "mrp": 70,
+              "offerPrice": 68,
+              "unitLevelPrice": "18.3/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Parle Monaco Crispy Light Salty Snack",
+              "brandName": "Parle",
+              "quantityDescription": "185.6 g x 3",
+              "mrp": 105,
+              "offerPrice": 102,
+              "unitLevelPrice": "18.3/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Parle Monaco Crispy Light Salty Snack",
+              "brandName": "Parle",
+              "quantityDescription": "185.6 g",
+              "mrp": 35,
+              "offerPrice": 34,
+              "unitLevelPrice": "18.3/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Parle Monaco Crispy Light Salty Snack",
+              "brandName": "Parle",
+              "quantityDescription": "185.6 g x 4",
+              "mrp": 140,
+              "offerPrice": 136,
+              "unitLevelPrice": "18.3/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Parle Krack Jack Sweet & Salty Crackers",
+          "brand": "Parle",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Parle Krack Jack Sweet & Salty Crackers",
+              "brandName": "Parle",
+              "quantityDescription": "352.8 g x 2",
+              "mrp": 140,
+              "offerPrice": 118,
+              "unitLevelPrice": "16.7/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Parle Krack Jack Sweet & Salty Crackers",
+              "brandName": "Parle",
+              "quantityDescription": "352.8 g",
+              "mrp": 70,
+              "offerPrice": 59,
+              "unitLevelPrice": "16.7/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Parle Monaco Classic Salty Biscuits",
+          "brand": "Parle",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Parle Monaco Classic Salty Biscuits",
+              "brandName": "Parle",
+              "quantityDescription": "371.2 g",
+              "mrp": 70,
+              "offerPrice": 57,
+              "unitLevelPrice": "15.4/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            },
+            {
+              "displayName": "Parle Monaco Classic Salty Biscuits",
+              "brandName": "Parle",
+              "quantityDescription": "371.2 g x 2",
+              "mrp": 140,
+              "offerPrice": 114,
+              "unitLevelPrice": "15.4/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Parle Monaco Classic",
+          "brand": "Parle",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Parle Monaco Classic",
+              "brandName": "Parle",
+              "quantityDescription": "696 g",
+              "mrp": 135,
+              "offerPrice": 124,
+              "unitLevelPrice": "17.8/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Parle Monaco Classic Salty Biscuits 371.20g",
+          "brand": "Parle",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Parle Monaco Classic Salty Biscuits 371.20g",
+              "brandName": "Parle",
+              "quantityDescription": "371.2 g x 3",
+              "mrp": 210,
+              "offerPrice": 171,
+              "unitLevelPrice": "15.4/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Parle G Dark",
+          "brand": "Parle",
+          "inStock": false,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Parle G Dark",
+              "brandName": "Parle",
+              "quantityDescription": "120 g",
+              "mrp": 17,
+              "offerPrice": 16,
+              "unitLevelPrice": "13.3/100 g",
+              "inStock": false,
+              "maxQuantity": null,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Parle Milk Shakti Pouch",
+          "brand": "Parle",
+          "inStock": false,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Parle Milk Shakti Pouch",
+              "brandName": "Parle",
+              "quantityDescription": "350 g x 2",
+              "mrp": 200,
+              "offerPrice": 114,
+              "unitLevelPrice": "16.3/100 g",
+              "inStock": false,
+              "maxQuantity": null,
+              "sla": "8"
+            },
+            {
+              "displayName": "Parle Milk Shakti Pouch",
+              "brandName": "Parle",
+              "quantityDescription": "350 g",
+              "mrp": 100,
+              "offerPrice": 57,
+              "unitLevelPrice": "16.3/100 g",
+              "inStock": false,
+              "maxQuantity": null,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Parle 20-20 Nice",
+          "brand": "Parle",
+          "inStock": false,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Parle 20-20 Nice",
+              "brandName": "Parle",
+              "quantityDescription": "300 g",
+              "mrp": 90,
+              "offerPrice": 45,
+              "unitLevelPrice": "15/100 g",
+              "inStock": false,
+              "maxQuantity": null,
+              "sla": "8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Biscuits & Cookies",
+      "query": "oreo",
+      "timestamp": "2026-12-20T15:50:59.737027+05:30",
+      "productCount": 20,
+      "error": null,
+      "products": [
+        {
+          "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit",
+          "brand": "Cadbury",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit",
+              "brandName": "Cadbury",
+              "quantityDescription": "41.75 g",
+              "mrp": 10,
+              "offerPrice": 10,
+              "unitLevelPrice": "24/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Cadbury Oreo Chocolate Flavour Cr\u00e8me Sandwich Biscuit",
+          "brand": "Cadbury",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Cadbury Oreo Chocolate Flavour Cr\u00e8me Sandwich Biscuit",
+              "brandName": "Cadbury",
+              "quantityDescription": "125.25 g x 2",
+              "mrp": 80,
+              "offerPrice": 69,
+              "unitLevelPrice": "27.5/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Cadbury Oreo Chocolate Flavour Cr\u00e8me Sandwich Biscuit",
+              "brandName": "Cadbury",
+              "quantityDescription": "125.25 g x 3",
+              "mrp": 120,
+              "offerPrice": 103,
+              "unitLevelPrice": "27.4/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Cadbury Oreo Chocolate Flavour Cr\u00e8me Sandwich Biscuit",
+              "brandName": "Cadbury",
+              "quantityDescription": "125.25 g",
+              "mrp": 40,
+              "offerPrice": 37,
+              "unitLevelPrice": "29.5/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Cadbury Oreo Chocolate Flavour Cr\u00e8me Sandwich Biscuit",
+          "brand": "Cadbury",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Cadbury Oreo Chocolate Flavour Cr\u00e8me Sandwich Biscuit",
+              "brandName": "Cadbury",
+              "quantityDescription": "41.75 g x 2",
+              "mrp": 20,
+              "offerPrice": 20,
+              "unitLevelPrice": "24/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Cadbury Oreo Chocolate Flavour Cr\u00e8me Sandwich Biscuit",
+              "brandName": "Cadbury",
+              "quantityDescription": "41.75 g",
+              "mrp": 10,
+              "offerPrice": 10,
+              "unitLevelPrice": "24/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit",
+          "brand": "Cadbury",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit",
+              "brandName": "Cadbury",
+              "quantityDescription": "125.25 g x 2",
+              "mrp": 80,
+              "offerPrice": 71,
+              "unitLevelPrice": "28.3/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit",
+              "brandName": "Cadbury",
+              "quantityDescription": "125.25 g x 3",
+              "mrp": 120,
+              "offerPrice": 111,
+              "unitLevelPrice": "29.5/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit",
+              "brandName": "Cadbury",
+              "quantityDescription": "125.25 g",
+              "mrp": 40,
+              "offerPrice": 37,
+              "unitLevelPrice": "29.5/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Cadbury Oreo Strawberry  Flavour Cr\u00e8me Sandwich Biscuit",
+          "brand": "Cadbury",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Cadbury Oreo Strawberry  Flavour Cr\u00e8me Sandwich Biscuit",
+              "brandName": "Cadbury",
+              "quantityDescription": "41.75 g x 2",
+              "mrp": 20,
+              "offerPrice": 20,
+              "unitLevelPrice": "24/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            },
+            {
+              "displayName": "Cadbury Oreo Strawberry  Flavour Cr\u00e8me Sandwich Biscuit",
+              "brandName": "Cadbury",
+              "quantityDescription": "41.75 g",
+              "mrp": 10,
+              "offerPrice": 10,
+              "unitLevelPrice": "24/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit Family Pack",
+          "brand": "Cadbury (Imported)",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit Family Pack",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "275.55 g x 3",
+              "mrp": 261,
+              "offerPrice": 200,
+              "unitLevelPrice": "24.2/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            },
+            {
+              "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit Family Pack",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "275.55 g x 2",
+              "mrp": 174,
+              "offerPrice": 134,
+              "unitLevelPrice": "24.3/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            },
+            {
+              "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit Family Pack",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "275.55 g",
+              "mrp": 87,
+              "offerPrice": 71,
+              "unitLevelPrice": "25.8/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+          "brand": "Cadbury (Imported)",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "108.55 g x 3",
+              "mrp": 90,
+              "offerPrice": 77,
+              "unitLevelPrice": "23.6/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            },
+            {
+              "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "108.55 g x 2",
+              "mrp": 60,
+              "offerPrice": 52,
+              "unitLevelPrice": "24/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            },
+            {
+              "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "108.55 g",
+              "mrp": 30,
+              "offerPrice": 27,
+              "unitLevelPrice": "24.9/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Cadbury Oreo Chocolate Flavour Cr\u00e8me Sandwich Biscuit Family Pack",
+          "brand": "Cadbury (Imported)",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Cadbury Oreo Chocolate Flavour Cr\u00e8me Sandwich Biscuit Family Pack",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "275.55 g x 2",
+              "mrp": 174,
+              "offerPrice": 134,
+              "unitLevelPrice": "24.3/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Cadbury Oreo Chocolate Flavour Cr\u00e8me Sandwich Biscuit Family Pack",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "275.55 g",
+              "mrp": 87,
+              "offerPrice": 71,
+              "unitLevelPrice": "25.8/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            },
+            {
+              "displayName": "Cadbury Oreo Chocolate Flavour Cr\u00e8me Sandwich Biscuit Family Pack",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "275.55 g x 3",
+              "mrp": 261,
+              "offerPrice": 200,
+              "unitLevelPrice": "24.2/100 g",
+              "inStock": true,
+              "maxQuantity": null,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit Jumbo Pack",
+          "brand": "Cadbury (Imported)",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit Jumbo Pack",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "459.25 g x 2",
+              "mrp": 288,
+              "offerPrice": 191,
+              "unitLevelPrice": "20.8/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            },
+            {
+              "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit Jumbo Pack",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "459.25 g",
+              "mrp": 144,
+              "offerPrice": 110,
+              "unitLevelPrice": "24/100 g",
+              "inStock": true,
+              "maxQuantity": 5,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+          "brand": "Hide & Seek",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+              "brandName": "Hide & Seek",
+              "quantityDescription": "100 g x 3",
+              "mrp": 90,
+              "offerPrice": 75,
+              "unitLevelPrice": "25/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            },
+            {
+              "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+              "brandName": "Hide & Seek",
+              "quantityDescription": "100 g x 2",
+              "mrp": 60,
+              "offerPrice": 50,
+              "unitLevelPrice": "25/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            },
+            {
+              "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+              "brandName": "Hide & Seek",
+              "quantityDescription": "100 g",
+              "mrp": 30,
+              "offerPrice": 25,
+              "unitLevelPrice": "25/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Cadbury Oreo Strawberry Flavour Cr\u00e8me Sandwich Biscuit",
+          "brand": "Cadbury",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Cadbury Oreo Strawberry Flavour Cr\u00e8me Sandwich Biscuit",
+              "brandName": "Cadbury",
+              "quantityDescription": "108.55 g",
+              "mrp": 30,
+              "offerPrice": 30,
+              "unitLevelPrice": "27.6/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Cadbury Oreo Strawberry Flavour Cr\u00e8me Sandwich Biscuit",
+              "brandName": "Cadbury",
+              "quantityDescription": "108.55 g x 2",
+              "mrp": 60,
+              "offerPrice": 57,
+              "unitLevelPrice": "26.3/100 g",
+              "inStock": true,
+              "maxQuantity": null,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Cadbury Oreo Chocolate Flavour Cr\u00e8me Sandwich Biscuit Jumbo Pack",
+          "brand": "Cadbury (Imported)",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Cadbury Oreo Chocolate Flavour Cr\u00e8me Sandwich Biscuit Jumbo Pack",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "459.25 g x 2",
+              "mrp": 288,
+              "offerPrice": 191,
+              "unitLevelPrice": "20.8/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Cadbury Oreo Chocolate Flavour Cr\u00e8me Sandwich Biscuit Jumbo Pack",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "459.25 g",
+              "mrp": 144,
+              "offerPrice": 110,
+              "unitLevelPrice": "24/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Cadbury Oreo BTS Korean Sweet Pancake Flavour Cr\u00e8me Biscuit Set Of 3",
+          "brand": "Cadbury",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Cadbury Oreo BTS Korean Sweet Pancake Flavour Cr\u00e8me Biscuit Set Of 3",
+              "brandName": "Cadbury",
+              "quantityDescription": "310.5 g x 2",
+              "mrp": 268,
+              "offerPrice": 205,
+              "unitLevelPrice": "33/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            },
+            {
+              "displayName": "Cadbury Oreo BTS Korean Sweet Pancake Flavour Cr\u00e8me Biscuit Set Of 3",
+              "brandName": "Cadbury",
+              "quantityDescription": "310.5 g",
+              "mrp": 134,
+              "offerPrice": 109,
+              "unitLevelPrice": "35.1/100 g",
+              "inStock": true,
+              "maxQuantity": 4,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+          "brand": "Cadbury (Imported)",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "108.55 g x 3",
+              "mrp": 90,
+              "offerPrice": 77,
+              "unitLevelPrice": "23.6/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            },
+            {
+              "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "108.55 g x 2",
+              "mrp": 60,
+              "offerPrice": 52,
+              "unitLevelPrice": "24/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            },
+            {
+              "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "108.55 g",
+              "mrp": 30,
+              "offerPrice": 27,
+              "unitLevelPrice": "24.9/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit Jumbo Pack",
+          "brand": "Cadbury (Imported)",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit Jumbo Pack",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "459.25 g x 2",
+              "mrp": 288,
+              "offerPrice": 191,
+              "unitLevelPrice": "20.8/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            },
+            {
+              "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit Jumbo Pack",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "459.25 g",
+              "mrp": 144,
+              "offerPrice": 110,
+              "unitLevelPrice": "24/100 g",
+              "inStock": true,
+              "maxQuantity": 5,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit Mega Family Pack",
+          "brand": "Cadbury (Imported)",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit Mega Family Pack",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "876.75 g",
+              "mrp": 274,
+              "offerPrice": 189,
+              "unitLevelPrice": "21.6/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+          "brand": "Cadbury (Imported)",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "275.55 g x 2",
+              "mrp": 174,
+              "offerPrice": 134,
+              "unitLevelPrice": "24.3/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "275.55 g x 3",
+              "mrp": 261,
+              "offerPrice": 200,
+              "unitLevelPrice": "24.2/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "275.55 g",
+              "mrp": 87,
+              "offerPrice": 71,
+              "unitLevelPrice": "25.8/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+          "brand": "Hide & Seek",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+              "brandName": "Hide & Seek",
+              "quantityDescription": "200 g x 2",
+              "mrp": 120,
+              "offerPrice": 80,
+              "unitLevelPrice": "20/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            },
+            {
+              "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+              "brandName": "Hide & Seek",
+              "quantityDescription": "200 g",
+              "mrp": 60,
+              "offerPrice": 40,
+              "unitLevelPrice": "20/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Cadbury Oreo Vanilla Flavour Creme Sandwich Biscuit Family Pack & Cadbury Oreo Chocolate Flavour Creme Sandwich Biscuit Family Pack",
+          "brand": "Cadbury",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Cadbury Oreo Vanilla Flavour Creme Sandwich Biscuit Family Pack & Cadbury Oreo Chocolate Flavour Creme Sandwich Biscuit Family Pack",
+              "brandName": "Cadbury",
+              "quantityDescription": "1 Combo",
+              "mrp": 174,
+              "offerPrice": 143,
+              "unitLevelPrice": null,
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "8"
+            }
+          ]
+        },
+        {
+          "displayName": "Parle Hide & Seek Creme",
+          "brand": "Parle",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Parle Hide & Seek Creme",
+              "brandName": "Parle",
+              "quantityDescription": "400 g x 2",
+              "mrp": 360,
+              "offerPrice": 174,
+              "unitLevelPrice": "21.8/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "8"
+            },
+            {
+              "displayName": "Parle Hide & Seek Creme",
+              "brandName": "Hide & Seek",
+              "quantityDescription": "400 g",
+              "mrp": 180,
+              "offerPrice": 81,
+              "unitLevelPrice": "20.3/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Biscuits & Cookies",
+      "query": "good day biscuits",
+      "timestamp": "2026-12-20T15:51:02.051310+05:30",
+      "productCount": 19,
+      "error": null,
+      "products": [
+        {
+          "displayName": "Britannia Good Day Cashew Cookies",
+          "brand": "Britannia",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Britannia Good Day Cashew Cookies",
+              "brandName": "Britannia",
+              "quantityDescription": "827 g",
+              "mrp": 275,
+              "offerPrice": 147,
+              "unitLevelPrice": "17.8/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Ghee Roasted Cashew and Almond Biscuits By Sunfeast Mom's Magic",
+          "brand": "Sunfeast",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Ghee Roasted Cashew and Almond Biscuits By Sunfeast Mom's Magic",
+              "brandName": "Sunfeast",
+              "quantityDescription": "190 g x 3",
+              "mrp": 135,
+              "offerPrice": 99,
+              "unitLevelPrice": "17.4/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Ghee Roasted Cashew and Almond Biscuits By Sunfeast Mom's Magic",
+              "brandName": "Sunfeast",
+              "quantityDescription": "190 g x 2",
+              "mrp": 90,
+              "offerPrice": 66,
+              "unitLevelPrice": "17.4/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Ghee Roasted Cashew and Almond Biscuits By Sunfeast Mom's Magic",
+              "brandName": "Sunfeast",
+              "quantityDescription": "190 g",
+              "mrp": 45,
+              "offerPrice": 33,
+              "unitLevelPrice": "17.4/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Britannia Good Day Cashew Cookies",
+          "brand": "Britannia",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Britannia Good Day Cashew Cookies",
+              "brandName": "Britannia",
+              "quantityDescription": "200 g x 4",
+              "mrp": 180,
+              "offerPrice": 180,
+              "unitLevelPrice": "22.5/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Britannia Good Day Cashew Cookies",
+              "brandName": "Britannia",
+              "quantityDescription": "200 g x 3",
+              "mrp": 135,
+              "offerPrice": 135,
+              "unitLevelPrice": "22.5/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Britannia Good Day Cashew Cookies",
+              "brandName": "Britannia",
+              "quantityDescription": "200 g x 2",
+              "mrp": 90,
+              "offerPrice": 90,
+              "unitLevelPrice": "22.5/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Britannia Good Day Cashew Cookies",
+              "brandName": "Britannia",
+              "quantityDescription": "200 g",
+              "mrp": 45,
+              "offerPrice": 45,
+              "unitLevelPrice": "22.5/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+          "brand": "Hide & Seek",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+              "brandName": "Hide & Seek",
+              "quantityDescription": "100 g x 3",
+              "mrp": 90,
+              "offerPrice": 75,
+              "unitLevelPrice": "25/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            },
+            {
+              "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+              "brandName": "Hide & Seek",
+              "quantityDescription": "100 g x 2",
+              "mrp": 60,
+              "offerPrice": 50,
+              "unitLevelPrice": "25/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            },
+            {
+              "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+              "brandName": "Hide & Seek",
+              "quantityDescription": "100 g",
+              "mrp": 30,
+              "offerPrice": 25,
+              "unitLevelPrice": "25/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Britannia Good Day Cashew Cookies",
+          "brand": "Britannia",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Britannia Good Day Cashew Cookies",
+              "brandName": "Britannia",
+              "quantityDescription": "82.7 g",
+              "mrp": 20,
+              "offerPrice": 20,
+              "unitLevelPrice": "24.2/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Britannia Good Day Cashew Cookies",
+              "brandName": "Britannia",
+              "quantityDescription": "82.7 g x 3",
+              "mrp": 60,
+              "offerPrice": 60,
+              "unitLevelPrice": "24.2/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Britannia Good Day Cashew Cookies",
+              "brandName": "Britannia",
+              "quantityDescription": "82.7 g x 2",
+              "mrp": 40,
+              "offerPrice": 40,
+              "unitLevelPrice": "24.2/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Britannia Good Day Cashew Cookies",
+              "brandName": "Britannia",
+              "quantityDescription": "82.7 g x 4",
+              "mrp": 80,
+              "offerPrice": 80,
+              "unitLevelPrice": "24.2/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+          "brand": "Hide & Seek",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+              "brandName": "Hide & Seek",
+              "quantityDescription": "200 g x 2",
+              "mrp": 120,
+              "offerPrice": 80,
+              "unitLevelPrice": "20/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+              "brandName": "Hide & Seek",
+              "quantityDescription": "200 g",
+              "mrp": 60,
+              "offerPrice": 40,
+              "unitLevelPrice": "20/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Britannia Good Day Butter Cookies - 25% Extra",
+          "brand": "Britannia",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Britannia Good Day Butter Cookies - 25% Extra",
+              "brandName": "Britannia",
+              "quantityDescription": "150 g x 3",
+              "mrp": 75,
+              "offerPrice": 75,
+              "unitLevelPrice": "16.7/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Britannia Good Day Butter Cookies - 25% Extra",
+              "brandName": "Britannia",
+              "quantityDescription": "150 g x 2",
+              "mrp": 50,
+              "offerPrice": 50,
+              "unitLevelPrice": "16.7/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Britannia Good Day Butter Cookies - 25% Extra",
+              "brandName": "Britannia",
+              "quantityDescription": "150 g",
+              "mrp": 25,
+              "offerPrice": 25,
+              "unitLevelPrice": "16.7/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Britannia Good Day Cashew Cookies",
+          "brand": "Britannia",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Britannia Good Day Cashew Cookies",
+              "brandName": "Britannia",
+              "quantityDescription": "827 g",
+              "mrp": 275,
+              "offerPrice": 147,
+              "unitLevelPrice": "17.8/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Britannia Good Day Cashew Cookies | Many Smiles Make a Good Day",
+          "brand": "Britannia",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Britannia Good Day Cashew Cookies | Many Smiles Make a Good Day",
+              "brandName": "Britannia",
+              "quantityDescription": "526 g x 2",
+              "mrp": 260,
+              "offerPrice": 188,
+              "unitLevelPrice": "17.9/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Britannia Good Day Cashew Cookies | Many Smiles Make a Good Day",
+              "brandName": "Britannia",
+              "quantityDescription": "526 g",
+              "mrp": 130,
+              "offerPrice": 94,
+              "unitLevelPrice": "17.9/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Parle Hide & Seek Choco Chip Cookies Pack",
+          "brand": "Hide & Seek",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Parle Hide & Seek Choco Chip Cookies Pack",
+              "brandName": "Hide & Seek",
+              "quantityDescription": "412 g",
+              "mrp": 150,
+              "offerPrice": 111,
+              "unitLevelPrice": "26.9/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Britannia Good Day Butter Cookies | Many Smiles Make a Good Day",
+          "brand": "Britannia",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Britannia Good Day Butter Cookies | Many Smiles Make a Good Day",
+              "brandName": "Britannia",
+              "quantityDescription": "526 g",
+              "mrp": 110,
+              "offerPrice": 62,
+              "unitLevelPrice": "11.8/100 g",
+              "inStock": true,
+              "maxQuantity": 5,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Parle Nutricrunch Digestive Cookies Pouch",
+          "brand": "Parle",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Parle Nutricrunch Digestive Cookies Pouch",
+              "brandName": "Parle",
+              "quantityDescription": "1 kg",
+              "mrp": 320,
+              "offerPrice": 129,
+              "unitLevelPrice": "12.9/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Britannia Good Day Pista Badam Cookies | Many Smiles Make a Good Day",
+          "brand": "Britannia",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Britannia Good Day Pista Badam Cookies | Many Smiles Make a Good Day",
+              "brandName": "Britannia",
+              "quantityDescription": "526 g",
+              "mrp": 140,
+              "offerPrice": 124,
+              "unitLevelPrice": "23.6/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Britannia Good Day Chocochip Biscuits - Combo",
+          "brand": "Britannia",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Britannia Good Day Chocochip Biscuits - Combo",
+              "brandName": "Britannia",
+              "quantityDescription": "400 g x 2",
+              "mrp": 300,
+              "offerPrice": 198,
+              "unitLevelPrice": "24.8/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            },
+            {
+              "displayName": "Britannia Good Day Chocochip Biscuits - Combo",
+              "brandName": "Britannia",
+              "quantityDescription": "400 g",
+              "mrp": 150,
+              "offerPrice": 99,
+              "unitLevelPrice": "24.8/100 g",
+              "inStock": true,
+              "maxQuantity": 4,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Britannia Good Day Butter Jeera Cookies, Zero Trans Fat",
+          "brand": "Britannia",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Britannia Good Day Butter Jeera Cookies, Zero Trans Fat",
+              "brandName": "Britannia",
+              "quantityDescription": "450 g x 2",
+              "mrp": 400,
+              "offerPrice": 200,
+              "unitLevelPrice": "22.2/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            },
+            {
+              "displayName": "Britannia Good Day Butter Jeera Cookies, Zero Trans Fat",
+              "brandName": "Britannia",
+              "quantityDescription": "450 g",
+              "mrp": 200,
+              "offerPrice": 100,
+              "unitLevelPrice": "22.2/100 g",
+              "inStock": true,
+              "maxQuantity": 4,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Britannia Good Day Chunkies Coconut Cookies",
+          "brand": "Britannia",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Britannia Good Day Chunkies Coconut Cookies",
+              "brandName": "Britannia",
+              "quantityDescription": "100 g x 2",
+              "mrp": 100,
+              "offerPrice": 92,
+              "unitLevelPrice": "46/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Britannia Good Day Chunkies Coconut Cookies",
+              "brandName": "Britannia",
+              "quantityDescription": "100 g",
+              "mrp": 50,
+              "offerPrice": 46,
+              "unitLevelPrice": "46/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Britannia Good Day Chunkies Coconut Cookies",
+              "brandName": "Britannia",
+              "quantityDescription": "100 g x 4",
+              "mrp": 200,
+              "offerPrice": 184,
+              "unitLevelPrice": "46/100 g",
+              "inStock": true,
+              "maxQuantity": null,
+              "sla": "9"
+            },
+            {
+              "displayName": "Britannia Good Day Chunkies Coconut Cookies",
+              "brandName": "Britannia",
+              "quantityDescription": "100 g x 3",
+              "mrp": 150,
+              "offerPrice": 138,
+              "unitLevelPrice": "46/100 g",
+              "inStock": true,
+              "maxQuantity": null,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Britannia Good Day Fruit & Nut Cookies | Zero Trans Fat",
+          "brand": "Britannia",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Britannia Good Day Fruit & Nut Cookies | Zero Trans Fat",
+              "brandName": "Britannia",
+              "quantityDescription": "450 g",
+              "mrp": 200,
+              "offerPrice": 130,
+              "unitLevelPrice": "28.9/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Britannia Good Day Fruit & Nut Cookies | Zero Trans Fat & Britannia Vita Marie Gold Chai Time",
+          "brand": "Britannia",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Britannia Good Day Fruit & Nut Cookies | Zero Trans Fat & Britannia Vita Marie Gold Chai Time",
+              "brandName": "Britannia",
+              "quantityDescription": "1 Combo",
+              "mrp": 370,
+              "offerPrice": 291,
+              "unitLevelPrice": null,
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Theobroma Ginger Cookies",
+          "brand": "Theobroma",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Theobroma Ginger Cookies",
+              "brandName": "Theobroma",
+              "quantityDescription": "150 g",
+              "mrp": 242,
+              "offerPrice": 179,
+              "unitLevelPrice": "119.3/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Biscuits & Cookies",
+      "query": "hide and seek",
+      "timestamp": "2026-12-20T15:51:04.205721+05:30",
+      "productCount": 9,
+      "error": null,
+      "products": [
+        {
+          "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+          "brand": "Hide & Seek",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+              "brandName": "Hide & Seek",
+              "quantityDescription": "100 g x 3",
+              "mrp": 90,
+              "offerPrice": 75,
+              "unitLevelPrice": "25/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            },
+            {
+              "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+              "brandName": "Hide & Seek",
+              "quantityDescription": "100 g x 2",
+              "mrp": 60,
+              "offerPrice": 50,
+              "unitLevelPrice": "25/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            },
+            {
+              "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+              "brandName": "Hide & Seek",
+              "quantityDescription": "100 g",
+              "mrp": 30,
+              "offerPrice": 25,
+              "unitLevelPrice": "25/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Parle Hide & Seek Cafe Mocha Cookies",
+          "brand": "Parle",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Parle Hide & Seek Cafe Mocha Cookies",
+              "brandName": "Parle",
+              "quantityDescription": "100 g x 4",
+              "mrp": 120,
+              "offerPrice": 68,
+              "unitLevelPrice": "17/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            },
+            {
+              "displayName": "Parle Hide & Seek Cafe Mocha Cookies",
+              "brandName": "Parle",
+              "quantityDescription": "100 g x 2",
+              "mrp": 60,
+              "offerPrice": 34,
+              "unitLevelPrice": "17/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            },
+            {
+              "displayName": "Parle Hide & Seek Cafe Mocha Cookies",
+              "brandName": "Hide & Seek",
+              "quantityDescription": "100 g",
+              "mrp": 30,
+              "offerPrice": 17,
+              "unitLevelPrice": "17/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+          "brand": "Hide & Seek",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+              "brandName": "Hide & Seek",
+              "quantityDescription": "200 g x 2",
+              "mrp": 120,
+              "offerPrice": 80,
+              "unitLevelPrice": "20/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+              "brandName": "Hide & Seek",
+              "quantityDescription": "200 g",
+              "mrp": 60,
+              "offerPrice": 40,
+              "unitLevelPrice": "20/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Sunfeast Dark fantasy choco fills | Chocolate biscuit pack",
+          "brand": "Sunfeast Dark Fantasy",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Sunfeast Dark fantasy choco fills | Chocolate biscuit pack",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "69 g x 3",
+              "mrp": 120,
+              "offerPrice": 114,
+              "unitLevelPrice": "55.1/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            },
+            {
+              "displayName": "Sunfeast Dark fantasy choco fills | Chocolate biscuit pack",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "69 g x 2",
+              "mrp": 80,
+              "offerPrice": 76,
+              "unitLevelPrice": "55.1/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            },
+            {
+              "displayName": "Sunfeast Dark fantasy choco fills | Chocolate biscuit pack",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "69 g",
+              "mrp": 40,
+              "offerPrice": 38,
+              "unitLevelPrice": "55.1/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Parle Hide & Seek Choco Chip Cookies Pack",
+          "brand": "Hide & Seek",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Parle Hide & Seek Choco Chip Cookies Pack",
+              "brandName": "Hide & Seek",
+              "quantityDescription": "412 g",
+              "mrp": 150,
+              "offerPrice": 111,
+              "unitLevelPrice": "26.9/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+          "brand": "Cadbury (Imported)",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "108.55 g x 3",
+              "mrp": 90,
+              "offerPrice": 77,
+              "unitLevelPrice": "23.6/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            },
+            {
+              "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "108.55 g x 2",
+              "mrp": 60,
+              "offerPrice": 52,
+              "unitLevelPrice": "24/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            },
+            {
+              "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "108.55 g",
+              "mrp": 30,
+              "offerPrice": 27,
+              "unitLevelPrice": "24.9/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Parle Hide & Seek Milano Cookies",
+          "brand": "Parle",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Parle Hide & Seek Milano Cookies",
+              "brandName": "Parle",
+              "quantityDescription": "120 g",
+              "mrp": 120,
+              "offerPrice": 48,
+              "unitLevelPrice": "40/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Sunfeast Bourbon Dark Fantasy Biscuit",
+          "brand": "Sunfeast Dark Fantasy",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Sunfeast Bourbon Dark Fantasy Biscuit",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "450 g",
+              "mrp": 142,
+              "offerPrice": 64,
+              "unitLevelPrice": "14.2/100 g",
+              "inStock": true,
+              "maxQuantity": 4,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Parle Hide & Seek Creme",
+          "brand": "Parle",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Parle Hide & Seek Creme",
+              "brandName": "Parle",
+              "quantityDescription": "400 g x 2",
+              "mrp": 360,
+              "offerPrice": 174,
+              "unitLevelPrice": "21.8/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            },
+            {
+              "displayName": "Parle Hide & Seek Creme",
+              "brandName": "Hide & Seek",
+              "quantityDescription": "400 g",
+              "mrp": 180,
+              "offerPrice": 81,
+              "unitLevelPrice": "20.3/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Biscuits & Cookies",
+      "query": "dark fantasy",
+      "timestamp": "2026-12-20T15:51:06.319564+05:30",
+      "productCount": 20,
+      "error": null,
+      "products": [
+        {
+          "displayName": "Sunfeast Dark Fantasy Swiss Roll",
+          "brand": "Sunfeast Dark Fantasy",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Sunfeast Dark Fantasy Swiss Roll",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "21.6 g",
+              "mrp": 10,
+              "offerPrice": 9,
+              "unitLevelPrice": "41.7/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            },
+            {
+              "displayName": "Sunfeast Dark Fantasy Swiss Roll",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "21.6 g x 3",
+              "mrp": 30,
+              "offerPrice": 27,
+              "unitLevelPrice": "41.7/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            },
+            {
+              "displayName": "Sunfeast Dark Fantasy Swiss Roll",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "21.6 g x 2",
+              "mrp": 20,
+              "offerPrice": 18,
+              "unitLevelPrice": "41.7/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Yumfills Chocolate Pie by Sunfeast Dark Fantasy",
+          "brand": "Sunfeast Dark Fantasy",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Yumfills Chocolate Pie by Sunfeast Dark Fantasy",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "242 g x 3",
+              "mrp": 540,
+              "offerPrice": 270,
+              "unitLevelPrice": "37.2/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Yumfills Chocolate Pie by Sunfeast Dark Fantasy",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "242 g x 2",
+              "mrp": 360,
+              "offerPrice": 180,
+              "unitLevelPrice": "37.2/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Yumfills Chocolate Pie by Sunfeast Dark Fantasy",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "242 g",
+              "mrp": 180,
+              "offerPrice": 90,
+              "unitLevelPrice": "37.2/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Sunfeast Dark fantasy choco fills | Chocolate biscuit pack",
+          "brand": "Sunfeast Dark Fantasy",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Sunfeast Dark fantasy choco fills | Chocolate biscuit pack",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "69 g x 3",
+              "mrp": 120,
+              "offerPrice": 114,
+              "unitLevelPrice": "55.1/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            },
+            {
+              "displayName": "Sunfeast Dark fantasy choco fills | Chocolate biscuit pack",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "69 g x 2",
+              "mrp": 80,
+              "offerPrice": 76,
+              "unitLevelPrice": "55.1/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            },
+            {
+              "displayName": "Sunfeast Dark fantasy choco fills | Chocolate biscuit pack",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "69 g",
+              "mrp": 40,
+              "offerPrice": 38,
+              "unitLevelPrice": "55.1/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Parle Milano Center Filled Regular Chocolate",
+          "brand": "Parle",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Parle Milano Center Filled Regular Chocolate",
+              "brandName": "Parle",
+              "quantityDescription": "200 g",
+              "mrp": 170,
+              "offerPrice": 94,
+              "unitLevelPrice": "47/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Sunfeast Dark fantasy choco fills | Chocolate biscuit pack",
+          "brand": "Sunfeast Dark Fantasy",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Sunfeast Dark fantasy choco fills | Chocolate biscuit pack",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "230 g",
+              "mrp": 170,
+              "offerPrice": 101,
+              "unitLevelPrice": "43.9/100 g",
+              "inStock": true,
+              "maxQuantity": 5,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Parle Hide & Seek Creme",
+          "brand": "Parle",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Parle Hide & Seek Creme",
+              "brandName": "Parle",
+              "quantityDescription": "400 g x 2",
+              "mrp": 360,
+              "offerPrice": 174,
+              "unitLevelPrice": "21.8/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            },
+            {
+              "displayName": "Parle Hide & Seek Creme",
+              "brandName": "Hide & Seek",
+              "quantityDescription": "400 g",
+              "mrp": 180,
+              "offerPrice": 81,
+              "unitLevelPrice": "20.3/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Sunfeast Dark fantasy choco fills | Chocolate biscuit pack",
+          "brand": "Sunfeast Dark Fantasy",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Sunfeast Dark fantasy choco fills | Chocolate biscuit pack",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "460 g",
+              "mrp": 370,
+              "offerPrice": 150,
+              "unitLevelPrice": "32.6/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Parle Hide & Seek Milano Cookies",
+          "brand": "Parle",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Parle Hide & Seek Milano Cookies",
+              "brandName": "Parle",
+              "quantityDescription": "120 g",
+              "mrp": 120,
+              "offerPrice": 48,
+              "unitLevelPrice": "40/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Sunfeast Bourbon Dark Fantasy Biscuit",
+          "brand": "Sunfeast Dark Fantasy",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Sunfeast Bourbon Dark Fantasy Biscuit",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "99 g",
+              "mrp": 30,
+              "offerPrice": 15,
+              "unitLevelPrice": "15.2/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "The Baker's Dozen Chunky Cookies - Gooey Chocolate",
+          "brand": "The Baker's Dozen",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "The Baker's Dozen Chunky Cookies - Gooey Chocolate",
+              "brandName": "The Baker's Dozen",
+              "quantityDescription": "80 g x 2",
+              "mrp": 238,
+              "offerPrice": 200,
+              "unitLevelPrice": "125/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            },
+            {
+              "displayName": "The Baker's Dozen Chunky Cookies - Gooey Chocolate",
+              "brandName": "The Baker's Dozen",
+              "quantityDescription": "80 g",
+              "mrp": 119,
+              "offerPrice": 100,
+              "unitLevelPrice": "125/100 g",
+              "inStock": true,
+              "maxQuantity": 4,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Sunfeast Dark Fantasy Chocolate Sandwich Cream Biscuits",
+          "brand": "Sunfeast Dark Fantasy",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Sunfeast Dark Fantasy Chocolate Sandwich Cream Biscuits",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "79 g x 3",
+              "mrp": 90,
+              "offerPrice": 42,
+              "unitLevelPrice": "17.7/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Sunfeast Dark Fantasy Chocolate Sandwich Cream Biscuits",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "79 g",
+              "mrp": 30,
+              "offerPrice": 14,
+              "unitLevelPrice": "17.7/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Cadbury Choc Filled Cookies",
+          "brand": "Cadbury",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Cadbury Choc Filled Cookies",
+              "brandName": "Cadbury",
+              "quantityDescription": "241.5 g",
+              "mrp": 160,
+              "offerPrice": 95,
+              "unitLevelPrice": "39.3/100 g",
+              "inStock": true,
+              "maxQuantity": 4,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Mocha Vanilla Dual Fills Biscuit by Sunfeast Dark Fantasy",
+          "brand": "Sunfeast Dark Fantasy",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Mocha Vanilla Dual Fills Biscuit by Sunfeast Dark Fantasy",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "69 g x 2",
+              "mrp": 100,
+              "offerPrice": 96,
+              "unitLevelPrice": "69.6/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Mocha Vanilla Dual Fills Biscuit by Sunfeast Dark Fantasy",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "69 g",
+              "mrp": 50,
+              "offerPrice": 48,
+              "unitLevelPrice": "69.6/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            },
+            {
+              "displayName": "Mocha Vanilla Dual Fills Biscuit by Sunfeast Dark Fantasy",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "69 g x 3",
+              "mrp": 150,
+              "offerPrice": 144,
+              "unitLevelPrice": "69.6/100 g",
+              "inStock": true,
+              "maxQuantity": null,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+          "brand": "Cadbury (Imported)",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "108.55 g x 3",
+              "mrp": 90,
+              "offerPrice": 77,
+              "unitLevelPrice": "23.6/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            },
+            {
+              "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "108.55 g x 2",
+              "mrp": 60,
+              "offerPrice": 52,
+              "unitLevelPrice": "24/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            },
+            {
+              "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "108.55 g",
+              "mrp": 30,
+              "offerPrice": 27,
+              "unitLevelPrice": "24.9/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Choco Nut Dipped Cookies by Sunfeast Dark Fantasy",
+          "brand": "Sunfeast Dark Fantasy",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Choco Nut Dipped Cookies by Sunfeast Dark Fantasy",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "100 g x 3",
+              "mrp": 225,
+              "offerPrice": 201,
+              "unitLevelPrice": "67/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Choco Nut Dipped Cookies by Sunfeast Dark Fantasy",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "100 g x 2",
+              "mrp": 150,
+              "offerPrice": 134,
+              "unitLevelPrice": "67/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Choco Nut Dipped Cookies by Sunfeast Dark Fantasy",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "100 g",
+              "mrp": 75,
+              "offerPrice": 67,
+              "unitLevelPrice": "67/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Cadbury Oreo Chocolate Flavour Cr\u00e8me Sandwich Biscuit",
+          "brand": "Cadbury",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Cadbury Oreo Chocolate Flavour Cr\u00e8me Sandwich Biscuit",
+              "brandName": "Cadbury",
+              "quantityDescription": "125.25 g x 3",
+              "mrp": 120,
+              "offerPrice": 103,
+              "unitLevelPrice": "27.4/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Cadbury Oreo Chocolate Flavour Cr\u00e8me Sandwich Biscuit",
+              "brandName": "Cadbury",
+              "quantityDescription": "125.25 g x 2",
+              "mrp": 80,
+              "offerPrice": 69,
+              "unitLevelPrice": "27.5/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Cadbury Oreo Chocolate Flavour Cr\u00e8me Sandwich Biscuit",
+              "brandName": "Cadbury",
+              "quantityDescription": "125.25 g",
+              "mrp": 40,
+              "offerPrice": 37,
+              "unitLevelPrice": "29.5/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Sandwich Vanilla Creme Biscuit by Sunfeast Dark Fantasy",
+          "brand": "Sunfeast Dark Fantasy",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Sandwich Vanilla Creme Biscuit by Sunfeast Dark Fantasy",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "79 g",
+              "mrp": 30,
+              "offerPrice": 16,
+              "unitLevelPrice": "20.3/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit",
+          "brand": "Cadbury",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit",
+              "brandName": "Cadbury",
+              "quantityDescription": "125.25 g x 2",
+              "mrp": 80,
+              "offerPrice": 71,
+              "unitLevelPrice": "28.3/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit",
+              "brandName": "Cadbury",
+              "quantityDescription": "125.25 g",
+              "mrp": 40,
+              "offerPrice": 37,
+              "unitLevelPrice": "29.5/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit",
+              "brandName": "Cadbury",
+              "quantityDescription": "125.25 g x 3",
+              "mrp": 120,
+              "offerPrice": 111,
+              "unitLevelPrice": "29.5/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Peanut Butter Choco Dual Fills Biscuit by Sunfeast Dark Fantasy",
+          "brand": "Sunfeast Dark Fantasy",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Peanut Butter Choco Dual Fills Biscuit by Sunfeast Dark Fantasy",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "69 g x 3",
+              "mrp": 150,
+              "offerPrice": 141,
+              "unitLevelPrice": "68.1/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Peanut Butter Choco Dual Fills Biscuit by Sunfeast Dark Fantasy",
+              "brandName": "Sunfeast Dark Fantasy",
+              "quantityDescription": "69 g",
+              "mrp": 50,
+              "offerPrice": 47,
+              "unitLevelPrice": "68.1/100 g",
+              "inStock": true,
+              "maxQuantity": 4,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit Family Pack",
+          "brand": "Cadbury (Imported)",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit Family Pack",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "275.55 g x 3",
+              "mrp": 261,
+              "offerPrice": 200,
+              "unitLevelPrice": "24.2/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            },
+            {
+              "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit Family Pack",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "275.55 g x 2",
+              "mrp": 174,
+              "offerPrice": 134,
+              "unitLevelPrice": "24.3/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            },
+            {
+              "displayName": "Cadbury Oreo Vanilla Flavour Cr\u00e8me Sandwich Biscuit Family Pack",
+              "brandName": "Cadbury (Imported)",
+              "quantityDescription": "275.55 g",
+              "mrp": 87,
+              "offerPrice": 71,
+              "unitLevelPrice": "25.8/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Bath & Soap",
+      "query": "dettol soap",
+      "timestamp": "2026-12-20T15:51:08.532567+05:30",
+      "productCount": 12,
+      "error": null,
+      "products": [
+        {
+          "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+          "brand": "Dettol",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+              "brandName": "Dettol",
+              "quantityDescription": "400 g",
+              "mrp": 178,
+              "offerPrice": 164,
+              "unitLevelPrice": "41/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dettol Skincare Moisturizing Beauty Bathing Soap",
+          "brand": "Dettol",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Dettol Skincare Moisturizing Beauty Bathing Soap",
+              "brandName": "Dettol",
+              "quantityDescription": "400 g",
+              "mrp": 156,
+              "offerPrice": 145,
+              "unitLevelPrice": "36.3/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dettol Lime Fresh Bathing Soap Bar with 12hr Freshness",
+          "brand": "Dettol",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dettol Lime Fresh Bathing Soap Bar with 12hr Freshness",
+              "brandName": "Dettol",
+              "quantityDescription": "400 g",
+              "mrp": 156,
+              "offerPrice": 141,
+              "unitLevelPrice": "35.3/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+          "brand": "Dettol",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+              "brandName": "Dettol",
+              "quantityDescription": "625 g",
+              "mrp": 312,
+              "offerPrice": 289,
+              "unitLevelPrice": "46.2/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dettol Icy Cool Bathing Soap Bar With 3x intense cooling  (Pack of 4)",
+          "brand": "Dettol",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dettol Icy Cool Bathing Soap Bar With 3x intense cooling  (Pack of 4)",
+              "brandName": "Dettol",
+              "quantityDescription": "400 g",
+              "mrp": 178,
+              "offerPrice": 166,
+              "unitLevelPrice": "41.5/100 g",
+              "inStock": true,
+              "maxQuantity": 4,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dettol Cologne Fresh Bathing Soap Bar with 12hr Freshness",
+          "brand": "Dettol",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dettol Cologne Fresh Bathing Soap Bar with 12hr Freshness",
+              "brandName": "Dettol",
+              "quantityDescription": "400 g",
+              "mrp": 149,
+              "offerPrice": 135,
+              "unitLevelPrice": "33.8/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+          "brand": "Dettol",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+              "brandName": "Dettol",
+              "quantityDescription": "750 g",
+              "mrp": 290,
+              "offerPrice": 268,
+              "unitLevelPrice": "35.7/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+          "brand": "Dettol",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+              "brandName": "Dettol",
+              "quantityDescription": "400 g",
+              "mrp": 178,
+              "offerPrice": 164,
+              "unitLevelPrice": "41/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dettol Icy Cool Bathing Soap Bar With 3x intense cooling (Pack of 5)",
+          "brand": "Dettol",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dettol Icy Cool Bathing Soap Bar With 3x intense cooling (Pack of 5)",
+              "brandName": "Dettol",
+              "quantityDescription": "750 g",
+              "mrp": 290,
+              "offerPrice": 274,
+              "unitLevelPrice": "36.5/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dettol Lime Fresh Bathing Soap Bar with 12hr Freshness",
+          "brand": "Dettol",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Dettol Lime Fresh Bathing Soap Bar with 12hr Freshness",
+              "brandName": "Dettol",
+              "quantityDescription": "400 g",
+              "mrp": 156,
+              "offerPrice": 141,
+              "unitLevelPrice": "35.3/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+          "brand": "Dettol",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+              "brandName": "Dettol",
+              "quantityDescription": "900 g",
+              "mrp": 440,
+              "offerPrice": 330,
+              "unitLevelPrice": "36.7/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dettol Lime Fresh Bathing Soap Bar with 12hr Freshness",
+          "brand": "Dettol",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dettol Lime Fresh Bathing Soap Bar with 12hr Freshness",
+              "brandName": "Dettol",
+              "quantityDescription": "750 g",
+              "mrp": 380,
+              "offerPrice": 331,
+              "unitLevelPrice": "44.1/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Bath & Soap",
+      "query": "dove soap",
+      "timestamp": "2026-12-20T15:51:10.535944+05:30",
+      "productCount": 11,
+      "error": null,
+      "products": [
+        {
+          "displayName": "Dove Cream Beauty Bathing Bar",
+          "brand": "Dove",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dove Cream Beauty Bathing Bar",
+              "brandName": "Dove",
+              "quantityDescription": "100 g",
+              "mrp": 65,
+              "offerPrice": 59,
+              "unitLevelPrice": "59/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dove Serum Bar Hydration Boost with Hyaluronic Acid, 125gx3, 375g",
+          "brand": "Dove",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Dove Serum Bar Hydration Boost with Hyaluronic Acid, 125gx3, 375g",
+              "brandName": "Dove",
+              "quantityDescription": "375 g",
+              "mrp": 345,
+              "offerPrice": 328,
+              "unitLevelPrice": "87.5/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dove Cream Beauty Bathing Bar B4G1 Free",
+          "brand": "Dove",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dove Cream Beauty Bathing Bar B4G1 Free",
+              "brandName": "Dove",
+              "quantityDescription": "625 g",
+              "mrp": 519,
+              "offerPrice": 331,
+              "unitLevelPrice": "53/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dove Sandalwood Bar for Glowing Skin with Natural Origin Sandalwood & Saffron Extracts PO3",
+          "brand": "Dove",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Dove Sandalwood Bar for Glowing Skin with Natural Origin Sandalwood & Saffron Extracts PO3",
+              "brandName": "Dove",
+              "quantityDescription": "375 g",
+              "mrp": 330,
+              "offerPrice": 241,
+              "unitLevelPrice": "64.3/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dove Rosa Beauty Bathing Bar",
+          "brand": "Dove",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dove Rosa Beauty Bathing Bar",
+              "brandName": "Dove",
+              "quantityDescription": "100 g",
+              "mrp": 70,
+              "offerPrice": 70,
+              "unitLevelPrice": "70/100 g",
+              "inStock": true,
+              "maxQuantity": 4,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Nat Habit Cold Processed Lavender Moisturising Soap",
+          "brand": "Nat Habit",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Nat Habit Cold Processed Lavender Moisturising Soap",
+              "brandName": "Nat Habit",
+              "quantityDescription": "225 g",
+              "mrp": 270,
+              "offerPrice": 197,
+              "unitLevelPrice": "87.6/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dove Cream Beauty Bar",
+          "brand": "Dove",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dove Cream Beauty Bar",
+              "brandName": "Dove",
+              "quantityDescription": "375 g",
+              "mrp": 272,
+              "offerPrice": 220,
+              "unitLevelPrice": "58.7/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Nat Habit Tomato Basil Soap With Aha Bha For Brightening",
+          "brand": "Nat Habit",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Nat Habit Tomato Basil Soap With Aha Bha For Brightening",
+              "brandName": "Nat Habit",
+              "quantityDescription": "125 g",
+              "mrp": 145,
+              "offerPrice": 129,
+              "unitLevelPrice": "103.2/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dove Serum Bar Hydration Boost with Hyaluronic Acid, 125g",
+          "brand": "Dove",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dove Serum Bar Hydration Boost with Hyaluronic Acid, 125g",
+              "brandName": "Dove",
+              "quantityDescription": "125 g",
+              "mrp": 115,
+              "offerPrice": 103,
+              "unitLevelPrice": "82.4/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dove Serum Bar with Sandalwood Oil",
+          "brand": "Dove",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dove Serum Bar with Sandalwood Oil",
+              "brandName": "Dove",
+              "quantityDescription": "125 g",
+              "mrp": 110,
+              "offerPrice": 110,
+              "unitLevelPrice": "88/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dove Cream Beauty Bathing Bar And Ponds Bright Beauty Facewash",
+          "brand": "Dove",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dove Cream Beauty Bathing Bar And Ponds Bright Beauty Facewash",
+              "brandName": "Dove",
+              "quantityDescription": "1 combo",
+              "mrp": 908,
+              "offerPrice": 622,
+              "unitLevelPrice": null,
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Bath & Soap",
+      "query": "pears soap",
+      "timestamp": "2026-12-20T15:51:12.640050+05:30",
+      "productCount": 11,
+      "error": null,
+      "products": [
+        {
+          "displayName": "Pears Moisturising Bathing Bar Soap with Glycerine Pure & Gentle - For Golden Glow",
+          "brand": "Pears",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Pears Moisturising Bathing Bar Soap with Glycerine Pure & Gentle - For Golden Glow",
+              "brandName": "Pears",
+              "quantityDescription": "625 g",
+              "mrp": 401,
+              "offerPrice": 265,
+              "unitLevelPrice": "42.4/100 g",
+              "inStock": true,
+              "maxQuantity": 5,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Pears Bathing Bar, Variety Pack, With 98% Pure Gylcerin Set of 3",
+          "brand": "Pears",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Pears Bathing Bar, Variety Pack, With 98% Pure Gylcerin Set of 3",
+              "brandName": "Pears",
+              "quantityDescription": "375 g",
+              "mrp": 228,
+              "offerPrice": 194,
+              "unitLevelPrice": "51.7/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Pears Pure & Gentle Bathing Bar Pack of 4 X 75g",
+          "brand": "Pears",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Pears Pure & Gentle Bathing Bar Pack of 4 X 75g",
+              "brandName": "Pears",
+              "quantityDescription": "300 g",
+              "mrp": 164,
+              "offerPrice": 139,
+              "unitLevelPrice": "46.3/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Pears Gentle Glycerin Vitamin C, Soft Fresh, Pure and Gentle, Aloevera And Pomegranate Bathing Bars (Set of - 5)",
+          "brand": "Pears",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Pears Gentle Glycerin Vitamin C, Soft Fresh, Pure and Gentle, Aloevera And Pomegranate Bathing Bars (Set of - 5)",
+              "brandName": "Pears",
+              "quantityDescription": "625 g",
+              "mrp": 475,
+              "offerPrice": 323,
+              "unitLevelPrice": "51.7/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Pears Pure & Gentle Bathing Bar",
+          "brand": "Pears",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Pears Pure & Gentle Bathing Bar",
+              "brandName": "Pears",
+              "quantityDescription": "375 g",
+              "mrp": 203,
+              "offerPrice": 180,
+              "unitLevelPrice": "48/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Pears Soft & Fresh Bathing Bar",
+          "brand": "Pears",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Pears Soft & Fresh Bathing Bar",
+              "brandName": "Pears",
+              "quantityDescription": "500 g",
+              "mrp": 380,
+              "offerPrice": 304,
+              "unitLevelPrice": "60.8/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Pears Pure & Gentle Bathing Bar And Daily Cleansing Face Wash",
+          "brand": "Pears",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Pears Pure & Gentle Bathing Bar And Daily Cleansing Face Wash",
+              "brandName": "Pears",
+              "quantityDescription": "1 combo",
+              "mrp": 378,
+              "offerPrice": 355,
+              "unitLevelPrice": null,
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Santoor PureGlo Glycerine Soap",
+          "brand": "Santoor",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Santoor PureGlo Glycerine Soap",
+              "brandName": "Santoor",
+              "quantityDescription": "375 g",
+              "mrp": 250,
+              "offerPrice": 137,
+              "unitLevelPrice": "36.5/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Parachute Oil Pears Soap Bar",
+          "brand": "Parachute",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Parachute Oil Pears Soap Bar",
+              "brandName": "Parachute",
+              "quantityDescription": "1 combo",
+              "mrp": 363,
+              "offerPrice": 308,
+              "unitLevelPrice": null,
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Santoor PureGlo Glycerine Soap",
+          "brand": "Santoor",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Santoor PureGlo Glycerine Soap",
+              "brandName": "Santoor",
+              "quantityDescription": "6 pieces",
+              "mrp": 560,
+              "offerPrice": 280,
+              "unitLevelPrice": null,
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Pears Moisturising Bathing Bar Soap with Glycerine Pure & Gentle - For Golden Glow",
+          "brand": "Pears",
+          "inStock": false,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Pears Moisturising Bathing Bar Soap with Glycerine Pure & Gentle - For Golden Glow",
+              "brandName": "Pears",
+              "quantityDescription": "1 kg",
+              "mrp": 610,
+              "offerPrice": 506,
+              "unitLevelPrice": "50.6/100 g",
+              "inStock": false,
+              "maxQuantity": null,
+              "sla": "9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Bath & Soap",
+      "query": "lifebuoy soap",
+      "timestamp": "2026-12-20T15:51:14.776444+05:30",
+      "productCount": 10,
+      "error": null,
+      "products": [
+        {
+          "displayName": "Dettol Lime Fresh Bathing Soap Bar with 12hr Freshness",
+          "brand": "Dettol",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dettol Lime Fresh Bathing Soap Bar with 12hr Freshness",
+              "brandName": "Dettol",
+              "quantityDescription": "400 g",
+              "mrp": 156,
+              "offerPrice": 141,
+              "unitLevelPrice": "35.3/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+          "brand": "Dettol",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+              "brandName": "Dettol",
+              "quantityDescription": "400 g",
+              "mrp": 178,
+              "offerPrice": 164,
+              "unitLevelPrice": "41/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dettol Cologne Fresh Bathing Soap Bar with 12hr Freshness",
+          "brand": "Dettol",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dettol Cologne Fresh Bathing Soap Bar with 12hr Freshness",
+              "brandName": "Dettol",
+              "quantityDescription": "400 g",
+              "mrp": 149,
+              "offerPrice": 135,
+              "unitLevelPrice": "33.8/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dettol Skincare Moisturizing Beauty Bathing Soap",
+          "brand": "Dettol",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dettol Skincare Moisturizing Beauty Bathing Soap",
+              "brandName": "Dettol",
+              "quantityDescription": "400 g",
+              "mrp": 156,
+              "offerPrice": 145,
+              "unitLevelPrice": "36.3/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dettol Lime Fresh Bathing Soap Bar with 12hr Freshness",
+          "brand": "Dettol",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dettol Lime Fresh Bathing Soap Bar with 12hr Freshness",
+              "brandName": "Dettol",
+              "quantityDescription": "750 g",
+              "mrp": 380,
+              "offerPrice": 331,
+              "unitLevelPrice": "44.1/100 g",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+          "brand": "Dettol",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+              "brandName": "Dettol",
+              "quantityDescription": "750 g",
+              "mrp": 290,
+              "offerPrice": 268,
+              "unitLevelPrice": "35.7/100 g",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+          "brand": "Dettol",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+              "brandName": "Dettol",
+              "quantityDescription": "625 g",
+              "mrp": 312,
+              "offerPrice": 289,
+              "unitLevelPrice": "46.2/100 g",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+          "brand": "Dettol",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dettol Original Bathing Soap Bar with 12 HR protective shield",
+              "brandName": "Dettol",
+              "quantityDescription": "900 g",
+              "mrp": 440,
+              "offerPrice": 330,
+              "unitLevelPrice": "36.7/100 g",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Lifebuoy Ice Bath Soap Bar with Menthol and Cool Sense Actives | For Rapid Heat Relief",
+          "brand": "Lifebuoy",
+          "inStock": false,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Lifebuoy Ice Bath Soap Bar with Menthol and Cool Sense Actives | For Rapid Heat Relief",
+              "brandName": "Lifebuoy",
+              "quantityDescription": "125 g",
+              "mrp": 272,
+              "offerPrice": 190,
+              "unitLevelPrice": "152/100 g",
+              "inStock": false,
+              "maxQuantity": null,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Dettol Cologne Fresh Bathing Soap Bar with 12hr Freshness",
+          "brand": "Dettol",
+          "inStock": false,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Dettol Cologne Fresh Bathing Soap Bar with 12hr Freshness",
+              "brandName": "Dettol",
+              "quantityDescription": "600 g",
+              "mrp": 217,
+              "offerPrice": 200,
+              "unitLevelPrice": "33.3/100 g",
+              "inStock": false,
+              "maxQuantity": null,
+              "sla": "9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Beverages & Juice",
+      "query": "real juice",
+      "timestamp": "2026-12-20T15:51:16.894029+05:30",
+      "productCount": 20,
+      "error": null,
+      "products": [
+        {
+          "displayName": "Real Activ Juice Cranberry",
+          "brand": "Real",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Real Activ Juice Cranberry",
+              "brandName": "Real",
+              "quantityDescription": "1 ltr x 2",
+              "mrp": 350,
+              "offerPrice": 275,
+              "unitLevelPrice": "137.5/ltr",
+              "inStock": true,
+              "maxQuantity": 5,
+              "sla": "9"
+            },
+            {
+              "displayName": "Real Activ Juice Cranberry",
+              "brandName": "Real",
+              "quantityDescription": "1 ltr",
+              "mrp": 175,
+              "offerPrice": 160,
+              "unitLevelPrice": "160/ltr",
+              "inStock": true,
+              "maxQuantity": 10,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Paper Boat Swing Yummy Guava",
+          "brand": "Paper Boat",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Paper Boat Swing Yummy Guava",
+              "brandName": "Paper Boat",
+              "quantityDescription": "1.2 ltr",
+              "mrp": 80,
+              "offerPrice": 80,
+              "unitLevelPrice": "66.7/ltr",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Real Fruit Power Mixed Fruit Juice",
+          "brand": "Real",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Real Fruit Power Mixed Fruit Juice",
+              "brandName": "Real",
+              "quantityDescription": "1 ltr x 2",
+              "mrp": 250,
+              "offerPrice": 231,
+              "unitLevelPrice": "115.5/ltr",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            },
+            {
+              "displayName": "Real Fruit Power Mixed Fruit Juice",
+              "brandName": "Real",
+              "quantityDescription": "1 ltr",
+              "mrp": 125,
+              "offerPrice": 117,
+              "unitLevelPrice": "117/ltr",
+              "inStock": true,
+              "maxQuantity": 4,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Paper Boat Swing Zesty Pomegranate",
+          "brand": "Paper Boat",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Paper Boat Swing Zesty Pomegranate",
+              "brandName": "Paper Boat",
+              "quantityDescription": "1.2 ltr",
+              "mrp": 80,
+              "offerPrice": 75,
+              "unitLevelPrice": "62.5/ltr",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Real Activ Orange Juice",
+          "brand": "Real",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Real Activ Orange Juice",
+              "brandName": "Real",
+              "quantityDescription": "1 ltr x 3",
+              "mrp": 480,
+              "offerPrice": 405,
+              "unitLevelPrice": "135/ltr",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            },
+            {
+              "displayName": "Real Activ Orange Juice",
+              "brandName": "Real",
+              "quantityDescription": "1 ltr x 2",
+              "mrp": 320,
+              "offerPrice": 270,
+              "unitLevelPrice": "135/ltr",
+              "inStock": true,
+              "maxQuantity": 5,
+              "sla": "9"
+            },
+            {
+              "displayName": "Real Activ Orange Juice",
+              "brandName": "Real",
+              "quantityDescription": "1 ltr",
+              "mrp": 160,
+              "offerPrice": 135,
+              "unitLevelPrice": "135/ltr",
+              "inStock": true,
+              "maxQuantity": 10,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Paper Boat Swing Crispy Cranberry",
+          "brand": "Paper Boat",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Paper Boat Swing Crispy Cranberry",
+              "brandName": "Paper Boat",
+              "quantityDescription": "1.2 ltr",
+              "mrp": 99,
+              "offerPrice": 84,
+              "unitLevelPrice": "70/ltr",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Real Fruit Power Litchi Vitamin Boost",
+          "brand": "Real",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Real Fruit Power Litchi Vitamin Boost",
+              "brandName": "Real",
+              "quantityDescription": "1 ltr",
+              "mrp": 150,
+              "offerPrice": 79,
+              "unitLevelPrice": "79/ltr",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Paper Boat Swing Lush Lychee",
+          "brand": "Paper Boat",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Paper Boat Swing Lush Lychee",
+              "brandName": "Paper Boat",
+              "quantityDescription": "1.2 ltr",
+              "mrp": 80,
+              "offerPrice": 70,
+              "unitLevelPrice": "58.3/ltr",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Real Fruit Power Mixed Juice",
+          "brand": "Real",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Real Fruit Power Mixed Juice",
+              "brandName": "Real",
+              "quantityDescription": "1.1 ltr",
+              "mrp": 100,
+              "offerPrice": 95,
+              "unitLevelPrice": "86.4/ltr",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coco Mama Lush Guava Flavoured Coconut Water",
+          "brand": "Coco Mama",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Coco Mama Lush Guava Flavoured Coconut Water",
+              "brandName": "Coco Mama",
+              "quantityDescription": "200 ml",
+              "mrp": 30,
+              "offerPrice": 28,
+              "unitLevelPrice": "140/ltr",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Real Masala Mixed Fruit Juice",
+          "brand": "Real",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Real Masala Mixed Fruit Juice",
+              "brandName": "Real",
+              "quantityDescription": "1 ltr x 2",
+              "mrp": 300,
+              "offerPrice": 158,
+              "unitLevelPrice": "79/ltr",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Real Masala Mixed Fruit Juice",
+              "brandName": "Real",
+              "quantityDescription": "1 ltr",
+              "mrp": 150,
+              "offerPrice": 79,
+              "unitLevelPrice": "79/ltr",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coco Mama Coconut Water",
+          "brand": "Coco Mama",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Coco Mama Coconut Water",
+              "brandName": "Coco Mama",
+              "quantityDescription": "200 ml",
+              "mrp": 30,
+              "offerPrice": 28,
+              "unitLevelPrice": "140/ltr",
+              "inStock": true,
+              "maxQuantity": 4,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Real Fruit Juice, Alphonso Mango",
+          "brand": "Real",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Real Fruit Juice, Alphonso Mango",
+              "brandName": "Real",
+              "quantityDescription": "1 ltr x 3",
+              "mrp": 600,
+              "offerPrice": 330,
+              "unitLevelPrice": "110/ltr",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Real Fruit Juice, Alphonso Mango",
+              "brandName": "Real",
+              "quantityDescription": "1 ltr",
+              "mrp": 200,
+              "offerPrice": 112,
+              "unitLevelPrice": "112/ltr",
+              "inStock": true,
+              "maxQuantity": 4,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coco Mama Zesty Mango Flavoured Coconut Water",
+          "brand": "Coco Mama",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Coco Mama Zesty Mango Flavoured Coconut Water",
+              "brandName": "Coco Mama",
+              "quantityDescription": "200 ml",
+              "mrp": 30,
+              "offerPrice": 28,
+              "unitLevelPrice": "140/ltr",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coco Mama Juicy Apple Flavoured Coconut Water",
+          "brand": "Coco Mama",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Coco Mama Juicy Apple Flavoured Coconut Water",
+              "brandName": "Coco Mama",
+              "quantityDescription": "200 ml",
+              "mrp": 30,
+              "offerPrice": 28,
+              "unitLevelPrice": "140/ltr",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coco Mama Spiced Jeera Flavoured Coconut Water",
+          "brand": "Coco Mama",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Coco Mama Spiced Jeera Flavoured Coconut Water",
+              "brandName": "Coco Mama",
+              "quantityDescription": "200 ml",
+              "mrp": 30,
+              "offerPrice": 28,
+              "unitLevelPrice": "140/ltr",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Real Activ Multi Fruit Juice",
+          "brand": "Real",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Real Activ Multi Fruit Juice",
+              "brandName": "Real",
+              "quantityDescription": "1 ltr x 2",
+              "mrp": 320,
+              "offerPrice": 267,
+              "unitLevelPrice": "133.5/ltr",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Real Activ Multi Fruit Juice",
+              "brandName": "Real",
+              "quantityDescription": "1 ltr",
+              "mrp": 160,
+              "offerPrice": 135,
+              "unitLevelPrice": "135/ltr",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Real Fruit Power Guava Juice (Tetra Pack)",
+          "brand": "Real",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Real Fruit Power Guava Juice (Tetra Pack)",
+              "brandName": "Real",
+              "quantityDescription": "1 ltr x 2",
+              "mrp": 230,
+              "offerPrice": 210,
+              "unitLevelPrice": "105/ltr",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            },
+            {
+              "displayName": "Real Fruit Power Guava Juice (Tetra Pack)",
+              "brandName": "Real",
+              "quantityDescription": "1 ltr",
+              "mrp": 115,
+              "offerPrice": 106,
+              "unitLevelPrice": "106/ltr",
+              "inStock": true,
+              "maxQuantity": 4,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Real Activ Apple Juice",
+          "brand": "Real",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Real Activ Apple Juice",
+              "brandName": "Real",
+              "quantityDescription": "1 ltr x 3",
+              "mrp": 480,
+              "offerPrice": 405,
+              "unitLevelPrice": "135/ltr",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Real Activ Apple Juice",
+              "brandName": "Real",
+              "quantityDescription": "1 ltr x 2",
+              "mrp": 320,
+              "offerPrice": 270,
+              "unitLevelPrice": "135/ltr",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            },
+            {
+              "displayName": "Real Activ Apple Juice",
+              "brandName": "Real",
+              "quantityDescription": "1 ltr",
+              "mrp": 160,
+              "offerPrice": 135,
+              "unitLevelPrice": "135/ltr",
+              "inStock": true,
+              "maxQuantity": 4,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Real Fruit Power Orange Juice",
+          "brand": "Real",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Real Fruit Power Orange Juice",
+              "brandName": "Real",
+              "quantityDescription": "1 ltr x 2",
+              "mrp": 250,
+              "offerPrice": 230,
+              "unitLevelPrice": "115/ltr",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Real Fruit Power Orange Juice",
+              "brandName": "Real",
+              "quantityDescription": "1 ltr",
+              "mrp": 125,
+              "offerPrice": 115,
+              "unitLevelPrice": "115/ltr",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Beverages & Juice",
+      "query": "tropicana",
+      "timestamp": "2026-12-20T15:51:18.928108+05:30",
+      "productCount": 3,
+      "error": null,
+      "products": [
+        {
+          "displayName": "Tropicana Guava Delight Juice (Tetra Pack)",
+          "brand": "Tropicana",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Tropicana Guava Delight Juice (Tetra Pack)",
+              "brandName": "Tropicana",
+              "quantityDescription": "1 ltr x 2",
+              "mrp": 220,
+              "offerPrice": 194,
+              "unitLevelPrice": "97/ltr",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            },
+            {
+              "displayName": "Tropicana Guava Delight Juice (Tetra Pack)",
+              "brandName": "Tropicana",
+              "quantityDescription": "1 ltr",
+              "mrp": 110,
+              "offerPrice": 98,
+              "unitLevelPrice": "98/ltr",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Paper Boat Swing Zesty Pomegranate",
+          "brand": "Paper Boat",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "Paper Boat Swing Zesty Pomegranate",
+              "brandName": "Paper Boat",
+              "quantityDescription": "1.2 ltr",
+              "mrp": 80,
+              "offerPrice": 75,
+              "unitLevelPrice": "62.5/ltr",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Tropicana Guava Delight Juice (Tetra Pack)",
+          "brand": "Tropicana",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Tropicana Guava Delight Juice (Tetra Pack)",
+              "brandName": "Tropicana",
+              "quantityDescription": "180 ml x 6",
+              "mrp": 120,
+              "offerPrice": 116,
+              "unitLevelPrice": "107.4/ltr",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Tropicana Guava Delight Juice (Tetra Pack)",
+              "brandName": "Tropicana",
+              "quantityDescription": "180 ml x 4",
+              "mrp": 80,
+              "offerPrice": 78,
+              "unitLevelPrice": "108.3/ltr",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Tropicana Guava Delight Juice (Tetra Pack)",
+              "brandName": "Tropicana",
+              "quantityDescription": "180 ml x 2",
+              "mrp": 40,
+              "offerPrice": 40,
+              "unitLevelPrice": "111.1/ltr",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            },
+            {
+              "displayName": "Tropicana Guava Delight Juice (Tetra Pack)",
+              "brandName": "Tropicana",
+              "quantityDescription": "180 ml",
+              "mrp": 20,
+              "offerPrice": 20,
+              "unitLevelPrice": "111.1/ltr",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            },
+            {
+              "displayName": "Tropicana Guava Delight Juice (Tetra Pack)",
+              "brandName": "Tropicana",
+              "quantityDescription": "180 ml x 8",
+              "mrp": 160,
+              "offerPrice": 154,
+              "unitLevelPrice": "106.9/ltr",
+              "inStock": true,
+              "maxQuantity": null,
+              "sla": "9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Beverages & Juice",
+      "query": "coca cola",
+      "timestamp": "2026-12-20T15:51:21.083756+05:30",
+      "productCount": 20,
+      "error": null,
+      "products": [
+        {
+          "displayName": "Coca Cola Diet Coke Can, Sparkling Soft Drink",
+          "brand": "Coca Cola",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Coca Cola Diet Coke Can, Sparkling Soft Drink",
+              "brandName": "Coca Cola",
+              "quantityDescription": "330 ml x 6",
+              "mrp": 300,
+              "offerPrice": 288,
+              "unitLevelPrice": "14.5/100 ml",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            },
+            {
+              "displayName": "Coca Cola Diet Coke Can, Sparkling Soft Drink",
+              "brandName": "Coca Cola",
+              "quantityDescription": "330 ml x 4",
+              "mrp": 200,
+              "offerPrice": 194,
+              "unitLevelPrice": "14.7/100 ml",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            },
+            {
+              "displayName": "Coca Cola Diet Coke Can, Sparkling Soft Drink",
+              "brandName": "Coca Cola",
+              "quantityDescription": "330 ml x 3",
+              "mrp": 150,
+              "offerPrice": 147,
+              "unitLevelPrice": "14.8/100 ml",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            },
+            {
+              "displayName": "Coca Cola Diet Coke Can, Sparkling Soft Drink",
+              "brandName": "Coca Cola",
+              "quantityDescription": "330 ml x 2",
+              "mrp": 100,
+              "offerPrice": 100,
+              "unitLevelPrice": "15.2/100 ml",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            },
+            {
+              "displayName": "Coca Cola Diet Coke Can, Sparkling Soft Drink",
+              "brandName": "Coca Cola",
+              "quantityDescription": "330 ml",
+              "mrp": 50,
+              "offerPrice": 50,
+              "unitLevelPrice": "15.2/100 ml",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "B Natural Coconut Cola Soft Drink (No Caffeine)",
+          "brand": "B Natural",
+          "inStock": true,
+          "isPromoted": true,
+          "variations": [
+            {
+              "displayName": "B Natural Coconut Cola Soft Drink (No Caffeine)",
+              "brandName": "B Natural",
+              "quantityDescription": "250 ml",
+              "mrp": 60,
+              "offerPrice": 54,
+              "unitLevelPrice": "21.6/100 ml",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coca-Cola Zero Sugar PET - Cola Sparkling Soft Drink",
+          "brand": "Coca Cola",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Coca-Cola Zero Sugar PET - Cola Sparkling Soft Drink",
+              "brandName": "Coca Cola",
+              "quantityDescription": "750 ml x 4",
+              "mrp": 160,
+              "offerPrice": 124,
+              "unitLevelPrice": "4.1/100 ml",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Coca-Cola Zero Sugar PET - Cola Sparkling Soft Drink",
+              "brandName": "Coca Cola",
+              "quantityDescription": "750 ml x 3",
+              "mrp": 120,
+              "offerPrice": 93,
+              "unitLevelPrice": "4.1/100 ml",
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            },
+            {
+              "displayName": "Coca-Cola Zero Sugar PET - Cola Sparkling Soft Drink",
+              "brandName": "Coca Cola",
+              "quantityDescription": "750 ml x 2",
+              "mrp": 80,
+              "offerPrice": 64,
+              "unitLevelPrice": "4.3/100 ml",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            },
+            {
+              "displayName": "Coca-Cola Zero Sugar PET - Cola Sparkling Soft Drink",
+              "brandName": "Coca Cola",
+              "quantityDescription": "750 ml",
+              "mrp": 40,
+              "offerPrice": 37,
+              "unitLevelPrice": "4.9/100 ml",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coca-Cola PET Cola Sparkling Soft Drink",
+          "brand": "Coca Cola",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Coca-Cola PET Cola Sparkling Soft Drink",
+              "brandName": "Coca Cola",
+              "quantityDescription": "750 ml x 12",
+              "mrp": 480,
+              "offerPrice": 396,
+              "unitLevelPrice": "4.4/100 ml",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Coca-Cola PET Cola Sparkling Soft Drink",
+              "brandName": "Coca Cola",
+              "quantityDescription": "750 ml x 2",
+              "mrp": 80,
+              "offerPrice": 72,
+              "unitLevelPrice": "4.8/100 ml",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            },
+            {
+              "displayName": "Coca-Cola PET Cola Sparkling Soft Drink",
+              "brandName": "Coca Cola",
+              "quantityDescription": "750 ml",
+              "mrp": 40,
+              "offerPrice": 39,
+              "unitLevelPrice": "5.2/100 ml",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coca-Cola PET - Cola Sparkling Soft Drink",
+          "brand": "Coca Cola",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Coca-Cola PET - Cola Sparkling Soft Drink",
+              "brandName": "Coca Cola",
+              "quantityDescription": "2.25 ltr",
+              "mrp": 90,
+              "offerPrice": 85,
+              "unitLevelPrice": "3.8/100 ml",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            },
+            {
+              "displayName": "Coca-Cola PET - Cola Sparkling Soft Drink",
+              "brandName": "Coca Cola",
+              "quantityDescription": "2.25 ltr x 9",
+              "mrp": 810,
+              "offerPrice": 749,
+              "unitLevelPrice": "3.7/100 ml",
+              "inStock": true,
+              "maxQuantity": null,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coca-Cola Can Cola Sparkling Soft Drink",
+          "brand": "Coca Cola",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Coca-Cola Can Cola Sparkling Soft Drink",
+              "brandName": "Coca Cola",
+              "quantityDescription": "300 ml x 4",
+              "mrp": 180,
+              "offerPrice": 176,
+              "unitLevelPrice": "14.7/100 ml",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Coca-Cola Can Cola Sparkling Soft Drink",
+              "brandName": "Coca Cola",
+              "quantityDescription": "300 ml x 2",
+              "mrp": 90,
+              "offerPrice": 89,
+              "unitLevelPrice": "14.8/100 ml",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            },
+            {
+              "displayName": "Coca-Cola Can Cola Sparkling Soft Drink",
+              "brandName": "Coca Cola",
+              "quantityDescription": "300 ml",
+              "mrp": 45,
+              "offerPrice": 45,
+              "unitLevelPrice": "15/100 ml",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coca-Cola Pet*8 Mp",
+          "brand": "Coca Cola",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Coca-Cola Pet*8 Mp",
+              "brandName": "Coca Cola",
+              "quantityDescription": "2 ltr",
+              "mrp": 160,
+              "offerPrice": 160,
+              "unitLevelPrice": "8/100 ml",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coca-Cola Zero Sugar Can - Cola Sparkling Soft Drink",
+          "brand": "Coca Cola",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Coca-Cola Zero Sugar Can - Cola Sparkling Soft Drink",
+              "brandName": "Coca Cola",
+              "quantityDescription": "300 ml x 6",
+              "mrp": 270,
+              "offerPrice": 262,
+              "unitLevelPrice": "14.6/100 ml",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Coca-Cola Zero Sugar Can - Cola Sparkling Soft Drink",
+              "brandName": "Coca Cola",
+              "quantityDescription": "300 ml x 4",
+              "mrp": 180,
+              "offerPrice": 176,
+              "unitLevelPrice": "14.7/100 ml",
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            },
+            {
+              "displayName": "Coca-Cola Zero Sugar Can - Cola Sparkling Soft Drink",
+              "brandName": "Coca Cola",
+              "quantityDescription": "300 ml x 2",
+              "mrp": 90,
+              "offerPrice": 90,
+              "unitLevelPrice": "15/100 ml",
+              "inStock": true,
+              "maxQuantity": 3,
+              "sla": "9"
+            },
+            {
+              "displayName": "Coca-Cola Zero Sugar Can - Cola Sparkling Soft Drink",
+              "brandName": "Coca Cola",
+              "quantityDescription": "300 ml",
+              "mrp": 45,
+              "offerPrice": 45,
+              "unitLevelPrice": "15/100 ml",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coke Zero Pet*8 Mp",
+          "brand": "Coca Cola",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Coke Zero Pet*8 Mp",
+              "brandName": "Coca Cola",
+              "quantityDescription": "2 ltr",
+              "mrp": 160,
+              "offerPrice": 160,
+              "unitLevelPrice": "8/100 ml",
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coca Cola & Thums Up Combo",
+          "brand": "Coca Cola",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Coca Cola & Thums Up Combo",
+              "brandName": "Coca Cola",
+              "quantityDescription": "1 Combo",
+              "mrp": 160,
+              "offerPrice": 156,
+              "unitLevelPrice": null,
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coca Cola & Limca Combo",
+          "brand": "Coca Cola",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Coca Cola & Limca Combo",
+              "brandName": "Coca Cola",
+              "quantityDescription": "1 Combo",
+              "mrp": 160,
+              "offerPrice": 156,
+              "unitLevelPrice": null,
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coca-Cola Zero Soft Drink Can 300ml, Sprite Zero Can300ml",
+          "brand": "Coca Cola",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Coca-Cola Zero Soft Drink Can 300ml, Sprite Zero Can300ml",
+              "brandName": "Coca Cola",
+              "quantityDescription": "1 Combo",
+              "mrp": 85,
+              "offerPrice": 85,
+              "unitLevelPrice": null,
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coca Cola & Kinley Water Combo",
+          "brand": "Coca Cola",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Coca Cola & Kinley Water Combo",
+              "brandName": "Coca Cola",
+              "quantityDescription": "1 Combo",
+              "mrp": 60,
+              "offerPrice": 59,
+              "unitLevelPrice": null,
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coca Cola Sprite & Thums Up Combo",
+          "brand": "Coca Cola",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Coca Cola Sprite & Thums Up Combo",
+              "brandName": "Coca Cola",
+              "quantityDescription": "1 Combo",
+              "mrp": 240,
+              "offerPrice": 233,
+              "unitLevelPrice": null,
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coke & Mccain Fries Combo",
+          "brand": "Coca Cola",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Coke & Mccain Fries Combo",
+              "brandName": "Coca Cola",
+              "quantityDescription": "1 Combo",
+              "mrp": 169,
+              "offerPrice": 136,
+              "unitLevelPrice": null,
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coke & Fresh Ice Cubes Combo",
+          "brand": "Coca Cola",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Coke & Fresh Ice Cubes Combo",
+              "brandName": "Coca Cola",
+              "quantityDescription": "1 Combo",
+              "mrp": 115,
+              "offerPrice": 103,
+              "unitLevelPrice": null,
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coca-cola & Yummiez Chicken Luknowi Seekh Kabab - Combo",
+          "brand": "Coca Cola",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Coca-cola & Yummiez Chicken Luknowi Seekh Kabab - Combo",
+              "brandName": "Coca Cola",
+              "quantityDescription": "1 Combo",
+              "mrp": 335,
+              "offerPrice": 245,
+              "unitLevelPrice": null,
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coca-cola & Yummiez Chicken Nuggets - Combo",
+          "brand": "Coca Cola",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Coca-cola & Yummiez Chicken Nuggets - Combo",
+              "brandName": "Coca Cola",
+              "quantityDescription": "1 Combo",
+              "mrp": 360,
+              "offerPrice": 269,
+              "unitLevelPrice": null,
+              "inStock": true,
+              "maxQuantity": 1,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coca Cola Bottle & Schweppes Tonic Water Combo",
+          "brand": "Coca Cola",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Coca Cola Bottle & Schweppes Tonic Water Combo",
+              "brandName": "Coca Cola",
+              "quantityDescription": "1 Combo",
+              "mrp": 100,
+              "offerPrice": 99,
+              "unitLevelPrice": null,
+              "inStock": true,
+              "maxQuantity": 6,
+              "sla": "9"
+            }
+          ]
+        },
+        {
+          "displayName": "Coca-cola & Yummiez Chicken Cheese & Sausages - Combo",
+          "brand": "Coca Cola",
+          "inStock": true,
+          "isPromoted": false,
+          "variations": [
+            {
+              "displayName": "Coca-cola & Yummiez Chicken Cheese & Sausages - Combo",
+              "brandName": "Coca Cola",
+              "quantityDescription": "1 Combo",
+              "mrp": 250,
+              "offerPrice": 218,
+              "unitLevelPrice": null,
+              "inStock": true,
+              "maxQuantity": 2,
+              "sla": "9"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

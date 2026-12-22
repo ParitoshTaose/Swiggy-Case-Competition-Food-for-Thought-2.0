@@ -1,0 +1,1164 @@
+{
+  "query": "cup noodles",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "Nissin Cup Noodles Mazedaar Masala",
+      "brand": "Nissin",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "2ZT7LF2VBL",
+          "skuId": "W8D8MWUDMO",
+          "quantityDescription": "70 g x 2",
+          "displayName": "Nissin Cup Noodles Mazedaar Masala",
+          "brandName": "Nissin",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 106,
+            "unitLevelPrice": "75.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/19/274ed0f9-1ce2-464d-9998-954ac58ccff5_21_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "18.2k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "AAYY4LM2UZ",
+          "skuId": "CQVTR8U8JP",
+          "quantityDescription": "70 g",
+          "displayName": "Nissin Cup Noodles Mazedaar Masala",
+          "brandName": "Nissin",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 53,
+            "unitLevelPrice": "75.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/19/274ed0f9-1ce2-464d-9998-954ac58ccff5_21_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "18.2k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "QS6LPAQMIP",
+      "parentProductId": "HJR97G38KI",
+      "isPromoted": false
+    },
+    {
+      "displayName": "WickedGud Instant Desi Manchow Cup Noodles 70 gms",
+      "brand": "WickedGud",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "025ASPOI4U",
+          "skuId": "NDGGHXMB8G",
+          "quantityDescription": "70 g",
+          "displayName": "WickedGud Instant Desi Manchow Cup Noodles 70 gms",
+          "brandName": "WickedGud",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 28,
+            "unitLevelPrice": "40/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/2237e2af-3ade-4c4a-a285-73065bdff138_025ASPOI4U_MN_18122025.png",
+          "rating": {
+            "value": "3.9",
+            "count": "4.1k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "917UXELNGA",
+      "parentProductId": "ZV3AM5ZY35",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Nissin Cup Noodles Spiced Chicken",
+      "brand": "Nissin",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "K4VW7I23A9",
+          "skuId": "27BSVGVQ0F",
+          "quantityDescription": "70 g x 4",
+          "displayName": "Nissin Cup Noodles Spiced Chicken",
+          "brandName": "Nissin",
+          "price": {
+            "mrp": 240,
+            "offerPrice": 220,
+            "unitLevelPrice": "78.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/19/c264fa28-376e-4570-aeff-867345ada6b9_1521_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "14.1k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "OZTO8AWJQI",
+          "skuId": "MPFPL6TB5F",
+          "quantityDescription": "70 g x 2",
+          "displayName": "Nissin Cup Noodles Spiced Chicken",
+          "brandName": "Nissin",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 110,
+            "unitLevelPrice": "78.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/19/c264fa28-376e-4570-aeff-867345ada6b9_1521_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "14.1k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "KZPBA9J70N",
+          "skuId": "RSABZXOJ0Q",
+          "quantityDescription": "70 g",
+          "displayName": "Nissin Cup Noodles Spiced Chicken",
+          "brandName": "Nissin",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 55,
+            "unitLevelPrice": "78.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/19/c264fa28-376e-4570-aeff-867345ada6b9_1521_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "14.1k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "MGP61FCYHM",
+      "parentProductId": "MI80I0IK37",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Wickedgud Instant Masala Cup Noodles",
+      "brand": "WickedGud",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "1Z0S60A100",
+          "skuId": "6778UN2QB5",
+          "quantityDescription": "67 g",
+          "displayName": "Wickedgud Instant Masala Cup Noodles",
+          "brandName": "WickedGud",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 28,
+            "unitLevelPrice": "41.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/c3bcba9e-539a-4557-8252-1929ad934056_1Z0S60A100_MN_18122025.png",
+          "rating": {
+            "value": "4.0",
+            "count": "5.3k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "10JZ586FE4",
+      "parentProductId": "R7B10QD6JY",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "MAGGI Masala Cuppa Noodles",
+      "brand": "Maggi",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "B0C6V678NP",
+          "skuId": "8HIVC2TY4P",
+          "quantityDescription": "70 g x 4",
+          "displayName": "MAGGI Masala Cuppa Noodles",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 220,
+            "offerPrice": 220,
+            "unitLevelPrice": "78.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2024/12/9/e81df002-0591-4dd2-965f-0c90643db6f2_1465_1.png",
+          "rating": {
+            "value": "4.2",
+            "count": "29.6k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "DJ7HWKYILH",
+          "skuId": "ONSJ9NZ3U9",
+          "quantityDescription": "70 g x 2",
+          "displayName": "MAGGI Masala Cuppa Noodles",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 110,
+            "offerPrice": 110,
+            "unitLevelPrice": "78.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2024/12/9/e81df002-0591-4dd2-965f-0c90643db6f2_1465_1.png",
+          "rating": {
+            "value": "4.2",
+            "count": "29.6k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "INEAVN6U8I",
+          "skuId": "XWRLJ2QHDM",
+          "quantityDescription": "70 g",
+          "displayName": "MAGGI Masala Cuppa Noodles",
+          "brandName": "Maggi Cuppa",
+          "price": {
+            "mrp": 55,
+            "offerPrice": 55,
+            "unitLevelPrice": "78.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/14/8bf29930-4c33-4789-b790-d083b37db7f3_1465_1.png",
+          "rating": {
+            "value": "4.2",
+            "count": "29.6k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "C6GEIVXJXB",
+      "parentProductId": "L7SQ6ATQVE",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Yu Creamy Hot Sauce Korean Cup Noodles",
+      "brand": "Yu",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "GNDWOYRYCQ",
+          "skuId": "PTDTY2SI56",
+          "quantityDescription": "80 g",
+          "displayName": "Yu Creamy Hot Sauce Korean Cup Noodles",
+          "brandName": "Yu",
+          "price": {
+            "mrp": 75,
+            "offerPrice": 59,
+            "unitLevelPrice": "73.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/11/2f5e9f19-ea58-42d8-9fe9-555acd8ecad0_NPI-090399_1.png",
+          "rating": {
+            "value": "4.2",
+            "count": "1.3k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "26KE3GF2M0",
+      "parentProductId": "Z2FQDDBJ0U",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Nissin Cup Noodles Veggi Manchow",
+      "brand": "Nissin",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "P7BA6ASTY0",
+          "skuId": "1SJSLA71TA",
+          "quantityDescription": "70 g x 4",
+          "displayName": "Nissin Cup Noodles Veggi Manchow",
+          "brandName": "Nissin",
+          "price": {
+            "mrp": 240,
+            "offerPrice": 212,
+            "unitLevelPrice": "75.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/19/275045a6-1992-4e78-a829-5c13f6bbc899_22_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "8k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "PX7LBS63T3",
+          "skuId": "INBHWKBJ1A",
+          "quantityDescription": "70 g x 2",
+          "displayName": "Nissin Cup Noodles Veggi Manchow",
+          "brandName": "Nissin",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 106,
+            "unitLevelPrice": "75.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/19/275045a6-1992-4e78-a829-5c13f6bbc899_22_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "8k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "N1M7HCW0DS",
+          "skuId": "7GVGXBQBOO",
+          "quantityDescription": "70 g",
+          "displayName": "Nissin Cup Noodles Veggi Manchow",
+          "brandName": "Nissin",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 53,
+            "unitLevelPrice": "75.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/19/275045a6-1992-4e78-a829-5c13f6bbc899_22_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "8k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "A0GKNGTKHS",
+      "parentProductId": "ZGG859XL71",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Ching's Secret Manchurian Cup Noodle",
+      "brand": "Ching's Secret",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "72T3O1S9HW",
+          "skuId": "HASBCYU5TW",
+          "quantityDescription": "70 g",
+          "displayName": "Ching's Secret Manchurian Cup Noodle",
+          "brandName": "Ching's Secret",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 31,
+            "unitLevelPrice": "44.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/7/89d8bd2d-6016-41df-9794-29934dc39f30_mn_bg_removed_AL7_c9e3cc7e-3e5c-45ec-bd49-8c4c6ecfd8d8.png",
+          "rating": {
+            "value": "4.1",
+            "count": "583"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "WINJ6V7S0S",
+      "parentProductId": "O9K96SEBR5",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "MAGGI Spicy Cheesy Instant Cuppa Noodles",
+      "brand": "Maggi",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "YFH2LZ25LV",
+          "skuId": "Q76MFVQCJG",
+          "quantityDescription": "71.5 g",
+          "displayName": "MAGGI Spicy Cheesy Instant Cuppa Noodles",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 65,
+            "offerPrice": 65,
+            "unitLevelPrice": "90.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/8/fa63234d-54aa-45db-9ec0-25e4f009c694_162779_1.png",
+          "rating": {
+            "value": "4.1",
+            "count": "2.5k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "4K23SSNQ4H",
+      "parentProductId": "LJASZIJATX",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Yu Cheesy Veg Carbonara Korean Cup Noodles",
+      "brand": "Yu",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "CNNMHVRIUS",
+          "skuId": "IWP3RACXA7",
+          "quantityDescription": "80 g",
+          "displayName": "Yu Cheesy Veg Carbonara Korean Cup Noodles",
+          "brandName": "Yu",
+          "price": {
+            "mrp": 75,
+            "offerPrice": 59,
+            "unitLevelPrice": "73.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/11/83719a2b-a69a-45dc-b480-de1cf72c9736_NPI-090398_1.png",
+          "rating": {
+            "value": "4.2",
+            "count": "895"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "ZLUHW676X6",
+      "parentProductId": "SDG41GO37H",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "MAGGI Spicy Garlic Instant Cuppa Noodles",
+      "brand": "Maggi",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "M5WLJ00CKN",
+          "skuId": "DFCGNVW55X",
+          "quantityDescription": "70.5 g",
+          "displayName": "MAGGI Spicy Garlic Instant Cuppa Noodles",
+          "brandName": "Maggi",
+          "price": {
+            "mrp": 65,
+            "offerPrice": 65,
+            "unitLevelPrice": "92.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/11/20/5805df9f-28a6-427a-a00c-630fe8d82581_530566_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "2k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "8WYER36O2O",
+      "parentProductId": "FD2UF7SO2J",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Yu Zingy Cheese Instant Cup Noodles",
+      "brand": "Yu",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "M3GY3XXHLM",
+          "skuId": "JRGP5US3P8",
+          "quantityDescription": "80 g x 3",
+          "displayName": "Yu Zingy Cheese Instant Cup Noodles",
+          "brandName": "Yu",
+          "price": {
+            "mrp": 195,
+            "offerPrice": 141,
+            "unitLevelPrice": "58.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/12/29819479-9cca-491b-9d9a-8bdfa6b9e300_18527_1.png",
+          "rating": {
+            "value": "4.0",
+            "count": "4.9k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "QHPPY4AC2T",
+          "skuId": "1P5ZWLQHJD",
+          "quantityDescription": "80 g x 2",
+          "displayName": "Yu Zingy Cheese Instant Cup Noodles",
+          "brandName": "Yu",
+          "price": {
+            "mrp": 130,
+            "offerPrice": 94,
+            "unitLevelPrice": "58.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/12/29819479-9cca-491b-9d9a-8bdfa6b9e300_18527_1.png",
+          "rating": {
+            "value": "4.0",
+            "count": "4.9k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "YCUJZSJGFR",
+          "skuId": "FLG34JJWR2",
+          "quantityDescription": "80 g",
+          "displayName": "Yu Zingy Cheese Instant Cup Noodles",
+          "brandName": "Yu",
+          "price": {
+            "mrp": 65,
+            "offerPrice": 47,
+            "unitLevelPrice": "58.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/12/29819479-9cca-491b-9d9a-8bdfa6b9e300_18527_1.png",
+          "rating": {
+            "value": "4.0",
+            "count": "4.9k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "OVZJ5BXJFM",
+      "parentProductId": "FX4610P4K8",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Ching's Secret Schezwan Cup Noodle",
+      "brand": "Ching's Secret",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "YLS7C1UPQF",
+          "skuId": "5J6N6QIOJO",
+          "quantityDescription": "70 g",
+          "displayName": "Ching's Secret Schezwan Cup Noodle",
+          "brandName": "Ching's Secret",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 31,
+            "unitLevelPrice": "44.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/24/fd0967af-e52d-4c1f-9d1e-fefc5eab5215_NPI-125014_1_20260416_061204.png",
+          "rating": {
+            "value": "4.1",
+            "count": "238"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "YLM7BG87Z3",
+      "parentProductId": "5CZWM4LRYD",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Yu Chilli Chicken Instant Cup Noodles",
+      "brand": "Yu",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "7FRRVF8ZBK",
+          "skuId": "NV5BUSG7PH",
+          "quantityDescription": "70 g x 3",
+          "displayName": "Yu Chilli Chicken Instant Cup Noodles",
+          "brandName": "Yu",
+          "price": {
+            "mrp": 195,
+            "offerPrice": 135,
+            "unitLevelPrice": "64.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/11/31fa63a5-5392-458f-ac8e-505074d38ee0_mn_bg_removed_AL9_91e49fb1-8f64-476b-a2a8-b9f9cca5171e.png",
+          "rating": {
+            "value": "3.9",
+            "count": "3.3k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "1YW7N6P6D2",
+          "skuId": "K83T63AMO0",
+          "quantityDescription": "70 g x 2",
+          "displayName": "Yu Chilli Chicken Instant Cup Noodles",
+          "brandName": "Yu",
+          "price": {
+            "mrp": 130,
+            "offerPrice": 92,
+            "unitLevelPrice": "65.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/11/31fa63a5-5392-458f-ac8e-505074d38ee0_mn_bg_removed_AL9_91e49fb1-8f64-476b-a2a8-b9f9cca5171e.png",
+          "rating": {
+            "value": "3.9",
+            "count": "3.3k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "LWBFKQYTGA",
+          "skuId": "RDY6L5W87T",
+          "quantityDescription": "70 g",
+          "displayName": "Yu Chilli Chicken Instant Cup Noodles",
+          "brandName": "Yu",
+          "price": {
+            "mrp": 65,
+            "offerPrice": 45,
+            "unitLevelPrice": "64.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/11/31fa63a5-5392-458f-ac8e-505074d38ee0_mn_bg_removed_AL9_91e49fb1-8f64-476b-a2a8-b9f9cca5171e.png",
+          "rating": {
+            "value": "3.9",
+            "count": "3.3k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "IYOBA8NL06",
+      "parentProductId": "VXEMHZDZAX",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Nissin Geki Korean Ramen Carbonara Creamy Veg Flavoured Instant Noodles",
+      "brand": "Nissin",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "V2TL7PWB48",
+          "skuId": "CH9T1IV6AO",
+          "quantityDescription": "80 g",
+          "displayName": "Nissin Geki Korean Ramen Carbonara Creamy Veg Flavoured Instant Noodles",
+          "brandName": "Nissin",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 54,
+            "unitLevelPrice": "67.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/19/7d688ec5-601e-4feb-84ab-3de459e8df83_770741_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "8.3k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "7CAV0TBCYZ",
+      "parentProductId": "RE0VV855J2",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Gimi Michi Korean Spicy Cup Ramyeon",
+      "brand": "Gimi Michi",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "QRRYO2GKH7",
+          "skuId": "IG441KZH1C",
+          "quantityDescription": "70 g",
+          "displayName": "Gimi Michi Korean Spicy Cup Ramyeon",
+          "brandName": "Gimi Michi",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 68,
+            "unitLevelPrice": "97.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/22/a9c4af29-5d86-4ec4-ab13-f620efdfeb0d_1_cfdd19dc-e983-498e-a425-b5bbb8be7c2f.png",
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "BPIISKGAAH",
+      "parentProductId": "2A6F40HA18",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "SAMYANG Hot Chicken Ramen Carbonara Cup",
+      "brand": "Samyang",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "PUD5QHY4S1",
+          "skuId": "WBW8OOGDZG",
+          "quantityDescription": "80 g",
+          "displayName": "SAMYANG Hot Chicken Ramen Carbonara Cup",
+          "brandName": "Samyang",
+          "price": {
+            "mrp": 135,
+            "offerPrice": 135,
+            "unitLevelPrice": "168.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/33e273d0-b07b-4bf3-a9dc-df13db55580a_PUD5QHY4S1_MN_18122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.1k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "JCVO5X36PA",
+      "parentProductId": "UOZRUA9QZR",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_TRENDING",
+          "text": "Trending",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Yu 100% Whole Wheat Noodles",
+      "brand": "Yu",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "LI2NMWMLOQ",
+          "skuId": "CFSKIRPNHB",
+          "quantityDescription": "150 g x 3",
+          "displayName": "Yu 100% Whole Wheat Noodles",
+          "brandName": "Yu",
+          "price": {
+            "mrp": 165,
+            "offerPrice": 132,
+            "unitLevelPrice": "29.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/22/fbbb2162-0126-4f82-9940-df2bb20d202e_Front_3f1e345c-3cdf-4988-a317-7f1b003578f6.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "4.9k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "M1VXK0F8WT",
+          "skuId": "QIX00PRWHO",
+          "quantityDescription": "150 g x 2",
+          "displayName": "Yu 100% Whole Wheat Noodles",
+          "brandName": "Yu",
+          "price": {
+            "mrp": 110,
+            "offerPrice": 88,
+            "unitLevelPrice": "29.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/22/fbbb2162-0126-4f82-9940-df2bb20d202e_Front_3f1e345c-3cdf-4988-a317-7f1b003578f6.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "4.9k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "XR9G0958FJ",
+          "skuId": "8G4K9GMDDZ",
+          "quantityDescription": "150 g",
+          "displayName": "Yu 100% Whole Wheat Noodles",
+          "brandName": "Yu",
+          "price": {
+            "mrp": 55,
+            "offerPrice": 44,
+            "unitLevelPrice": "29.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/22/fbbb2162-0126-4f82-9940-df2bb20d202e_Front_3f1e345c-3cdf-4988-a317-7f1b003578f6.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "4.9k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "SEOO1IMVSN",
+      "parentProductId": "LPI5IF6GVS",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Wai Wai Cup Noodles Veg",
+      "brand": "Wai Wai",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "JO6CPP82LF",
+          "skuId": "ZHD2C7AQSO",
+          "quantityDescription": "70 g",
+          "displayName": "Wai Wai Cup Noodles Veg",
+          "brandName": "Wai Wai",
+          "price": {
+            "mrp": 55,
+            "offerPrice": 52,
+            "unitLevelPrice": "74.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/334809d7-8b72-4d7a-8eb0-58f183a2af58_JO6CPP82LF_MN_18122025.png",
+          "rating": {
+            "value": "4.2",
+            "count": "2.7k"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "3HKRZI44S4",
+      "parentProductId": "MYGZ500ZSW",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Ching's Secret Schezwan Cup Noodle",
+      "brand": "Ching's Secret",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "YLS7C1UPQF",
+          "skuId": "5J6N6QIOJO",
+          "quantityDescription": "70 g",
+          "displayName": "Ching's Secret Schezwan Cup Noodle",
+          "brandName": "Ching's Secret",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 31,
+            "unitLevelPrice": "44.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/24/fd0967af-e52d-4c1f-9d1e-fefc5eab5215_NPI-125014_1_20260416_061204.png",
+          "rating": {
+            "value": "4.1",
+            "count": "238"
+          },
+          "sla": {
+            "value": "7",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "YLM7BG87Z3",
+      "parentProductId": "5CZWM4LRYD",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    }
+  ]
+}

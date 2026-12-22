@@ -1,0 +1,1797 @@
+{
+  "query": "good knight",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "Goodknight Flash Liquid Vaporiser - Mosquito Repellent - Machine + 2 Refills",
+      "brand": "Goodknight",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "NBBBCYND67",
+          "skuId": "L1YL8C3I76",
+          "quantityDescription": "3 Pieces",
+          "displayName": "Goodknight Flash Liquid Vaporiser - Mosquito Repellent - Machine + 2 Refills",
+          "brandName": "Goodknight",
+          "price": {
+            "mrp": 209,
+            "offerPrice": 187,
+            "unitLevelPrice": "62.3/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/54a5bff9-a901-4d9e-8a9e-b0df80ee04f1_NBBBCYND67_MN_18022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "13.3k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 8,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "4X9XOJ7II8",
+      "parentProductId": "JIOPV08YGH",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Goodknight Flash Liquid Vaporiser - Mosquito Repellent Refills - Lavender Fragrance",
+      "brand": "Goodknight",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "3MBST0XD7M",
+          "skuId": "MYTF2SNBRK",
+          "quantityDescription": "180 ml",
+          "displayName": "Goodknight Flash Liquid Vaporiser - Mosquito Repellent Refills - Lavender Fragrance",
+          "brandName": "Goodknight",
+          "price": {
+            "mrp": 360,
+            "offerPrice": 302,
+            "unitLevelPrice": "167.8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/52cf5767-416a-4272-9728-f0123aef2ab2_3MBST0XD7M_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "6.5k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "9LE2DMBH30",
+      "parentProductId": "SVO0LE79A0",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Goodknight Flash Liquid Vaporiser - Mosquito Repellent Refills",
+      "brand": "Goodknight",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "30CM9G05UZ",
+          "skuId": "QUX450XMMR",
+          "quantityDescription": "90 ml",
+          "displayName": "Goodknight Flash Liquid Vaporiser - Mosquito Repellent Refills",
+          "brandName": "Goodknight",
+          "price": {
+            "mrp": 185,
+            "offerPrice": 166,
+            "unitLevelPrice": "184.4/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/bbbe4270-68fe-4336-b055-f746915f4a8c_30CM9G05UZ_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "18.2k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 15,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "BR1IMT330F",
+      "parentProductId": "H9N039H428",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "All Out Ultra Power+ Slider & 1 Machine (45Ml Liquid)",
+      "brand": "All Out",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "0YUCWQN40C",
+          "skuId": "0V6TTOK3CH",
+          "quantityDescription": "1 Pack x 2",
+          "displayName": "All Out Ultra Power+ Slider & 1 Machine (45Ml Liquid)",
+          "brandName": "All Out",
+          "price": {
+            "mrp": 230,
+            "offerPrice": 230
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/12/59c678d8-a741-40c1-9d61-956f0e69a5f5_1455_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "5.9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "G3CC998GDI",
+          "skuId": "1FORV6QZHS",
+          "quantityDescription": "1 Pack",
+          "displayName": "All Out Ultra Power+ Slider & 1 Machine (45Ml Liquid)",
+          "brandName": "All Out",
+          "price": {
+            "mrp": 115,
+            "offerPrice": 115
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/12/59c678d8-a741-40c1-9d61-956f0e69a5f5_1455_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "5.9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "FC6IPC408O",
+      "parentProductId": "I793IRMHL9",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Goodknight Flash Liquid Vaporiser - Mosquito Repellent - Machine + 3 Refills (Packaging Might Vary)",
+      "brand": "Goodknight",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "X3Y31H2CHU",
+          "skuId": "TXU34LZMJ4",
+          "quantityDescription": "135 ml x 4",
+          "displayName": "Goodknight Flash Liquid Vaporiser - Mosquito Repellent - Machine + 3 Refills (Packaging Might Vary)",
+          "brandName": "Goodknight",
+          "price": {
+            "mrp": 1160,
+            "offerPrice": 984,
+            "unitLevelPrice": "182.2/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/a963270f-98c3-4358-85da-4be03b895f4f_RO0TXQM1KS_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.7k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "L4F15HYUFF",
+          "skuId": "3HWNZZDICZ",
+          "quantityDescription": "135 ml x 2",
+          "displayName": "Goodknight Flash Liquid Vaporiser - Mosquito Repellent - Machine + 3 Refills (Packaging Might Vary)",
+          "brandName": "Goodknight",
+          "price": {
+            "mrp": 580,
+            "offerPrice": 492,
+            "unitLevelPrice": "182.2/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/a963270f-98c3-4358-85da-4be03b895f4f_RO0TXQM1KS_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.7k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "RO0TXQM1KS",
+          "skuId": "0N490FOZF3",
+          "quantityDescription": "135 ml",
+          "displayName": "Goodknight Flash Liquid Vaporiser - Mosquito Repellent - Machine + 3 Refills (Packaging Might Vary)",
+          "brandName": "Goodknight",
+          "price": {
+            "mrp": 290,
+            "offerPrice": 246,
+            "unitLevelPrice": "182.2/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/a963270f-98c3-4358-85da-4be03b895f4f_RO0TXQM1KS_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.7k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 8,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "OYZLQO1RPD",
+      "parentProductId": "QH1JKE51WB",
+      "isPromoted": false
+    },
+    {
+      "displayName": "All Out Ultra Power Slider Mosquito Killer Machine Floral With 2 Refills",
+      "brand": "All Out",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "Q1P4FCIM60",
+          "skuId": "UI2OBSGV8G",
+          "quantityDescription": "90 ml",
+          "displayName": "All Out Ultra Power Slider Mosquito Killer Machine Floral With 2 Refills",
+          "brandName": "All Out",
+          "price": {
+            "mrp": 200,
+            "offerPrice": 175,
+            "unitLevelPrice": "194.4/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/12/cd5b536c-019d-4a59-8bf0-e44093adb08a_88309_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3.6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "5G5ZKJGEC1",
+      "parentProductId": "3S8NDOMMRT",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Goodknight Flash Liquid Vaporiser - Mosquito Repellent Refills",
+      "brand": "Goodknight",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "5BP1TNOJW6",
+          "skuId": "MW7DB3TRBV",
+          "quantityDescription": "180 ml",
+          "displayName": "Goodknight Flash Liquid Vaporiser - Mosquito Repellent Refills",
+          "brandName": "Goodknight",
+          "price": {
+            "mrp": 355,
+            "offerPrice": 302,
+            "unitLevelPrice": "167.8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/298ded65-ae05-4814-8643-41158b9d9dea_5BP1TNOJW6_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "8k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "LNBRTB5C6I",
+      "parentProductId": "DKTI2S1R4G",
+      "isPromoted": false
+    },
+    {
+      "displayName": "All Out Ultra Mosquito Repellant Liquid(1 Machine + Refills) Kills Dengue Mosquitoes",
+      "brand": "All Out",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ZQKHB3IPLI",
+          "skuId": "UXLDBYSAPG",
+          "quantityDescription": "135 ml",
+          "displayName": "All Out Ultra Mosquito Repellant Liquid(1 Machine + Refills) Kills Dengue Mosquitoes",
+          "brandName": "All Out",
+          "price": {
+            "mrp": 290,
+            "offerPrice": 240,
+            "unitLevelPrice": "177.8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/18/14cb9380-7634-4689-af7b-77a1cc1bb3c5_45844_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "PZ1LPZWZK0",
+      "parentProductId": "9VP1BFTEGS",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Goodknight Advanced Maha Jumbo Mosquito Repellent Coil",
+      "brand": "Goodknight",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "TR2G2C8DL1",
+          "skuId": "JB3O22HSV2",
+          "quantityDescription": "10 Pieces",
+          "displayName": "Goodknight Advanced Maha Jumbo Mosquito Repellent Coil",
+          "brandName": "Goodknight",
+          "price": {
+            "mrp": 49,
+            "offerPrice": 46,
+            "unitLevelPrice": "4.6/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/93bf96fe-57b9-4cbf-8379-60bf53d904ea_TR2G2C8DL1_MN_18022026.png",
+          "rating": {
+            "value": "4.4",
+            "count": "5.5k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "HNY883WDIH",
+      "parentProductId": "6TFLS960CQ",
+      "isPromoted": false
+    },
+    {
+      "displayName": "All Out Ultra Mosquito Repellent 4 Refills",
+      "brand": "All Out",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ATB26GFU60",
+          "skuId": "N6BWDIHIOH",
+          "quantityDescription": "180 ml",
+          "displayName": "All Out Ultra Mosquito Repellent 4 Refills",
+          "brandName": "All Out",
+          "price": {
+            "mrp": 335,
+            "offerPrice": 275,
+            "unitLevelPrice": "152.8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/12/d64a903f-bfe9-4bb7-8ebf-bfbd94f3ee85_60169_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "7.4k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "4CV8V72ELU",
+      "parentProductId": "B0JNF3ABF8",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Goodknight Advanced Fast Cards Mosquito Repellent Card",
+      "brand": "Goodknight",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "4KVBR1PB37",
+          "skuId": "2YKTRICRY4",
+          "quantityDescription": "10 Pieces",
+          "displayName": "Goodknight Advanced Fast Cards Mosquito Repellent Card",
+          "brandName": "Goodknight",
+          "price": {
+            "mrp": 10,
+            "offerPrice": 10,
+            "unitLevelPrice": "1/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/cxcfjtui88arm8wxc4vk",
+          "rating": {
+            "value": "4.5",
+            "count": "4.8k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "WIF3BYTD8B",
+      "parentProductId": "VOCQUFIFWG",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Mangaldeep Sugriha Mosquito Repellant Incense - Lemongrass",
+      "brand": "Mangaldeep",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "D7R5TZBQKF",
+          "skuId": "IMXJOLY3K5",
+          "quantityDescription": "40 Pieces",
+          "displayName": "Mangaldeep Sugriha Mosquito Repellant Incense - Lemongrass",
+          "brandName": "Mangaldeep",
+          "price": {
+            "mrp": 165,
+            "offerPrice": 142
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/1/12/77aacb57-a459-4aa0-a28f-3ea2ccd6c35e_866954_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "300"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "1IFDLU6IX6",
+      "parentProductId": "AT8M83F0QV",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Goodknight Anti-Mosquito Agarbatti",
+      "brand": "Goodknight",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "YRHXN77WKK",
+          "skuId": "A5QC4VULCQ",
+          "quantityDescription": "120 Pieces",
+          "displayName": "Goodknight Anti-Mosquito Agarbatti",
+          "brandName": "Goodknight",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 173,
+            "unitLevelPrice": "1.4/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/66473d45-6824-4ec1-a1ec-dec972e435e0_YRHXN77WKK_MN_18022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "316"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "ZH21RLOL1S",
+      "parentProductId": "4H5LY3WYK6",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Goodknight 100% Natural Mosquito Repellent Fabric Roll On - Citrus",
+      "brand": "Goodknight",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "UQ4W5H4J8C",
+          "skuId": "5V8CN983QB",
+          "quantityDescription": "8 ml",
+          "displayName": "Goodknight 100% Natural Mosquito Repellent Fabric Roll On - Citrus",
+          "brandName": "Goodknight",
+          "price": {
+            "mrp": 85,
+            "offerPrice": 83,
+            "unitLevelPrice": "1037.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/34fd0caf-1d8a-4d8d-8df6-e3e7be3b5bd8_UQ4W5H4J8C_MN_18022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "811"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "IBYPUETDVR",
+          "skuId": "M79FGYL4NM",
+          "quantityDescription": "8 ml x 3",
+          "displayName": "Goodknight 100% Natural Mosquito Repellent Fabric Roll On - Citrus",
+          "brandName": "Goodknight",
+          "price": {
+            "mrp": 255,
+            "offerPrice": 249,
+            "unitLevelPrice": "1037.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/34fd0caf-1d8a-4d8d-8df6-e3e7be3b5bd8_UQ4W5H4J8C_MN_18022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "811"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "NBXPCDET23",
+      "parentProductId": "ZWZCSWG3XF",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_TRENDING",
+          "text": "Trending",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Goodknight Flash Liquid Vaporiser - Mosquito Repellent - Machine + 2 Refills 3 Pieces And Godrej Aer Room Freshener Spray for Home & Office - Cool Aqua 200 ml",
+      "brand": "Goodknight",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "6WP0FHLZ6D",
+          "skuId": "VTPQN77A88",
+          "quantityDescription": "1 Combo",
+          "displayName": "Goodknight Flash Liquid Vaporiser - Mosquito Repellent - Machine + 2 Refills 3 Pieces And Godrej Aer Room Freshener Spray for Home & Office - Cool Aqua 200 ml",
+          "brandName": "Goodknight",
+          "price": {
+            "mrp": 308,
+            "offerPrice": 279
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/25/bdba1ddb-bbc4-4064-a798-9c8984a75115_NPIC-012432_20260925_033637.png",
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "47HQ1DRVYO",
+      "parentProductId": "KFQZIDRRKF",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Goodknight Mosquito Repellent Fabric Roll-On Mild Bloom Fragrance",
+      "brand": "Goodknight",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "V6YJA5SFLY",
+          "skuId": "5K6BV332GS",
+          "quantityDescription": "8 ml x 2",
+          "displayName": "Goodknight Mosquito Repellent Fabric Roll-On Mild Bloom Fragrance",
+          "brandName": "Goodknight",
+          "price": {
+            "mrp": 170,
+            "offerPrice": 166,
+            "unitLevelPrice": "1037.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/d74f2692-54c3-438c-ad92-3b0948ebced6_JS8Z7YIUTS_MN_18022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "JS8Z7YIUTS",
+          "skuId": "SP7OXWZBKG",
+          "quantityDescription": "8 ml",
+          "displayName": "Goodknight Mosquito Repellent Fabric Roll-On Mild Bloom Fragrance",
+          "brandName": "Goodknight",
+          "price": {
+            "mrp": 85,
+            "offerPrice": 83,
+            "unitLevelPrice": "1037.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/d74f2692-54c3-438c-ad92-3b0948ebced6_JS8Z7YIUTS_MN_18022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "SYPURMXXNA",
+          "skuId": "NWRAF1DDJ1",
+          "quantityDescription": "8 ml x 3",
+          "displayName": "Goodknight Mosquito Repellent Fabric Roll-On Mild Bloom Fragrance",
+          "brandName": "Goodknight",
+          "price": {
+            "mrp": 255,
+            "offerPrice": 249,
+            "unitLevelPrice": "1037.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/d74f2692-54c3-438c-ad92-3b0948ebced6_JS8Z7YIUTS_MN_18022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "TILKR8Q4ZN",
+      "parentProductId": "NVHX8YW0GH",
+      "isPromoted": false
+    }
+  ],
+  "similarProducts": [
+    {
+      "displayName": "All Out Ultra Mosquito Repellent Liquid Vapourizer Machine 2 Refills",
+      "brand": "All Out",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "6Q0I7XMY1T",
+          "skuId": "G34X9P2YRA",
+          "quantityDescription": "90 ml",
+          "displayName": "All Out Ultra Mosquito Repellent Liquid Vapourizer Machine 2 Refills",
+          "brandName": "All Out",
+          "price": {
+            "mrp": 200,
+            "offerPrice": 175,
+            "unitLevelPrice": "194.4/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/12/124a1d05-d931-4be0-a6ab-1d1bd2aa7150_3430_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "5.7k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "T2QJ8IYB88",
+      "parentProductId": "GNYBMWJHCR",
+      "isPromoted": false
+    },
+    {
+      "displayName": "All Out Ultra Mosquito Killer Machine Refill (Floral Fragrance)",
+      "brand": "All Out",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "16GOA6FRB5",
+          "skuId": "1Y46LSWQCZ",
+          "quantityDescription": "45 ml",
+          "displayName": "All Out Ultra Mosquito Killer Machine Refill (Floral Fragrance)",
+          "brandName": "All Out",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 90,
+            "unitLevelPrice": "200/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/18/641a99d3-e785-46f2-b191-bf0d33cace03_596021_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.4k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "83X3UANL9X",
+          "skuId": "LPF1V4NR3U",
+          "quantityDescription": "45 ml x 3",
+          "displayName": "All Out Ultra Mosquito Killer Machine Refill (Floral Fragrance)",
+          "brandName": "All Out",
+          "price": {
+            "mrp": 270,
+            "offerPrice": 270,
+            "unitLevelPrice": "200/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/18/641a99d3-e785-46f2-b191-bf0d33cace03_596021_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.4k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "FISTKTSNKS",
+      "parentProductId": "1XP9O8HBL7",
+      "isPromoted": false
+    },
+    {
+      "displayName": "All Out Ultra 12 Hour Action Mosquito Coil",
+      "brand": "All Out",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "QDUFSCK0LH",
+          "skuId": "FRUITXVVZU",
+          "quantityDescription": "10.3 g",
+          "displayName": "All Out Ultra 12 Hour Action Mosquito Coil",
+          "brandName": "All Out",
+          "price": {
+            "mrp": 42,
+            "offerPrice": 42
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/2/3/b7935875-1335-40cc-8e95-875104c3bad9_867004_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "J2RIKYI2Y8",
+          "skuId": "G2IRJ5VF5D",
+          "quantityDescription": "10.3 g x 5",
+          "displayName": "All Out Ultra 12 Hour Action Mosquito Coil",
+          "brandName": "All Out",
+          "price": {
+            "mrp": 210,
+            "offerPrice": 210
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/2/3/b7935875-1335-40cc-8e95-875104c3bad9_867004_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "8OO7R231Y8",
+      "parentProductId": "I2AM8O4298",
+      "isPromoted": false
+    },
+    {
+      "displayName": "All Out Sattva Mosquito Repellent Liquid Vapourizer Refill",
+      "brand": "All Out",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "4KOU5CZZZD",
+          "skuId": "H6A1X7OS7G",
+          "quantityDescription": "45 ml x 2",
+          "displayName": "All Out Sattva Mosquito Repellent Liquid Vapourizer Refill",
+          "brandName": "All Out",
+          "price": {
+            "mrp": 200,
+            "offerPrice": 192,
+            "unitLevelPrice": "213.3/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/12/5b722f37-f93d-48aa-b9e8-84d09a4ce9e2_255_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3.4k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "A5YA3OAN5K",
+          "skuId": "5WHGL4KZWQ",
+          "quantityDescription": "45 ml",
+          "displayName": "All Out Sattva Mosquito Repellent Liquid Vapourizer Refill",
+          "brandName": "All Out",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 96,
+            "unitLevelPrice": "213.3/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/12/5b722f37-f93d-48aa-b9e8-84d09a4ce9e2_255_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3.4k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "I5VPQQQ0G1",
+      "parentProductId": "1NPFFUBZW0",
+      "isPromoted": false
+    },
+    {
+      "displayName": "All Out Ultra Twin Refill",
+      "brand": "All Out",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "VYC4JPSGVR",
+          "skuId": "6ZOXMJ2T9U",
+          "quantityDescription": "90 ml x 2",
+          "displayName": "All Out Ultra Twin Refill",
+          "brandName": "All Out",
+          "price": {
+            "mrp": 350,
+            "offerPrice": 338,
+            "unitLevelPrice": "187.8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/12/4109cb1c-927b-44bf-be37-541787b00258_3429_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "OKT17LWQ2Z",
+          "skuId": "L5SVFCF8GO",
+          "quantityDescription": "90 ml",
+          "displayName": "All Out Ultra Twin Refill",
+          "brandName": "All Out",
+          "price": {
+            "mrp": 175,
+            "offerPrice": 169,
+            "unitLevelPrice": "187.8/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/12/4109cb1c-927b-44bf-be37-541787b00258_3429_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3.1k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "D2QAFS1GV8",
+      "parentProductId": "BFMYHIDVHC",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Mortein Advanced Anti Mosquito Racquet -30% Longer Battery- Rechargeable Mosquito Killer",
+      "brand": "Mortein",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "B8M0M8PH8K",
+          "skuId": "L5K1AFXFIS",
+          "quantityDescription": "1 Piece",
+          "displayName": "Mortein Advanced Anti Mosquito Racquet -30% Longer Battery- Rechargeable Mosquito Killer",
+          "brandName": "Mortein",
+          "price": {
+            "mrp": 650,
+            "offerPrice": 526,
+            "unitLevelPrice": "526/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/5c009d4b-d825-4147-b769-731c0e91ca2b_B8M0M8PH8K_MN_18022026.png",
+          "rating": {
+            "value": "4.2",
+            "count": "4.9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 12,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "7G2I56W3PN",
+      "parentProductId": "WUW64Q1BZE",
+      "isPromoted": false
+    },
+    {
+      "displayName": "HIT Flying Insect Killer - Mosquito & Fly Killer Spray",
+      "brand": "Hit",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ZPNOCCMKOB",
+          "skuId": "F2VP7RMOQ6",
+          "quantityDescription": "400 ml x 2",
+          "displayName": "HIT Flying Insect Killer - Mosquito & Fly Killer Spray",
+          "brandName": "Hit",
+          "price": {
+            "mrp": 480,
+            "offerPrice": 456,
+            "unitLevelPrice": "57/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/5/2579f320-56db-47f7-aa1d-b03f7ac9619d_1525_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "6.6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "IU3098ED8T",
+          "skuId": "V5VYICB5GB",
+          "quantityDescription": "400 ml",
+          "displayName": "HIT Flying Insect Killer - Mosquito & Fly Killer Spray",
+          "brandName": "Hit",
+          "price": {
+            "mrp": 240,
+            "offerPrice": 228,
+            "unitLevelPrice": "57/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/5/2579f320-56db-47f7-aa1d-b03f7ac9619d_1525_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "6.6k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 8,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "QL6WOPDRP8",
+      "parentProductId": "5AZ82SMQOW",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Mortein Insta Mosquito Repellent Refills - Buy 4, Get 2 Free Pack (270 ml)",
+      "brand": "Mortein",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "UCYO1Y5206",
+          "skuId": "8XIF8HUP8N",
+          "quantityDescription": "270 ml",
+          "displayName": "Mortein Insta Mosquito Repellent Refills - Buy 4, Get 2 Free Pack (270 ml)",
+          "brandName": "Mortein",
+          "price": {
+            "mrp": 360,
+            "offerPrice": 327,
+            "unitLevelPrice": "121.1/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/12/7cd1162f-cf07-4014-9056-29ffe9b39ced_13077_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.2k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "RTLH2FHZW0",
+      "parentProductId": "AD3V9X1BAQ",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Godrej Aer Power Pocket Bathroom Freshener Assorted Pack",
+      "brand": "Godrej Aer",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "YPHQ9R35LR",
+          "skuId": "ATACXRC36I",
+          "quantityDescription": "1 Piece x 4",
+          "displayName": "Godrej Aer Power Pocket Bathroom Freshener Assorted Pack",
+          "brandName": "Godrej Aer",
+          "price": {
+            "mrp": 840,
+            "offerPrice": 660
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/65e1e9e4-ff4a-4e95-8b18-80cace33b914_CAJ0CIROI9_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "10.8k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "3GPPN0JUTP",
+          "skuId": "JP5FD5RZPN",
+          "quantityDescription": "1 Piece x 2",
+          "displayName": "Godrej Aer Power Pocket Bathroom Freshener Assorted Pack",
+          "brandName": "Godrej Aer",
+          "price": {
+            "mrp": 420,
+            "offerPrice": 330
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/65e1e9e4-ff4a-4e95-8b18-80cace33b914_CAJ0CIROI9_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "10.8k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "CAJ0CIROI9",
+          "skuId": "3QBXO2UVY9",
+          "quantityDescription": "1 Piece",
+          "displayName": "Godrej Aer Power Pocket Bathroom Freshener Assorted Pack",
+          "brandName": "Godrej Aer",
+          "price": {
+            "mrp": 210,
+            "offerPrice": 165
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/65e1e9e4-ff4a-4e95-8b18-80cace33b914_CAJ0CIROI9_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "10.8k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 9,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "6ODOC8RNKF",
+      "parentProductId": "VAL0OOMX2S",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Odonil Lavender Meadows Air Freshener",
+      "brand": "Odonil",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "TS9AN33H1S",
+          "skuId": "YGV1PTMK0V",
+          "quantityDescription": "48 g",
+          "displayName": "Odonil Lavender Meadows Air Freshener",
+          "brandName": "Odonil",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 42,
+            "unitLevelPrice": "8.8/10 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/7d99dffc-d3ba-4f85-946d-6d0f3aab6d49_TS9AN33H1S_MN_18022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "5.7k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "DVHJSD3HP3",
+      "parentProductId": "44WFTCIHYY",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Homelites Safety Matchbox | Small | 5 Boxes of 200 Sticks",
+      "brand": "Homelites",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "HJQ7X19H3W",
+          "skuId": "6XJ4Y1NYRZ",
+          "quantityDescription": "1 Pack",
+          "displayName": "Homelites Safety Matchbox | Small | 5 Boxes of 200 Sticks",
+          "brandName": "Homelites",
+          "price": {
+            "mrp": 10,
+            "offerPrice": 10
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/0d54df2e-6fe1-44e4-94bf-0183173d530f_95828_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "58.7k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "19CVVNA1QR",
+      "parentProductId": "6RYI3Z72DR",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Odomos Naturals Mosquito Repellant Spray",
+      "brand": "Odomos",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "W0MYRT44XK",
+          "skuId": "YOUQOBO600",
+          "quantityDescription": "100 ml",
+          "displayName": "Odomos Naturals Mosquito Repellant Spray",
+          "brandName": "Odomos",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 162,
+            "unitLevelPrice": "162/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/32f98a52-fdc8-48ea-a76c-7ee38cc03faf_W0MYRT44XK_MN_18022026.png",
+          "rating": {
+            "value": "4.3",
+            "count": "2.3k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 10,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "VOW6F1ZVL3",
+      "parentProductId": "NQ9EQP7N65",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Odomos Naturals Non Sticky Mosquito Repellent Cream",
+      "brand": "Odomos",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "SK4BIA7H2O",
+          "skuId": "IUW5NPUFWP",
+          "quantityDescription": "100 g",
+          "displayName": "Odomos Naturals Non Sticky Mosquito Repellent Cream",
+          "brandName": "Odomos",
+          "price": {
+            "mrp": 140,
+            "offerPrice": 126
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/fe2133af-db86-49c4-af06-d5cf906c7873_SK4BIA7H2O_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.2k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 10,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "CQQ130IM5R",
+      "parentProductId": "XIEWZPB1P8",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Odomos Attack Anti - Mosquito Rechargeable Racquet with 400mAH Battery",
+      "brand": "Odomos",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "5H4KKOPMAB",
+          "skuId": "D3W0G4SQKM",
+          "quantityDescription": "1 Piece",
+          "displayName": "Odomos Attack Anti - Mosquito Rechargeable Racquet with 400mAH Battery",
+          "brandName": "Odomos",
+          "price": {
+            "mrp": 649,
+            "offerPrice": 409,
+            "unitLevelPrice": "409/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/80003563-cbaa-4aa3-a1a9-c7ab80c8206c_5H4KKOPMAB_MN_18022026.png",
+          "rating": {
+            "value": "3.8",
+            "count": "3.9k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "FUNSJ6W8UZ",
+      "parentProductId": "HUQMANJUH6",
+      "isPromoted": false
+    },
+    {
+      "displayName": "All Out All Night Mosquito And Fly Spray Blue",
+      "brand": "All Out",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "OA3UZORXHI",
+          "skuId": "Z733B8FMYG",
+          "quantityDescription": "30 ml x 2",
+          "displayName": "All Out All Night Mosquito And Fly Spray Blue",
+          "brandName": "All Out",
+          "price": {
+            "mrp": 450,
+            "offerPrice": 430,
+            "unitLevelPrice": "716.7/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/d81a2c19-5465-4c86-a1da-d40baf7b0e99_Z3SZ52DKMK_MN_18022026.png",
+          "rating": {
+            "value": "4.4",
+            "count": "1.2k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "Z3SZ52DKMK",
+          "skuId": "4LJP672XF1",
+          "quantityDescription": "30 ml",
+          "displayName": "All Out All Night Mosquito And Fly Spray Blue",
+          "brandName": "All Out",
+          "price": {
+            "mrp": 225,
+            "offerPrice": 215,
+            "unitLevelPrice": "716.7/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/d81a2c19-5465-4c86-a1da-d40baf7b0e99_Z3SZ52DKMK_MN_18022026.png",
+          "rating": {
+            "value": "4.4",
+            "count": "1.2k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "LSVMJPU8XI",
+      "parentProductId": "PDJLROGSTW",
+      "isPromoted": false
+    },
+    {
+      "displayName": "All Out Ultra Mosquito Repellent Liquid Vapourizer 6 Refills",
+      "brand": "All Out",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "SL6AXJCBMU",
+          "skuId": "I53Z7FMQV2",
+          "quantityDescription": "270 ml",
+          "displayName": "All Out Ultra Mosquito Repellent Liquid Vapourizer 6 Refills",
+          "brandName": "All Out",
+          "price": {
+            "mrp": 495,
+            "offerPrice": 438,
+            "unitLevelPrice": "162.2/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/12/4fbca414-4a6e-4c28-a8ab-2c304cf569ae_14379_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "1.4k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "PPULDIHIAZ",
+      "parentProductId": "5VMUBIOKLF",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Hit flying insect killer kills mosquitoes",
+      "brand": "Hit",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "WKFWGJ0C68",
+          "skuId": "PTQZ5A7R1Z",
+          "quantityDescription": "625 ml",
+          "displayName": "Hit flying insect killer kills mosquitoes",
+          "brandName": "Hit",
+          "price": {
+            "mrp": 350,
+            "offerPrice": 322,
+            "unitLevelPrice": "51.5/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/bfe129cd-ed1b-468a-a77e-21088ce385e7_WKFWGJ0C68_MN_18022026.png",
+          "rating": {
+            "value": "4.7",
+            "count": "683"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "IGMCQCQUPG",
+      "parentProductId": "3ALZ50S30I",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Godrej aer Spray Room Freshener for Home & Office Sandal Bliss",
+      "brand": "Godrej Aer",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "OVA9ZQLTWP",
+          "skuId": "YC0L8NF83D",
+          "quantityDescription": "180 ml x 3",
+          "displayName": "Godrej aer Spray Room Freshener for Home & Office Sandal Bliss",
+          "brandName": "Godrej Aer",
+          "price": {
+            "mrp": 297,
+            "offerPrice": 249,
+            "unitLevelPrice": "46.1/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/18/903f0ee9-4c8d-4289-a509-8c25434f3bb3_885816_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "859"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "Z229H0NCZ5",
+          "skuId": "3ZQSMBVTRW",
+          "quantityDescription": "180 ml",
+          "displayName": "Godrej aer Spray Room Freshener for Home & Office Sandal Bliss",
+          "brandName": "Godrej Aer",
+          "price": {
+            "mrp": 99,
+            "offerPrice": 83,
+            "unitLevelPrice": "46.1/100 ml"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/18/903f0ee9-4c8d-4289-a509-8c25434f3bb3_885816_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "859"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "SAGRARUZ0A",
+      "parentProductId": "C4KTH6N88M",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Hit Anti Mosquito Racquet Rechargeable Bat 496G",
+      "brand": "Hit",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "UQZVQ1Z11U",
+          "skuId": "XB1XD521C0",
+          "quantityDescription": "1 Piece",
+          "displayName": "Hit Anti Mosquito Racquet Rechargeable Bat 496G",
+          "brandName": "Hit",
+          "price": {
+            "mrp": 499,
+            "offerPrice": 499,
+            "unitLevelPrice": "499/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/d7f08c9b-f9d7-4a58-b7a0-77d6fee05f1d_UQZVQ1Z11U_MN_18022026.png",
+          "rating": {
+            "value": "4.1",
+            "count": "3.2k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "DO7PYPS8G0",
+      "parentProductId": "UGO91U564X",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Hit Anti Roach Cockroach Gel",
+      "brand": "Hit",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "KXP6WB4WW8",
+          "skuId": "D39D7FS9BW",
+          "quantityDescription": "15 g",
+          "displayName": "Hit Anti Roach Cockroach Gel",
+          "brandName": "Hit",
+          "price": {
+            "mrp": 99,
+            "offerPrice": 99
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/27/4191e75f-fb18-44dc-92c6-be27f15d0891_404543_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "3.4k"
+          },
+          "sla": {
+            "value": "9",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "FA2QQNAIE8",
+      "parentProductId": "1WKL8V3YMP",
+      "isPromoted": false
+    }
+  ]
+}

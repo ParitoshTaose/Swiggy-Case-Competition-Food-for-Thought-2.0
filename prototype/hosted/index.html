@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus Bulk demo</title>
+<meta name="claude:search" content="Interactive prototype of Campus Bulk, a student concept for ordering one bulk meal delivery for a college society event. Plan an event, compare matched kitchens and all-in quotes, get faculty approval, confirm society funds, lock the order, track delivery and view an invoice preview. Orders, payments and approvals are simulated; reference restaurant data was captured from Swiggy's Food MCP server.">
+<link rel="stylesheet" href="style.css">
+<style>:root{color-scheme:light}</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="brand" href="#organiser">Campus Bulk</a>
+    <span class="sim">Simulated demo</span>
+    <button class="text" id="reset">Start over</button>
+  </div>
+  <nav id="steps" aria-label="Order steps"></nav>
+</header>
+<p id="error" role="alert" hidden></p>
+<main>
+  <section id="main" aria-live="polite"><p class="soft">Loading the demo…</p></section>
+  <aside id="panel" aria-label="Restaurant panel"></aside>
+</main>
+<footer>Student concept for Swiggy Food for Thought 2.0. Not made or endorsed by Swiggy. No real orders, payments or invoices. Your demo is kept in this browser only.</footer>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

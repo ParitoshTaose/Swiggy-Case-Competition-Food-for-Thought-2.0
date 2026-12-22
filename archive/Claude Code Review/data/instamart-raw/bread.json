@@ -1,0 +1,853 @@
+{
+  "query": "bread",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "The Health Factory Whole Wheat Bread | Zero Maida",
+      "brand": "The Health Factory",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "YL7ZNQ4NVF",
+          "skuId": "7189Z3GGBI",
+          "quantityDescription": "350 g",
+          "displayName": "The Health Factory Whole Wheat Bread | Zero Maida",
+          "brandName": "The Health Factory",
+          "price": {
+            "mrp": 65,
+            "offerPrice": 59,
+            "unitLevelPrice": "16.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/19/9e1b9106-15b0-4870-88f8-746fc270dab7_1_MN_a89ca4b8-9b4c-4761-8ae3-46891e984998.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "4.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 11,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "N3DHY2LMT1",
+          "skuId": "YDR0HN55I7",
+          "quantityDescription": "250 g",
+          "displayName": "The Health Factory Whole Wheat Bread | Zero Maida",
+          "brandName": "The Health Factory",
+          "price": {
+            "mrp": 55,
+            "offerPrice": 44,
+            "unitLevelPrice": "17.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/19/c208ed6e-81e8-4399-8529-a9d8eec8e02e_1_AL1_491e1b16-97ab-49ef-b2e6-4e1f1c90329a.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "4.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "Z12R95UUQZ",
+      "parentProductId": "P33K5D756F",
+      "isPromoted": false
+    },
+    {
+      "displayName": "The Health Factory Zero Maida Super Protein Bread",
+      "brand": "The Health Factory",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "JXEZJLTMRQ",
+          "skuId": "SOL6CH76NJ",
+          "quantityDescription": "250 g",
+          "displayName": "The Health Factory Zero Maida Super Protein Bread",
+          "brandName": "The Health Factory",
+          "price": {
+            "mrp": 95,
+            "offerPrice": 82,
+            "unitLevelPrice": "32.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/5/4234202d-79c2-40c7-97ec-417b35ae3a62_1_AL1_24d9675a-5482-4831-b4d9-4a93476e76f6.jpg",
+          "rating": {
+            "value": "4.0",
+            "count": "672"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "8X1B8LQJA9",
+      "parentProductId": "TB5T52SNAT",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Britannia Sandwich White Bread",
+      "brand": "Britannia",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "X6AUML16MP",
+          "skuId": "6U0IDCXMCF",
+          "quantityDescription": "350 g",
+          "displayName": "Britannia Sandwich White Bread",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 40,
+            "unitLevelPrice": "11.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/d917f7af-c6d1-4ab7-b9e0-d05b0c40a51d_X6AUML16MP_MN_16122025.png",
+          "rating": {
+            "value": "4.4",
+            "count": "21k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "EB7S4KFO6K",
+      "parentProductId": "BLW2033U1S",
+      "isPromoted": false
+    },
+    {
+      "displayName": "The Health Factory Sourdough Classic Bread Zero Maida",
+      "brand": "The Health Factory",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "9F2P463ITI",
+          "skuId": "0LW45MHKZ6",
+          "quantityDescription": "330 g",
+          "displayName": "The Health Factory Sourdough Classic Bread Zero Maida",
+          "brandName": "The Health Factory",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 110,
+            "unitLevelPrice": "33.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/27/ec054a61-66f5-48c6-8176-6d7f0afb6a66_356727_1.png",
+          "rating": {
+            "value": "3.9",
+            "count": "2.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "O1KJ2CZ0Z4",
+      "parentProductId": "NY1LKU5LFM",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Wibs White Bread",
+      "brand": "Wibs",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "DP7B2SYOCR",
+          "skuId": "S9MW0VKW7I",
+          "quantityDescription": "400 g",
+          "displayName": "Wibs White Bread",
+          "brandName": "Wibs",
+          "price": {
+            "mrp": 45,
+            "offerPrice": 45,
+            "unitLevelPrice": "11.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/sgacr3msneyllgjx3mty",
+          "rating": {
+            "value": "4.5",
+            "count": "26.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 11,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "OYAXUOEQ0D",
+      "parentProductId": "QGA9QTQL1Z",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "WickedGud Whole Wheat Wraps & Rolls | Super Thin | No Maida |",
+      "brand": "WickedGud",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "GFIP4B0PLO",
+          "skuId": "U8MQ6BAD3Q",
+          "quantityDescription": "245 g",
+          "displayName": "WickedGud Whole Wheat Wraps & Rolls | Super Thin | No Maida |",
+          "brandName": "WickedGud",
+          "price": {
+            "mrp": 209,
+            "offerPrice": 157,
+            "unitLevelPrice": "64.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/16/28de61b8-107a-46f8-a09d-9d6d1bb9f0f1_NPI-151882_1_20260716_115045.png",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "PMIPAIML3I",
+      "parentProductId": "ZEMNVUTJ0Q",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "English Oven Sandwich Bread",
+      "brand": "English Oven",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "DNKI6VE8WS",
+          "skuId": "0YMF8HKM3M",
+          "quantityDescription": "200 g",
+          "displayName": "English Oven Sandwich Bread",
+          "brandName": "English Oven",
+          "price": {
+            "mrp": 23,
+            "offerPrice": 23,
+            "unitLevelPrice": "11.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/8/3/f689cc51-ef4c-4a93-ab7d-57ad2f3d3ae2_NPI-155694_1_20260730_115700.png",
+          "rating": {
+            "value": "4.1",
+            "count": "464"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "DPB1JWPF3X",
+      "parentProductId": "BMB8IQJMVV",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Theobroma Protein Bread (No Preservatives , No Palm Oil)",
+      "brand": "Theobroma",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "RH3IX3R2IX",
+          "skuId": "YM234QKZRR",
+          "quantityDescription": "250 g",
+          "displayName": "Theobroma Protein Bread (No Preservatives , No Palm Oil)",
+          "brandName": "Theobroma",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 82,
+            "unitLevelPrice": "32.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/1/23/5158eff2-b46d-4a09-8988-3017e6d0864d_NPI-089335_1_20260120_061249.png",
+          "rating": {
+            "value": "4.1",
+            "count": "310"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "R1ENY0DR7D",
+      "parentProductId": "N1PGUZYC5F",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Britannia Breakfast Slice Bread",
+      "brand": "Britannia",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "YJB68TQGMX",
+          "skuId": "3TCDRFBJH5",
+          "quantityDescription": "450 g",
+          "displayName": "Britannia Breakfast Slice Bread",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 55,
+            "offerPrice": 55,
+            "unitLevelPrice": "12.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/1/20/840eb8c4-373e-4fec-8a6b-b3bdf28f43f2_2156_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "23k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "ZLQJ313JZM",
+      "parentProductId": "6T5GS2WW1W",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Britannia 100% Wholewheat Bread",
+      "brand": "Britannia",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "NFJGC9FROJ",
+          "skuId": "3WB8X2P3OX",
+          "quantityDescription": "250 g",
+          "displayName": "Britannia 100% Wholewheat Bread",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 32,
+            "offerPrice": 32,
+            "unitLevelPrice": "12.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/210be83f-9995-44ea-afcf-3b143e9093a5_NFJGC9FROJ_MN_16122025.png",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "I7H20UT9DM",
+      "parentProductId": "2GPMTGRD4E",
+      "isPromoted": false
+    },
+    {
+      "displayName": "NOICE 5 Seed Multigrain Bread (Zero Maida)",
+      "brand": "NOICE",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "6KKHITX17W",
+          "skuId": "OATM93OQ7A",
+          "quantityDescription": "250 g",
+          "displayName": "NOICE 5 Seed Multigrain Bread (Zero Maida)",
+          "brandName": "NOICE",
+          "price": {
+            "mrp": 75,
+            "offerPrice": 50,
+            "unitLevelPrice": "20/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/5/26/3890563e-bacf-4fc4-b289-32e55ead31e1_998119.png",
+          "rating": {
+            "value": "4.4",
+            "count": "80.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "3YYQJ3TT58",
+      "parentProductId": "1S7HG79SZH",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        }
+      ]
+    },
+    {
+      "displayName": "English Oven Zero maida Multigrain Bread",
+      "brand": "English Oven",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "3S4DB93GMH",
+          "skuId": "ICGBX5SUSG",
+          "quantityDescription": "400 g",
+          "displayName": "English Oven Zero maida Multigrain Bread",
+          "brandName": "English Oven",
+          "price": {
+            "mrp": 65,
+            "offerPrice": 65,
+            "unitLevelPrice": "16.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/14/aa8e3860-93e4-44cb-ba2e-38a8013b9c5b_FrontImage_AL1_20a6f78f-baa7-4071-abc9-fe3e284e7728.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "11.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "QZ2TFVWIPG",
+      "parentProductId": "RZTMZA2AAV",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Baker's Loaf High Protein Bread",
+      "brand": "Baker's Loaf",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "3019WK02H9",
+          "skuId": "H8N6K60S4H",
+          "quantityDescription": "350 g",
+          "displayName": "Baker's Loaf High Protein Bread",
+          "brandName": "Baker's Loaf",
+          "price": {
+            "mrp": 99,
+            "offerPrice": 99,
+            "unitLevelPrice": "28.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/01c694dc-a3d8-4af4-b1c2-b1e5b111ebeb_118527_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "5.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "BL3MYLGROD",
+      "parentProductId": "7N2MXBVMD0",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Baker's Loaf- Zero Preservatives Whole Wheat Bread",
+      "brand": "Baker's Loaf",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "C6AVOO4X0K",
+          "skuId": "I9G0KIXNQ9",
+          "quantityDescription": "350 g",
+          "displayName": "Baker's Loaf- Zero Preservatives Whole Wheat Bread",
+          "brandName": "Baker's Loaf",
+          "price": {
+            "mrp": 85,
+            "offerPrice": 85,
+            "unitLevelPrice": "24.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/6d01c1e1-cecc-446f-a342-09195696c5c2_C6AVOO4X0K_MN_17122025.png",
+          "rating": {
+            "value": "4.4",
+            "count": "6.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "SFA5K6SUYF",
+      "parentProductId": "C7QXPSVQEK",
+      "isPromoted": false
+    },
+    {
+      "displayName": "NOICE Buttery Milk Bread (Freshly made)",
+      "brand": "NOICE",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "WE8VJTXFSZ",
+          "skuId": "JYU15FCBRY",
+          "quantityDescription": "250 g x 2",
+          "displayName": "NOICE Buttery Milk Bread (Freshly made)",
+          "brandName": "NOICE",
+          "price": {
+            "mrp": 130,
+            "offerPrice": 92,
+            "unitLevelPrice": "18.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/5/26/56650c6d-d214-4572-98c8-6f4b03434877_180123.png",
+          "rating": {
+            "value": "4.2",
+            "count": "30.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "29WMCACS9N",
+          "skuId": "G27M2CJP69",
+          "quantityDescription": "250 g",
+          "displayName": "NOICE Buttery Milk Bread (Freshly made)",
+          "brandName": "NOICE",
+          "price": {
+            "mrp": 65,
+            "offerPrice": 46,
+            "unitLevelPrice": "18.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/5/26/56650c6d-d214-4572-98c8-6f4b03434877_180123.png",
+          "rating": {
+            "value": "4.2",
+            "count": "30.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "IC0ROQJONM",
+      "parentProductId": "JBMRNTXRGO",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        }
+      ]
+    },
+    {
+      "displayName": "Naturbaked zero maida whole wheat bread",
+      "brand": "Naturbaked",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "P0BV0LAPX0",
+          "skuId": "TOJIT6TO37",
+          "quantityDescription": "300 g",
+          "displayName": "Naturbaked zero maida whole wheat bread",
+          "brandName": "Naturbaked",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 51,
+            "unitLevelPrice": "17/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/18/1bdfe312-3d6d-46f2-82f0-bc8021b4ab6e_591731_1.png",
+          "rating": {
+            "value": "4.1",
+            "count": "930"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "WXVJ5J4W07",
+      "parentProductId": "XPQC7BJGHY",
+      "isPromoted": false
+    },
+    {
+      "displayName": "The Health Factory Zero Maida Milk Bread",
+      "brand": "The Health Factory",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "RI4XFLBDAV",
+          "skuId": "DKIQCU8V3S",
+          "quantityDescription": "350 g",
+          "displayName": "The Health Factory Zero Maida Milk Bread",
+          "brandName": "The Health Factory",
+          "price": {
+            "mrp": 89,
+            "offerPrice": 67,
+            "unitLevelPrice": "19.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/27/70d1e75c-3ea2-463a-af82-1bd13408204e_227158_1.png",
+          "rating": {
+            "value": "4.2",
+            "count": "246"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "OM5VHMY0PF",
+      "parentProductId": "WDEF1BHCYF",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        }
+      ]
+    },
+    {
+      "displayName": "Naturbaked zero maida superseed bread",
+      "brand": "Naturbaked",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "WLB8E8K7Y2",
+          "skuId": "GLARAIOBNV",
+          "quantityDescription": "300 g",
+          "displayName": "Naturbaked zero maida superseed bread",
+          "brandName": "Naturbaked",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 62,
+            "unitLevelPrice": "20.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/18/32b9c34c-be64-4784-ab31-8d7e14ce76df_909091_1.png",
+          "rating": {
+            "value": "4.2",
+            "count": "884"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "TEJR87L0NH",
+      "parentProductId": "K1OZ2D1KBH",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Noice Olive And Jalapeno Focaccia Bread (Freshly Made)",
+      "brand": "NOICE",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "QC1I7VM1VZ",
+          "skuId": "DMUDPVSULD",
+          "quantityDescription": "100 g",
+          "displayName": "Noice Olive And Jalapeno Focaccia Bread (Freshly Made)",
+          "brandName": "NOICE",
+          "price": {
+            "mrp": 109,
+            "offerPrice": 50,
+            "unitLevelPrice": "50/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/6/15ebd7cb-10a3-4255-bcb5-8361600944c8_974295-1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "350"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "5HGTWTOXQW",
+      "parentProductId": "BE8KLWJ9VJ",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        }
+      ]
+    },
+    {
+      "displayName": "Sprinng Gluten Free Plain Sandwich Bread",
+      "brand": "Sprinng",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "FDJ1NOL8GG",
+          "skuId": "93R2HZX8FI",
+          "quantityDescription": "200 g",
+          "displayName": "Sprinng Gluten Free Plain Sandwich Bread",
+          "brandName": "Sprinng",
+          "price": {
+            "mrp": 300,
+            "offerPrice": 300,
+            "unitLevelPrice": "150/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/f1f7939d-9f29-40cc-972a-ea6b742e7bab_FDJ1NOL8GG_MN_17122025.png",
+          "rating": {
+            "value": "4.0",
+            "count": "93"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "9TLRWCT7BL",
+      "parentProductId": "F9VTRZU4XU",
+      "isPromoted": false
+    }
+  ]
+}

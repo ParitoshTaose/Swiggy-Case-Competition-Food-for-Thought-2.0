@@ -1,0 +1,1979 @@
+{
+  "query": "eggs",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "NOICE High Protein Eggs (Nut & Bean Feed)",
+      "brand": "NOICE",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "V9LO43IBM4",
+          "skuId": "BLW633SRWQ",
+          "quantityDescription": "10 Pieces x 3",
+          "displayName": "NOICE High Protein Eggs (Nut & Bean Feed)",
+          "brandName": "NOICE",
+          "price": {
+            "mrp": 465,
+            "offerPrice": 324,
+            "unitLevelPrice": "10.8/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/9/dffb4058-75aa-46cb-af29-b2a93810e776_839704_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "60.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "TQ9U2RX1WV",
+          "skuId": "JXDONFP1O5",
+          "quantityDescription": "10 Pieces",
+          "displayName": "NOICE High Protein Eggs (Nut & Bean Feed)",
+          "brandName": "NOICE",
+          "price": {
+            "mrp": 155,
+            "offerPrice": 108,
+            "unitLevelPrice": "10.8/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/9/dffb4058-75aa-46cb-af29-b2a93810e776_839704_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "60.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "2L4BCG63NM",
+      "parentProductId": "FJU3D1OKJ3",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        }
+      ]
+    },
+    {
+      "displayName": "Eggoz White Farm Fresh Eggs",
+      "brand": "Eggoz",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ZWUM1S6L4D",
+          "skuId": "1Z2ABRSJW7",
+          "quantityDescription": "10 Pieces x 2",
+          "displayName": "Eggoz White Farm Fresh Eggs",
+          "brandName": "Eggoz",
+          "price": {
+            "mrp": 350,
+            "offerPrice": 294,
+            "unitLevelPrice": "14.7/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/1/092c4b16-5e1c-43db-a889-819e3287cec9_01_MN_bda7b148-35e3-49dd-b565-e2f69c9e171a.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "21k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "RM72TQOAQW",
+          "skuId": "AJ44WJ0SOZ",
+          "quantityDescription": "10 Pieces",
+          "displayName": "Eggoz White Farm Fresh Eggs",
+          "brandName": "Eggoz",
+          "price": {
+            "mrp": 175,
+            "offerPrice": 147,
+            "unitLevelPrice": "14.7/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/1/092c4b16-5e1c-43db-a889-819e3287cec9_01_MN_bda7b148-35e3-49dd-b565-e2f69c9e171a.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "21k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "SICQKSPUC6",
+      "parentProductId": "K94I1K4BDW",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "NOICE High Protein Eggs (Nut & Bean Feed)",
+      "brand": "NOICE",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "TKK3E3F6QC",
+          "skuId": "705XDOCBW8",
+          "quantityDescription": "6 Pieces x 3",
+          "displayName": "NOICE High Protein Eggs (Nut & Bean Feed)",
+          "brandName": "NOICE",
+          "price": {
+            "mrp": 270,
+            "offerPrice": 198,
+            "unitLevelPrice": "11/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/9/1515379e-b5f2-4c3f-ab39-a9f33908dc31_853103_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "100.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "3F4QU5AOGL",
+          "skuId": "RNPXL7X89V",
+          "quantityDescription": "6 Pieces x 2",
+          "displayName": "NOICE High Protein Eggs (Nut & Bean Feed)",
+          "brandName": "NOICE",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 132,
+            "unitLevelPrice": "11/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/9/1515379e-b5f2-4c3f-ab39-a9f33908dc31_853103_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "100.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "E8J464WTSF",
+          "skuId": "DLJWBLO37S",
+          "quantityDescription": "6 Pieces",
+          "displayName": "NOICE High Protein Eggs (Nut & Bean Feed)",
+          "brandName": "NOICE",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 66,
+            "unitLevelPrice": "11/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/9/1515379e-b5f2-4c3f-ab39-a9f33908dc31_853103_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "100.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "JQ1ZEB0C35",
+      "parentProductId": "FJU3D1OKJ3",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        }
+      ]
+    },
+    {
+      "displayName": "The Egg Co White Eggs",
+      "brand": "The Egg Co",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "2P9QVSVSET",
+          "skuId": "8BIH7C5L03",
+          "quantityDescription": "10 Pieces",
+          "displayName": "The Egg Co White Eggs",
+          "brandName": "The Egg Co",
+          "price": {
+            "mrp": 134,
+            "offerPrice": 111,
+            "unitLevelPrice": "11.1/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/13/7e536916-1f1b-4c06-8707-eda9453e2967_01_MN_3df7cf31-223a-4770-afed-f44efa252dad.jpg",
+          "rating": {
+            "value": "3.9",
+            "count": "529"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "NRMXMNHL9S",
+      "parentProductId": "39R2CS3H27",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Fresh Eggs - Fresh Export Eggs Pack of 30",
+      "brand": "Fresh Eggs",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "NSFHI5JKG4",
+          "skuId": "4F8QTDKVY6",
+          "quantityDescription": "30 Pieces",
+          "displayName": "Fresh Eggs - Fresh Export Eggs Pack of 30",
+          "brandName": "Fresh Eggs",
+          "price": {
+            "mrp": 300,
+            "offerPrice": 289,
+            "unitLevelPrice": "9.6/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/70a21e75-107a-465c-8c16-04941a135c9a_NSFHI5JKG4_MN_17122025.png",
+          "rating": {
+            "value": "4.2",
+            "count": "122.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 8,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "6YD2X8ILKI",
+      "parentProductId": "4WST06104X",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Eggoz Protein Plus Eggs",
+      "brand": "Eggoz",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "DXL4K08ZM1",
+          "skuId": "420IHHU45K",
+          "quantityDescription": "24 Pieces",
+          "displayName": "Eggoz Protein Plus Eggs",
+          "brandName": "Eggoz",
+          "price": {
+            "mrp": 419,
+            "offerPrice": 348,
+            "unitLevelPrice": "14.5/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/30/6c42f078-9344-44fb-94bd-1603c8b5567b_NPI-149169_1_20260630_135839.png",
+          "rating": {
+            "value": "3.9",
+            "count": "236"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "40N147UDAR",
+      "parentProductId": "LPR42KRB7V",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Yolkers Classic Eggs",
+      "brand": "Yolkers",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "NNC4FFNFMT",
+          "skuId": "9V5UF9S0LR",
+          "quantityDescription": "6 Pieces",
+          "displayName": "Yolkers Classic Eggs",
+          "brandName": "Yolkers",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 60,
+            "unitLevelPrice": "10/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/16/bd83ca43-3021-4959-a879-865092039041_697269_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "25k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 12,
+          "maxQuantityMessage": "Only 12 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "WCLL05LY9J",
+      "parentProductId": "MZYW9ZUUQB",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Egg First Farm Fresh White Protein Eggs",
+      "brand": "Egg First",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "AFOOR2IV0Y",
+          "skuId": "8IH9SC6JLM",
+          "quantityDescription": "6 Pieces",
+          "displayName": "Egg First Farm Fresh White Protein Eggs",
+          "brandName": "Egg First",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 62,
+            "unitLevelPrice": "10.3/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/8/387b0fa3-1ae8-4b18-a0b1-280dd97cf510_9_ffeebd2f-fced-4ec6-a3a7-f496ee27090d.png",
+          "rating": {
+            "value": "4.3",
+            "count": "10.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "7Q8LOJ777N",
+      "parentProductId": "X18LFIKQOF",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Licious Classic White High Protein Eggs",
+      "brand": "Licious",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "WPPV3W3Y8Q",
+          "skuId": "GMLM5Y1D81",
+          "quantityDescription": "6 Pieces x 2",
+          "displayName": "Licious Classic White High Protein Eggs",
+          "brandName": "Licious",
+          "price": {
+            "mrp": 210,
+            "offerPrice": 178,
+            "unitLevelPrice": "14.8/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/12/c7f3a25d-4f2f-4571-80e6-99365d6790b4_6975_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "16.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "VOQU6ZF45K",
+          "skuId": "V20NQOFX1G",
+          "quantityDescription": "6 Pieces",
+          "displayName": "Licious Classic White High Protein Eggs",
+          "brandName": "Licious",
+          "price": {
+            "mrp": 105,
+            "offerPrice": 89,
+            "unitLevelPrice": "14.8/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/12/c7f3a25d-4f2f-4571-80e6-99365d6790b4_6975_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "16.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 12,
+          "maxQuantityMessage": "Only 12 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "EQZI0JZPXT",
+      "parentProductId": "L39PNL3A68",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Egg First Farm Fresh White Protein Eggs",
+      "brand": "Egg First",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "2XWGWMI0X5",
+          "skuId": "AU18BNKMN1",
+          "quantityDescription": "12 Pieces",
+          "displayName": "Egg First Farm Fresh White Protein Eggs",
+          "brandName": "Egg First",
+          "price": {
+            "mrp": 235,
+            "offerPrice": 129,
+            "unitLevelPrice": "10.8/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/2/c6abe8f4-7b5e-4194-8724-e0526567470b_mn_bg_removed_AL6_f00bc427-694a-4844-8992-5c3f5ec6337b.png",
+          "rating": {
+            "value": "4.2",
+            "count": "4.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "AIQKD8XEU8",
+      "parentProductId": "X18LFIKQOF",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Farm Made Foods Free Range Eggs",
+      "brand": "Farm Made",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "R7GW6GCLWO",
+          "skuId": "O4TAF0XB6D",
+          "quantityDescription": "12 Pieces",
+          "displayName": "Farm Made Foods Free Range Eggs",
+          "brandName": "Farm Made",
+          "price": {
+            "mrp": 329,
+            "offerPrice": 329,
+            "unitLevelPrice": "27.4/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/8/12/0dd7d1aa-3f05-454c-a2f1-207bdc4fbf31_FarmMadeFreeRangeEggs121_MN_f75fe2da-b585-46c1-a7c0-b92ee56ae05a.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "5.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "J9J6AV2MV0",
+      "parentProductId": "YQID3992PU",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Yolkers Classic Eggs",
+      "brand": "Yolkers",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ZTMNLO5OBK",
+          "skuId": "DU0OZPVUT8",
+          "quantityDescription": "30 Pieces",
+          "displayName": "Yolkers Classic Eggs",
+          "brandName": "Yolkers",
+          "price": {
+            "mrp": 305,
+            "offerPrice": 305,
+            "unitLevelPrice": "10.2/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/16/d29a48c2-d7f2-401c-b595-cbfb744c93de_1_2919b03b-9f4d-4893-bd70-f27804d0880c_MN_c251fe41-8865-4429-9a3b-362e50be969b.png",
+          "rating": {
+            "value": "4.2",
+            "count": "12.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "A2QIDDM37Q",
+      "parentProductId": "MZYW9ZUUQB",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Licious Classic White High Protein Eggs",
+      "brand": "Licious",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ZJ3AC5LCNS",
+          "skuId": "4IZ1N5CSC0",
+          "quantityDescription": "12 Pieces x 4",
+          "displayName": "Licious Classic White High Protein Eggs",
+          "brandName": "Licious",
+          "price": {
+            "mrp": 816,
+            "offerPrice": 688,
+            "unitLevelPrice": "14.3/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/12/973907ae-efa2-4b85-9ee6-32f2def14123_8672_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "13.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "C84OLL3A46",
+          "skuId": "DU2N1729SQ",
+          "quantityDescription": "12 Pieces x 2",
+          "displayName": "Licious Classic White High Protein Eggs",
+          "brandName": "Licious",
+          "price": {
+            "mrp": 408,
+            "offerPrice": 344,
+            "unitLevelPrice": "14.3/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/12/973907ae-efa2-4b85-9ee6-32f2def14123_8672_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "13.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "SR26I989JU",
+          "skuId": "CIIS72TUT2",
+          "quantityDescription": "12 Pieces",
+          "displayName": "Licious Classic White High Protein Eggs",
+          "brandName": "Licious",
+          "price": {
+            "mrp": 204,
+            "offerPrice": 172,
+            "unitLevelPrice": "14.3/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/12/973907ae-efa2-4b85-9ee6-32f2def14123_8672_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "13.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 10,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "WSEH3BPBHH",
+      "parentProductId": "N3JGLAZERA",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Farm Made Foods Free Range Eggs",
+      "brand": "Farm Made",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "DHBQCFX7DX",
+          "skuId": "NCHQNMHTOP",
+          "quantityDescription": "6 Pieces x 2",
+          "displayName": "Farm Made Foods Free Range Eggs",
+          "brandName": "Farm Made",
+          "price": {
+            "mrp": 338,
+            "offerPrice": 338,
+            "unitLevelPrice": "28.2/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/8/12/ea9a4603-31c2-43df-9918-6609d34c1b3e_7_19b79c13-5fea-4c4f-bd1f-097acb0ecee6.png",
+          "rating": {
+            "value": "4.4",
+            "count": "22.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "UJPSLLM5O3",
+          "skuId": "CNGJQQ7OBB",
+          "quantityDescription": "6 Pieces",
+          "displayName": "Farm Made Foods Free Range Eggs",
+          "brandName": "Farm Made",
+          "price": {
+            "mrp": 169,
+            "offerPrice": 169,
+            "unitLevelPrice": "28.2/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/8/12/ea9a4603-31c2-43df-9918-6609d34c1b3e_7_19b79c13-5fea-4c4f-bd1f-097acb0ecee6.png",
+          "rating": {
+            "value": "4.4",
+            "count": "22.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 12,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "0M9G7TN01R",
+      "parentProductId": "WWOFW758U2",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Eggoz White Herbal Feed Eggs",
+      "brand": "Eggoz",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "N0OGTV5NKK",
+          "skuId": "ZTNTYA0VKO",
+          "quantityDescription": "6 Pieces x 2",
+          "displayName": "Eggoz White Herbal Feed Eggs",
+          "brandName": "Eggoz",
+          "price": {
+            "mrp": 218,
+            "offerPrice": 178,
+            "unitLevelPrice": "14.8/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/1/6346287e-cf7f-409a-8cb1-39092e4e25f9_01_MN_b3240168-2dfd-4c02-97c7-9625fc1dab41.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "6.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "ICYFWKPZ3Y",
+          "skuId": "ALYLJ08FS6",
+          "quantityDescription": "6 Pieces",
+          "displayName": "Eggoz White Herbal Feed Eggs",
+          "brandName": "Eggoz",
+          "price": {
+            "mrp": 109,
+            "offerPrice": 89,
+            "unitLevelPrice": "14.8/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/1/6346287e-cf7f-409a-8cb1-39092e4e25f9_01_MN_b3240168-2dfd-4c02-97c7-9625fc1dab41.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "6.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "9LVJNNZAVB",
+      "parentProductId": "IBF957CX8T",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Abhi Eggs Nutri+ With Immunity Boosters",
+      "brand": "Abhi Eggs",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "HDKPV5AH91",
+          "skuId": "TI5S3SNI9O",
+          "quantityDescription": "24 Pieces",
+          "displayName": "Abhi Eggs Nutri+ With Immunity Boosters",
+          "brandName": "Abhi Eggs",
+          "price": {
+            "mrp": 383,
+            "offerPrice": 345,
+            "unitLevelPrice": "14.4/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/21/a416b76a-5f5d-4409-a69a-33bb61f2cede_35079_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "8.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "74Z2G9PG7E",
+      "parentProductId": "IQWPQV9HEY",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Yojana Poultry White Omega Eggs",
+      "brand": "Yojana",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "3CC2PJ35ZW",
+          "skuId": "S7CTVS0Z92",
+          "quantityDescription": "6 Pieces",
+          "displayName": "Yojana Poultry White Omega Eggs",
+          "brandName": "Yojana",
+          "price": {
+            "mrp": 83,
+            "offerPrice": 83,
+            "unitLevelPrice": "13.8/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/qknotlwobn3dyxrywhi1",
+          "rating": {
+            "value": "4.4",
+            "count": "592"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "1737VQCJ6Z",
+      "parentProductId": "HVCQIYJLL2",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Abhi Eggs VIT D3",
+      "brand": "Abhi Eggs",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "JU9WWCI4L0",
+          "skuId": "6VOSN7U3X2",
+          "quantityDescription": "10 Pieces",
+          "displayName": "Abhi Eggs VIT D3",
+          "brandName": "Abhi Eggs",
+          "price": {
+            "mrp": 179,
+            "offerPrice": 158,
+            "unitLevelPrice": "15.8/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/21/4ea358a4-43dc-4d5b-9d69-8e89e07a356d_173720_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "1.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "JKX898MX74",
+      "parentProductId": "XHNFF0CTQT",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Akshayakalpa Organic Free Range Eggs",
+      "brand": "Akshayakalpa",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "MTOUR9ZTOO",
+          "skuId": "F2WPNQFWWM",
+          "quantityDescription": "6 Pieces x 2",
+          "displayName": "Akshayakalpa Organic Free Range Eggs",
+          "brandName": "Akshayakalpa",
+          "price": {
+            "mrp": 330,
+            "offerPrice": 330,
+            "unitLevelPrice": "27.5/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/14/22d6db08-6e82-43c0-83e4-36824e9b5764_90629_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "4.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "AAW9NTU28Y",
+          "skuId": "QH6T1MA9JX",
+          "quantityDescription": "6 Pieces",
+          "displayName": "Akshayakalpa Organic Free Range Eggs",
+          "brandName": "Akshayakalpa",
+          "price": {
+            "mrp": 165,
+            "offerPrice": 165,
+            "unitLevelPrice": "27.5/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/14/22d6db08-6e82-43c0-83e4-36824e9b5764_90629_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "4.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "U4FK2NBL4K",
+      "parentProductId": "J0Y4QUDD5V",
+      "isPromoted": false
+    },
+    {
+      "displayName": "UNIQUE LIFE Country egg",
+      "brand": "UNIQUE LIFE",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "4Y8H7QU3WD",
+          "skuId": "H7VBTDLKMJ",
+          "quantityDescription": "6 Pieces",
+          "displayName": "UNIQUE LIFE Country egg",
+          "brandName": "UNIQUE LIFE",
+          "price": {
+            "mrp": 129,
+            "offerPrice": 97,
+            "unitLevelPrice": "16.2/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/17/61fb04a3-d276-414c-86b6-8bc952c7873a_4Y8H7QU3WD_MN_16122025.png",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "0LATTYJEZW",
+      "parentProductId": "DO0UFPJF2N",
+      "isPromoted": false
+    }
+  ],
+  "similarProducts": [
+    {
+      "displayName": "NOICE Fresh Mawa Cake Slice | Contains Egg (Single Piece)",
+      "brand": "NOICE",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "86RB9YF6A6",
+          "skuId": "TORS4LFH7Y",
+          "quantityDescription": "30 g",
+          "displayName": "NOICE Fresh Mawa Cake Slice | Contains Egg (Single Piece)",
+          "brandName": "NOICE",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 26,
+            "unitLevelPrice": "86.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/15/86fe7860-5303-4346-97d9-e980cbe4948d_124867-1.png",
+          "rating": {
+            "value": "4.1",
+            "count": "287"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "U8WDYTJWYU",
+      "parentProductId": "WOKC7JICKO",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        }
+      ]
+    },
+    {
+      "displayName": "Cookie Man Christmas Fruit and Nut Plum Cake Festive Special - ( with Egg )",
+      "brand": "Cookie Man",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "U4J849GSQQ",
+          "skuId": "0JBW0A537H",
+          "quantityDescription": "200 g",
+          "displayName": "Cookie Man Christmas Fruit and Nut Plum Cake Festive Special - ( with Egg )",
+          "brandName": "Cookie Man",
+          "price": {
+            "mrp": 350,
+            "offerPrice": 199,
+            "unitLevelPrice": "99.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/10/ee78bd46-1dba-4a29-8902-9737bca1706b_84726_1.png",
+          "rating": {
+            "value": "3.8",
+            "count": "172"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "O3YFK4H6R7",
+      "parentProductId": "U7JOK9NSSG",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_DEFAULT",
+          "text": "Xmas Picks",
+          "backgroundColor": "#B83217"
+        }
+      ]
+    },
+    {
+      "displayName": "NOICE Fresh Mawa Cake (Contains Egg) (Zero Palm oil)",
+      "brand": "NOICE",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "Z4ULYTKHX7",
+          "skuId": "0P6AS6AKDU",
+          "quantityDescription": "90 g",
+          "displayName": "NOICE Fresh Mawa Cake (Contains Egg) (Zero Palm oil)",
+          "brandName": "NOICE",
+          "price": {
+            "mrp": 85,
+            "offerPrice": 70,
+            "unitLevelPrice": "77.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/8/bc1df7c3-e12c-49ee-9e15-1e4e18022fb5_790867-1.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "19.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "47RRAMYBL3",
+      "parentProductId": "0ATWD2AW3U",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        }
+      ]
+    },
+    {
+      "displayName": "Cookie Man Christmas Fruit and Nut Plum Cake Festive Special - ( with Egg )",
+      "brand": "Cookie Man",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "EVS0QHJOYF",
+          "skuId": "UBPLCLLZMD",
+          "quantityDescription": "80 g",
+          "displayName": "Cookie Man Christmas Fruit and Nut Plum Cake Festive Special - ( with Egg )",
+          "brandName": "Cookie Man",
+          "price": {
+            "mrp": 140,
+            "offerPrice": 79,
+            "unitLevelPrice": "98.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/10/b6284516-6929-4cb5-83ed-7245f796bc51_85655_1.png",
+          "rating": {
+            "value": "3.1",
+            "count": "83"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "M5NK30D57S",
+      "parentProductId": "AZGUOW8JP3",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_DEFAULT",
+          "text": "Xmas Picks",
+          "backgroundColor": "#B83217"
+        }
+      ]
+    },
+    {
+      "displayName": "Agaro Grand 2- in 1 Egg Boiler And Poacher,Boil upto 8 Eggs, Poach 4 Eggs, Steamed Vegetables, 3 Boiling Types, 500W - Silver",
+      "brand": "Agaro",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "D94C7P2YGS",
+          "skuId": "5C9WB12J0X",
+          "quantityDescription": "1 unit",
+          "displayName": "Agaro Grand 2- in 1 Egg Boiler And Poacher,Boil upto 8 Eggs, Poach 4 Eggs, Steamed Vegetables, 3 Boiling Types, 500W - Silver",
+          "brandName": "Agaro",
+          "price": {
+            "mrp": 2199,
+            "offerPrice": 989
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/20/1023d46a-edbf-4d7a-b4f3-1afd27c80e54_D94C7P2YGS_MN_20022026.png",
+          "rating": {
+            "value": "4.4",
+            "count": "857"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "JKZHXPMAL1",
+      "parentProductId": "A9Q3A8Q63S",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Elite Banana Pudding Cake ( Contains Egg )",
+      "brand": "Elite",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "QPNVG790P4",
+          "skuId": "23BDCVAD73",
+          "quantityDescription": "250 g",
+          "displayName": "Elite Banana Pudding Cake ( Contains Egg )",
+          "brandName": "Elite",
+          "price": {
+            "mrp": 160,
+            "offerPrice": 139,
+            "unitLevelPrice": "55.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/f6288956-aff7-4308-82ce-f325df6b50fe_QPNVG790P4_MN_17122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "ZWT2HDCD4L",
+      "parentProductId": "KWQ6ECMA21",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_DEFAULT",
+          "text": "Xmas Picks",
+          "backgroundColor": "#B83217"
+        }
+      ]
+    },
+    {
+      "displayName": "dokro Electric Egg Boiler & Poacher 500W, Silver(Square)",
+      "brand": "dokro",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "LWO1SSCELW",
+          "skuId": "ZKJ29TDYX9",
+          "quantityDescription": "1 pack",
+          "displayName": "dokro Electric Egg Boiler & Poacher 500W, Silver(Square)",
+          "brandName": "dokro",
+          "price": {
+            "mrp": 1499,
+            "offerPrice": 849
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/1/16/15cf2afc-1f06-4066-8d04-c16e88c90595_499194_1.png",
+          "rating": {
+            "value": "3.9",
+            "count": "69"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "QZKLX5LBRG",
+      "parentProductId": "RV8YO6AS7D",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Wipro Elato BE201 Multicook egg boiler, 4-in-1(boils 16 eggs), 500W, Steam Rice, Cook Vegetable",
+      "brand": "Wipro",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "V5YXWBOLKU",
+          "skuId": "PX0DX0GSC1",
+          "quantityDescription": "1 unit",
+          "displayName": "Wipro Elato BE201 Multicook egg boiler, 4-in-1(boils 16 eggs), 500W, Steam Rice, Cook Vegetable",
+          "brandName": "Wipro",
+          "price": {
+            "mrp": 2600,
+            "offerPrice": 1699
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/5/28/958a68e0-728c-4837-b1ff-a4a030d74669_481872_1.png",
+          "rating": {
+            "value": "3.9",
+            "count": "80"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "GRXTZWDVFD",
+      "parentProductId": "U84KG9HH0O",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Bauli Moonfils Croissant Sweet Cheese Creme Twin Pack - Egg",
+      "brand": "Bauli",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ZIGJYVM67V",
+          "skuId": "P0TZGIA0YH",
+          "quantityDescription": "100 g x 3",
+          "displayName": "Bauli Moonfils Croissant Sweet Cheese Creme Twin Pack - Egg",
+          "brandName": "Bauli",
+          "price": {
+            "mrp": 150,
+            "offerPrice": 129,
+            "unitLevelPrice": "43/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/8/12/39a97e81-123b-4a31-85f4-bf5650d4ddcf_FOP_70f9fc5a-5999-4dea-9f55-21971555011e.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "597"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "BJZWNCWCP8",
+          "skuId": "0BJH5YJMTN",
+          "quantityDescription": "100 g x 2",
+          "displayName": "Bauli Moonfils Croissant Sweet Cheese Creme Twin Pack - Egg",
+          "brandName": "Bauli",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 86,
+            "unitLevelPrice": "43/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/8/12/39a97e81-123b-4a31-85f4-bf5650d4ddcf_FOP_70f9fc5a-5999-4dea-9f55-21971555011e.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "597"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "0UK70MAQCV",
+          "skuId": "M7CD8KXQH6",
+          "quantityDescription": "100 g",
+          "displayName": "Bauli Moonfils Croissant Sweet Cheese Creme Twin Pack - Egg",
+          "brandName": "Bauli",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 43,
+            "unitLevelPrice": "43/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/8/12/39a97e81-123b-4a31-85f4-bf5650d4ddcf_FOP_70f9fc5a-5999-4dea-9f55-21971555011e.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "597"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "NARTZO2PM0",
+      "parentProductId": "IEMRFAH6P8",
+      "isPromoted": false
+    },
+    {
+      "displayName": "SOLARA Electric Kettle Multipurpose 1.5 Litre, 600 Watts, Stainless Steel Body with Glass Lid, 3 Boiling Mode, for Hot Water, Milk, Tea, Coffee, Cooking Oats, Noodles, Egg Boiler,Black",
+      "brand": "SOLARA",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "IZYWUC7FB4",
+          "skuId": "6NSP80DNFN",
+          "quantityDescription": "1 unit",
+          "displayName": "SOLARA Electric Kettle Multipurpose 1.5 Litre, 600 Watts, Stainless Steel Body with Glass Lid, 3 Boiling Mode, for Hot Water, Milk, Tea, Coffee, Cooking Oats, Noodles, Egg Boiler,Black",
+          "brandName": "SOLARA",
+          "price": {
+            "mrp": 2999,
+            "offerPrice": 1299
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/6/b6e9c092-7d5c-4809-94e8-1f916661a7a8_mn_bg_removed_AL7_e219f30d-1c83-4547-9237-533440d61d43.png",
+          "rating": {
+            "value": "4.3",
+            "count": "185"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "T6TUCOEZLK",
+      "parentProductId": "JYVZT5D8UG",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Elite Carrot Pudding Cake ( Contains Egg )",
+      "brand": "Elite",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "6MANJHTRKQ",
+          "skuId": "SICRHMT4H0",
+          "quantityDescription": "250 g",
+          "displayName": "Elite Carrot Pudding Cake ( Contains Egg )",
+          "brandName": "Elite",
+          "price": {
+            "mrp": 170,
+            "offerPrice": 149,
+            "unitLevelPrice": "59.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/e54109d5-3b16-467c-9df4-4b6485799186_6MANJHTRKQ_MN_17122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "314"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "0URJ1UTCCZ",
+      "parentProductId": "VJW68DZ2LZ",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_DEFAULT",
+          "text": "Xmas Picks",
+          "backgroundColor": "#B83217"
+        }
+      ]
+    },
+    {
+      "displayName": "HomeBasic Hand Mixer 260W Cake Baking Kitchen Egg Whisker",
+      "brand": "HomeBasic",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "4HDH274BDW",
+          "skuId": "S9A51FO1HX",
+          "quantityDescription": "1 Piece",
+          "displayName": "HomeBasic Hand Mixer 260W Cake Baking Kitchen Egg Whisker",
+          "brandName": "HomeBasic",
+          "price": {
+            "mrp": 2999,
+            "offerPrice": 549
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/8/30/5951f27a-f66a-4f34-8495-edd5aaeef5af_883672_1.png",
+          "rating": {
+            "value": "3.6",
+            "count": "764"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "05VHI6CH6J",
+      "parentProductId": "K0ZM3BR34S",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Fackelmann Stainless Steel Blade Egg Slicer (11 x 7.5 cm, White)",
+      "brand": "Fackelmann",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "YUVJ744YI3",
+          "skuId": "3HVFGWHC39",
+          "quantityDescription": "1 Piece",
+          "displayName": "Fackelmann Stainless Steel Blade Egg Slicer (11 x 7.5 cm, White)",
+          "brandName": "Fackelmann",
+          "price": {
+            "mrp": 179,
+            "offerPrice": 149
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/14/08261427-1e56-4c2a-8c6e-a0b016c23c4f_32365_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "82"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "Q0VEBMNS7D",
+      "parentProductId": "QMFK8K4N54",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Agaro Esteem Electric Multi Kettle with Egg Rack & Grill Rack, 1.2L, 3 Heating Mode, Boiling Water,600W (Black)",
+      "brand": "Agaro",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "435YTXM0WW",
+          "skuId": "H90P5SRNT9",
+          "quantityDescription": "1 unit",
+          "displayName": "Agaro Esteem Electric Multi Kettle with Egg Rack & Grill Rack, 1.2L, 3 Heating Mode, Boiling Water,600W (Black)",
+          "brandName": "Agaro",
+          "price": {
+            "mrp": 1699,
+            "offerPrice": 999
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/15/7598947a-ba5a-4896-b2ee-68bfb6d4cbdd_435YTXM0WW.png",
+          "rating": {
+            "value": "3.9",
+            "count": "409"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "PKJRQS04GI",
+      "parentProductId": "FVZTII5BOQ",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Drools Chicken And Egg Dry 3Kg With Free 1.2Kg Puppy Dog Food",
+      "brand": "Drools",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "UMAQN37NS4",
+          "skuId": "6O1QA7QB6W",
+          "quantityDescription": "4.2 kg",
+          "displayName": "Drools Chicken And Egg Dry 3Kg With Free 1.2Kg Puppy Dog Food",
+          "brandName": "Drools",
+          "price": {
+            "mrp": 975,
+            "offerPrice": 770
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/18/920c5b3c-12d0-4250-acef-2ebae2bf9b1a_14222_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "878"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "GUY6W42UGE",
+      "parentProductId": "D3U590VTUL",
+      "isPromoted": false
+    },
+    {
+      "displayName": "dokro Electric Instant Egg Boiler",
+      "brand": "dokro",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "OLQXYIXBPE",
+          "skuId": "D3RD611H09",
+          "quantityDescription": "1 pack",
+          "displayName": "dokro Electric Instant Egg Boiler",
+          "brandName": "dokro",
+          "price": {
+            "mrp": 599,
+            "offerPrice": 379
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/11/6ab4f35d-18ff-4cb2-a845-76afd3df93d0_590771_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "1.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "6HLX2R0OHI",
+      "parentProductId": "VWQ8WNZ3AT",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Drools Chicken And Egg 3Kg With Free 1.2Kg Adult Dog Food",
+      "brand": "Drools",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "CD7T4K35YY",
+          "skuId": "G84Q7AUXSS",
+          "quantityDescription": "3 kg",
+          "displayName": "Drools Chicken And Egg 3Kg With Free 1.2Kg Adult Dog Food",
+          "brandName": "Drools",
+          "price": {
+            "mrp": 925,
+            "offerPrice": 749
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/8/11/a1898386-5a30-49d5-8402-c4c9d8c81bd4_1_AL1_375fbd64-c803-4341-a7e5-213f5bef90b8.png",
+          "rating": {
+            "value": "4.6",
+            "count": "1.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "TI0WN76KXG",
+      "parentProductId": "FVROTGMFCT",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Bauli Moonfils Croissant Vanilla Creme - Egg 45g",
+      "brand": "Bauli",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "MZ6WCACND5",
+          "skuId": "Y1UAI6Y88W",
+          "quantityDescription": "45 g x 4",
+          "displayName": "Bauli Moonfils Croissant Vanilla Creme - Egg 45g",
+          "brandName": "Bauli",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 78,
+            "unitLevelPrice": "43.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/36500799-d5df-46e9-93d2-9a1f5021c85d_51TKIQRTWR_MN_17122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "15.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "HHTEZURAXJ",
+          "skuId": "358UQGOTOQ",
+          "quantityDescription": "45 g x 3",
+          "displayName": "Bauli Moonfils Croissant Vanilla Creme - Egg 45g",
+          "brandName": "Bauli",
+          "price": {
+            "mrp": 75,
+            "offerPrice": 58,
+            "unitLevelPrice": "43/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/36500799-d5df-46e9-93d2-9a1f5021c85d_51TKIQRTWR_MN_17122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "15.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "3VZYPLAV24",
+          "skuId": "ADSKK62RWY",
+          "quantityDescription": "45 g x 2",
+          "displayName": "Bauli Moonfils Croissant Vanilla Creme - Egg 45g",
+          "brandName": "Bauli",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 39,
+            "unitLevelPrice": "43.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/36500799-d5df-46e9-93d2-9a1f5021c85d_51TKIQRTWR_MN_17122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "15.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "51TKIQRTWR",
+          "skuId": "D3S3MVU719",
+          "quantityDescription": "45 g",
+          "displayName": "Bauli Moonfils Croissant Vanilla Creme - Egg 45g",
+          "brandName": "Bauli",
+          "price": {
+            "mrp": 25,
+            "offerPrice": 22,
+            "unitLevelPrice": "48.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/36500799-d5df-46e9-93d2-9a1f5021c85d_51TKIQRTWR_MN_17122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "15.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "G47V2QAW9N",
+      "parentProductId": "6DH6UD15OU",
+      "isPromoted": false
+    },
+    {
+      "displayName": "HomeBasic Electric Egg Boiler | 350 Watt | Boils Upto 7 Eggs | Auto Shut-off | LED Indicator",
+      "brand": "HomeBasic",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "M2YVHE5AP5",
+          "skuId": "FTJ696G8TA",
+          "quantityDescription": "1 unit",
+          "displayName": "HomeBasic Electric Egg Boiler | 350 Watt | Boils Upto 7 Eggs | Auto Shut-off | LED Indicator",
+          "brandName": "HomeBasic",
+          "price": {
+            "mrp": 499,
+            "offerPrice": 329
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/24/b8fc7ad4-ffaf-4ebf-8f99-a4ab3b510461_677547_1.png",
+          "rating": {
+            "value": "3.9",
+            "count": "1.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "SF8OX0D14R",
+      "parentProductId": "5JRYUCG579",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Drools Chicken And Egg 1.2 Kg Puppy Dog Food",
+      "brand": "Drools",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "SR7WFZIN97",
+          "skuId": "7R7FF24FTU",
+          "quantityDescription": "1.2 kg",
+          "displayName": "Drools Chicken And Egg 1.2 Kg Puppy Dog Food",
+          "brandName": "Drools",
+          "price": {
+            "mrp": 299,
+            "offerPrice": 260
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/18/0911bbf9-3c40-4ac0-b6d5-a2d8ebf89673_14205_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "1.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "PUDVH5O90O",
+      "parentProductId": "BLRHPBO85Q",
+      "isPromoted": false
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+brand,family,unit,smallest,smallest_price,best_value,best_value_price,best_is_multipack_of_same_sku,unit_saving_pct,solo_affordable
+amul,amul pasteurised butter,g,100 g,66,500 g,325,False,1.5,False
+the health factory,the health factory whole,g,250 g,44,350 g,59,False,4.2,True
+the health factory,the health factory zero,g,250 g,82,350 g,67,False,41.6,True
+noice,noice buttery milk bread,g,250 g,46,250 g x 2,92,True,0.0,True
+colgate,colgate total advanced health,g,25 g,50,80 g,90,False,43.8,True
+colgate,colgate strong teeth indias,g,150 g,104,500 g,263,False,24.1,False
+colgate,colgate strong teeth toothpaste,g,200 g,142,200 g x 4,568,True,0.0,False
+colgate,colgate maxfresh toothpaste blue,g,150 g,144,150 g x 4,576,True,0.0,False
+colgate,colgate maxfresh spicy fresh,g,150 g,142,300 g x 2,384,True,32.4,False
+colgate,colgate active salt toothpaste,g,200 g,150,200 g x 2,300,True,0.0,False
+nissin,nissin cup noodles mazedaar,g,70 g,53,70 g x 2,106,True,0.0,True
+nissin,nissin cup noodles spiced,g,70 g,55,70 g x 4,220,True,0.0,False
+maggi,maggi masala cuppa noodles,g,70 g,55,70 g x 4,220,True,0.0,False
+nissin,nissin cup noodles veggi,g,70 g,53,70 g x 4,212,True,0.0,False
+yu,yu zingy cheese instant,g,80 g,47,80 g x 3,141,True,0.0,True
+yu,yu chilli chicken instant,g,70 g,45,70 g x 3,135,True,0.0,True
+yu,yu 100 whole wheat,g,150 g,44,150 g x 3,132,True,0.0,True
+sunfeast dark fantasy,sunfeast dark fantasy choco,g,69 g,38,460 g,150,False,40.8,True
+sunfeast dark fantasy,yumfills chocolate pie by,g,242 g,90,242 g x 3,270,True,0.0,False
+sunfeast dark fantasy,sunfeast dark fantasy swiss,g,21.6 g,9,21.6 g x 3,27,True,0.0,True
+parle,parle hide seek creme,g,400 g,81,400 g,81,False,0.0,True
+sunfeast dark fantasy,sunfeast dark fantasy chocolate,g,79 g,14,79 g x 3,42,True,0.0,True
+sunfeast dark fantasy,mocha vanilla dual fills,g,69 g,48,69 g x 2,96,True,0.0,True
+the baker's dozen,the baker s dozen,g,80 g,100,80 g x 2,200,True,0.0,True
+sunfeast dark fantasy,choco nut dipped cookies,g,100 g,67,100 g x 3,201,True,0.0,False
+cadbury (imported),cadbury oreo golden vanilla,g,108.55 g,27,108.55 g x 3,77,True,4.9,True
+cadbury,cadbury oreo chocolate flavour,g,41.75 g,10,41.75 g,10,False,0.0,True
+cadbury,cadbury oreo vanilla flavour,g,41.75 g,10,41.75 g,10,False,0.0,True
+sunfeast dark fantasy,peanut butter choco dual,g,69 g,47,69 g x 3,141,True,0.0,True
+cadbury (imported),cadbury oreo vanilla flavour,g,275.55 g,71,459.25 g x 2,191,True,19.3,True
+dettol,dettol original bathing soap,g,400 g,164,750 g,268,False,12.8,False
+dettol,dettol lime fresh bathing,g,400 g,141,400 g,141,False,0.0,True
+dettol,dettol icy cool bathing,g,400 g,166,750 g,274,False,12.0,False
+dove,dove cream beauty bathing,g,100 g,59,625 g,331,False,10.2,False
+dove,dove serum bar hydration,g,125 g,103,125 g,103,False,0.0,True
+noice,noice high protein eggs,pc,6 Pieces,66,10 Pieces x 3,324,True,1.8,False
+eggoz,eggoz white farm fresh,pc,10 Pieces,147,10 Pieces x 2,294,True,0.0,False
+yolkers,yolkers classic eggs,pc,6 Pieces,60,6 Pieces,60,False,0.0,True
+egg first,egg first farm fresh,pc,6 Pieces,62,6 Pieces,62,False,0.0,True
+licious,licious classic white high,pc,6 Pieces,89,12 Pieces x 4,688,True,3.4,False
+farm made,farm made foods free,pc,6 Pieces,169,12 Pieces,329,False,2.7,False
+eggoz,eggoz white herbal feed,pc,6 Pieces,89,6 Pieces x 2,178,True,0.0,True
+akshayakalpa,akshayakalpa organic free range,pc,6 Pieces,165,6 Pieces x 2,330,True,0.0,False
+britannia,britannia good day cashew,g,82.7 g,20,827 g,147,False,26.5,True
+sunfeast,ghee roasted cashew and,g,190 g,33,190 g x 3,99,True,0.0,True
+hide & seek,hide seek parle chocolate,g,100 g,25,200 g x 2,80,True,20.0,True
+britannia,britannia good day butter,g,150 g,25,526 g,62,False,29.3,True
+britannia,britannia good day chocochip,g,400 g,99,400 g x 2,198,True,0.0,True
+britannia,britannia good day chunkies,g,100 g,46,100 g x 2,92,True,0.0,True
+goodknight,goodknight flash liquid vaporiser,ml,90 ml,166,180 ml,302,False,9.0,False
+all out,all out ultra mosquito,ml,135 ml,240,180 ml,275,False,14.1,False
+goodknight,goodknight 100 natural mosquito,ml,8 ml,83,8 ml,83,False,0.0,True
+goodknight,goodknight mosquito repellent fabric,ml,8 ml,83,8 ml x 2,166,True,0.0,True
+haldiram's,haldiram s nagpur bhujia,g,200 g,59,400 g,112,False,5.1,True
+haldiram's,haldiram s nagpur aloo,g,200 g,58,400 g,110,False,5.2,True
+too yumm!,too yumm bhujia sev,g,125 g,48,380 g,115,False,21.2,True
+too yumm!,too yumm crispy aloo,g,140 g,48,380 g,115,False,11.7,True
+head & shoulders,head shoulders anti dandruff,ml,180 ml,157,180 ml x 2,305,True,2.9,False
+head & shoulders,head shoulders cool menthol,ml,340 ml,391,650 ml,676,False,9.6,False
+head & shoulders,head shoulders smooth and,ml,650 ml,676,650 ml x 2,1352,True,0.0,False
+head & shoulders,head shoulders anti hair,ml,340 ml,369,340 ml,369,False,0.0,False
+head & shoulders,head shoulders silky black,ml,340 ml,324,650 ml,609,False,1.7,False
+kellogg's,kellogg s corn flakes,g,56 g,20,1.15 kg,408,False,0.7,False
+kellogg's,kellogg s chocos variety,g,156 g,64,156 g x 2,122,True,4.7,True
+kurkure,kurkure namkeen crunchy snacks,g,39.5 g,10,80 g x 3,51,True,16.1,True
+kurkure,kurkure namkeen twisteez snacks,g,61 g,20,61 g x 2,40,True,0.0,True
+red rock deli,red rock deli cheddar,g,53 g,36,53 g x 3,108,True,0.0,True
+kurkure,kurkure namkeen playz puffcorn,g,52 g,19,84 g x 3,75,True,18.5,True
+red rock deli,red rock deli popped,g,40 g,42,40 g,42,False,0.0,True
+kurkure,kurkure namkeen naatu tomato,g,78.9 g,20,78.9 g x 3,54,True,10.0,True
+crax,crax crunchy noodle puffs,g,67 g,29,67 g x 3,87,True,0.0,True
+kurkure,kurkure namkeen chatpata masala,g,56.2 g,17,56.2 g x 3,51,True,0.0,True
+lay's,lay s crunchy potato,g,52.9 g,21,80 g x 2,59,True,7.1,True
+bingo,bingo original style chilli,g,75 g,33,75 g x 3,84,True,15.2,True
+lay's,lay s american style,g,58 g,21,58 g x 2,42,True,0.0,True
+bingo,bingo mad angles achaari,g,56 g,16,56 g x 2,24,True,25.0,True
+lay's,lay s west indies,g,58 g,21,80 g x 2,55,True,5.1,True
+pringles,pringles pizza flavour potato,g,100 g,101,100 g x 2,193,True,4.5,True
+pringles,pringles scorchin red hot,g,40 g,51,102 g,101,False,22.3,True
+lay's,lay s classic salted,g,75 g,32,75 g x 2,61,True,4.7,True
+lay's,lay s potato chips,g,58 g,25,58 g x 2,50,True,0.0,True
+too yumm!,too yumm hot spicy,g,90 g,26,90 g x 3,78,True,0.0,True
+lay's,lay s hot chips,g,54 g,21,54 g x 2,42,True,0.0,True
+maggi,maggi masala ae magic,g,120 g,99,120 g x 2,196,True,1.0,True
+yippee,yippee magic masala noodles,g,272 g,48,840 g x 2,270,True,8.9,False
+maggi,maggi 2 minute instant,g,280 g,60,420 g x 2,156,True,13.3,True
+maggi,maggi double masala noodles,g,95 g,20,95 g x 4,75,True,6.2,True
+yu,yu chilli cheese korean,g,100 g,54,100 g x 3,162,True,0.0,True
+maggi veggie masala,maggi nutri licious masala,g,290 g,107,290 g x 2,214,True,0.0,False
+maggi atta,maggi nutri licious masala,g,72.5 g,30,435 g,175,False,2.8,True
+maggi,maggi pazzta instant pasta,g,68.5 g,35,75 g x 4,140,True,8.7,True
+yippee,yippee tom yum tangy,g,73 g,29,73 g x 3,87,True,0.0,True
+maggi,maggi pichkoo tomato ketchup,g,75 g,15,75 g x 2,30,True,0.0,True
+nescafe,nescaf classic coffee,g,24 g,124,45 g,190,False,18.3,True
+bru,bru instant coffee,g,200 g,410,200 g x 2,810,True,1.2,False
+bru,bru instant coffee pouch,g,50 g,126,50 g x 2,249,True,1.2,False
+nescafe,nescaf ready to drink,ml,170 ml,47,170 ml x 3,118,True,16.3,True
+rage coffee,rage irish hazelnut freeze,g,50 g,249,50 g x 2,490,True,1.6,False
+rage coffee,rage dark chocolate flavour,g,50 g,259,100 g,449,False,13.3,False
+quaker,quaker rolled high protein,g,400 g,86,1 kg x 4,703,True,18.3,False
+saffola,saffola instant rolled oats,g,200 g,62,1.3 kg,227,False,43.7,False
+pintola,pintola high protein oats,g,400 g,275,1 kg,549,False,20.1,False
+saffola,saffola oats instant rolled,g,1 kg,159,1 kg x 4,611,True,3.9,False
+bagrry's,bagrry s white oats,g,1 kg,186,2 kg,368,False,1.1,False
+saffola,saffola classic masala oats,g,38 g,20,38 g x 4,78,True,2.5,True
+cadbury,cadbury oreo strawberry flavour,g,41.75 g,10,41.75 g,10,False,0.0,True
+cadbury (imported),cadbury oreo chocolate flavour,g,275.55 g,71,459.25 g x 2,191,True,19.3,True
+cadbury,cadbury oreo bts korean,g,310.5 g,109,310.5 g x 2,205,True,6.0,False
+parle,parle g glucose,g,250 g,30,250 g x 3,90,True,0.0,True
+parle,parle parle g gold,g,475 g,75,1 kg x 2,254,True,19.6,False
+parle,parle krack jack sweet,g,176.4 g,34,352.8 g x 2,118,True,13.2,True
+parle,parle monaco crispy light,g,185.6 g,34,185.6 g,34,False,0.0,True
+parle,parle monaco classic salty,g,371.2 g,57,371.2 g,57,False,0.0,True
+noice,noice crunchy peanut butter,g,250 g,100,250 g x 2,200,True,0.0,True
+pintola,pintola dark chocolate peanut,g,350 g,164,1 kg,432,False,7.8,False
+pintola,pintola all natural peanut,g,350 g,155,1 kg,388,False,12.4,False
+myfitness,myfitness 26g protein chocolate,g,210 g,139,210 g x 2,278,True,0.0,False
+the whole truth,the whole truth crunchy,g,325 g,197,325 g x 3,578,True,2.2,False
+noice,noice chocolate peanut butter,g,250 g,151,250 g x 2,302,True,0.0,False
+noice,noice creamy peanut butter,g,250 g,100,250 g x 2,200,True,0.0,True
+real,real fruit power mixed,ml,1 ltr,117,1.1 ltr,95,False,26.2,True
+real,real fruit power activ,ml,1 ltr,141,1 ltr x 2,282,True,0.0,False
+real,real masala mixed fruit,ml,1 ltr,79,1 ltr x 2,158,True,0.0,True
+real,real fruit power litchi,ml,1 ltr,79,1 ltr,79,False,0.0,True
+real,real fruit juice alphonso,ml,1 ltr,112,1 ltr x 3,330,True,1.8,False
+real,real fruit power guava,ml,1 ltr,106,1 ltr x 2,210,True,0.9,False
+real,real activ juice cranberry,ml,1 ltr,160,1 ltr x 2,275,True,14.1,False
+real,real activ multi fruit,ml,1 ltr,135,1 ltr x 2,267,True,1.1,False
+real,real fruit power cranberry,ml,1 ltr,130,1 ltr x 4,520,True,0.0,False
+real,real activ orange juice,ml,1 ltr,135,1 ltr x 3,405,True,0.0,False
+real,real fruit power apple,ml,1 ltr,101,1.25 ltr,95,False,24.8,True
+real,real fruit power masala,ml,1 ltr,79,1 ltr x 2,155,True,1.9,True
+red bull,red bull energy drink,ml,250 ml,125,355 ml x 2,300,True,15.5,False
+red bull,red bull energy drink,pc,4 Pieces,480,6 Pieces,648,False,10.0,False
+surf excel,surf excel easy wash,g,970 g,172,7 kg,833,False,32.9,False
+surf excel,surf excel matic liquid,g,900 g,159,5 kg,634,False,28.2,False
+surf excel,surf excel matic liquid,ml,1 ltr,235,3 ltr,446,False,36.7,False
+ariel,ariel perfect wash detergent,g,1 kg,176,1 kg x 2,352,True,0.0,False
+tide,tide deep clean detergent,g,970 g,137,10 kg,1026,False,27.4,False
+surf excel,surf excel quick wash,g,480 g,123,2 kg,421,False,17.9,False
+tata tea,tata tea gold premium,g,100 g,50,1 kg,476,False,4.8,False
+tata tea,tata tea gold tea,g,250 g,160,250 g x 2,317,True,0.9,False
+tata tea,tata tea premium black,g,100 g,50,1.5 kg x 2,1079,True,28.1,False
+tata tea,tata tea agni strong,g,250 g,75,1 kg,280,False,6.7,False
+tata tea,tata tea gold care,g,250 g,160,1 kg,506,False,20.9,False
+yippee,yippee power up atta,g,280 g,98,280 g x 2,196,True,0.0,True
+yippee,sunfeast yippee magic masala,g,70 g,14,70 g,14,False,0.0,True
+yippee,yippee mood masala noodles,g,260 g,85,260 g x 2,164,True,3.5,True
+yippee,sunfeast yippee korean noodles,g,75 g,33,75 g x 3,92,True,7.1,True
+yippee,yippee gochujang spicy and,g,73 g,29,73 g x 3,87,True,0.0,True

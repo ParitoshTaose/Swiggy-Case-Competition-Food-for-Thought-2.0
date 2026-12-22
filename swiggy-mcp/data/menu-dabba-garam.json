@@ -1,0 +1,805 @@
+{
+  "restaurant": {
+    "id": "412594",
+    "name": "Dabba Garam (Homestyle,Combo, Thali & More)",
+    "city": "Mumbai",
+    "areaName": "Andheri Market",
+    "cuisines": [
+      "Home Food",
+      "North Indian"
+    ],
+    "avgRating": 4.2,
+    "avgRatingString": "4.2",
+    "totalRatingsString": "15K+ ratings",
+    "costForTwoMessage": "₹150 for two",
+    "isOpen": true,
+    "deliveryTime": 32,
+    "slaString": "25-35 MINS",
+    "address": "SITLADEVI CHS LTD NEW LINK ROAD, DN NAGAR SHOP NO C-16, GROUND FLOOR, OPP INDIAN OIL NAGAR ANDHERI (WEST) MUMBAI, Andheri Market, Greater Mumbai Ward-K/W, Greater Mumbai, Maharashtra - 400053",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/aykz87tburaufgqhsboa"
+  },
+  "categories": [
+    {
+      "title": "Recommended",
+      "items": [
+        {
+          "id": "77521620",
+          "name": "Dal Makhni Paratha Meal",
+          "price": 125,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.2",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Dal Makhni [150ml] + Paratha[2pc] of your choice + Gulab Jamun[1 pc]/Boondi Raita/Chass + Salad(subj...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/24/73508335-1462-440d-97fd-bcd7150f41f4_207e72d6-14c7-4a26-b977-671deedd7e23.png"
+        },
+        {
+          "id": "74982521",
+          "name": "Dal Makhni",
+          "price": 69,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.3",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Now available in 3 sizes- Small, Medium & Large.. No Jain Food option available with this Item",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ss1yzwsqiioqvo5alltf"
+        },
+        {
+          "id": "74982498",
+          "name": "Kadhi Pakoda",
+          "price": 75,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Now available in 3 sizes- Small, Medium & Large.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ggqhtkzwytnwxoe2ustw"
+        },
+        {
+          "id": "91343963",
+          "name": "Dal Khichdi [450ml]",
+          "price": 169,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.1",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Simple Homely Dal Khichdi served .. No Jain Food option available with this Item",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/21/6bb6168d-d86d-4705-81f3-69a7a012a5d5_c2778eed-96d5-417a-81a6-af63a126f3e3.png"
+        },
+        {
+          "id": "188490707",
+          "name": "Paneer Protein Combo",
+          "price": 149,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "3.9",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Paneer [150 ml] + Roti [3] of your choice + Dal [150 ml] of your choice+ Protein Salad (subject to a...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/3/7d0b075a-e6c4-4059-b4db-a2d8566cd6f9_663f8033-ee1c-4bc0-8778-1b709c3fdeca.jpeg"
+        },
+        {
+          "id": "168829017",
+          "name": "Aloo Masala Dry",
+          "price": 80,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Now available in 3 sizes- Small, Medium & Large. No Jain Food option available with this Item",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/21/b97d31f6-f8df-4398-98ad-63aadfca5783_d1327991-62cc-43d8-9738-cca1983c5af8.png"
+        },
+        {
+          "id": "74982502",
+          "name": "Masala Bhindi (dry)",
+          "price": 89,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Now available in 3 sizes- Small, Medium & Large. No Jain Food option available with this Item",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/f7rwn0aksyny0cwzfbtu"
+        },
+        {
+          "id": "96591449",
+          "name": "Dal Khichdi Tadka [450ml]",
+          "price": 179,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "It's a simple dal khichdi with aromatic tadka served.. No Jain Food option available with this Item",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/21/067b86b0-87ea-4ee0-b121-9c0bf9026c99_38165256-2452-4c78-8fd5-54ef8cba226f.png"
+        },
+        {
+          "id": "74622547",
+          "name": "Chole",
+          "price": 89,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.5",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Now available in 3 sizes- Small, Medium & Large. No Jain Food option available with this Item",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/unomy4mmorgycv2almwq"
+        },
+        {
+          "id": "74622552",
+          "name": "Aloo Jeera (dry)",
+          "price": 85,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.1",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Now available in 3 sizes- Small, Medium & Large. No Jain Food option available with this Item",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/rcfeda6ft6ienqxubqz1"
+        }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+    },
+    {
+      "title": "Biryani",
+      "categoryId": "71866076",
+      "subcategories": [
+        {
+          "title": "Veg Biryani",
+          "categoryId": "71866077",
+          "items": [
+            {
+              "id": "193543643",
+              "name": "Veg Dum Biryani [500ml]",
+              "price": 379,
+              "inStock": 1,
+              "isVeg": true,
+              "rating": "2.3",
+              "hasVariants": false,
+              "hasAddons": true,
+              "description": "A flavorful and aromatic vegetarian biryani prepared with premium basmati rice, fresh garden vegetab...",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/10/29/b0e10b26-66fb-4134-a79a-e82ce4f64fed_26c54223-310a-40f2-9fb0-4261a71e4f91.jpg"
+            }
+          ],
+          "totalItems": 1,
+          "hasMoreItems": false
+        }
+      ],
+      "totalSubcategories": 1
+    },
+    {
+      "title": "Meals Dabba (thali) & More",
+      "categoryId": "34401143",
+      "subcategories": [
+        {
+          "title": "Party Combo Packs",
+          "categoryId": "77047773",
+          "items": [
+            {
+              "id": "186942685",
+              "name": "Pack Of 5 Small Thali",
+              "price": 849,
+              "inStock": 1,
+              "isVeg": true,
+              "rating": "4.0",
+              "hasVariants": false,
+              "hasAddons": true,
+              "description": "Pack of 5 Small Thali,  A comforting Indian meal combo featuring one freshly made homestyle vegetabl...",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/15/e849307c-e68f-4594-866c-76f582b3e32e_e3903b7f-0c36-494c-aea8-af4972da0919.jpg"
+            },
+            {
+              "id": "186942683",
+              "name": "Pack Of 3 Small Thali",
+              "price": 549,
+              "inStock": 1,
+              "isVeg": true,
+              "rating": "4.2",
+              "hasVariants": false,
+              "hasAddons": true,
+              "description": "Pack of 3 Small Thali, A comforting Indian meal combo featuring one freshly made homestyle vegetable...",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/15/24cde125-1c34-4afc-bfca-f508a5c03484_02118bf8-6890-4b7b-99c1-dab2a19a03c9.jpg"
+            }
+          ],
+          "totalItems": 2,
+          "hasMoreItems": false
+        },
+        {
+          "title": "Full Meal Menu",
+          "categoryId": "59135084",
+          "items": [
+            {
+              "id": "165290078",
+              "name": "Monday Meal Dabba (thali)",
+              "price": 249,
+              "inStock": 1,
+              "isVeg": true,
+              "rating": "4.9",
+              "hasVariants": false,
+              "hasAddons": true,
+              "description": "\"Any 1 Homely Sabji [150ml] of your choice + Phulka [3] of your choice + Dal [300ml] + Rice [300ml] ...",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/4/27/0ee35a43-f9f9-4e76-b6b8-16af132226d0_02813978-b3e9-417d-b4cf-402f1f5b4110.png"
+            }
+          ],
+          "totalItems": 1,
+          "hasMoreItems": false
+        },
+        {
+          "title": "Small Thali",
+          "categoryId": "59135085",
+          "items": [
+            {
+              "id": "165290080",
+              "name": "Monday Small Thali",
+              "price": 179,
+              "inStock": 1,
+              "isVeg": true,
+              "rating": "3.7",
+              "hasVariants": false,
+              "hasAddons": true,
+              "description": "Get Comfy Small Meal- 1 Sabji + Dal + Rice + 3 Phulkas",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/31/a7299c0b-2bf3-4d9c-8ea8-4e1aba49b4bc_976e808a-9112-4220-b206-9ee95ea21a27.png"
+            }
+          ],
+          "totalItems": 1,
+          "hasMoreItems": false
+        },
+        {
+          "title": "Protein Combo",
+          "categoryId": "69489704",
+          "items": [
+            {
+              "id": "188490707",
+              "name": "Paneer Protein Combo",
+              "price": 149,
+              "inStock": 1,
+              "isVeg": true,
+              "isBestseller": true,
+              "rating": "3.9",
+              "hasVariants": false,
+              "hasAddons": true,
+              "description": "Paneer [150 ml] + Roti [3] of your choice + Dal [150 ml] of your choice+ Protein Salad (subject to a...",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/3/7d0b075a-e6c4-4059-b4db-a2d8566cd6f9_663f8033-ee1c-4bc0-8778-1b709c3fdeca.jpeg"
+            },
+            {
+              "id": "188490704",
+              "name": "Chole Protein Combo",
+              "price": 139,
+              "inStock": 1,
+              "isVeg": true,
+              "rating": "4.6",
+              "hasVariants": false,
+              "hasAddons": true,
+              "description": "Chole [150 ml] + Roti [3] your choice + Dal [150 ml] of your choice+ Protein Salad (subject to avail...",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/3/146f0bfc-73a7-4f2b-970b-495ca7d04406_08df8bc3-a2ec-4d1e-8d5b-b7b4cd0c297c.png"
+            },
+            {
+              "id": "188490708",
+              "name": "Punjabi Rajma Protein Combo",
+              "price": 139,
+              "inStock": 1,
+              "isVeg": true,
+              "rating": "5.0",
+              "hasVariants": false,
+              "hasAddons": true,
+              "description": "Punjabi Rajma [150 ml] + Roti [3] of your choice + Dal [150 ml] of your choice + Protein Salad (subj...",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/3/5cd96b46-6eb2-4c5d-964d-12d427cd6da3_e890a786-19ab-4343-afbf-e380b6d7214a.jpeg"
+            },
+            {
+              "id": "188490706",
+              "name": "Matki Protein Combo",
+              "price": 139,
+              "inStock": 1,
+              "isVeg": true,
+              "rating": "4.0",
+              "hasVariants": false,
+              "hasAddons": true,
+              "description": "Matki [150 ml] + Roti [3] of your choice + Dal [150 ml] of your choice + Protein Salad (subject to a...",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/3/9913501d-99d5-491b-b910-42461c8b79a0_fd7ba8bc-b97b-4aa8-9a1f-8bf9405ed1d8.png"
+            },
+            {
+              "id": "188490705",
+              "name": "Masala Chana Protein Combo",
+              "price": 139,
+              "inStock": 1,
+              "isVeg": true,
+              "rating": "4.0",
+              "hasVariants": false,
+              "hasAddons": true,
+              "description": "Masala Chana [150 ml] + Roti [3] of your choice + Dal [150 ml] of your choice + Protein Salad (subje...",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/3/bdba698b-1431-4089-a810-afdf8f24cfcd_ced646e1-0367-443d-b2ea-d39d32e6f378.png"
+            }
+          ],
+          "totalItems": 5,
+          "hasMoreItems": false
+        }
+      ],
+      "totalSubcategories": 4
+    },
+    {
+      "title": "Parathe & Meals",
+      "categoryId": "73182298",
+      "subcategories": [
+        {
+          "title": "Paratha Meal",
+          "categoryId": "73182300",
+          "items": [
+            {
+              "id": "77521620",
+              "name": "Dal Makhni Paratha Meal",
+              "price": 125,
+              "inStock": 1,
+              "isVeg": true,
+              "isBestseller": true,
+              "rating": "4.2",
+              "hasVariants": false,
+              "hasAddons": true,
+              "description": "Dal Makhni [150ml] + Paratha[2pc] of your choice + Gulab Jamun[1 pc]/Boondi Raita/Chass + Salad(subj...",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/24/73508335-1462-440d-97fd-bcd7150f41f4_207e72d6-14c7-4a26-b977-671deedd7e23.png"
+            },
+            {
+              "id": "76182852",
+              "name": "Monday Paratha Meal",
+              "price": 125,
+              "inStock": 1,
+              "isVeg": true,
+              "rating": "3.6",
+              "hasVariants": false,
+              "hasAddons": true,
+              "description": "Any 1 Homely Sabji [150ml] of your choice +  Paratha[2pc] of your choice + Gulab Jamun[1 pc]/Boondi ...",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/3/ce477d06-ac63-43aa-9562-6ac8c7a42be7_bd65050a-1558-482c-8d2a-cc6cd7bb17d5.png"
+            }
+          ],
+          "totalItems": 2,
+          "hasMoreItems": false
+        },
+        {
+          "title": "Paratha",
+          "categoryId": "77047776",
+          "items": [
+            {
+              "id": "192929777",
+              "name": "Homestyle Spring Onion Paratha [1 Pc]",
+              "price": 25,
+              "inStock": 1,
+              "isVeg": true,
+              "rating": "4.4",
+              "hasVariants": false,
+              "hasAddons": true,
+              "description": "Spring onion paratha is a simple & flavorful Indian flatbread made with spring onions (scallions), g...",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/28/0e5aa758-bc59-4a19-8cfd-7c673df7c6fc_f7fcf1cc-b184-48f6-a3a6-575553ae318a.jpeg"
+            },
+            {
+              "id": "192929776",
+              "name": "Homestyle Plain Paratha [1 Pc]",
+              "price": 20,
+              "inStock": 1,
+              "isVeg": true,
+              "rating": "4.1",
+              "hasVariants": false,
+              "hasAddons": true,
+              "description": "Crisp as well as soft Paratha for lunch box memories.",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/6cf96d5e1aee76f6863793bc67d6a175"
+            },
+            {
+              "id": "192929774",
+              "name": "Homestyle Moong Dal Paratha [1 Pc]",
+              "price": 20,
+              "inStock": 1,
+              "isVeg": true,
+              "rating": "4.3",
+              "hasVariants": false,
+              "hasAddons": true,
+              "description": "Moong Dal Paratha is a delicious paratha stuffed with yellow moong dal, simple dry spices... No Jain...",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/9/23/395aad9f-261e-4d41-8524-f1fd35e0fc00_7911e591-7c56-484f-996f-b3590129b247.jpg"
+            }
+          ],
+          "totalItems": 3,
+          "hasMoreItems": false
+        },
+        {
+          "title": "Stuffed Paratha",
+          "categoryId": "77047777",
+          "items": [
+            {
+              "id": "74982587",
+              "name": "Aloo Paratha [1 Pc]",
+              "price": 69,
+              "inStock": 1,
+              "isVeg": true,
+              "isBestseller": true,
+              "rating": "4.0",
+              "hasVariants": false,
+              "hasAddons": true,
+              "description": "Punjabi style aloo paratha served with achar... No Jain Food option available with this Item",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/scwxxoviejkwzz6s485y"
+            }
+          ],
+          "totalItems": 1,
+          "hasMoreItems": false
+        }
+      ],
+      "totalSubcategories": 3
+    },
+    {
+      "title": "Sabji",
+      "categoryId": "34401144",
+      "items": [
+        {
+          "id": "74982502",
+          "name": "Masala Bhindi (dry)",
+          "price": 89,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Serves 1 | Now available in 3 sizes- Small, Medium & Large. No Jain Food option available with this ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/f7rwn0aksyny0cwzfbtu"
+        },
+        {
+          "id": "168829017",
+          "name": "Aloo Masala Dry",
+          "price": 80,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Now available in 3 sizes- Small, Medium & Large. No Jain Food option available with this Item",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/21/b97d31f6-f8df-4398-98ad-63aadfca5783_d1327991-62cc-43d8-9738-cca1983c5af8.png"
+        },
+        {
+          "id": "74622547",
+          "name": "Chole",
+          "price": 89,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.5",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Serves 1 | Now available in 3 sizes- Small, Medium & Large. No Jain Food option available with this ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/unomy4mmorgycv2almwq"
+        },
+        {
+          "id": "74622535",
+          "name": "Paneer Masala",
+          "price": 99,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.1",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Serves 1 | Now available in 3 sizes- Small, Medium & Large. No Jain Food option available with this ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/eaxeiak5pqsovzxs4dn8"
+        },
+        {
+          "id": "94363576",
+          "name": "Punjabi Rajma",
+          "price": 89,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Serves 1 | Now available in 3 sizes- Small, Medium & Large. No Jain Food option available with this ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/zfx9kxntkg4pwmwtbjam"
+        },
+        {
+          "id": "74982492",
+          "name": "Aloo Gobhi (dry)",
+          "price": 89,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.3",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Serves 1 | Now available in 3 sizes- Small, Medium & Large. No Jain Food option available with this ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/q6isfxhkqrr5dxwu39ss"
+        },
+        {
+          "id": "76182859",
+          "name": "Kadai Paneer",
+          "price": 99,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.1",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Serves 1 | Now available in 3 sizes- Small, Medium & Large. No Jain Food option available with this ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ugs8cvtahvs4pcr7ej2y"
+        },
+        {
+          "id": "74982498",
+          "name": "Kadhi Pakoda",
+          "price": 75,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Serves 1 | Now available in 3 sizes- Small, Medium & Large.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ggqhtkzwytnwxoe2ustw"
+        },
+        {
+          "id": "77096944",
+          "name": "Chana Masala (dry)",
+          "price": 89,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.6",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Serves 1 | A delightful twist this dish offers a burst of flavors and textures that will tantalize y...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/svol62ybyfap6vglkroc"
+        },
+        {
+          "id": "74982501",
+          "name": "Lauki Chana",
+          "price": 75,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.7",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Serves 1 | Louki Chana is a traditional Indian dish made with bottle gourd  and chickpeas  cooked to...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/wbdpq8mi1drhkzaypkr0"
+        }
+      ],
+      "totalItems": 15,
+      "hasMoreItems": true
+    },
+    {
+      "title": "Dal, Rice & More",
+      "categoryId": "34401147",
+      "subcategories": [
+        {
+          "title": "Rice",
+          "categoryId": "34401157",
+          "items": [
+            {
+              "id": "159914997",
+              "name": "Masala Rice [300ml]",
+              "price": 119,
+              "inStock": 1,
+              "isVeg": true,
+              "rating": "2.9",
+              "hasVariants": false,
+              "hasAddons": false,
+              "description": "Aromatic basmati rice cooked with a flavorful blend of Indian spices and mixed vegetables such as ca...",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/24/f46772c0-caab-45a0-bddd-aa57f1dd8400_86fc586b-9db7-40f8-a77b-59890b6d26e0.jpeg"
+            },
+            {
+              "id": "74622521",
+              "name": "Plain Rice",
+              "price": 40,
+              "inStock": 1,
+              "isVeg": true,
+              "isBestseller": true,
+              "rating": "4.1",
+              "hasVariants": true,
+              "hasAddons": false,
+              "description": "Simple homemade steamed rice.",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/to9rxdvohapxskfuqnbi"
+            }
+          ],
+          "totalItems": 2,
+          "hasMoreItems": false
+        },
+        {
+          "title": "Dal",
+          "categoryId": "34401158",
+          "items": [
+            {
+              "id": "74982520",
+              "name": "Dal Fry",
+              "price": 49,
+              "inStock": 1,
+              "isVeg": true,
+              "isBestseller": true,
+              "rating": "4.3",
+              "hasVariants": true,
+              "hasAddons": false,
+              "description": "We prepare this blend by combining toor dal, yellow lentils (moong dal), and split chickpeas (chana ...",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ppbnr3imy96mkibuascf"
+            },
+            {
+              "id": "74982521",
+              "name": "Dal Makhni",
+              "price": 69,
+              "inStock": 1,
+              "isVeg": true,
+              "isBestseller": true,
+              "rating": "4.3",
+              "hasVariants": true,
+              "hasAddons": false,
+              "description": "Now available in 3 sizes- Small, Medium & Large.. No Jain Food option available with this Item",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ss1yzwsqiioqvo5alltf"
+            }
+          ],
+          "totalItems": 2,
+          "hasMoreItems": false
+        },
+        {
+          "title": "Khichdi @ Offer",
+          "categoryId": "78926232",
+          "items": [
+            {
+              "id": "91343963",
+              "name": "Dal Khichdi [450ml]",
+              "price": 169,
+              "inStock": 1,
+              "isVeg": true,
+              "isBestseller": true,
+              "rating": "4.1",
+              "hasVariants": false,
+              "hasAddons": true,
+              "description": "Simple Homely Dal Khichdi served .. No Jain Food option available with this Item",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/21/6bb6168d-d86d-4705-81f3-69a7a012a5d5_c2778eed-96d5-417a-81a6-af63a126f3e3.png"
+            },
+            {
+              "id": "96591449",
+              "name": "Dal Khichdi Tadka [450ml]",
+              "price": 179,
+              "inStock": 1,
+              "isVeg": true,
+              "isBestseller": true,
+              "rating": "4.0",
+              "hasVariants": false,
+              "hasAddons": true,
+              "description": "It's a simple dal khichdi with aromatic tadka served.. No Jain Food option available with this Item",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/21/067b86b0-87ea-4ee0-b121-9c0bf9026c99_38165256-2452-4c78-8fd5-54ef8cba226f.png"
+            }
+          ],
+          "totalItems": 2,
+          "hasMoreItems": false
+        },
+        {
+          "title": "Khichdi",
+          "categoryId": "34401159",
+          "items": [
+            {
+              "id": "208118808",
+              "name": "Homestyle Dal Khichdi Tadka [450ml]",
+              "price": 155,
+              "inStock": 1,
+              "isVeg": true,
+              "rating": "4.0",
+              "hasVariants": false,
+              "hasAddons": true,
+              "description": "It's a simple dal khichdi with aromatic tadka served.. No Jain Food option available with this Item",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/21/067b86b0-87ea-4ee0-b121-9c0bf9026c99_38165256-2452-4c78-8fd5-54ef8cba226f.png"
+            },
+            {
+              "id": "208118809",
+              "name": "Homestyle Dal Khichdi [450ml]",
+              "price": 149,
+              "inStock": 1,
+              "isVeg": true,
+              "rating": "5.0",
+              "hasVariants": false,
+              "hasAddons": true,
+              "description": "Simple Homely Dal Khichdi served .. No Jain Food option available with this Item",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/21/6bb6168d-d86d-4705-81f3-69a7a012a5d5_c2778eed-96d5-417a-81a6-af63a126f3e3.png"
+            }
+          ],
+          "totalItems": 2,
+          "hasMoreItems": false
+        }
+      ],
+      "totalSubcategories": 4
+    },
+    {
+      "title": "Sides & Desserts",
+      "categoryId": "34401149",
+      "subcategories": [
+        {
+          "title": "Sides",
+          "categoryId": "35781952",
+          "items": [
+            {
+              "id": "74622526",
+              "name": "Dahi [100 ml]",
+              "price": 19,
+              "inStock": 1,
+              "isVeg": true,
+              "rating": "4.2",
+              "hasVariants": false,
+              "hasAddons": false,
+              "description": "Delicious Fresh Dahi.",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/22/9b185f2f-b477-479e-8e1e-bcfe46dbae30_26dd586e-50aa-4128-b1dd-0785b5423d1a.jpg"
+            }
+          ],
+          "totalItems": 1,
+          "hasMoreItems": false
+        }
+      ],
+      "totalSubcategories": 1
+    },
+    {
+      "title": "Satvik Food- (no Onion-no Garlic)",
+      "categoryId": "53734874",
+      "subcategories": [
+        {
+          "title": "Sabji Options",
+          "categoryId": "53734876",
+          "items": [
+            {
+              "id": "169305414",
+              "name": "Aloo Masala Dry.",
+              "price": 80,
+              "inStock": 1,
+              "isVeg": true,
+              "rating": "4.0",
+              "hasVariants": true,
+              "hasAddons": false,
+              "description": "This dish doesn't contain onion or garlic. Ingredients- Besan , Dahi , Haldi Powder , Hari Mirchi(Ch...",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/24/b12f1a9e-9968-45ea-b88d-17808ed0360e_191154e1-99b8-47b3-8f15-8253c68f5405.jpeg"
+            },
+            {
+              "id": "152413364",
+              "name": "Kadhi  Pakoda",
+              "price": 75,
+              "inStock": 1,
+              "isVeg": true,
+              "rating": "4.0",
+              "hasVariants": true,
+              "hasAddons": false,
+              "description": "This dish doesn't contain onion or garlic. Ingredients- Besan , Dahi , Haldi Powder , Hari Mirchi(Ch...",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/5/e3320891-4647-44d4-ad8e-2c2fb887e833_49fb8fe3-d3a7-44cd-b80b-c82372a0bf22.png"
+            },
+            {
+              "id": "152413361",
+              "name": "Aloo Jeera  (dry)",
+              "price": 85,
+              "inStock": 1,
+              "isVeg": true,
+              "rating": "4.1",
+              "hasVariants": true,
+              "hasAddons": false,
+              "description": "This dish doesn't contain onion or garlic. Ingredients- Haldi Powder,  Hari Mirchi(Chilli),  Jeera, ...",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/5/e8fd7906-7663-45ef-a546-5f69b183bb46_7239d645-035b-4a1c-9bdf-e6119f4a25f8.png"
+            }
+          ],
+          "totalItems": 3,
+          "hasMoreItems": false
+        },
+        {
+          "title": "Paratha Options",
+          "categoryId": "53734877",
+          "items": [
+            {
+              "id": "152413367",
+              "name": "Moong Dal Paratha  [1 Pc]",
+              "price": 30,
+              "inStock": 1,
+              "isVeg": true,
+              "rating": "4.4",
+              "hasVariants": false,
+              "hasAddons": true,
+              "description": "This Paratha doesn't contain onion or garlic. Ingredients- Haldi Powder,  Hari Mirchi(Chilli),  Jeer...",
+              "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/9/23/395aad9f-261e-4d41-8524-f1fd35e0fc00_7911e591-7c56-484f-996f-b3590129b247.jpg"
+            }
+          ],
+          "totalItems": 1,
+          "hasMoreItems": false
+        }
+      ],
+      "totalSubcategories": 2
+    }
+  ],
+  "totalCategories": 11,
+  "page": 1,
+  "pageSize": 8,
+  "hasMore": true
+}

@@ -1,0 +1,913 @@
+{
+ "assumptions": [
+  [
+   "SO",
+   "societies",
+   "Societies/committees that serve food at events",
+   "count/campus",
+   8,
+   15,
+   25,
+   "ASSUMPTION",
+   "Count from the student-council list; validate"
+  ],
+  [
+   "SO",
+   "events",
+   "Food events per society",
+   "events/yr",
+   3,
+   6,
+   10,
+   "ASSUMPTION",
+   "Validate from last semester's receipts"
+  ],
+  [
+   "SO",
+   "heads",
+   "Attendees fed per event",
+   "people",
+   30,
+   50,
+   70,
+   "ASSUMPTION",
+   "HTML example uses 65"
+  ],
+  [
+   "SO",
+   "price",
+   "Budget per head",
+   "INR/person",
+   110,
+   140,
+   170,
+   "ASSUMPTION",
+   "HTML example uses \u20b9100; validate with invoices"
+  ],
+  [
+   "SO",
+   "capture",
+   "Share of those events Swiggy wins",
+   "%",
+   10,
+   25,
+   40,
+   "ASSUMPTION",
+   "Depends on price gap vs caterer"
+  ],
+  [
+   "SO",
+   "cm",
+   "Contribution margin on this GOV",
+   "% of GOV",
+   5,
+   7.7,
+   10,
+   "PROXY",
+   "Swiggy Food delivery CM 7.7% of GOV, Q2 FY27 shareholder letter. Bulk drops may beat average; unverified"
+  ],
+  [
+   "SO",
+   "incent",
+   "Swiggy-funded incentive per order",
+   "INR/order",
+   250,
+   100,
+   0,
+   "ASSUMPTION",
+   "Off-peak discount itself is restaurant-funded"
+  ],
+  [
+   "SO",
+   "cannib",
+   "Share of captured GOV already on Swiggy (group order etc.)",
+   "%",
+   25,
+   10,
+   5,
+   "ASSUMPTION",
+   "Ask organisers how they ordered last time"
+  ],
+  [
+   "SO",
+   "ops",
+   "Campus ops cost (ambassador, onboarding, invoices)",
+   "INR/campus/yr",
+   40000,
+   20000,
+   10000,
+   "ASSUMPTION",
+   ""
+  ],
+  [
+   "CH",
+   "students",
+   "Students on campus",
+   "count",
+   3000,
+   5000,
+   8000,
+   "ASSUMPTION",
+   "Use your campus figure"
+  ],
+  [
+   "CH",
+   "eligible",
+   "Students with a participating venue in walking range and free in the slot",
+   "%",
+   15,
+   30,
+   45,
+   "ASSUMPTION",
+   "NMIMS pull: 1 of 10 caf\u00e9s within 1.5 km"
+  ],
+  [
+   "CH",
+   "adopt",
+   "Eligible students who book at least once a year",
+   "%",
+   3,
+   8,
+   15,
+   "ASSUMPTION",
+   ""
+  ],
+  [
+   "CH",
+   "freq",
+   "Bookings per adopter",
+   "bookings/yr",
+   2,
+   4,
+   8,
+   "ASSUMPTION",
+   ""
+  ],
+  [
+   "CH",
+   "party",
+   "Diners per booking",
+   "people",
+   3,
+   3.5,
+   4,
+   "ASSUMPTION",
+   ""
+  ],
+  [
+   "CH",
+   "price",
+   "Fixed price per head",
+   "INR/person",
+   199,
+   199,
+   199,
+   "ASSUMPTION",
+   "From the HTML"
+  ],
+  [
+   "CH",
+   "regular",
+   "Normal spend per head at these venues",
+   "INR/person",
+   400,
+   400,
+   400,
+   "PROXY",
+   "NMIMS Dineout pull: cost for two \u20b9500-2000; median caf\u00e9 ~\u20b91000 for two"
+  ],
+  [
+   "CH",
+   "take",
+   "Swiggy revenue as share of Dineout GOV",
+   "% of GOV",
+   7,
+   8.7,
+   10,
+   "PROXY",
+   "Out-of-home revenue ~\u20b9131 Cr / GOV \u20b91,508 Cr, Q2 FY27 (revenue figure from press, GOV from letter)"
+  ],
+  [
+   "CH",
+   "incent",
+   "Swiggy-funded incentive per booking",
+   "INR/booking",
+   30,
+   15,
+   0,
+   "ASSUMPTION",
+   ""
+  ],
+  [
+   "CH",
+   "cannib",
+   "Bookings that would have happened at full price anyway",
+   "%",
+   50,
+   35,
+   20,
+   "ASSUMPTION",
+   "Student Rewards already gives 20% off Dineout bills over \u20b9799 (2025 reports)"
+  ],
+  [
+   "CH",
+   "ops",
+   "Merchant onboarding and slot management",
+   "INR/campus/yr",
+   25000,
+   15000,
+   8000,
+   "ASSUMPTION",
+   ""
+  ],
+  [
+   "LC",
+   "venues",
+   "Bakeries/caf\u00e9s near campus listing surplus",
+   "venues/campus",
+   2,
+   5,
+   10,
+   "ASSUMPTION",
+   ""
+  ],
+  [
+   "LC",
+   "bags",
+   "Surplus bags sold per venue per day",
+   "bags/day",
+   2,
+   4,
+   8,
+   "ASSUMPTION",
+   "Validate by asking what is thrown away at close"
+  ],
+  [
+   "LC",
+   "days",
+   "Selling days",
+   "days/yr",
+   200,
+   260,
+   300,
+   "ASSUMPTION",
+   ""
+  ],
+  [
+   "LC",
+   "price",
+   "Price per bag",
+   "INR/bag",
+   99,
+   120,
+   150,
+   "ASSUMPTION",
+   "At 50-60% off shelf value"
+  ],
+  [
+   "LC",
+   "take",
+   "Swiggy revenue as share of GOV",
+   "% of GOV",
+   7,
+   8.7,
+   12,
+   "PROXY",
+   "Out-of-home take proxy, as Campus Hours"
+  ],
+  [
+   "LC",
+   "cannib",
+   "Bags bought by customers who would have paid full price",
+   "%",
+   30,
+   20,
+   10,
+   "ASSUMPTION",
+   ""
+  ],
+  [
+   "LC",
+   "shelf",
+   "Full-price spend lost per cannibalised bag",
+   "INR/bag",
+   120,
+   120,
+   120,
+   "ASSUMPTION",
+   ""
+  ],
+  [
+   "LC",
+   "ops",
+   "Merchant onboarding and support",
+   "INR/campus/yr",
+   20000,
+   12000,
+   6000,
+   "ASSUMPTION",
+   ""
+  ],
+  [
+   "BB",
+   "students",
+   "Students on campus",
+   "count",
+   3000,
+   5000,
+   8000,
+   "ASSUMPTION",
+   ""
+  ],
+  [
+   "BB",
+   "hostel",
+   "Students living in hostels or shared flats",
+   "%",
+   30,
+   45,
+   60,
+   "ASSUMPTION",
+   ""
+  ],
+  [
+   "BB",
+   "adopt",
+   "Of those, students in an active buying group",
+   "%",
+   2,
+   5,
+   10,
+   "ASSUMPTION",
+   ""
+  ],
+  [
+   "BB",
+   "group",
+   "Group size",
+   "people",
+   4,
+   4,
+   4,
+   "ASSUMPTION",
+   "From the HTML"
+  ],
+  [
+   "BB",
+   "freq",
+   "Pooled orders per group",
+   "orders/month",
+   0.5,
+   1,
+   2,
+   "ASSUMPTION",
+   ""
+  ],
+  [
+   "BB",
+   "months",
+   "Active months",
+   "months/yr",
+   9,
+   9,
+   9,
+   "ASSUMPTION",
+   ""
+  ],
+  [
+   "BB",
+   "basket",
+   "Pooled basket value",
+   "INR/order",
+   800,
+   1000,
+   1200,
+   "ASSUMPTION",
+   "HTML sample \u20b9888"
+  ],
+  [
+   "BB",
+   "saving",
+   "Pack-size saving on the pooled basket",
+   "% of basket",
+   0.5,
+   2.2,
+   5,
+   "VERIFIED",
+   "Our 20 Dec pull: spend-weighted 2.2% across 159 identical-SKU ladders; median 0%"
+  ],
+  [
+   "BB",
+   "replaced",
+   "Separate orders each pooled order replaces",
+   "orders",
+   1.5,
+   2,
+   3,
+   "ASSUMPTION",
+   "Many roommates already share one cart"
+  ],
+  [
+   "BB",
+   "fee",
+   "Fee revenue lost per order removed",
+   "INR/order",
+   25,
+   15,
+   10,
+   "PROXY",
+   "Handling \u20b97-10 and small-cart \u20b915 reported by press (Feb 2026); unverified"
+  ],
+  [
+   "BB",
+   "dcost",
+   "Delivery cost saved per order removed",
+   "INR/order",
+   20,
+   30,
+   40,
+   "ASSUMPTION",
+   "Not published"
+  ],
+  [
+   "BB",
+   "gm",
+   "Instamart margin on GOV lost to cheaper packs",
+   "% of GOV",
+   18,
+   15,
+   12,
+   "ASSUMPTION",
+   ""
+  ],
+  [
+   "BB",
+   "newgov",
+   "Share of pooled basket that is new to Instamart",
+   "%",
+   5,
+   15,
+   30,
+   "ASSUMPTION",
+   "From kirana or other apps"
+  ],
+  [
+   "BB",
+   "cm_new",
+   "Contribution on new Instamart GOV",
+   "% of GOV",
+   -1,
+   1,
+   3,
+   "PROXY",
+   "Instamart CM -1.0% of GOV, Q2 FY27 letter"
+  ]
+ ],
+ "results": {
+  "SO": {
+   "pess": {
+    "orders": 2.4,
+    "gov": 7920.0,
+    "revenue_proxy": 396.0,
+    "contribution_before_ops": -303.0,
+    "contribution": -40303.0,
+    "contrib_per_order": -126.25,
+    "breakeven_orders": null,
+    "breakeven_capture_pct": null,
+    "breakeven_events_per_society": null
+   },
+   "base": {
+    "orders": 22.5,
+    "gov": 157500.0,
+    "revenue_proxy": 12127.5,
+    "contribution_before_ops": 8664.75,
+    "contribution": -11335.25,
+    "contrib_per_order": 385.1,
+    "breakeven_orders": 51.93456245131134,
+    "breakeven_capture_pct": 57.70506939034593,
+    "breakeven_events_per_society": 13.849216653683024
+   },
+   "opt": {
+    "orders": 100.0,
+    "gov": 1190000.0,
+    "revenue_proxy": 119000.0,
+    "contribution_before_ops": 113050.0,
+    "contribution": 103050.0,
+    "contrib_per_order": 1130.5,
+    "breakeven_orders": 8.84564352056612,
+    "breakeven_capture_pct": 3.5382574082264484,
+    "breakeven_events_per_society": 0.8845643520566121
+   }
+  },
+  "CH": {
+   "pess": {
+    "adopters": 13.5,
+    "bookings": 27.0,
+    "gov": 16119.0,
+    "revenue": 1128.33,
+    "cannibalised_revenue": 1134.0,
+    "contribution_before_ops": -815.6699999999983,
+    "contribution": -25815.67,
+    "contrib_per_booking": -30.21,
+    "breakeven_bookings": null,
+    "breakeven_adoption_pct": null
+   },
+   "base": {
+    "adopters": 120.0,
+    "bookings": 480.0,
+    "gov": 334320.0,
+    "revenue": 29085.839999999997,
+    "cannibalised_revenue": 20462.399999999998,
+    "contribution_before_ops": 1423.4399999999987,
+    "contribution": -13576.560000000001,
+    "contrib_per_booking": 2.965500000000006,
+    "breakeven_bookings": 5058.168942842681,
+    "breakeven_adoption_pct": 84.30281571404468
+   },
+   "opt": {
+    "adopters": 540.0,
+    "bookings": 4320.0,
+    "gov": 3438720.0,
+    "revenue": 343872.0,
+    "cannibalised_revenue": 138240.0,
+    "contribution_before_ops": 205632.0,
+    "contribution": 197632.0,
+    "contrib_per_booking": 47.599999999999994,
+    "breakeven_bookings": 168.06722689075633,
+    "breakeven_adoption_pct": 0.5835667600373483
+   }
+  },
+  "LC": {
+   "pess": {
+    "bags": 800.0,
+    "gov": 79200.0,
+    "revenue": 5544.0,
+    "contribution_before_ops": 3528.0,
+    "contribution": -16472.0,
+    "contrib_per_bag": 4.41,
+    "breakeven_bags_per_venue_day": 11.337868480725625
+   },
+   "base": {
+    "bags": 5200.0,
+    "gov": 624000.0,
+    "revenue": 54288.0,
+    "contribution_before_ops": 43430.4,
+    "contribution": 31430.4,
+    "contrib_per_bag": 8.352,
+    "breakeven_bags_per_venue_day": 1.1052166224580018
+   },
+   "opt": {
+    "bags": 24000.0,
+    "gov": 3600000.0,
+    "revenue": 432000.0,
+    "contribution_before_ops": 397440.0,
+    "contribution": 391440.0,
+    "contrib_per_bag": 16.56,
+    "breakeven_bags_per_venue_day": 0.12077294685990339
+   }
+  },
+  "BB": {
+   "pess": {
+    "groups": 4.5,
+    "pooled_orders": 20.25,
+    "saving_per_student_per_order": 1.0,
+    "saving_per_student_per_year": 4.5,
+    "orders_removed": 10.125,
+    "swiggy_contribution_change": -73.30499999999999
+   },
+   "base": {
+    "groups": 28.125,
+    "pooled_orders": 253.125,
+    "saving_per_student_per_order": 5.5,
+    "saving_per_student_per_year": 49.5,
+    "orders_removed": 253.125,
+    "swiggy_contribution_change": 3341.25
+   },
+   "opt": {
+    "groups": 120.0,
+    "pooled_orders": 2160.0,
+    "saving_per_student_per_order": 15.0,
+    "saving_per_student_per_year": 270.0,
+    "orders_removed": 4320.0,
+    "swiggy_contribution_change": 137376.0
+   }
+  }
+ },
+ "sensitivity": {
+  "SO": [
+   {
+    "param": "ops",
+    "label": "Campus ops cost (ambassador, onboarding, invoices)",
+    "at_pess": -31335.25,
+    "at_opt": -1335.25,
+    "swing": 30000.0
+   },
+   {
+    "param": "capture",
+    "label": "Share of those events Swiggy wins",
+    "at_pess": -16534.1,
+    "at_opt": -6136.4000000000015,
+    "swing": 10397.699999999997
+   },
+   {
+    "param": "events",
+    "label": "Food events per society",
+    "at_pess": -15667.625,
+    "at_opt": -5558.75,
+    "swing": 10108.875
+   },
+   {
+    "param": "societies",
+    "label": "Societies/committees that serve food at events",
+    "at_pess": -15378.8,
+    "at_opt": -5558.75,
+    "swing": 9820.05
+   },
+   {
+    "param": "heads",
+    "label": "Attendees fed per event",
+    "at_pess": -15701.15,
+    "at_opt": -6969.35,
+    "swing": 8731.8
+   },
+   {
+    "param": "cm",
+    "label": "Contribution margin on this GOV",
+    "at_pess": -15162.5,
+    "at_opt": -8075.0,
+    "swing": 7087.5
+   },
+   {
+    "param": "incent",
+    "label": "Swiggy-funded incentive per order",
+    "at_pess": -14710.25,
+    "at_opt": -9085.25,
+    "swing": 5625.0
+   },
+   {
+    "param": "price",
+    "label": "Budget per head",
+    "at_pess": -13674.125,
+    "at_opt": -8996.375,
+    "swing": 4677.75
+   },
+   {
+    "param": "cannib",
+    "label": "Share of captured GOV already on Swiggy (group order etc.)",
+    "at_pess": -13154.375,
+    "at_opt": -10728.875,
+    "swing": 2425.5
+   }
+  ],
+  "CH": [
+   {
+    "param": "cannib",
+    "label": "Bookings that would have happened at full price anyway",
+    "at_pess": -22346.16,
+    "at_opt": -4806.960000000003,
+    "swing": 17539.199999999997
+   },
+   {
+    "param": "ops",
+    "label": "Merchant onboarding and slot management",
+    "at_pess": -23576.56,
+    "at_opt": -6576.560000000001,
+    "swing": 17000.0
+   },
+   {
+    "param": "incent",
+    "label": "Swiggy-funded incentive per booking",
+    "at_pess": -20776.56,
+    "at_opt": -6376.560000000001,
+    "swing": 14400.0
+   },
+   {
+    "param": "take",
+    "label": "Swiggy revenue as share of Dineout GOV",
+    "at_pess": -15261.599999999999,
+    "at_opt": -12288.0,
+    "swing": 2973.5999999999985
+   },
+   {
+    "param": "party",
+    "label": "Diners per booking",
+    "at_pess": -14808.479999999996,
+    "at_opt": -12344.640000000007,
+    "swing": 2463.8399999999892
+   },
+   {
+    "param": "adopt",
+    "label": "Eligible students who book at least once a year",
+    "at_pess": -14466.21,
+    "at_opt": -12331.049999999996,
+    "swing": 2135.1600000000035
+   },
+   {
+    "param": "freq",
+    "label": "Bookings per adopter",
+    "at_pess": -14288.28,
+    "at_opt": -12153.120000000003,
+    "swing": 2135.159999999998
+   },
+   {
+    "param": "eligible",
+    "label": "Students with a participating venue in walking range and free in the slot",
+    "at_pess": -14288.28,
+    "at_opt": -12864.839999999993,
+    "swing": 1423.4400000000078
+   },
+   {
+    "param": "students",
+    "label": "Students on campus",
+    "at_pess": -14145.936,
+    "at_opt": -12722.496,
+    "swing": 1423.4400000000005
+   }
+  ],
+  "LC": [
+   {
+    "param": "venues",
+    "label": "Bakeries/caf\u00e9s near campus listing surplus",
+    "at_pess": 5372.1600000000035,
+    "at_opt": 74860.8,
+    "swing": 69488.64
+   },
+   {
+    "param": "bags",
+    "label": "Surplus bags sold per venue per day",
+    "at_pess": 9715.2,
+    "at_opt": 74860.8,
+    "swing": 65145.600000000006
+   },
+   {
+    "param": "take",
+    "label": "Swiggy revenue as share of GOV",
+    "at_pess": 22944.0,
+    "at_opt": 47904.0,
+    "swing": 24960.0
+   },
+   {
+    "param": "price",
+    "label": "Price per bag",
+    "at_pess": 21930.0,
+    "at_opt": 45002.39999999999,
+    "swing": 23072.399999999987
+   },
+   {
+    "param": "days",
+    "label": "Selling days",
+    "at_pess": 21407.999999999993,
+    "at_opt": 38111.99999999999,
+    "swing": 16704.0
+   },
+   {
+    "param": "ops",
+    "label": "Merchant onboarding and support",
+    "at_pess": 23430.4,
+    "at_opt": 37430.4,
+    "swing": 14000.0
+   },
+   {
+    "param": "cannib",
+    "label": "Bags bought by customers who would have paid full price",
+    "at_pess": 26001.600000000006,
+    "at_opt": 36859.2,
+    "swing": 10857.599999999991
+   }
+  ],
+  "BB": [
+   {
+    "param": "replaced",
+    "label": "Separate orders each pooled order replaces",
+    "at_pess": 1442.8125,
+    "at_opt": 7138.125,
+    "swing": 5695.3125
+   },
+   {
+    "param": "adopt",
+    "label": "Of those, students in an active buying group",
+    "at_pess": 1336.5,
+    "at_opt": 6682.5,
+    "swing": 5346.0
+   },
+   {
+    "param": "dcost",
+    "label": "Delivery cost saved per order removed",
+    "at_pess": 810.0,
+    "at_opt": 5872.5,
+    "swing": 5062.5
+   },
+   {
+    "param": "freq",
+    "label": "Pooled orders per group",
+    "at_pess": 1670.625,
+    "at_opt": 6682.5,
+    "swing": 5011.875
+   },
+   {
+    "param": "fee",
+    "label": "Fee revenue lost per order removed",
+    "at_pess": 810.0,
+    "at_opt": 4606.875,
+    "swing": 3796.875
+   },
+   {
+    "param": "students",
+    "label": "Students on campus",
+    "at_pess": 2004.75,
+    "at_opt": 5346.0,
+    "swing": 3341.25
+   },
+   {
+    "param": "hostel",
+    "label": "Students living in hostels or shared flats",
+    "at_pess": 2227.5,
+    "at_opt": 4455.0,
+    "swing": 2227.5
+   },
+   {
+    "param": "saving",
+    "label": "Pack-size saving on the pooled basket",
+    "at_pess": 3986.71875,
+    "at_opt": 2278.125,
+    "swing": 1708.59375
+   },
+   {
+    "param": "cm_new",
+    "label": "Contribution on new Instamart GOV",
+    "at_pess": 2581.875,
+    "at_opt": 4100.625,
+    "swing": 1518.75
+   },
+   {
+    "param": "newgov",
+    "label": "Share of pooled basket that is new to Instamart",
+    "at_pess": 3088.125,
+    "at_opt": 3720.9375,
+    "swing": 632.8125
+   },
+   {
+    "param": "gm",
+    "label": "Instamart margin on GOV lost to cheaper packs",
+    "at_pess": 3174.1875,
+    "at_opt": 3508.3125,
+    "swing": 334.125
+   },
+   {
+    "param": "basket",
+    "label": "Pooled basket value",
+    "at_pess": 3432.375,
+    "at_opt": 3250.125,
+    "swing": 182.25
+   }
+  ]
+ },
+ "audit": [
+  {
+   "item": "Noodles",
+   "html_singles": 168,
+   "html_group": 144,
+   "html_saving": 24,
+   "html_saving_pct": 14.3,
+   "observed_saving_pct": 1.3,
+   "observed_saving": 2.2,
+   "evidence": "Maggi 420 g: 2 x \u20b979 = \u20b9158 vs 420 g x 2 at \u20b9156"
+  },
+  {
+   "item": "Soap",
+   "html_singles": 240,
+   "html_group": 200,
+   "html_saving": 40,
+   "html_saving_pct": 16.7,
+   "observed_saving_pct": 12.8,
+   "observed_saving": 30.7,
+   "evidence": "Dettol Original 400 g \u20b9164 vs 750 g \u20b9268, per gram"
+  },
+  {
+   "item": "Biscuits",
+   "html_singles": 180,
+   "html_group": 150,
+   "html_saving": 30,
+   "html_saving_pct": 16.7,
+   "observed_saving_pct": 0.0,
+   "observed_saving": 0.0,
+   "evidence": "Good Day Cashew 200 g x 4 \u20b9180 = 4 x \u20b945"
+  },
+  {
+   "item": "Juice",
+   "html_singles": 300,
+   "html_group": 250,
+   "html_saving": 50,
+   "html_saving_pct": 16.7,
+   "observed_saving_pct": 1.3,
+   "observed_saving": 3.9,
+   "evidence": "Real Fruit Power Mixed 1 L x 2 \u20b9231 vs 2 x \u20b9117"
+  }
+ ],
+ "restaurant": {
+  "net_price": 189.52380952380952,
+  "contrib_incremental_cover": 94.66795238095237,
+  "contrib_full_price_cover": 205.43809523809523,
+  "blended_per_cover": 22.76461904761905
+ }
+}

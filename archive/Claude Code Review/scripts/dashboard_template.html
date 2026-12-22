@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Investment committee stress test · Food for Thought 2.0</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{--ink:#202820;--orange:#e84e0c;--line:#dadcd2;--mint:#daf0df;--muted:#525b52;--green:#24392d;--kill:#b3261e;--pivot:#b06a00;--validate:#2c5d9c;--build:#156546;--defer:#6b6f68;background:#fffdf7;color:var(--ink);margin:0;font:16px/1.55 Arial,sans-serif}
+main,header,footer{width:min(1180px,92%);margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:800;letter-spacing:-.6px}.brand svg{width:34px}
+nav{display:flex;gap:16px;flex-wrap:wrap;align-items:center}nav a{text-decoration:none;font-size:14px;font-weight:700}nav a:hover{color:var(--orange)}
+a{color:inherit;text-underline-offset:3px}button,select,input{font:inherit;color:inherit}
+button{background:transparent;border:1px solid var(--ink);border-radius:30px;padding:8px 16px;font-size:14px;font-weight:700;cursor:pointer}
+button:hover{background:#39493e;color:#fff}button[aria-pressed=true]{background:var(--green);color:#fff}
+.tag,small,th,.mono{font:700 12px/1.5 'Courier New',monospace;text-transform:uppercase;letter-spacing:1.1px}
+.tag{color:#b63c07;display:flex;align-items:center;gap:10px}.tag:before{content:'';width:24px;height:2px;background:currentColor}
+h1,h2,h3,h4,p{margin:0}h1,h2,h3{line-height:1.06;letter-spacing:-.05em}
+h1{font-size:clamp(38px,5vw,66px);margin:16px 0}h2{font-size:clamp(30px,3.4vw,46px);margin:10px 0 14px}h3{font-size:22px;letter-spacing:-.03em;margin:8px 0}
+h4{font-size:15px;margin:14px 0 4px}em{color:var(--orange);font-style:normal}
+p{color:var(--muted);max-width:75ch}p+p{margin-top:10px}
+section{padding:46px 0;border-top:1px solid var(--line)}
+.hero{padding:40px 0 34px;display:grid;grid-template-columns:1.25fr 1fr;gap:4%;align-items:start}
+.hero p.lead{font-size:18px;color:#354037}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px}.tile b{display:block;font-size:30px;letter-spacing:-1px;color:var(--ink)}.tile span{font-size:13px;color:var(--muted)}
+.tile.o{background:#ffeadb;border-color:#f9d4ba}.tile.g{background:#e4f2e9}.tile.y{background:#fff3c8}
+article,.panel{border:1px solid var(--line);border-radius:20px;background:#fff;padding:22px}
+.panel{margin-top:18px}
+.board{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:20px}
+.board>div{border-radius:18px;padding:14px;border:1px solid var(--line);background:#fff}
+.board h3{font-size:18px}.board ul{margin:8px 0 0;padding-left:18px;font-size:14px}
+.v{display:inline-block;border-radius:20px;padding:2px 10px;font:700 11px/1.6 'Courier New',monospace;text-transform:uppercase;color:#fff}
+.v.Build{background:var(--build)}.v.Pivot{background:var(--pivot)}.v.Validate{background:var(--validate)}.v.Kill{background:var(--kill)}.v.Defer{background:var(--defer)}
+.conf{font-size:12px;white-space:nowrap}.conf i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:2px;background:#d6d8cf}.conf i.on{background:#2b654e}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
+.weights{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:6px 22px;margin-bottom:12px}
+.weights label{display:grid;grid-template-columns:1fr 120px 34px;gap:8px;align-items:center;font-size:13px}
+input[type=range]{accent-color:#156546;width:100%}
+.bar{display:grid;grid-template-columns:minmax(150px,240px) 1fr 110px;gap:12px;align-items:center;padding:6px 0;font-size:14px;border-bottom:1px dashed #ecede6}
+.bar .track{position:relative;height:16px;background:#f3f3ed;border-radius:8px}
+.bar .fill{position:absolute;left:0;top:0;bottom:0;border-radius:8px;background:#54816b}
+.bar .unc{position:absolute;top:6px;height:4px;background:rgba(32,40,32,.55);border-radius:2px}
+.bar.top .fill{background:#fa6727}.bar .num{text-align:right;font-weight:700}
+.flag{color:var(--kill);font-weight:700;margin-left:4px;cursor:help}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:left;border-bottom:1px solid var(--line);padding:9px 6px;vertical-align:top}
+th{font-size:11px}td.r,th.r{text-align:right}.scroll{overflow-x:auto}
+details{border:1px solid var(--line);border-radius:16px;background:#fff;margin:10px 0;padding:0 18px}
+summary{cursor:pointer;padding:14px 0;font-weight:700;font-size:17px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;list-style:none}
+summary::-webkit-details-marker{display:none}summary:before{content:'+';font-size:20px;width:18px;color:var(--orange)}details[open] summary:before{content:'–'}
+summary .meta{margin-left:auto;display:flex;gap:8px;align-items:center;font-weight:400;font-size:13px}
+details .body{padding:0 0 18px}details .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fatal{background:#fde8e6;border:1px solid #f3bcb7;border-radius:12px;padding:10px 12px;margin:8px 0;color:#5c1712;font-size:14px}
+.calc{display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:start}
+.inputs td input{width:96px;padding:5px 6px;border:1px solid var(--line);border-radius:8px;text-align:right}
+.ev{font:700 10px/1.4 'Courier New',monospace;padding:1px 6px;border-radius:8px;white-space:nowrap}
+.ev.VERIFIED{background:#daf0df}.ev.PROXY{background:#fff3c8}.ev.ASSUMPTION{background:#eef0ea}
+.out{background:var(--mint);border-radius:14px;padding:16px}.out b.big{font-size:30px;letter-spacing:-1px;display:block}
+.neg{color:var(--kill)}.pos{color:var(--build)}
+.tornado .row{display:grid;grid-template-columns:150px 1fr;gap:10px;align-items:center;font-size:13px;margin:5px 0}
+.tornado .t{position:relative;height:16px;background:#f3f3ed;border-radius:4px}.tornado .t span{position:absolute;top:0;bottom:0;border-radius:3px}
+.tornado .mid{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink)}
+.hist{display:flex;gap:8px;align-items:flex-end;height:160px;margin-top:12px}
+.hist div{flex:1;background:#54816b;border-radius:8px 8px 0 0;position:relative;min-height:2px}.hist div b{position:absolute;top:-20px;left:0;right:0;text-align:center;font-size:13px}
+.hist-l{display:flex;gap:8px}.hist-l span{flex:1;text-align:center;font-size:12px;color:var(--muted)}
+.lens{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.lens ol{margin:6px 0 0;padding-left:20px;font-size:14px}
+.note{font-size:13px;color:#61695e;margin-top:10px}
+.hero>*,.calc>*,.grid2>*,.board>*,.lens>*,.tiles>*,.bar>*{min-width:0}.tag{flex-wrap:wrap}td{overflow-wrap:break-word}#rInputs input{width:80px}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:20px;padding:1px 8px;font-size:12px;background:#faf9f2}
+footer{padding:28px 0 50px;border-top:1px solid var(--line);font-size:13px}
+@media(max-width:900px){.hero,.calc,details .grid2{grid-template-columns:1fr}.board{grid-template-columns:1fr 1fr}.lens{grid-template-columns:1fr 1fr}.bar{grid-template-columns:120px 1fr 86px}}
+@media(max-width:560px){.board,.lens,.tiles{grid-template-columns:1fr}nav a{font-size:13px}.bar{grid-template-columns:96px 1fr 70px;font-size:12px}.weights label{grid-template-columns:1fr 90px 30px}article,.panel{padding:14px}}
+@media print{body{font-size:11px;print-color-adjust:exact;-webkit-print-color-adjust:exact}nav,.controls,.weights,.noprint{display:none!important}section{padding:14px 0;break-inside:auto}details{break-inside:avoid}article,.panel,.tile{break-inside:avoid}.hero{grid-template-columns:1.2fr 1fr}h1{font-size:34px}h2{font-size:24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#fc621c"/><path d="M9 12h22a11 11 0 0 1-22 0M11 26h18M15 9l2-4m5 4 2-4" fill="white" stroke="white" stroke-width="2.5" stroke-linecap="round"/></svg>Investment committee · FFT 2.0</div>
+<nav aria-label="Sections"><a href="#verdict">Verdict</a><a href="#rank">Ranking</a><a href="#ideas">Teardowns</a><a href="#econ">Economics</a><a href="#bulk">Bulk Buy audit</a><a href="#landscape">Landscape</a><a href="#validate">Validation</a><a href="#sources">Sources</a><button type="button" id="print">Print / PDF</button></nav></header>
+<main>
+<div class="hero"><div><div class="tag">Stress test · 20 Dec 2026 · 2 days to deadline</div>
+<h1>Kill Bulk Buy.<br>Build <em>Society Orders</em><br>on idle kitchens.</h1>
+<p class="lead">Our live Instamart pull shows multipacks are almost never cheaper per unit, so the favourite's core saving does not exist. Campus Hours loses Swiggy money once existing diners trade down. The best-supported pitch combines Society Orders with Campus Hours' one good insight: restaurants' idle afternoon kitchens. It goes ahead <b>only if</b> tonight's receipts and restaurant quotes pass the thresholds in the validation plan.</p>
+<p class="note">Facts are labelled VERIFIED (primary source or our read-only MCP pull), PROXY (public stand-in) or ASSUMPTION (hypothesis). No campus research has been done yet. Panel views are analytical, not interviews.</p></div>
+<div class="tiles" id="tiles"></div></div>
+
+<section id="verdict"><div class="tag">01 / Recommendations</div><h2>Build, pivot, validate, kill</h2>
+<p>Every idea from the team's page, one combination and five new opportunities, sorted into what to do with each. The research doc favoured Campus Hours and the page favoured Bulk Buy. On the evidence, neither should lead.</p>
+<div class="board" id="board"></div></section>
+
+<section id="rank"><div class="tag">02 / Scoring</div><h2>Ranked on the verified 70/30 rubric</h2>
+<p>The official site confirms Business case 70% and Prototype 30%, with MCP use assessed. The ten sub-weights below are the provisional breakdown, not official. Move any slider or pick a preset to test whether the winner changes. The dark whisker shows the uncertainty band from evidence confidence. ⚠ marks a fatal flaw that a high total cannot offset.</p>
+<div class="panel"><div class="controls" id="presets" role="group" aria-label="Weight presets"></div>
+<div class="weights" id="weights"></div><div id="bars" aria-live="polite"></div>
+<p class="note" id="winner"></p></div>
+<h3 style="margin-top:28px">Four separate rankings</h3><p>Committee judgement, not the weighted score. The idea most likely to win is not the strongest underlying business.</p>
+<div class="lens" id="lens"></div></section>
+
+<section id="ideas"><div class="tag">03 / Teardowns</div><h2>First-principles teardown of every idea</h2>
+<p>Each card covers problem reality, value, Swiggy's right to win, business viability, a pre-mortem, ten adversarial perspectives and originality. Click to expand.</p>
+<div class="controls"><button type="button" id="openAll">Expand all</button><button type="button" id="closeAll">Collapse all</button></div>
+<div id="teardowns"></div></section>
+
+<section id="econ"><div class="tag">04 / Unit economics</div><h2>Editable model, three strongest ideas plus the audit</h2>
+<p>INR per campus per academic year. Edit any value; outputs, scale and sensitivity update immediately. Defaults match <span class="mono">swiggy-economics.csv</span>. Contribution is after Swiggy-funded incentives and cannibalisation, never GMV.</p>
+<div class="panel"><div class="controls" id="modelTabs" role="tablist"></div><div class="controls" id="scenTabs" role="group" aria-label="Scenario"></div>
+<div class="calc"><div class="scroll"><table class="inputs"><thead><tr><th>Assumption</th><th>Unit</th><th class="r">Value</th><th>Evidence</th></tr></thead><tbody id="inputs"></tbody></table></div>
+<div><div class="out" id="outputs" aria-live="polite"></div><h4>Sensitivity (each input moved pessimistic → optimistic, others as shown)</h4><div class="tornado" id="tornado"></div></div></div></div>
+<div class="panel"><h3 style="margin-top:0">Campus Hours: one ₹199 cover from the restaurant's side</h3>
+<p>Why the research doc's favourite struggles: a truly incremental cover is attractive, a cannibalised one is not.</p>
+<div class="calc"><div class="scroll"><table class="inputs"><tbody id="rInputs"></tbody></table></div><div class="out" id="rOut" aria-live="polite"></div></div></div></section>
+
+<section id="bulk"><div class="tag">05 / Bulk Buy stress test</div><h2>Are multipacks actually cheaper?</h2>
+<p>Read-only <span class="mono">search_products</span> calls for 29 hostel staples at the saved NMIMS (Vile Parle West) address, 10:17-10:21 UTC on 20 Dec 2026. Seven more queries were rate limited. One dark store, one moment: a snapshot, not a market dataset.</p>
+<div class="calc"><div class="panel" style="margin-top:0"><small>Per-unit saving, biggest vs smallest pack of the same SKU</small><div class="hist" id="hist"></div><div class="hist-l" id="histL"></div><p class="note" id="histNote"></p></div>
+<div class="panel" style="margin-top:0"><small>The ₹888 sample basket, re-priced</small><table><thead><tr><th>Item</th><th class="r">Page saving</th><th class="r">Observed</th><th>Evidence</th></tr></thead><tbody id="audit"></tbody></table><p class="note" id="auditNote"></p></div></div>
+<div class="panel"><h3 style="margin-top:0">Where savings do exist</h3><p>Mostly detergent, oats and tea in bulk (monthly household buys, needing ₹400-1,000 baskets) and family packs one student can buy alone for under ₹200, which need no group.</p>
+<div class="scroll"><table><thead><tr><th>Product</th><th>Small</th><th class="r">₹</th><th>Big</th><th class="r">₹</th><th class="r">Saving</th><th class="r">Max/order</th></tr></thead><tbody id="topSavers"></tbody></table></div>
+<h4>By category (median saving across ladders)</h4><div class="scroll"><table><thead><tr><th>Query</th><th class="r">Ladders</th><th class="r">Median %</th><th class="r">Max %</th></tr></thead><tbody id="cats"></tbody></table></div></div>
+<div class="panel"><h3 style="margin-top:0">The decisive question</h3><p id="decisive"></p></div></section>
+
+<section id="landscape"><div class="tag">06 / Originality</div><h2>What already exists</h2>
+<p>Swiggy and its rivals have already shipped most of the mechanisms on the team's list. Dates and links are below; the memo explains how each was verified.</p>
+<div class="panel scroll"><table><thead><tr><th>Product</th><th>Who</th><th>When</th><th>What</th><th>Overlaps</th><th>Status</th></tr></thead><tbody id="land"></tbody></table></div></section>
+
+<section id="validate"><div class="tag">07 / Validation</div><h2>Cheapest test that could kill each top idea</h2>
+<p>Observed behaviour, receipts and quotes beat stated enthusiasm. Full scripts and thresholds are in <span class="mono">swiggy-validation-plan.md</span>. Nothing below has been run yet.</p>
+<div class="board" style="grid-template-columns:repeat(3,1fr)" id="tests"></div></section>
+
+<section id="sources"><div class="tag">08 / Sources</div><h2>Sources and failed checks</h2><div class="panel"><ul id="src"></ul>
+<p class="note">Failed or blocked: seven Instamart queries, one Dineout slots call and one Food menu search were rate limited (HTTP 429) on 20 Dec 2026. Instamart fees could not be read without changing a cart, so fee figures are press-reported and unverified. No primary source was found for Food AOV, Dineout take rate or campus order volumes, so none is used.</p></div></section>
+</main>
+<footer>Independent stress test of the team's ideas · Food for Thought 2.0 · Works offline · Not for public sharing without Swiggy's approval (competition rule).</footer>
+<script>
+/*__DATA__*/
+const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const inr=n=>(n<0?'−':'')+'₹'+Math.round(Math.abs(n)).toLocaleString('en-IN');
+const byId=Object.fromEntries(DATA.ideas.map(d=>[d.id,d]));
+const total=d=>d.scores.reduce((a,b)=>a+b,0);
+const confDots=c=>{const n={High:3,Medium:2,Low:1}[c];return `<span class="conf" title="Evidence confidence: ${c}">${[1,2,3].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')} ${c}</span>`};
+
+/* ---------- tiles ---------- */
+const P=DATA.pack,E=DATA.econ.results;
+$('tiles').innerHTML=[
+ ['o',P.median_unit_saving_pct+'%','median per-unit saving across '+P.comparable_ladders+' identical-SKU multipacks (VERIFIED, our pull)'],
+ ['y','₹144 → ₹'+Math.round(DATA.econ.audit.reduce((a,b)=>a+b.observed_saving,0)),'the page\'s sample-basket saving, re-priced with observed pack discounts'],
+ ['g',inr(E.CH.base.contrib_per_booking),'Swiggy contribution per Campus Hours booking after cannibalisation (base case)'],
+ ['g',inr(E.SO.base.contrib_per_order),'contribution per 50-head society order at the 7.7% Food CM proxy, no subsidy']
+].map(([c,b,s])=>`<div class="tile ${c}"><b>${b}</b><span>${s}</span></div>`).join('');
+
+/* ---------- board ---------- */
+const VERDICTS=['Build','Pivot','Validate','Defer','Kill'];
+$('board').innerHTML=VERDICTS.map(v=>`<div><span class="v ${v}">${v}</span><ul>${DATA.ideas.filter(d=>d.verdict===v).map(d=>`<li><a href="#t-${d.id}">${esc(d.name)}</a></li>`).join('')}</ul></div>`).join('');
+
+/* ---------- scoring ---------- */
+const C=DATA.criteria; let W=C.map(c=>c[2]);
+const PRESETS={
+ 'Provisional 70/30':C.map(c=>c[2]),
+ 'Business only 85/15':C.map(c=>c[3]==='Business'?c[2]*85/70:c[2]*15/30),
+ 'Prototype heavy 50/50':C.map(c=>c[3]==='Business'?c[2]*50/70:c[2]*50/30),
+ 'Evidence first':C.map(c=>['demand','validate'].includes(c[0])?c[2]*2:c[2]),
+ 'Sceptical judge':C.map(c=>c[0]==='diff'?c[2]*2:c[0]==='unit'?c[2]*1.5:c[2]),
+ 'Equal weights':C.map(()=>10)};
+function weighted(d,w){let s=0,t=0;d.scores.forEach((x,i)=>{s+=x/C[i][2]*w[i];t+=w[i]});return t?100*s/t:0}
+function drawWeights(){ $('weights').innerHTML=C.map((c,i)=>`<label><span>${esc(c[1])} <small>${c[3][0]}</small></span><input type="range" min="0" max="30" step="0.5" value="${W[i]}" data-i="${i}" aria-label="Weight for ${esc(c[1])}"><b id="w${i}">${(+W[i]).toFixed(1)}</b></label>`).join('');}
+function rank(){
+ const rows=DATA.ideas.map(d=>({d,s:weighted(d,W)})).sort((a,b)=>b.s-a.s);
+ $('bars').innerHTML=rows.map((r,i)=>{const lo=Math.max(0,r.s-r.d.band),hi=Math.min(100,r.s+r.d.band);
+  return `<div class="bar ${i===0?'top':''}"><span><a href="#t-${r.d.id}">${esc(r.d.name)}</a>${r.d.fatal&&!r.d.fatal.startsWith('Conditional')?'<span class="flag" title="'+esc(r.d.fatal)+'">⚠</span>':''}</span><span class="track" aria-hidden="true"><span class="fill" style="width:${r.s}%"></span><span class="unc" style="left:${lo}%;width:${hi-lo}%"></span></span><span class="num">${r.s.toFixed(1)} <span class="v ${r.d.verdict}">${r.d.verdict}</span></span></div>`}).join('');
+ const a=rows[0],b=rows[1];
+ $('winner').textContent=`Leader: ${a.d.name} (${a.s.toFixed(1)}), ahead of ${b.d.name} by ${(a.s-b.s).toFixed(1)} points. `+(a.s-a.d.band<b.s+b.d.band?'The uncertainty bands overlap, so the lead is not decisive on scores alone: the validation tests decide it.':'The lead holds even at the edges of the uncertainty bands.');
+}
+$('presets').innerHTML=Object.keys(PRESETS).map((k,i)=>`<button type="button" aria-pressed="${i===0}" data-p="${esc(k)}">${esc(k)}</button>`).join('');
+$('presets').onclick=e=>{const k=e.target.dataset.p;if(!k)return;W=PRESETS[k].slice();[...$('presets').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===k));drawWeights();rank()};
+$('weights').oninput=e=>{const i=+e.target.dataset.i;if(isNaN(i))return;W[i]=+e.target.value;$('w'+i).textContent=W[i].toFixed(1);[...$('presets').children].forEach(b=>b.setAttribute('aria-pressed',false));rank()};
+drawWeights();rank();
+$('lens').innerHTML=Object.entries(DATA.lenses).map(([k,v])=>`<article><small>${esc(k)}</small><ol>${v.map(id=>`<li>${esc(byId[id].name)}</li>`).join('')}</ol></article>`).join('');
+
+/* ---------- teardowns ---------- */
+$('teardowns').innerHTML=DATA.ideas.slice().sort((a,b)=>total(b)-total(a)).map(d=>`<details id="t-${d.id}"><summary>${esc(d.name)}<span class="meta"><span class="pill">${esc(d.kind)}</span><span class="v ${d.verdict}">${d.verdict}</span>${confDots(d.conf)}<b>${total(d)}/100</b></span></summary><div class="body">
+<p><small>${esc(d.origin)}</small></p><p><b>Concept.</b> ${esc(d.pitch)}</p>${d.fatal?`<div class="fatal"><b>${d.fatal.startsWith('Conditional')?'Kill condition':'Fatal flaw'}.</b> ${esc(d.fatal.replace(/^Conditional: /,''))}</div>`:''}
+<div class="grid2"><div><h4>Problem reality</h4><p>${esc(d.problem)}</p><h4>Value proposition</h4><p>${esc(d.value)}</p></div><div><h4>Swiggy's right to win</h4><p>${esc(d.rtw)}</p><h4>Business viability</h4><p>${esc(d.biz)}</p></div></div>
+<div class="grid2"><div><h4>Pre-mortem: shut down after six months because…</h4><table><thead><tr><th>Failure</th><th>Earliest warning signal</th></tr></thead><tbody>${d.failures.map(f=>`<tr><td>${esc(f[0])}</td><td>${esc(f[1])}</td></tr>`).join('')}</tbody></table></div>
+<div><h4>Adversarial panel <small>(analytical, not interviews)</small></h4><table><tbody>${DATA.panel.map((p,i)=>`<tr><td><b>${p}</b></td><td>${esc(d.panel[i])}</td></tr>`).join('')}</tbody></table></div></div>
+<h4>Originality: ${esc(d.orig[0])}</h4><p><b>30-second dismissal:</b> ${esc(d.orig[1])} <b>Best response:</b> ${esc(d.orig[2])}</p>
+<h4>Scores</h4><div class="scroll"><table><tbody><tr>${C.map((c,i)=>`<td><small>${esc(c[1])}</small><br><b>${d.scores[i]}</b>/${c[2]}</td>`).join('')}</tr></tbody></table></div></div></details>`).join('');
+$('openAll').onclick=()=>document.querySelectorAll('#teardowns details').forEach(x=>x.open=true);
+$('closeAll').onclick=()=>document.querySelectorAll('#teardowns details').forEach(x=>x.open=false);
+
+/* ---------- economics (same formulas as scripts/economics_model.py) ---------- */
+const MODELS={
+ SO:{name:'Society Orders on idle kitchens',key:'contribution',f:p=>{const orders=p.societies*p.events*p.capture/100,gov=orders*p.heads*p.price,contrib=gov*(1-p.cannib/100)*p.cm/100-orders*p.incent-p.ops,per=p.heads*p.price*(1-p.cannib/100)*p.cm/100-p.incent,be=per>0?p.ops/per:Infinity;
+   return {orders,gov,revenue_proxy:gov*p.cm/100,contribution_before_ops:contrib+p.ops,contribution:contrib,contrib_per_order:per,breakeven_orders:be,breakeven_capture_pct:100*be/(p.societies*p.events),breakeven_events_per_society:be/(p.societies*p.capture/100)}},
+   show:[['orders','Orders','n'],['gov','GOV','₹'],['contrib_per_order','Contribution per order','₹'],['contribution_before_ops','Contribution before campus ops','₹'],['contribution','Contribution after ops','₹'],['breakeven_orders','Break-even orders','n'],['breakeven_events_per_society','Break-even events per society','n'],['breakeven_capture_pct','Break-even capture','%']]},
+ CH:{name:'Dineout Campus Hours',key:'contribution',f:p=>{const ad=p.students*p.eligible/100*p.adopt/100,bk=ad*p.freq,gov=bk*p.party*p.price,rev=gov*p.take/100,lost=bk*p.cannib/100*p.party*p.regular*p.take/100,contrib=rev-lost-bk*p.incent-p.ops,per=p.party*p.price*p.take/100-p.cannib/100*p.party*p.regular*p.take/100-p.incent,be=per>0?p.ops/per:Infinity;
+   return {adopters:ad,bookings:bk,gov,revenue:rev,cannibalised_revenue:lost,contribution_before_ops:contrib+p.ops,contribution:contrib,contrib_per_booking:per,breakeven_bookings:be,breakeven_adoption_pct:100*be/(p.freq*p.students*p.eligible/100)}},
+   show:[['bookings','Bookings','n'],['gov','GOV','₹'],['revenue','Swiggy revenue','₹'],['cannibalised_revenue','Revenue lost to trade-down','₹'],['contrib_per_booking','Contribution per booking','₹'],['contribution','Contribution after ops','₹'],['breakeven_adoption_pct','Break-even adoption of eligible','%']]},
+ LC:{name:'Last Call',key:'contribution',f:p=>{const bags=p.venues*p.bags*p.days,gov=bags*p.price,rev=gov*p.take/100,lost=bags*p.cannib/100*p.shelf*p.take/100,contrib=rev-lost-p.ops,per=p.price*p.take/100-p.cannib/100*p.shelf*p.take/100;
+   return {bags,gov,revenue:rev,contribution_before_ops:contrib+p.ops,contribution:contrib,contrib_per_bag:per,breakeven_bags_per_venue_day:per>0?(p.ops/per)/(p.venues*p.days):Infinity}},
+   show:[['bags','Bags sold','n'],['gov','GOV','₹'],['revenue','Swiggy revenue','₹'],['contrib_per_bag','Contribution per bag','₹'],['contribution','Contribution after ops','₹'],['breakeven_bags_per_venue_day','Break-even bags per venue-day','n']]},
+ BB:{name:'Instamart Bulk Buy (audit)',key:'swiggy_contribution_change',f:p=>{const g=p.students*p.hostel/100*p.adopt/100/p.group,o=g*p.freq*p.months,ss=p.basket*p.saving/100/p.group,rem=o*(p.replaced-1);
+   return {groups:g,pooled_orders:o,saving_per_student_per_order:ss,saving_per_student_per_year:ss*p.freq*p.months,orders_removed:rem,swiggy_contribution_change:rem*(p.dcost-p.fee)-o*p.basket*p.saving/100*p.gm/100+o*p.basket*p.newgov/100*p.cm_new/100}},
+   show:[['groups','Buying groups','n'],['pooled_orders','Pooled orders','n'],['saving_per_student_per_order','Saving per student per order','₹'],['saving_per_student_per_year','Saving per student per year','₹'],['swiggy_contribution_change','Change in Swiggy contribution','₹']]}};
+const SC=['pess','base','opt'],SCL={pess:'Pessimistic',base:'Base',opt:'Optimistic'};
+let cur='SO',scen='base',vals={};
+const rowsFor=k=>DATA.econ.assumptions.filter(r=>r[0]===k);
+function loadScen(){vals={};rowsFor(cur).forEach(r=>vals[r[1]]=+r[4+SC.indexOf(scen)])}
+function fmt(v,t){if(!isFinite(v))return 'never';return t==='₹'?inr(v):t==='%'?v.toFixed(1)+'%':(Math.abs(v)<100?v.toFixed(1):Math.round(v).toLocaleString('en-IN'))}
+function drawInputs(){$('inputs').innerHTML=rowsFor(cur).map(r=>`<tr><td>${esc(r[2])}${r[8]?`<br><span class="note" style="margin:0">${esc(r[8])}</span>`:''}</td><td><small>${esc(r[3])}</small></td><td class="r"><input type="number" step="any" data-k="${r[1]}" value="${vals[r[1]]}" aria-label="${esc(r[2])}"></td><td><span class="ev ${r[7]}">${r[7]}</span></td></tr>`).join('')}
+function compute(){const m=MODELS[cur],o=m.f(vals);
+ $('outputs').innerHTML=`<small>${esc(m.name)} · ${SCL[scen]} inputs${Object.keys(vals).some(k=>vals[k]!==+rowsFor(cur).find(r=>r[1]===k)[4+SC.indexOf(scen)])?' (edited)':''}</small><b class="big ${o[m.key]<0?'neg':'pos'}">${inr(o[m.key])}</b><span>per campus per year</span><table>${m.show.map(([k,l,t])=>`<tr><td>${l}</td><td class="r"><b>${fmt(o[k],t)}</b></td></tr>`).join('')}
+ <tr><td colspan="2"><small>Scale (×campuses, before central costs)</small></td></tr>${[10,100,1000].map(n=>`<tr><td>${n.toLocaleString('en-IN')} campuses</td><td class="r"><b class="${o[m.key]<0?'neg':''}">${inr(o[m.key]*n)}</b></td></tr>`).join('')}</table>`;
+ const sw=rowsFor(cur).filter(r=>r[4]!==r[6]).map(r=>{const lo={...vals,[r[1]]:+r[4]},hi={...vals,[r[1]]:+r[6]};return {l:r[2],a:m.f(lo)[m.key],b:m.f(hi)[m.key]}}).sort((x,y)=>Math.abs(y.b-y.a)-Math.abs(x.b-x.a)).slice(0,6);
+ const base=o[m.key],span=Math.max(1,...sw.map(s=>Math.max(Math.abs(s.a-base),Math.abs(s.b-base))));
+ $('tornado').innerHTML=sw.map(s=>{const L=Math.min(s.a,s.b),H=Math.max(s.a,s.b),x=v=>50+50*(v-base)/span;return `<div class="row"><span title="${esc(s.l)}">${esc(s.l.length>40?s.l.slice(0,38)+'…':s.l)}</span><span class="t" title="${inr(s.a)} at pessimistic, ${inr(s.b)} at optimistic"><span style="left:${x(L)}%;width:${Math.max(.5,x(H)-x(L))}%;background:${s.b>=s.a?'#54816b':'#d0705f'}"></span><span class="mid" style="left:50%"></span></span></div>`}).join('')+`<p class="note">Bar spans the contribution range; centre line is the current result (${inr(base)}). Top three drivers: ${sw.slice(0,3).map(s=>esc(s.l)).join('; ')}.</p>`;
+}
+$('modelTabs').innerHTML=Object.entries(MODELS).map(([k,m])=>`<button type="button" role="tab" aria-pressed="${k===cur}" data-m="${k}">${esc(m.name)}</button>`).join('');
+$('scenTabs').innerHTML=SC.map(s=>`<button type="button" aria-pressed="${s===scen}" data-s="${s}">${SCL[s]}</button>`).join('')+'<button type="button" id="resetInputs">Reset inputs</button>';
+$('modelTabs').onclick=e=>{const k=e.target.dataset.m;if(!k)return;cur=k;[...$('modelTabs').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===k));loadScen();drawInputs();compute()};
+$('scenTabs').onclick=e=>{const s=e.target.dataset.s;if(e.target.id==='resetInputs'){loadScen();drawInputs();compute();return}if(!s)return;scen=s;[...$('scenTabs').querySelectorAll('[data-s]')].forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===s));loadScen();drawInputs();compute()};
+$('inputs').oninput=e=>{const k=e.target.dataset.k;if(!k)return;const v=parseFloat(e.target.value);if(!isNaN(v)){vals[k]=v;compute()}};
+loadScen();drawInputs();compute();
+
+/* restaurant ₹199 cover */
+const R=[['price','Fixed price per head (GST incl.)',199],['food','Food cost % of net price',33],['take','Swiggy take % of GOV (proxy)',8.7],['gst','GST %',5],['labour','Extra labour per cover ₹',15],['regular','Normal spend per head ₹',400],['cannib','Covers that would have paid full price %',35]];
+let rv=Object.fromEntries(R.map(r=>[r[0],r[2]]));
+function rest(p){const net=p.price/(1+p.gst/100),c=net-net*p.food/100-p.price*p.take/100-p.labour,rn=p.regular/(1+p.gst/100),rc=rn-rn*p.food/100-p.regular*p.take/100-p.labour;return {net,c,rc,blend:(1-p.cannib/100)*c-p.cannib/100*(rc-c)}}
+$('rInputs').innerHTML=R.map(r=>`<tr><td>${r[1]}</td><td class="r"><input type="number" step="any" data-r="${r[0]}" value="${r[2]}" aria-label="${r[1]}"></td></tr>`).join('');
+function rDraw(){const o=rest(rv);$('rOut').innerHTML=`<small>Restaurant contribution per cover</small><b class="big ${o.blend<0?'neg':'pos'}">${inr(o.blend)}</b><span>blended, after cannibalisation</span><table><tr><td>Net price after GST</td><td class="r"><b>${inr(o.net)}</b></td></tr><tr><td>Truly incremental cover</td><td class="r"><b>${inr(o.c)}</b></td></tr><tr><td>Full-price cover it replaces</td><td class="r"><b>${inr(o.rc)}</b></td></tr><tr><td>Swiggy revenue per cover</td><td class="r"><b>${inr(rv.price*rv.take/100)}</b></td></tr></table>`}
+$('rInputs').oninput=e=>{const k=e.target.dataset.r;const v=parseFloat(e.target.value);if(k&&!isNaN(v)){rv[k]=v;rDraw()}};rDraw();
+
+/* ---------- bulk buy ---------- */
+const mx=Math.max(...DATA.buckets.map(b=>b[1]));
+$('hist').innerHTML=DATA.buckets.map(b=>`<div style="height:${100*b[1]/mx}%;${b[0]==='Exactly 0%'?'background:#fa6727':''}" title="${b[1]} ladders"><b>${b[1]}</b></div>`).join('');
+$('histL').innerHTML=DATA.buckets.map(b=>`<span>${b[0]}</span>`).join('');
+$('histNote').textContent=`${P.comparable_ladders} ladders from ${P.in_stock_variants_parsed} in-stock variants. ${P.comparable_ladders-P.ladders_with_saving_gt_0-P.ladders_with_big_pack_dearer_per_unit} priced at exactly N × the single. Mean ${P.mean_unit_saving_pct}%, spend-weighted ${P.spend_weighted_saving_pct_exact}%. ${DATA.caps[0]} of ${DATA.caps[1]} big packs are limited to 1-2 per order. Across brand families (larger single packs included) the median is ${DATA.fam.median_saving_pct}%, and ${DATA.fam.ge10_solo_affordable} of ${DATA.fam.ge10_count} families saving 10%+ cost under ₹200, so one student can buy them alone.`;
+const au=DATA.econ.audit,aS=au.reduce((a,b)=>a+b.observed_saving,0);
+$('audit').innerHTML=au.map(a=>`<tr><td>${a.item}</td><td class="r">₹${a.html_saving} (${a.html_saving_pct}%)</td><td class="r"><b>₹${a.observed_saving}</b> (${a.observed_saving_pct}%)</td><td><small style="text-transform:none;letter-spacing:0">${esc(a.evidence)}</small></td></tr>`).join('')+`<tr><td><b>Total</b></td><td class="r"><b>₹144</b></td><td class="r"><b>₹${aS.toFixed(0)}</b></td><td>per person: ₹36 → ₹${(aS/4).toFixed(0)}</td></tr>`;
+$('auditNote').textContent='Favourable assumptions in the page: every item has a multipack about 16% cheaper (observed median 0%); fees, MaxxSaver and coupons ignored; equal consumption; four separate orders as the baseline (roommates often share one cart already); no per-order caps; no cost for waiting or splitting. Soap is the only line with a real saving, and only via a larger pack.';
+$('topSavers').innerHTML=DATA.top.map(t=>`<tr><td>${esc(t[0])}</td><td>${esc(t[1])}</td><td class="r">${t[2]}</td><td>${esc(t[3])}</td><td class="r">${t[4]}</td><td class="r"><b>${t[5]}%</b></td><td class="r">${t[6]||'—'}</td></tr>`).join('');
+$('cats').innerHTML=DATA.cats.map(c=>`<tr><td>${esc(c[0])}</td><td class="r">${c[1]}</td><td class="r">${c[2]}</td><td class="r">${c[3]}</td></tr>`).join('');
+$('decisive').innerHTML=`Would four students coordinate for this? On the base model each saves <b>₹${E.BB.base.saving_per_student_per_order.toFixed(2)}</b> per pooled order and about <b>${inr(E.BB.base.saving_per_student_per_year)}</b> a year, before anyone waits for a friend or splits a pack. Fifteen minutes of coordination at even ₹50 an hour costs more than that. <b>No.</b> The only material pooling saving is hitting a fee threshold, which is Swiggy's own fee revenue and, as demand pooling, last year's winning idea.`;
+
+/* ---------- landscape, tests, sources ---------- */
+$('land').innerHTML=DATA.landscape.map(l=>`<tr><td><a href="${esc(l[6])}" rel="noopener">${esc(l[0])}</a></td><td>${esc(l[1])}</td><td>${esc(l[2])}</td><td>${esc(l[3])}</td><td>${esc(l[4])}</td><td><span class="pill">${esc(l[5])}</span></td></tr>`).join('');
+const T=[['Society Orders on idle kitchens','Build','Societies hold enough food events, and restaurants can quote within 15% of what organisers paid caterers.','Collect 8+ real receipts from last semester; get 5 restaurant quotes for 60 meals at 4 pm; price the same order from live Swiggy menus.','Pass: median ≥4 food events per society a year, quote gap ≤15%, ≥half of organisers fronted money or waited >14 days. Kill: median <2 events, gap >25%, or finance refuses platform invoices.','3 h for receipts and calls; ₹0'],
+ ['Last Call','Validate','Bakeries near campus have sellable surplus every evening and students will collect it.','Visit 6 bakeries and cafés within 1.5 km at closing; count unsold items for 3 days; ask a choice question with real prices (mess, Toing meal, surplus bag).','Pass: ≥3 venues with ≥3 sellable items a night and ≥2 willing to list. Kill: under 2 venues or contents unsafe to hold.','2 evenings; ₹0-300'],
+ ['Dineout Campus Hours','Pivot','Students are free when kitchens are idle, close enough to walk, and would not have dined out anyway.','Map 20 timetables against 3-5 pm; pull live slots for venues within 2 km; ask 15 students about their last Dineout or café visit and what they paid.','Pass: ≥40% free twice a week at 3-5 pm, ≥3 venues within 1.5 km, <30% already eat out there at full price. Kill otherwise.','3 h; ₹0']];
+$('tests').innerHTML=T.map(t=>`<div><span class="v ${t[1]}">${t[1]}</span><h3>${t[0]}</h3><h4>Hypothesis</h4><p>${t[2]}</p><h4>Test</h4><p>${t[3]}</p><h4>Thresholds</h4><p>${t[4]}</p><p class="note">${t[5]}</p></div>`).join('');
+$('src').innerHTML=DATA.sources.map(s=>`<li><a href="${esc(s[1])}" rel="noopener">${esc(s[0])}</a> <span class="note">· ${esc(s[2])}</span></li>`).join('')+DATA.landscape.map(l=>`<li><a href="${esc(l[6])}" rel="noopener">${esc(l[0])}</a> <span class="note">· ${esc(l[1])}, ${esc(l[2])}</span></li>`).join('');
+
+/* print */
+$('print').onclick=()=>window.print();
+let closed=[];addEventListener('beforeprint',()=>{closed=[...document.querySelectorAll('details:not([open])')];closed.forEach(d=>d.open=true)});addEventListener('afterprint',()=>closed.forEach(d=>d.open=false));
+</script></body></html>

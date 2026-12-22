@@ -1,0 +1,288 @@
+{
+  "restaurants": [
+    {
+      "id": "1460550",
+      "name": "Blondie House",
+      "cuisine": [
+        "American",
+        "Bakery"
+      ],
+      "locality": "Andheri West",
+      "area": "",
+      "rating": {
+        "value": "3.9",
+        "count": 0
+      },
+      "costForTwo": "₹2000 for two",
+      "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/DINEOUT_ALL_RESTAURANTS/IMAGES/RESTAURANT_IMAGE_SERVICE/2026/9/29/2f4e6ed7-7de6-4399-9c9b-48f09ef8779f_Manch44725AMBIENCE1182b78ae6b3914b8ba6c19defc3e922eb.JPG",
+      "distance": "4.5 km",
+      "highlights": [],
+      "offers": [
+        {
+          "offerTitle": "20% cashback + 10% with bank offers",
+          "offerDescription": ""
+        }
+      ],
+      "bankOffers": [],
+      "vendorHighlights": [],
+      "availableDeals": []
+    },
+    {
+      "id": "1259354",
+      "name": "Kefi",
+      "cuisine": [
+        "Coffee",
+        "Bakery"
+      ],
+      "locality": "Andheri West",
+      "area": "",
+      "rating": {
+        "value": "4.5",
+        "count": 0
+      },
+      "costForTwo": "₹800 for two",
+      "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/DINEOUT_ALL_RESTAURANTS/IMAGES/RESTAURANT_IMAGE_SERVICE/2026/1/10/31477d98-7adc-47fe-81fc-4b3cac8413dd_image6515d05395ed6642cd9831807330dccce4.JPG",
+      "distance": "5.8 km",
+      "highlights": [],
+      "offers": [
+        {
+          "offerTitle": "Flat 20% off",
+          "offerDescription": ""
+        }
+      ],
+      "bankOffers": [],
+      "vendorHighlights": [],
+      "availableDeals": []
+    },
+    {
+      "id": "945107",
+      "name": "Journal",
+      "cuisine": [
+        "Continental",
+        "Italian"
+      ],
+      "locality": "Santacruz West",
+      "area": "",
+      "rating": {
+        "value": "4.6",
+        "count": 0
+      },
+      "costForTwo": "₹500 for two",
+      "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/DINEOUT_ALL_RESTAURANTS/IMAGES/RESTAURANT_IMAGE_SERVICE/2024/8/21/84d78fc1-8a57-43ed-86e6-6b78045f6996_20240821T130200030.jpg",
+      "distance": "3.6 km",
+      "highlights": [],
+      "offers": [
+        {
+          "offerTitle": "Flat 25% off",
+          "offerDescription": ""
+        }
+      ],
+      "bankOffers": [],
+      "vendorHighlights": [],
+      "availableDeals": []
+    },
+    {
+      "id": "659310",
+      "name": "Bayleaf Cafe",
+      "cuisine": [
+        "Italian",
+        "Bakery"
+      ],
+      "locality": "Juhu",
+      "area": "",
+      "rating": {
+        "value": "4.4",
+        "count": 0
+      },
+      "costForTwo": "₹1000 for two",
+      "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/v1704287012/712b2f3843d859facdd7a3aae16c71f7.jpg",
+      "distance": "1.4 km",
+      "highlights": [],
+      "offers": [
+        {
+          "offerTitle": "10% cashback + 10% with bank offers",
+          "offerDescription": ""
+        }
+      ],
+      "bankOffers": [],
+      "vendorHighlights": [],
+      "availableDeals": []
+    },
+    {
+      "id": "1448143",
+      "name": "Araku Coffee",
+      "cuisine": [
+        "Continental",
+        "Bakery"
+      ],
+      "locality": "Bandra West",
+      "area": "",
+      "rating": {
+        "value": "4.3",
+        "count": 0
+      },
+      "costForTwo": "₹1800 for two",
+      "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/DINEOUT_ALL_RESTAURANTS/IMAGES/RESTAURANT_IMAGE_SERVICE/2026/9/8/b9f0d8fb-a490-4359-bde7-a08776607395_images0Manch42625AMBIENCE1d490045235994d91878cb159b4ef7353.JPG",
+      "distance": "5.2 km",
+      "highlights": [],
+      "offers": [
+        {
+          "offerTitle": "10% cashback + 10% with bank offers",
+          "offerDescription": ""
+        }
+      ],
+      "bankOffers": [],
+      "vendorHighlights": [],
+      "availableDeals": [],
+      "tags": [
+        {
+          "text": "Fresh in town"
+        }
+      ]
+    },
+    {
+      "id": "877562",
+      "name": "The Homemade Cafe",
+      "cuisine": [
+        "Continental"
+      ],
+      "locality": "Oshiwara",
+      "area": "",
+      "rating": {
+        "value": "4.3",
+        "count": 0
+      },
+      "costForTwo": "₹1500 for two",
+      "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/DINEOUT_ALL_RESTAURANTS/IMAGES/RESTAURANT_IMAGE_SERVICE/2024/4/28/6e2f96ca-5642-4831-a391-fa82597e9b70_20240428T073221015.jpg",
+      "distance": "5.9 km",
+      "highlights": [],
+      "offers": [
+        {
+          "offerTitle": "Flat 10% off",
+          "offerDescription": ""
+        }
+      ],
+      "bankOffers": [],
+      "vendorHighlights": [],
+      "availableDeals": []
+    },
+    {
+      "id": "945572",
+      "name": "Darry’s house",
+      "cuisine": [
+        "Burger",
+        "Sandwich"
+      ],
+      "locality": "Hill Road, Bandra West",
+      "area": "",
+      "rating": {
+        "value": "4.3",
+        "count": 0
+      },
+      "costForTwo": "₹1200 for two",
+      "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/DINEOUT_ALL_RESTAURANTS/IMAGES/RESTAURANT_IMAGE_SERVICE/2026/3/31/53ebe0fc-02af-4336-9af4-97965aaccdcd_f7e18188e445e17264fce7294932b2ea0446b2808d51.JPG",
+      "distance": "6 km",
+      "highlights": [],
+      "offers": [
+        {
+          "offerTitle": "10% cashback + 10% with bank offers",
+          "offerDescription": ""
+        }
+      ],
+      "bankOffers": [],
+      "vendorHighlights": [],
+      "availableDeals": []
+    },
+    {
+      "id": "1445430",
+      "name": "ROLA PALI HILL",
+      "cuisine": [
+        "Continental",
+        "Multi Cuisine"
+      ],
+      "locality": "Bandra West",
+      "area": "",
+      "rating": {
+        "value": "4.5",
+        "count": 0
+      },
+      "costForTwo": "₹1500 for two",
+      "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/DINEOUT_ALL_RESTAURANTS/IMAGES/RESTAURANT_IMAGE_SERVICE/2026/10/12/f25c8314-cd2b-44b4-b1b7-b7e79a6bf69e_753c0047dcac29c06911bd0c4a2f9ec86fc661b9d8a8.JPG",
+      "distance": "5.1 km",
+      "highlights": [],
+      "offers": [
+        {
+          "offerTitle": "Flat 10% off",
+          "offerDescription": ""
+        }
+      ],
+      "bankOffers": [],
+      "vendorHighlights": [],
+      "availableDeals": [],
+      "tags": [
+        {
+          "text": "Fresh in town"
+        }
+      ]
+    },
+    {
+      "id": "1372103",
+      "name": "Four chairs",
+      "cuisine": [
+        "Coffee"
+      ],
+      "locality": "Bandra West",
+      "area": "",
+      "rating": {
+        "value": "4.7",
+        "count": 0
+      },
+      "costForTwo": "₹1000 for two",
+      "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/DINEOUT_ALL_RESTAURANTS/IMAGES/RESTAURANT_IMAGE_SERVICE/2026/5/16/f765fd6e-613f-4d14-b9bf-c3b848ea23de_PhotofromRehmanShaikh3c75bc16e2ec342aa94616a2650ca773c.JPG",
+      "distance": "4.3 km",
+      "highlights": [],
+      "offers": [
+        {
+          "offerTitle": "Flat 25% off",
+          "offerDescription": ""
+        }
+      ],
+      "bankOffers": [],
+      "vendorHighlights": [],
+      "availableDeals": []
+    },
+    {
+      "id": "1306394",
+      "name": "Harajuku Tokyo Cafe",
+      "cuisine": [
+        "Chinese",
+        "Sushi"
+      ],
+      "locality": "Jio World Drive, Bandra Kurla Complex",
+      "area": "",
+      "rating": {
+        "value": "4.0",
+        "count": 0
+      },
+      "costForTwo": "₹1000 for two",
+      "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/DINEOUT_ALL_RESTAURANTS/IMAGES/RESTAURANT_IMAGE_SERVICE/2026/10/19/9347ea98-c4ab-4625-84fe-5c64d1476a59_9c1cd3e725bf7ea1097b51f544df858b463964ddd522.PNG",
+      "distance": "7.5 km",
+      "highlights": [],
+      "offers": [
+        {
+          "offerTitle": "10% cashback + 10% with bank offers",
+          "offerDescription": ""
+        }
+      ],
+      "bankOffers": [],
+      "vendorHighlights": [],
+      "availableDeals": []
+    }
+  ],
+  "message": "Found 28 restaurant(s) matching \"cafe\", showing 10. 18 more available, call again with offset=10.",
+  "latitude": 19.1035,
+  "longitude": 72.8371,
+  "total": 28,
+  "offset": 0,
+  "nextOffset": 10
+}

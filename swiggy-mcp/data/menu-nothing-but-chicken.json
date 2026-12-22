@@ -1,0 +1,545 @@
+{
+  "restaurant": {
+    "id": "282420",
+    "name": "Nothing But Chicken",
+    "city": "Mumbai",
+    "areaName": "Juhu",
+    "cuisines": [
+      "Rolls & Wraps",
+      "Healthy Food"
+    ],
+    "avgRating": 4.2,
+    "avgRatingString": "4.2",
+    "totalRatingsString": "5.2K+ ratings",
+    "costForTwoMessage": "₹400 for two",
+    "isOpen": true,
+    "deliveryTime": 19,
+    "slaString": "15-20 MINS",
+    "address": "Shop No 4 , Apurva Vaibhav CHS , Erla , Vile Parle (W), Greater Mumbai Ward-K/W, Greater Mumbai, Maharashtra-400056",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/7/31/b248fba6-7658-4fc5-8c8c-01e2037a3000_282420.jpg"
+  },
+  "categories": [
+    {
+      "title": "Recommended",
+      "items": [
+        {
+          "id": "61634384",
+          "name": "Chicken Leg Boneless",
+          "price": 162,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Boneless chicken thigh fillets",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/vlvososhofvavukjhdxy"
+        },
+        {
+          "id": "87206544",
+          "name": "Galouti Chicken Seekh Kebab",
+          "price": 294,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.4",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Seekh kebabs inspired by the signature recipe of the Lucknowi Nawabs",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fa1d967056ebf8b3b1f5031f31da1bde"
+        },
+        {
+          "id": "54976115",
+          "name": "Bhuna Chicken Wrap",
+          "price": 278,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.2",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Chicken chunks coated with a rich fried onion and tomato gravy wrapped in a multigrain egg coated wr...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/dweoax8ijoi81dwf8g7d"
+        },
+        {
+          "id": "116968666",
+          "name": "Chicken Breast Boneless",
+          "price": 162,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.4",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Soft tender boneless breast fillets",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/hnrwbyjjtupuyc25hbdt"
+        },
+        {
+          "id": "204894782",
+          "name": "Boneless Chicken Dum Biryani",
+          "price": 360,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.8",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "400 grams. Boneless chicken marinated with aromatic Indian spices layered on a bed of fragrant basma...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/8/7fc52536-823f-4a37-8be5-b5edc8284778_f59091df-4c2f-41e7-a93a-b1a5377f74b7.jpeg"
+        },
+        {
+          "id": "87206517",
+          "name": "Classic Chicken Salad  (served Cold)",
+          "price": 294,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.4",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Grilled chicken breast slices, bell pepper juliennes & olives dressed in a low fat mayo dressing sea...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/33b9bacf773b773b5b2eeabc5275e8a2"
+        },
+        {
+          "id": "69213704",
+          "name": "Southern Fried Crispy Chicken Wings",
+          "price": 294,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Juicy Chicken wings coated with our signature spicy batter",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/21/7c26c07b-5452-455d-a0b6-52656a602ab0_630e48f6-9052-4515-a519-e7bcd9c3ba61.jpg"
+        },
+        {
+          "id": "87206543",
+          "name": "Classic Chicken Seekh Kebab",
+          "price": 294,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.5",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Succulent chicken mince marinated with Indian spices and cooked on skewers",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/58037b0f53ef427a66c7e5dfa8227884"
+        },
+        {
+          "id": "204894785",
+          "name": "Chilli Chicken & Fried Rice",
+          "price": 360,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.3",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "400 grams. Indo-Chinese chilli chicken served with flavorful chicken fried rice. Topped with boiled ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/8/76a2ea32-5899-4c08-8f02-6a84ea9729bb_3bea6cf8-e9eb-4500-be64-bc011af47c2f.jpeg"
+        },
+        {
+          "id": "204894784",
+          "name": "Chicken Thai Curry & Rice",
+          "price": 360,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.6",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "400 grams. Succulent chicken chunks & garden veggies doused in aromatic Thai green curry served with...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/8/9937a055-bc84-44c1-8c22-9e301a976d8b_0b42f1f2-142b-4921-be8f-fbbe06837029.jpeg"
+        }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+    },
+    {
+      "title": "Value Meals",
+      "categoryId": "77257307",
+      "items": [
+        {
+          "id": "204894786",
+          "name": "Mediterranean Chicken Rice Bowl",
+          "price": 360,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.3",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "400 grams. Turkish spiced grilled chicken served on a bed of rice cooked in chicken broth. Topped wi...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/8/21c148fe-3ef0-4910-abfb-56c09330b01b_1f2ed2a8-92af-4194-a2f1-2784a92a0fe1.jpeg"
+        },
+        {
+          "id": "204894782",
+          "name": "Boneless Chicken Dum Biryani",
+          "price": 360,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.8",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "400 grams. Boneless chicken marinated with aromatic Indian spices layered on a bed of fragrant basma...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/8/7fc52536-823f-4a37-8be5-b5edc8284778_f59091df-4c2f-41e7-a93a-b1a5377f74b7.jpeg"
+        },
+        {
+          "id": "204894785",
+          "name": "Chilli Chicken & Fried Rice",
+          "price": 360,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.3",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "400 grams. Indo-Chinese chilli chicken served with flavorful chicken fried rice. Topped with boiled ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/8/76a2ea32-5899-4c08-8f02-6a84ea9729bb_3bea6cf8-e9eb-4500-be64-bc011af47c2f.jpeg"
+        },
+        {
+          "id": "204894784",
+          "name": "Chicken Thai Curry & Rice",
+          "price": 360,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.6",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "400 grams. Succulent chicken chunks & garden veggies doused in aromatic Thai green curry served with...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/8/9937a055-bc84-44c1-8c22-9e301a976d8b_0b42f1f2-142b-4921-be8f-fbbe06837029.jpeg"
+        },
+        {
+          "id": "204894783",
+          "name": "Butter Chicken & Saffron Rice",
+          "price": 360,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.2",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "400 grams. Delhi-style creamy butter chicken served along with aromatic longgrain basmati rice. Topp...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/8/9c8d7136-a104-49c8-a737-3f79b55210dd_1609231a-6d95-4d83-bb4c-5483396cfa76.jpeg"
+        }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+    },
+    {
+      "title": "Pocket Heroes",
+      "categoryId": "62373280",
+      "items": [
+        {
+          "id": "172050974",
+          "name": "Grilled Chicken Burger",
+          "price": 159,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.1",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Featuring A Juicy Grilled Chicken Patty Smothered In Melted Cheese, Nestled Between Toasted Brioche ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/16/5a19b325-2f57-4834-9a7d-f5243e11eb87_fb1f9f8a-7ed8-49dc-bd13-d4346750e8a8.jpg"
+        },
+        {
+          "id": "172050972",
+          "name": "Chicken Shawarma Roll",
+          "price": 159,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "3.7",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Fluffy Pita Bread Stuffed With Copious Amount Of Grilled Chicken & Garden Fresh Veggies Doused In Ou...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/16/56b4cf44-fcfc-4b10-939a-a9187b9c9610_79f4d02c-dcdd-42e2-a47d-6bc4c2f9a2ba.jpg"
+        },
+        {
+          "id": "172050975",
+          "name": "Multigrain Chicken Wrap ( Mini )",
+          "price": 159,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.4",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Our Multigrain Chicken Wrap Is Packed With Succulent Chicken Seekh Kebab & Crunchy Veggies All Wrapp...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/16/48875c86-fd66-4f71-ae6f-0a946caf0481_f0b78dcd-100a-49f9-af18-128d4d0a3500.jpg"
+        },
+        {
+          "id": "172050973",
+          "name": "Classic Chicken Sandwich",
+          "price": 159,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.1",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Grilled Chicken & Garden Fresh Veggies Dressed In A Garlic Aioli Inspired Low Fat Mayonnaise Dressin...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/16/a9e0446a-9788-4ba3-bcd9-0f39fb8bd6da_9258d06f-f165-48e1-a8be-8560a3a7683c.jpg"
+        }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+    },
+    {
+      "title": "Chicken Pav Wow",
+      "categoryId": "34671482",
+      "items": [
+        {
+          "id": "61634388",
+          "name": "Chicken Vada Pav",
+          "price": 107,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.4",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Grilled juicy chicken patty served between freshly baked pav accentuated with our signature sauce. M...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ivwopqnabqdkilfmxdvu"
+        },
+        {
+          "id": "87206531",
+          "name": "Chicken Seekh Pav",
+          "price": 128,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.2",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Succulent chicken seekh kebabs served along with grilled pav and secret creamy dressing",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/mtirekbv8qrk6umppu6i"
+        },
+        {
+          "id": "54976116",
+          "name": "Desi Chicken Burger",
+          "price": 128,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.6",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Our grilled chicken burger patties paired with light fluffy pav smeared with our signature sauce",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/bba6d057664ab4360341be38c30062a9"
+        },
+        {
+          "id": "61634378",
+          "name": "Chicken Kheema Pav",
+          "price": 128,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.2",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Bhuna chicken kheema served along with the perfectly baked pav",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/0a61984e9c25d6e94b94a99f878b326f"
+        }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+    },
+    {
+      "title": "Season Special",
+      "categoryId": "84828801",
+      "items": [
+        {
+          "id": "158010482",
+          "name": "Whole Roast Chicken",
+          "price": 999,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "5.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Our whole-roasted chicken comes along with 4 accompaniments, mashed potatoes, crispy grilled vegetab...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/12/23/00cd9f4a-84fa-4c18-9c80-6e87db2e1d27_2d5faf14-4d93-4c21-98b8-3f7fda522a25.jpg"
+        }
+      ],
+      "totalItems": 1,
+      "hasMoreItems": false
+    },
+    {
+      "title": "Authentic Chicken Seekh Kebabs",
+      "categoryId": "37577728",
+      "items": [
+        {
+          "id": "87206544",
+          "name": "Galouti Chicken Seekh Kebab",
+          "price": 294,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.4",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Seekh kebabs inspired by the signature recipe of the Lucknowi Nawabs",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fa1d967056ebf8b3b1f5031f31da1bde"
+        },
+        {
+          "id": "87206543",
+          "name": "Classic Chicken Seekh Kebab",
+          "price": 294,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.5",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Succulent chicken mince marinated with Indian spices and cooked on skewers",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/58037b0f53ef427a66c7e5dfa8227884"
+        },
+        {
+          "id": "87206541",
+          "name": "Angara Chicken Seekh Kebab",
+          "price": 294,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.8",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Fiery chicken seekh kebabs perfect for spice lovers",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/245a9c2d24c9ec5ef788216917d20e62"
+        }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+    },
+    {
+      "title": "Corn Fed Fresh Raw Chicken",
+      "categoryId": "35500767",
+      "items": [
+        {
+          "id": "116968666",
+          "name": "Chicken Breast Boneless",
+          "price": 162,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.4",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Soft tender boneless breast fillets",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/hnrwbyjjtupuyc25hbdt"
+        },
+        {
+          "id": "86701668",
+          "name": "Premium Pre Cut/curry Cut Chicken (with Bone)",
+          "price": 117,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.8",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Pre-cut breast & leg pieces",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fnpmwzxueo4uqmyrmmpt"
+        },
+        {
+          "id": "61634384",
+          "name": "Chicken Leg Boneless",
+          "price": 162,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Boneless chicken thigh fillets",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/vlvososhofvavukjhdxy"
+        },
+        {
+          "id": "61634389",
+          "name": "Chicken Drumstick (with Bone)",
+          "price": 139,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.1",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Each chicken has just two but we can oraginse as many as you'd like just for you !",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/vdswctfhfnwwe5ri77ty"
+        },
+        {
+          "id": "87206522",
+          "name": "Chicken Mince/kheema",
+          "price": 162,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.4",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Fresh coarsely ground chicken boneless",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/21/b703e2d9-b4e8-4113-8155-e36ce9f31b98_24fb1bf8-5687-43b5-8d15-038874842caf.jpg"
+        },
+        {
+          "id": "61634391",
+          "name": "Chicken Whole Leg (with Bone)",
+          "price": 122,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.8",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Tender & juicy chicken legs, thigh and drumstick combined",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/21/bdec4231-3c86-4f50-ad62-b9365e6ee5d2_4a4989ca-26f6-4288-9cb3-1437976bdfa0.jpg"
+        }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+    },
+    {
+      "title": "Chicken Loaded Salads (less Veggies)",
+      "categoryId": "34671478",
+      "items": [
+        {
+          "id": "87206517",
+          "name": "Classic Chicken Salad  (served Cold)",
+          "price": 294,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.4",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Grilled chicken breast slices, bell pepper juliennes & olives dressed in a low fat mayo dressing sea...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/33b9bacf773b773b5b2eeabc5275e8a2"
+        },
+        {
+          "id": "87206516",
+          "name": "Bistro Chicken Salad  (served Cold)",
+          "price": 294,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.8",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Grilled chicken breast slices, bell pepper juliennes, American sweet corn & olives dressed in a zest...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/6203fb0ece52dd73c952797e03e084ac"
+        },
+        {
+          "id": "96441346",
+          "name": "Lebanese Chicken Salad  (served Cold)",
+          "price": 294,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.3",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "This middle eastern salad recipe is a blend of grilled chicken, garlic, tahini , yogurt lemon dressi...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/da4d59eee752548445af371838296165"
+        },
+        {
+          "id": "87206519",
+          "name": "Tandoori Chicken Salad  (served Cold)",
+          "price": 294,
+          "isVeg": false,
+          "rating": "4.3",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "|250 gms| |Not spicy| Chicken tikka pieces & freshly farmed veggies doused in low fat tandoori spice...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/7a08a6ae22a2da9f17f1150c939484db"
+        }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+    }
+  ],
+  "totalCategories": 16,
+  "page": 1,
+  "pageSize": 8,
+  "hasMore": true
+}

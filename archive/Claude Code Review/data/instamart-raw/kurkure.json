@@ -1,0 +1,2882 @@
+{
+  "query": "kurkure",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "Kurkure Namkeen Crunchy Snacks (Masala Munch)",
+      "brand": "Kurkure",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "DNSAOJWGI9",
+          "skuId": "VAQD8MXXLI",
+          "quantityDescription": "80 g x 3",
+          "displayName": "Kurkure Namkeen Crunchy Snacks (Masala Munch)",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 51,
+            "unitLevelPrice": "21.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/9/5c2ae7fe-e302-4931-ab5f-6f943462c029_1.FOPMasalaMunch_MN_e1750675-53db-4981-9e05-9e95a4ef7805.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "234.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 20,
+          "maxQuantityMessage": "Only 20 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "UXILOGI5U8",
+          "skuId": "TGZX6MF9IO",
+          "quantityDescription": "80 g x 2",
+          "displayName": "Kurkure Namkeen Crunchy Snacks (Masala Munch)",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 38,
+            "unitLevelPrice": "23.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/9/5c2ae7fe-e302-4931-ab5f-6f943462c029_1.FOPMasalaMunch_MN_e1750675-53db-4981-9e05-9e95a4ef7805.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "234.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "96U1P3NOWI",
+          "skuId": "W46IQFR1X7",
+          "quantityDescription": "80 g",
+          "displayName": "Kurkure Namkeen Crunchy Snacks (Masala Munch)",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 19,
+            "unitLevelPrice": "23.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/9/5c2ae7fe-e302-4931-ab5f-6f943462c029_1.FOPMasalaMunch_MN_e1750675-53db-4981-9e05-9e95a4ef7805.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "234.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "F75TJ44CBD",
+      "parentProductId": "5VX0RI0ZCA",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Kurkure Namkeen Crunchy Snacks (Chilli Chatka)",
+      "brand": "Kurkure",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "N2QO8362Y6",
+          "skuId": "IBWMMHQDM2",
+          "quantityDescription": "78.9 g x 3",
+          "displayName": "Kurkure Namkeen Crunchy Snacks (Chilli Chatka)",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 54,
+            "unitLevelPrice": "22.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/10/d6f441c7-baf8-4a22-ab1c-aab7f2655b75_2412_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "59.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "V1Q4MAMOI6",
+          "skuId": "AA49LA3HJB",
+          "quantityDescription": "78.9 g",
+          "displayName": "Kurkure Namkeen Crunchy Snacks (Chilli Chatka)",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 20,
+            "unitLevelPrice": "25.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/10/d6f441c7-baf8-4a22-ab1c-aab7f2655b75_2412_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "59.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "TVXKTFD2B8",
+          "skuId": "71VPKPC7CA",
+          "quantityDescription": "78.9 g x 2",
+          "displayName": "Kurkure Namkeen Crunchy Snacks (Chilli Chatka)",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 40,
+            "unitLevelPrice": "25.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/10/d6f441c7-baf8-4a22-ab1c-aab7f2655b75_2412_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "59.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "QPM28GQ5BO",
+      "parentProductId": "5VX0RI0ZCA",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Kurkure Namkeen Crunchy Snacks (Masala Munch)",
+      "brand": "Kurkure",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "OU4GGJ3KW2",
+          "skuId": "FB8KTCN84G",
+          "quantityDescription": "39.5 g",
+          "displayName": "Kurkure Namkeen Crunchy Snacks (Masala Munch)",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 10,
+            "offerPrice": 10,
+            "unitLevelPrice": "25.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/9/5c2ae7fe-e302-4931-ab5f-6f943462c029_1.FOPMasalaMunch_MN_e1750675-53db-4981-9e05-9e95a4ef7805.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "85k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 20,
+          "maxQuantityMessage": "Only 20 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "D9LLLFKBQR",
+          "skuId": "4VDYBK4JYS",
+          "quantityDescription": "39.5 g x 2",
+          "displayName": "Kurkure Namkeen Crunchy Snacks (Masala Munch)",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 20,
+            "unitLevelPrice": "25.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/9/5c2ae7fe-e302-4931-ab5f-6f943462c029_1.FOPMasalaMunch_MN_e1750675-53db-4981-9e05-9e95a4ef7805.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "85k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 10,
+          "maxQuantityMessage": "Only 10 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "HTEZOORAB5",
+      "parentProductId": "5VX0RI0ZCA",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Farmley Makha Shaka- Masala Stix | Made with Makhana Healthy Snacks",
+      "brand": "Farmley",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "YA0PW7KG32",
+          "skuId": "JOGM7ASB58",
+          "quantityDescription": "33 g",
+          "displayName": "Farmley Makha Shaka- Masala Stix | Made with Makhana Healthy Snacks",
+          "brandName": "Farmley",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 20,
+            "unitLevelPrice": "60.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/1/11/7df2864e-edbe-4ad6-926f-16d6d2364d8c_90057_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "11.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "P48I7X2PPC",
+      "parentProductId": "YVZBSYZWDT",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Kurkure Namkeen Twisteez Snacks (Solid Masti Masala)",
+      "brand": "Kurkure",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "LNP3IEI4B1",
+          "skuId": "CJ52RQK8MI",
+          "quantityDescription": "61 g x 2",
+          "displayName": "Kurkure Namkeen Twisteez Snacks (Solid Masti Masala)",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 40,
+            "unitLevelPrice": "32.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/11/c15a64e4-8dbc-4ed9-9b15-3bd9401ce814_1.Solidmasti_primary_MN_05b9eb17-98ce-43c9-b093-3211f9d227b6.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "48.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "F4K88BZNIQ",
+          "skuId": "H9HY3MUGHD",
+          "quantityDescription": "61 g",
+          "displayName": "Kurkure Namkeen Twisteez Snacks (Solid Masti Masala)",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 20,
+            "unitLevelPrice": "32.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/11/c15a64e4-8dbc-4ed9-9b15-3bd9401ce814_1.Solidmasti_primary_MN_05b9eb17-98ce-43c9-b093-3211f9d227b6.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "48.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "0IFZHN76PS",
+      "parentProductId": "5VX0RI0ZCA",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Farmley Makha Shaka- Tomato Stix (Made with Makhana)",
+      "brand": "Farmley",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "CVE5F8A9PX",
+          "skuId": "9BMA6KDAQD",
+          "quantityDescription": "33 g",
+          "displayName": "Farmley Makha Shaka- Tomato Stix (Made with Makhana)",
+          "brandName": "Farmley",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 28,
+            "unitLevelPrice": "84.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/27/4214a106-a8a2-40e2-a6fe-4046a4fc94b8_316513_1.png",
+          "rating": {
+            "value": "4.2",
+            "count": "5.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "XR1J2BK3B6",
+      "parentProductId": "KFS7PW5JZM",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Kurkure Namkeen Crunchy Snacks (Green Chutney Style)",
+      "brand": "Kurkure",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "BADRAMMF1I",
+          "skuId": "K6ZV1Z50IA",
+          "quantityDescription": "78.9 g x 3",
+          "displayName": "Kurkure Namkeen Crunchy Snacks (Green Chutney Style)",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 54,
+            "unitLevelPrice": "22.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/10/d2bb0e97-ff22-4a2e-8ca0-a440bb245d47_717_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "45.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "S32WB3KX93",
+          "skuId": "1NF6KSYXCA",
+          "quantityDescription": "78.9 g",
+          "displayName": "Kurkure Namkeen Crunchy Snacks (Green Chutney Style)",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 20,
+            "unitLevelPrice": "25.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/10/d2bb0e97-ff22-4a2e-8ca0-a440bb245d47_717_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "45.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "IQBL9G3F7A",
+          "skuId": "237HNP653W",
+          "quantityDescription": "78.9 g x 2",
+          "displayName": "Kurkure Namkeen Crunchy Snacks (Green Chutney Style)",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 40,
+            "unitLevelPrice": "25.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/10/d2bb0e97-ff22-4a2e-8ca0-a440bb245d47_717_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "45.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "7VV2BKDGWH",
+      "parentProductId": "5VX0RI0ZCA",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Red Rock Deli Cheddar & Parmesan Chips | Baked, Not Fried",
+      "brand": "Red Rock Deli",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "Y7MI6TPEIZ",
+          "skuId": "R2RS75FSKC",
+          "quantityDescription": "53 g x 3",
+          "displayName": "Red Rock Deli Cheddar & Parmesan Chips | Baked, Not Fried",
+          "brandName": "Red Rock Deli",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 108,
+            "unitLevelPrice": "67.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/48c8ede9-a93e-4f4c-af17-2fe51c5b6ef5_670467_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "4.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "30PZ0DKMYZ",
+          "skuId": "JHAVM5VX5V",
+          "quantityDescription": "53 g x 2",
+          "displayName": "Red Rock Deli Cheddar & Parmesan Chips | Baked, Not Fried",
+          "brandName": "Red Rock Deli",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 72,
+            "unitLevelPrice": "67.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/48c8ede9-a93e-4f4c-af17-2fe51c5b6ef5_670467_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "4.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "SHA5H7IX2C",
+          "skuId": "G5CSS9AICZ",
+          "quantityDescription": "53 g",
+          "displayName": "Red Rock Deli Cheddar & Parmesan Chips | Baked, Not Fried",
+          "brandName": "Red Rock Deli",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 36,
+            "unitLevelPrice": "67.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/48c8ede9-a93e-4f4c-af17-2fe51c5b6ef5_670467_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "4.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "51EWZF1RUI",
+      "parentProductId": "WRXY58KN38",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Kurkure Namkeen Playz Puffcorn (Yummy Cheese) Baked Snacks",
+      "brand": "Kurkure",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "R00V5KNSRT",
+          "skuId": "CAA268U3VN",
+          "quantityDescription": "52 g x 3",
+          "displayName": "Kurkure Namkeen Playz Puffcorn (Yummy Cheese) Baked Snacks",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 51,
+            "unitLevelPrice": "32.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/30/546e3f0a-35ea-49fa-955e-105679a0f818_1.PT V2_MN_0fa5cf0a-9caa-4233-bb45-88b7991bda12.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "172.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "BWNST8XUNV",
+          "skuId": "HY0D4SG0UD",
+          "quantityDescription": "52 g x 2",
+          "displayName": "Kurkure Namkeen Playz Puffcorn (Yummy Cheese) Baked Snacks",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 38,
+            "unitLevelPrice": "36.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/30/546e3f0a-35ea-49fa-955e-105679a0f818_1.PT V2_MN_0fa5cf0a-9caa-4233-bb45-88b7991bda12.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "172.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 20,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "X11FDHZBDP",
+          "skuId": "YVYMROTS3U",
+          "quantityDescription": "52 g",
+          "displayName": "Kurkure Namkeen Playz Puffcorn (Yummy Cheese) Baked Snacks",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 19,
+            "unitLevelPrice": "36.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/30/546e3f0a-35ea-49fa-955e-105679a0f818_1.PT V2_MN_0fa5cf0a-9caa-4233-bb45-88b7991bda12.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "172.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "Z6LE7I0R4G",
+      "parentProductId": "IX7GWZ6H99",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Red Rock Deli Popped Chips (Buldak) No Palm Oil Snacks",
+      "brand": "Red Rock Deli",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "SS5ZU7R2D5",
+          "skuId": "ZWR7VQ8W4R",
+          "quantityDescription": "40 g",
+          "displayName": "Red Rock Deli Popped Chips (Buldak) No Palm Oil Snacks",
+          "brandName": "Red Rock Deli",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 42,
+            "unitLevelPrice": "105/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/eb5ca856-ca1d-4e5b-90e0-e9854fbcfa31_648580_1.png",
+          "rating": {
+            "value": "4.1",
+            "count": "530"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "RQNVE3M6V9",
+          "skuId": "58IK4H3D73",
+          "quantityDescription": "40 g x 3",
+          "displayName": "Red Rock Deli Popped Chips (Buldak) No Palm Oil Snacks",
+          "brandName": "Red Rock Deli",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 126,
+            "unitLevelPrice": "105/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/eb5ca856-ca1d-4e5b-90e0-e9854fbcfa31_648580_1.png",
+          "rating": {
+            "value": "4.1",
+            "count": "530"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        },
+        {
+          "spinId": "J5J63ATTAY",
+          "skuId": "RGPOO4HWOI",
+          "quantityDescription": "40 g x 2",
+          "displayName": "Red Rock Deli Popped Chips (Buldak) No Palm Oil Snacks",
+          "brandName": "Red Rock Deli",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 84,
+            "unitLevelPrice": "105/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/eb5ca856-ca1d-4e5b-90e0-e9854fbcfa31_648580_1.png",
+          "rating": {
+            "value": "4.1",
+            "count": "530"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "JZGVPP88QP",
+      "parentProductId": "MQN55QF8OD",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Kurkure Namkeen (Naatu Tomato) Multigrain Snacks",
+      "brand": "Kurkure",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "0N9WM05BDF",
+          "skuId": "6IWBSF0FHM",
+          "quantityDescription": "78.9 g x 3",
+          "displayName": "Kurkure Namkeen (Naatu Tomato) Multigrain Snacks",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 54,
+            "unitLevelPrice": "22.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/9/820c9497-3c29-4370-8e43-b3b6c10c0142_1.Naughty Tomato PT_MN_7d2d73dd-438d-491d-98ea-1071a2d6b8be.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "6.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "YTP30VRQ77",
+          "skuId": "YKFKLFCIDK",
+          "quantityDescription": "78.9 g",
+          "displayName": "Kurkure Namkeen (Naatu Tomato) Multigrain Snacks",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 20,
+            "unitLevelPrice": "25.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/9/820c9497-3c29-4370-8e43-b3b6c10c0142_1.Naughty Tomato PT_MN_7d2d73dd-438d-491d-98ea-1071a2d6b8be.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "6.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "6TH215KX03",
+          "skuId": "URRX5VDHHB",
+          "quantityDescription": "78.9 g x 2",
+          "displayName": "Kurkure Namkeen (Naatu Tomato) Multigrain Snacks",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 40,
+            "unitLevelPrice": "25.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/9/820c9497-3c29-4370-8e43-b3b6c10c0142_1.Naughty Tomato PT_MN_7d2d73dd-438d-491d-98ea-1071a2d6b8be.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "6.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "JHNRVYP7J5",
+      "parentProductId": "5VX0RI0ZCA",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Farmley Makha Shaka- Flaming Hot Stix (Made with Makhana)",
+      "brand": "Farmley",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "FSN14VC59X",
+          "skuId": "OIARZQUY70",
+          "quantityDescription": "33 g",
+          "displayName": "Farmley Makha Shaka- Flaming Hot Stix (Made with Makhana)",
+          "brandName": "Farmley",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 21,
+            "unitLevelPrice": "63.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/29/f10c85b1-eb0e-4dd9-a2fe-e831c3713785_01_AL1_09823826-8bdc-48c9-af46-4ef018544f93.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "7.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 8,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "WS55WFWLN7",
+      "parentProductId": "VBPN3DJN8J",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Kurkure Namkeen Crunchy Snacks (Masala Munch)",
+      "brand": "Kurkure",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "N2ZHGM4S9K",
+          "skuId": "0WATGNNX50",
+          "quantityDescription": "94 g",
+          "displayName": "Kurkure Namkeen Crunchy Snacks (Masala Munch)",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 35,
+            "offerPrice": 30,
+            "unitLevelPrice": "31.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/9/47c49ed8-7fa7-4d03-8374-5b4d69ac52f2_9159_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "20.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "SN014AQVIM",
+      "parentProductId": "5VX0RI0ZCA",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Crax Crunchy Noodle Puffs Chips Snacks",
+      "brand": "Crax",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "EHJ1AIVJZJ",
+          "skuId": "J3A4SUI66M",
+          "quantityDescription": "67 g x 3",
+          "displayName": "Crax Crunchy Noodle Puffs Chips Snacks",
+          "brandName": "Crax",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 87,
+            "unitLevelPrice": "43.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/9/335e8cb4-2b62-4af5-aa9a-bdbb04c42438_12_011062e7-424a-4974-adae-635e6d795b90.png",
+          "rating": {
+            "value": "4.5",
+            "count": "5.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "WHCC8GYH6F",
+          "skuId": "6QBDDKBL5G",
+          "quantityDescription": "67 g x 2",
+          "displayName": "Crax Crunchy Noodle Puffs Chips Snacks",
+          "brandName": "Crax",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 58,
+            "unitLevelPrice": "43.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/9/335e8cb4-2b62-4af5-aa9a-bdbb04c42438_12_011062e7-424a-4974-adae-635e6d795b90.png",
+          "rating": {
+            "value": "4.5",
+            "count": "5.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "PZ6E0E4WIA",
+          "skuId": "QT2IPKLNHZ",
+          "quantityDescription": "67 g",
+          "displayName": "Crax Crunchy Noodle Puffs Chips Snacks",
+          "brandName": "Crax",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 29,
+            "unitLevelPrice": "43.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/9/335e8cb4-2b62-4af5-aa9a-bdbb04c42438_12_011062e7-424a-4974-adae-635e6d795b90.png",
+          "rating": {
+            "value": "4.5",
+            "count": "5.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "S3CXWT9OWE",
+      "parentProductId": "8A6A6TCX9Y",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "YELLOW DIAMOND Chulbule Teekha Tadka",
+      "brand": "YELLOW DIAMOND",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "G01F8V76SG",
+          "skuId": "CTQFZBGVCP",
+          "quantityDescription": "75 g",
+          "displayName": "YELLOW DIAMOND Chulbule Teekha Tadka",
+          "brandName": "YELLOW DIAMOND",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 14,
+            "unitLevelPrice": "18.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/5/76b32b09-1e44-435a-8040-d12e2f5e5e49_95259_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "22.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "37ZN5GJE5H",
+      "parentProductId": "HZ0N1K8AFP",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Too Yumm! Karare Chilli Achari | Tangy Spicy Crisps",
+      "brand": "Too Yumm!",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "KNS3C3YP0S",
+          "skuId": "YH5AK9V0SO",
+          "quantityDescription": "100 g",
+          "displayName": "Too Yumm! Karare Chilli Achari | Tangy Spicy Crisps",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 35,
+            "offerPrice": 26,
+            "unitLevelPrice": "26/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/3/b5fa0447-855d-4118-9624-5612caf990dc_NPI-148916_1_20260703_091200.png",
+          "rating": {
+            "value": "4.5",
+            "count": "139"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "RRJODMXP4X",
+      "parentProductId": "9LB4YTF1LO",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Kurkure Namkeen Playz Puffcorn (Yummy Cheese) Baked Snacks",
+      "brand": "Kurkure",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "W7WYNB0KU4",
+          "skuId": "J35Z05ODG5",
+          "quantityDescription": "84 g x 3",
+          "displayName": "Kurkure Namkeen Playz Puffcorn (Yummy Cheese) Baked Snacks",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 150,
+            "offerPrice": 75,
+            "unitLevelPrice": "29.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/30/546e3f0a-35ea-49fa-955e-105679a0f818_1.PT V2_MN_0fa5cf0a-9caa-4233-bb45-88b7991bda12.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "27.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "V7CBA6YQV3",
+          "skuId": "65BWSA626D",
+          "quantityDescription": "84 g x 2",
+          "displayName": "Kurkure Namkeen Playz Puffcorn (Yummy Cheese) Baked Snacks",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 50,
+            "unitLevelPrice": "29.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/30/546e3f0a-35ea-49fa-955e-105679a0f818_1.PT V2_MN_0fa5cf0a-9caa-4233-bb45-88b7991bda12.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "27.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "TGW74VOYKP",
+          "skuId": "6P7S4QM47S",
+          "quantityDescription": "84 g",
+          "displayName": "Kurkure Namkeen Playz Puffcorn (Yummy Cheese) Baked Snacks",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 25,
+            "unitLevelPrice": "29.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/30/546e3f0a-35ea-49fa-955e-105679a0f818_1.PT V2_MN_0fa5cf0a-9caa-4233-bb45-88b7991bda12.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "27.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "TG26LOTPWI",
+      "parentProductId": "IX7GWZ6H99",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        }
+      ]
+    },
+    {
+      "displayName": "Too Yumm! Karare Noodles Masala | Spicy Crisps | No Palm Oil",
+      "brand": "Too Yumm!",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "JL7XQSIIKE",
+          "skuId": "859C31TX7W",
+          "quantityDescription": "100 g",
+          "displayName": "Too Yumm! Karare Noodles Masala | Spicy Crisps | No Palm Oil",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 35,
+            "offerPrice": 26,
+            "unitLevelPrice": "26/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/3/eb3e1fe3-4796-416a-8a2e-125ec5a0014a_NPI-148917_1_20260703_091210.png",
+          "rating": {
+            "value": "4.3",
+            "count": "163"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "FRIOL7L2YQ",
+      "parentProductId": "9LB4YTF1LO",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Kurkure Namkeen Chatpata Masala Jowar Puffs | Baked Snacks",
+      "brand": "Kurkure",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "3M138L6NNG",
+          "skuId": "ZPWSQ27AZ6",
+          "quantityDescription": "56.2 g x 3",
+          "displayName": "Kurkure Namkeen Chatpata Masala Jowar Puffs | Baked Snacks",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 51,
+            "unitLevelPrice": "30.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/2cd9144a-6e06-45bc-8e08-3592950753be_298965_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "4.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "T2F7C3UVZU",
+          "skuId": "754A710LPK",
+          "quantityDescription": "56.2 g x 2",
+          "displayName": "Kurkure Namkeen Chatpata Masala Jowar Puffs | Baked Snacks",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 34,
+            "unitLevelPrice": "30.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/2cd9144a-6e06-45bc-8e08-3592950753be_298965_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "4.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "44LLIB87T7",
+          "skuId": "J6OUH6WTWZ",
+          "quantityDescription": "56.2 g",
+          "displayName": "Kurkure Namkeen Chatpata Masala Jowar Puffs | Baked Snacks",
+          "brandName": "Kurkure",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 17,
+            "unitLevelPrice": "30.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/2/2cd9144a-6e06-45bc-8e08-3592950753be_298965_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "4.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "KNIW16GJFA",
+      "parentProductId": "NQBHKX6R3C",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        }
+      ]
+    },
+    {
+      "displayName": "YELLOW DIAMOND Tomato Flavoured Katori",
+      "brand": "YELLOW DIAMOND",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "B3BHKY22E9",
+          "skuId": "KZLFVAO4WU",
+          "quantityDescription": "60 g",
+          "displayName": "YELLOW DIAMOND Tomato Flavoured Katori",
+          "brandName": "YELLOW DIAMOND",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 15,
+            "unitLevelPrice": "25/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/5/8d289a41-981e-47a5-bdde-3e69b9a2daae_509301_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "12.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "3LO7A4VX2R",
+      "parentProductId": "CKETUWSVAF",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    }
+  ],
+  "similarProducts": [
+    {
+      "displayName": "YELLOW DIAMOND Spicy Korean Chips",
+      "brand": "YELLOW DIAMOND",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "1QYJWZ88QE",
+          "skuId": "6UTYAN2JU5",
+          "quantityDescription": "75 g x 2",
+          "displayName": "YELLOW DIAMOND Spicy Korean Chips",
+          "brandName": "YELLOW DIAMOND",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 55,
+            "unitLevelPrice": "36.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/5/91d132aa-969f-43c6-af34-00046e6836d9_78170_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "11k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "CK38Q649IS",
+          "skuId": "6B0TV6R4YR",
+          "quantityDescription": "75 g",
+          "displayName": "YELLOW DIAMOND Spicy Korean Chips",
+          "brandName": "YELLOW DIAMOND",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 30,
+            "unitLevelPrice": "40/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/5/91d132aa-969f-43c6-af34-00046e6836d9_78170_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "11k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "ZHAN11BK6Y",
+          "skuId": "KJBVXHK7XD",
+          "quantityDescription": "75 g x 3",
+          "displayName": "YELLOW DIAMOND Spicy Korean Chips",
+          "brandName": "YELLOW DIAMOND",
+          "price": {
+            "mrp": 150,
+            "offerPrice": 75,
+            "unitLevelPrice": "33.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/5/91d132aa-969f-43c6-af34-00046e6836d9_78170_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "11k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "3UKRDNPQ2T",
+      "parentProductId": "OL2DJ3YN77",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Bingo Tedhe Medhe Masala Tadka",
+      "brand": "Bingo",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "H05M1YYDQC",
+          "skuId": "QTFJWD4G8O",
+          "quantityDescription": "70 g x 3",
+          "displayName": "Bingo Tedhe Medhe Masala Tadka",
+          "brandName": "Bingo",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 39,
+            "unitLevelPrice": "18.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/30/20ee9d97-5aff-49df-b0bf-207697d3128e_3749_1_MN_237b76e8-ab8f-4b8c-9108-5e3b8ca70180.png",
+          "rating": {
+            "value": "4.4",
+            "count": "263.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "7OTM8DCO8R",
+          "skuId": "D87TUUJ7YS",
+          "quantityDescription": "70 g x 2",
+          "displayName": "Bingo Tedhe Medhe Masala Tadka",
+          "brandName": "Bingo",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 26,
+            "unitLevelPrice": "18.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/30/20ee9d97-5aff-49df-b0bf-207697d3128e_3749_1_MN_237b76e8-ab8f-4b8c-9108-5e3b8ca70180.png",
+          "rating": {
+            "value": "4.4",
+            "count": "263.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "OLH94HD20G",
+          "skuId": "8GWGJPC4BJ",
+          "quantityDescription": "70 g",
+          "displayName": "Bingo Tedhe Medhe Masala Tadka",
+          "brandName": "Bingo",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 13,
+            "unitLevelPrice": "18.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/30/20ee9d97-5aff-49df-b0bf-207697d3128e_3749_1_MN_237b76e8-ab8f-4b8c-9108-5e3b8ca70180.png",
+          "rating": {
+            "value": "4.4",
+            "count": "263.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "OQ0972JJAM",
+      "parentProductId": "M9II6IGBS9",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "YELLOW DIAMOND Plain Salted Chips",
+      "brand": "YELLOW DIAMOND",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "JVHXW93ZK0",
+          "skuId": "W8W6UBKDLB",
+          "quantityDescription": "55 g",
+          "displayName": "YELLOW DIAMOND Plain Salted Chips",
+          "brandName": "YELLOW DIAMOND",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 16,
+            "unitLevelPrice": "29.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/5/66bb7217-9ea5-4cae-9698-2516b3d76d69_696787_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "11.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "ZHY0U9OC3M",
+      "parentProductId": "MGCD186WEG",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Bingo Mad Angles Achaari Masti Masala Crisps",
+      "brand": "Bingo",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "8UQFZJK7TG",
+          "skuId": "NPJ290SJ2N",
+          "quantityDescription": "56 g x 3",
+          "displayName": "Bingo Mad Angles Achaari Masti Masala Crisps",
+          "brandName": "Bingo",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 48,
+            "unitLevelPrice": "28.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/4/b224e55d-9449-46c2-b0b0-762bb8e7ede8_203_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "188.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "29J4V2O7YB",
+          "skuId": "8BKRVWD45U",
+          "quantityDescription": "56 g x 2",
+          "displayName": "Bingo Mad Angles Achaari Masti Masala Crisps",
+          "brandName": "Bingo",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 24,
+            "unitLevelPrice": "21.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/4/b224e55d-9449-46c2-b0b0-762bb8e7ede8_203_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "188.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "9NOH4UTXN3",
+          "skuId": "SULKZ4KAJ3",
+          "quantityDescription": "56 g",
+          "displayName": "Bingo Mad Angles Achaari Masti Masala Crisps",
+          "brandName": "Bingo",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 16,
+            "unitLevelPrice": "28.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/4/b224e55d-9449-46c2-b0b0-762bb8e7ede8_203_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "188.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "IKILKGXMS0",
+      "parentProductId": "XR9GP1N5L0",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_PREVIOUSLY_BOUGHT",
+          "text": "Previously Bought",
+          "backgroundColor": "#262626"
+        }
+      ]
+    },
+    {
+      "displayName": "Too Yumm! Smoking Hot Bhoot Potato Chips",
+      "brand": "Too Yumm!",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "31ZB7BY7BY",
+          "skuId": "C2MGCFC91W",
+          "quantityDescription": "79 g x 3",
+          "displayName": "Too Yumm! Smoking Hot Bhoot Potato Chips",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 165,
+            "offerPrice": 96,
+            "unitLevelPrice": "40.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/8/12d81a85-e6a3-4203-aeb1-be98e53b8830_1_MN_de6cf302-d24c-459d-90ba-a2d86f83d2b5.png",
+          "rating": {
+            "value": "4.4",
+            "count": "40.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "45YWIZCG9T",
+          "skuId": "V9SQCIQV4X",
+          "quantityDescription": "79 g x 2",
+          "displayName": "Too Yumm! Smoking Hot Bhoot Potato Chips",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 110,
+            "offerPrice": 64,
+            "unitLevelPrice": "40.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/8/12d81a85-e6a3-4203-aeb1-be98e53b8830_1_MN_de6cf302-d24c-459d-90ba-a2d86f83d2b5.png",
+          "rating": {
+            "value": "4.4",
+            "count": "40.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "WLH31LVOZP",
+          "skuId": "2PWLNNA5BI",
+          "quantityDescription": "79 g",
+          "displayName": "Too Yumm! Smoking Hot Bhoot Potato Chips",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 55,
+            "offerPrice": 32,
+            "unitLevelPrice": "40.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/8/12d81a85-e6a3-4203-aeb1-be98e53b8830_1_MN_de6cf302-d24c-459d-90ba-a2d86f83d2b5.png",
+          "rating": {
+            "value": "4.4",
+            "count": "40.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "FKYN2H7GON",
+      "parentProductId": "YADB5E1U0C",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Uncle Chipps Crunchy Potato Chips (Spicy Treat)",
+      "brand": "Uncle Chipps",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "O5Q0N51BOY",
+          "skuId": "6M3T705PT4",
+          "quantityDescription": "48.1 g x 2",
+          "displayName": "Uncle Chipps Crunchy Potato Chips (Spicy Treat)",
+          "brandName": "Uncle Chipps",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 38,
+            "unitLevelPrice": "39.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/30/d45a5f60-2028-4342-abda-b311376763c9_1_ff2b3f2d-4299-4c3d-8130-380b2ddb9416.png",
+          "rating": {
+            "value": "4.5",
+            "count": "106.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 20,
+          "maxQuantityMessage": "Only 20 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "ICDM8F7ZTR",
+          "skuId": "2AA3XQZVRT",
+          "quantityDescription": "48.1 g",
+          "displayName": "Uncle Chipps Crunchy Potato Chips (Spicy Treat)",
+          "brandName": "Uncle Chipps",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 19,
+            "unitLevelPrice": "39.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/30/d45a5f60-2028-4342-abda-b311376763c9_1_ff2b3f2d-4299-4c3d-8130-380b2ddb9416.png",
+          "rating": {
+            "value": "4.5",
+            "count": "106.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "FZ42E2IF2W",
+      "parentProductId": "9VB0NC0S9W",
+      "isPromoted": false
+    },
+    {
+      "displayName": "YELLOW DIAMOND Classic Salted Chips",
+      "brand": "YELLOW DIAMOND",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "3LWTCMXXG2",
+          "skuId": "6V542VS0RX",
+          "quantityDescription": "55 g",
+          "displayName": "YELLOW DIAMOND Classic Salted Chips",
+          "brandName": "YELLOW DIAMOND",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 16,
+            "unitLevelPrice": "29.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/5/eb40f5ab-bc12-4a32-919a-dc546cf37ca6_417336_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "18.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "E0XH4E8LQ9",
+      "parentProductId": "OL2DJ3YN77",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Cheetos Crunchy Corn Snacks (Masala Balls)",
+      "brand": "Cheetos",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "H94Q6DXPTG",
+          "skuId": "UQ5FS7BS69",
+          "quantityDescription": "28 g x 3",
+          "displayName": "Cheetos Crunchy Corn Snacks (Masala Balls)",
+          "brandName": "Cheetos",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 30,
+            "unitLevelPrice": "35.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/21/92b7c162-9dcb-4b71-815b-80fecf7fbce8_1.MB FOP_f39c91c8-46d8-4a3a-bd4a-093437b4e8ca.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "16.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 10,
+          "maxQuantityMessage": "Only 10 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "XD6JJQG2QK",
+          "skuId": "13NXNLAXU5",
+          "quantityDescription": "28 g",
+          "displayName": "Cheetos Crunchy Corn Snacks (Masala Balls)",
+          "brandName": "Cheetos",
+          "price": {
+            "mrp": 10,
+            "offerPrice": 10,
+            "unitLevelPrice": "35.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/21/92b7c162-9dcb-4b71-815b-80fecf7fbce8_1.MB FOP_f39c91c8-46d8-4a3a-bd4a-093437b4e8ca.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "16.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 30,
+          "maxQuantityMessage": "Only 30 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "TCQ6D2HJMP",
+      "parentProductId": "ESZKA55TSF",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Too Yumm Chilli Chataka Veggie Stix, 60% Less Saturated Fats, No Palm Oil Healthy Snacks",
+      "brand": "Too Yumm!",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "8LPV1QSVCT",
+          "skuId": "MRQH07BCI0",
+          "quantityDescription": "43 g x 2",
+          "displayName": "Too Yumm Chilli Chataka Veggie Stix, 60% Less Saturated Fats, No Palm Oil Healthy Snacks",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 40,
+            "unitLevelPrice": "46.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/11/d72943b9-ba14-4b6f-af31-ed30e173c050_1_MN_788f1979-2dab-443f-baf2-da902e1e2de8.png",
+          "rating": {
+            "value": "4.3",
+            "count": "9.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "TLCP753YQC",
+          "skuId": "ZGXRP3SFT0",
+          "quantityDescription": "43 g",
+          "displayName": "Too Yumm Chilli Chataka Veggie Stix, 60% Less Saturated Fats, No Palm Oil Healthy Snacks",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 25,
+            "offerPrice": 20,
+            "unitLevelPrice": "46.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/11/d72943b9-ba14-4b6f-af31-ed30e173c050_1_MN_788f1979-2dab-443f-baf2-da902e1e2de8.png",
+          "rating": {
+            "value": "4.3",
+            "count": "9.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "N88ZOWCTO4",
+      "parentProductId": "9CBQOOEY7O",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Too Yumm! Munchy Masala Karare, 60% Less Saturated Fats, No Palm Oil Healthy Crisps Namkeen",
+      "brand": "Too Yumm!",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "XZ7A2NDGRH",
+          "skuId": "L4BUYKP33G",
+          "quantityDescription": "80 g x 3",
+          "displayName": "Too Yumm! Munchy Masala Karare, 60% Less Saturated Fats, No Palm Oil Healthy Crisps Namkeen",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 75,
+            "offerPrice": 48,
+            "unitLevelPrice": "20/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/12/60620202-cd08-4d19-afd7-3fb347716d30_mn_bg_removed_AL13_692c91c5-0b10-4e93-8b49-e1f14214c4a6.png",
+          "rating": {
+            "value": "4.4",
+            "count": "27.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "WS8GIYV42B",
+          "skuId": "LX24Q8LII1",
+          "quantityDescription": "80 g x 2",
+          "displayName": "Too Yumm! Munchy Masala Karare, 60% Less Saturated Fats, No Palm Oil Healthy Crisps Namkeen",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 32,
+            "unitLevelPrice": "20/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/12/60620202-cd08-4d19-afd7-3fb347716d30_mn_bg_removed_AL13_692c91c5-0b10-4e93-8b49-e1f14214c4a6.png",
+          "rating": {
+            "value": "4.4",
+            "count": "27.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "CHJRI9FEGK",
+          "skuId": "G52P10H04M",
+          "quantityDescription": "80 g",
+          "displayName": "Too Yumm! Munchy Masala Karare, 60% Less Saturated Fats, No Palm Oil Healthy Crisps Namkeen",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 25,
+            "offerPrice": 16,
+            "unitLevelPrice": "20/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/12/60620202-cd08-4d19-afd7-3fb347716d30_mn_bg_removed_AL13_692c91c5-0b10-4e93-8b49-e1f14214c4a6.png",
+          "rating": {
+            "value": "4.4",
+            "count": "27.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "72P8N43ZWN",
+      "parentProductId": "9CBQOOEY7O",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Too Yumm! Veggie Stix Sour Cream & Onion",
+      "brand": "Too Yumm!",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "Z3AJ9XC21G",
+          "skuId": "9LTF5KJITR",
+          "quantityDescription": "43 g x 3",
+          "displayName": "Too Yumm! Veggie Stix Sour Cream & Onion",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 48,
+            "unitLevelPrice": "37.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/10/9d08a1a3-8a08-499f-ada2-ac95bf11c7b3_1485_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "5.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "YZA5SJGV1X",
+          "skuId": "JV63D6D3PX",
+          "quantityDescription": "43 g x 2",
+          "displayName": "Too Yumm! Veggie Stix Sour Cream & Onion",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 32,
+            "unitLevelPrice": "37.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/10/9d08a1a3-8a08-499f-ada2-ac95bf11c7b3_1485_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "5.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "ZMGNACAAB9",
+          "skuId": "CGR5VXQ7NV",
+          "quantityDescription": "43 g",
+          "displayName": "Too Yumm! Veggie Stix Sour Cream & Onion",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 16,
+            "unitLevelPrice": "37.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/10/9d08a1a3-8a08-499f-ada2-ac95bf11c7b3_1485_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "5.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "BY3U83O3WM",
+      "parentProductId": "T7BHYIL5OB",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Balaji Crunchem Masala Masti Wafers",
+      "brand": "Balaji",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "O50UI1YTAW",
+          "skuId": "957QK6XIFH",
+          "quantityDescription": "60 g",
+          "displayName": "Balaji Crunchem Masala Masti Wafers",
+          "brandName": "Balaji",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 20,
+            "unitLevelPrice": "33.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/16/25bdc567-82fd-43a2-bbfd-646ad4cc9074_CMM-FOP_MN_68f29979-803c-4482-9a96-49b31da3b95c.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "17.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "9RTGDSHQTB",
+      "parentProductId": "QN3BIXLUHR",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Too Yumm Hot Spicy Korean Karare Namkeen",
+      "brand": "Too Yumm!",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "WFGTK4IG2P",
+          "skuId": "NCHOG6F7MI",
+          "quantityDescription": "90 g x 3",
+          "displayName": "Too Yumm Hot Spicy Korean Karare Namkeen",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 105,
+            "offerPrice": 78,
+            "unitLevelPrice": "28.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/28/32e59b2b-d83b-4e55-a606-ec8ea4f068f1_1_MN_e60dbc7d-cf8c-4839-ad57-834059d9aea9.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "1.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "LO1C3LDLBZ",
+          "skuId": "VO7OV3M8H1",
+          "quantityDescription": "90 g x 2",
+          "displayName": "Too Yumm Hot Spicy Korean Karare Namkeen",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 52,
+            "unitLevelPrice": "28.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/28/32e59b2b-d83b-4e55-a606-ec8ea4f068f1_1_MN_e60dbc7d-cf8c-4839-ad57-834059d9aea9.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "1.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "EKNPN39MT9",
+          "skuId": "NBTB2RIYYQ",
+          "quantityDescription": "90 g",
+          "displayName": "Too Yumm Hot Spicy Korean Karare Namkeen",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 35,
+            "offerPrice": 26,
+            "unitLevelPrice": "28.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/28/32e59b2b-d83b-4e55-a606-ec8ea4f068f1_1_MN_e60dbc7d-cf8c-4839-ad57-834059d9aea9.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "1.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "0V0R5P5XE0",
+      "parentProductId": "43AD2SP8VD",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Bingo Mad Angles Tomato Madness Crisps",
+      "brand": "Bingo",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "LYRRDA7HKI",
+          "skuId": "0GHXH2ZTRY",
+          "quantityDescription": "56 g x 3",
+          "displayName": "Bingo Mad Angles Tomato Madness Crisps",
+          "brandName": "Bingo",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 57,
+            "unitLevelPrice": "33.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/3/d8093e64-9c70-425e-a3d6-d8e71043f940_637_2.png",
+          "rating": {
+            "value": "4.5",
+            "count": "37.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "0XP6HPPGAF",
+          "skuId": "942QJF8GXM",
+          "quantityDescription": "56 g x 2",
+          "displayName": "Bingo Mad Angles Tomato Madness Crisps",
+          "brandName": "Bingo",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 35,
+            "unitLevelPrice": "31.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/3/d8093e64-9c70-425e-a3d6-d8e71043f940_637_2.png",
+          "rating": {
+            "value": "4.5",
+            "count": "37.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "T498MF1FXS",
+          "skuId": "GLS7BZHOAA",
+          "quantityDescription": "56 g",
+          "displayName": "Bingo Mad Angles Tomato Madness Crisps",
+          "brandName": "Bingo",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 19,
+            "unitLevelPrice": "33.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/3/d8093e64-9c70-425e-a3d6-d8e71043f940_637_2.png",
+          "rating": {
+            "value": "4.5",
+            "count": "37.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "J8IRZ0H8JX",
+      "parentProductId": "XR9GP1N5L0",
+      "isPromoted": false
+    },
+    {
+      "displayName": "YELLOW DIAMOND Piri Piri Chips",
+      "brand": "YELLOW DIAMOND",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "K77LQD3YZ0",
+          "skuId": "IBTNHNMLTR",
+          "quantityDescription": "55 g",
+          "displayName": "YELLOW DIAMOND Piri Piri Chips",
+          "brandName": "YELLOW DIAMOND",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 16,
+            "unitLevelPrice": "29.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/5/f91a5127-bedd-43c4-b9c2-d8d0b2c8649e_534762_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "8.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "FK6Q47U10R",
+      "parentProductId": "OL2DJ3YN77",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Bingo Mad Angles Masala Crisps",
+      "brand": "Bingo",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "NGRD7X2AS1",
+          "skuId": "WQS4WRTT87",
+          "quantityDescription": "56 g x 3",
+          "displayName": "Bingo Mad Angles Masala Crisps",
+          "brandName": "Bingo",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 50,
+            "unitLevelPrice": "29.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/27/6530325f-a885-4752-b2d0-8774b0a58290_FOP_874e393f-ccc2-46e1-9123-fb984d982797.png",
+          "rating": {
+            "value": "4.5",
+            "count": "22.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "OZ9C6QVSX6",
+          "skuId": "RQMXO6AQRQ",
+          "quantityDescription": "56 g x 2",
+          "displayName": "Bingo Mad Angles Masala Crisps",
+          "brandName": "Bingo",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 35,
+            "unitLevelPrice": "31.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/27/6530325f-a885-4752-b2d0-8774b0a58290_FOP_874e393f-ccc2-46e1-9123-fb984d982797.png",
+          "rating": {
+            "value": "4.5",
+            "count": "22.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "0IKFU3MAVD",
+          "skuId": "XQA9G9SKPG",
+          "quantityDescription": "56 g",
+          "displayName": "Bingo Mad Angles Masala Crisps",
+          "brandName": "Bingo",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 19,
+            "unitLevelPrice": "33.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/27/6530325f-a885-4752-b2d0-8774b0a58290_FOP_874e393f-ccc2-46e1-9123-fb984d982797.png",
+          "rating": {
+            "value": "4.5",
+            "count": "22.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "NTL33E2IP3",
+      "parentProductId": "XR9GP1N5L0",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "YELLOW DIAMOND Magic Masala Chips",
+      "brand": "YELLOW DIAMOND",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "3PJ868IV81",
+          "skuId": "ZD6L0WB2XA",
+          "quantityDescription": "55 g",
+          "displayName": "YELLOW DIAMOND Magic Masala Chips",
+          "brandName": "YELLOW DIAMOND",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 16,
+            "unitLevelPrice": "29.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/5/256d5372-c73b-411d-9689-b68042a28ec9_362971_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "13.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "ST8AHJEYS4",
+      "parentProductId": "OL2DJ3YN77",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "BALAJI Crunchex Chilli Tadka Potato Wafers",
+      "brand": "Balaji",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "5W2V0NP7HQ",
+          "skuId": "N2V0AVRA7M",
+          "quantityDescription": "140 g",
+          "displayName": "BALAJI Crunchex Chilli Tadka Potato Wafers",
+          "brandName": "Balaji",
+          "price": {
+            "mrp": 45,
+            "offerPrice": 45,
+            "unitLevelPrice": "32.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/17/b9f12ebf-d96f-4199-8b3b-063403bc9d92_53915_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "27.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "20CNBQJSS6",
+      "parentProductId": "BW8UFACITZ",
+      "isPromoted": false
+    },
+    {
+      "displayName": "YELLOW DIAMOND Plain Salted Pipes & YELLOW DIAMOND Cream n Onion Chips",
+      "brand": "YELLOW DIAMOND",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "34CX3DB87I",
+          "skuId": "0ADVDTVBY8",
+          "quantityDescription": "1 Combo",
+          "displayName": "YELLOW DIAMOND Plain Salted Pipes & YELLOW DIAMOND Cream n Onion Chips",
+          "brandName": "YELLOW DIAMOND",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 46
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/9/4/88908203-221e-4067-87fc-96610e97b237_VC_IP5VSACH8.png",
+          "rating": {
+            "value": "4.3",
+            "count": "99"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "FO0RIN9Y0Z",
+      "parentProductId": "OAHIFPJ7JT",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Crax Curls Chatpata Masala Puff Snacks",
+      "brand": "Crax",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "PKWNGXGQ54",
+          "skuId": "OMSGCPC7AZ",
+          "quantityDescription": "78 g x 3",
+          "displayName": "Crax Curls Chatpata Masala Puff Snacks",
+          "brandName": "Crax",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 75,
+            "unitLevelPrice": "32.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/9/71c8db64-c99d-4b48-a90a-bff656011543_CopyofCurlsCMRevised_MN_306e56b6-184d-43fc-9043-2e3ac995ca96.png",
+          "rating": {
+            "value": "4.5",
+            "count": "24.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "GTFSKAX0BQ",
+          "skuId": "W5ZYU0GV5W",
+          "quantityDescription": "78 g x 2",
+          "displayName": "Crax Curls Chatpata Masala Puff Snacks",
+          "brandName": "Crax",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 50,
+            "unitLevelPrice": "32.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/9/71c8db64-c99d-4b48-a90a-bff656011543_CopyofCurlsCMRevised_MN_306e56b6-184d-43fc-9043-2e3ac995ca96.png",
+          "rating": {
+            "value": "4.5",
+            "count": "24.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 11,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "C2FO2L4QNF",
+          "skuId": "NKLSJIFU3O",
+          "quantityDescription": "78 g",
+          "displayName": "Crax Curls Chatpata Masala Puff Snacks",
+          "brandName": "Crax",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 25,
+            "unitLevelPrice": "32.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/9/71c8db64-c99d-4b48-a90a-bff656011543_CopyofCurlsCMRevised_MN_306e56b6-184d-43fc-9043-2e3ac995ca96.png",
+          "rating": {
+            "value": "4.5",
+            "count": "24.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 20,
+          "maxQuantityMessage": "Only 20 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "BKFIPLM52R",
+      "parentProductId": "8A6A6TCX9Y",
+      "isPromoted": false
+    }
+  ]
+}

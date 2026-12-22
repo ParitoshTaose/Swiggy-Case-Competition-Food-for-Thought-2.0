@@ -1,0 +1,10 @@
+{
+  "families": 150,
+  "median_saving_pct": 1.65,
+  "mean_saving_pct": 7.5,
+  "share_ge_10pct": 0.293,
+  "ge10_count": 44,
+  "ge10_solo_affordable": 22,
+  "ge10_needing_group_spend_over_200": 22,
+  "best_value_is_multipack_of_same_sku": 94
+}

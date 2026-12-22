@@ -1,0 +1,3124 @@
+{
+  "query": "oreo",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "Cadbury Oreo Vanilla Flavour Crème Sandwich Biscuit",
+      "brand": "Cadbury",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "K84CT4POJ3",
+          "skuId": "4O1D7VWQ65",
+          "quantityDescription": "41.75 g",
+          "displayName": "Cadbury Oreo Vanilla Flavour Crème Sandwich Biscuit",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 10,
+            "offerPrice": 10,
+            "unitLevelPrice": "24/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/f08528d2-7c14-4997-a4c7-147786e5b616_1_MN_ae463c7c-c88e-4203-a4d2-b8165033c2a8.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "172k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "Y3SLAVFRLI",
+      "parentProductId": "NHVULAEQEG",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit",
+      "brand": "Cadbury",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "CC1AOPS18F",
+          "skuId": "TWPTBU61LN",
+          "quantityDescription": "125.25 g x 3",
+          "displayName": "Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 103,
+            "unitLevelPrice": "27.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/90b938c6-cd39-49c8-b8da-0792054b01fb_1_MN_cc1fd786-59fc-40a7-a8e9-80c78b044bab.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "4.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "0TD16P95N0",
+          "skuId": "GUWPRGR6YM",
+          "quantityDescription": "125.25 g x 2",
+          "displayName": "Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 69,
+            "unitLevelPrice": "27.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/90b938c6-cd39-49c8-b8da-0792054b01fb_1_MN_cc1fd786-59fc-40a7-a8e9-80c78b044bab.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "4.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "U6OS801S69",
+          "skuId": "0KZB4S2PRM",
+          "quantityDescription": "125.25 g",
+          "displayName": "Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 37,
+            "unitLevelPrice": "29.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/90b938c6-cd39-49c8-b8da-0792054b01fb_1_MN_cc1fd786-59fc-40a7-a8e9-80c78b044bab.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "4.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "WQ65KED6QK",
+      "parentProductId": "2ZC3M28GDW",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit",
+      "brand": "Cadbury",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "UFXMH9RRI6",
+          "skuId": "BFI0FAZNRS",
+          "quantityDescription": "41.75 g",
+          "displayName": "Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 10,
+            "offerPrice": 10,
+            "unitLevelPrice": "24/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/0062e101-cfdb-4e86-ab0f-afa825cc8c0d_1_MN_6489f499-8c56-46d1-98a7-b8231cd89c52.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "73.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "YX0WBM15CD",
+          "skuId": "OI1NOHCUJX",
+          "quantityDescription": "41.75 g x 2",
+          "displayName": "Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 20,
+            "unitLevelPrice": "24/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/0062e101-cfdb-4e86-ab0f-afa825cc8c0d_1_MN_6489f499-8c56-46d1-98a7-b8231cd89c52.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "73.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "WF2YNQZQ84",
+      "parentProductId": "2ZC3M28GDW",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Cadbury Oreo Vanilla Flavour Crème Sandwich Biscuit",
+      "brand": "Cadbury",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "59MTT9OQZA",
+          "skuId": "4QSNBB3BV2",
+          "quantityDescription": "125.25 g x 2",
+          "displayName": "Cadbury Oreo Vanilla Flavour Crème Sandwich Biscuit",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 71,
+            "unitLevelPrice": "28.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/e35d72fa-3d95-4513-b3c2-308671c4dd57_1_MN_4a6bd0b2-25f4-4d79-9cc2-d682a430cec8.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "6.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "TSO65H370J",
+          "skuId": "P8MW2RGHAM",
+          "quantityDescription": "125.25 g x 3",
+          "displayName": "Cadbury Oreo Vanilla Flavour Crème Sandwich Biscuit",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 111,
+            "unitLevelPrice": "29.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/e35d72fa-3d95-4513-b3c2-308671c4dd57_1_MN_4a6bd0b2-25f4-4d79-9cc2-d682a430cec8.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "6.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "P00OLFQCBF",
+          "skuId": "SH0KXVSB2Z",
+          "quantityDescription": "125.25 g",
+          "displayName": "Cadbury Oreo Vanilla Flavour Crème Sandwich Biscuit",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 37,
+            "unitLevelPrice": "29.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/e35d72fa-3d95-4513-b3c2-308671c4dd57_1_MN_4a6bd0b2-25f4-4d79-9cc2-d682a430cec8.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "6.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "K7VQTZ0LJA",
+      "parentProductId": "ZQLVTYRWXP",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Cadbury Oreo Strawberry  Flavour Crème Sandwich Biscuit",
+      "brand": "Cadbury",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ALXNOZUU9D",
+          "skuId": "ZPJRIY76UX",
+          "quantityDescription": "41.75 g",
+          "displayName": "Cadbury Oreo Strawberry  Flavour Crème Sandwich Biscuit",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 10,
+            "offerPrice": 10,
+            "unitLevelPrice": "24/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/4ecd6e30-54f5-44d7-8982-a18fd258d906_1_8aaa2aa7-dfc6-4b03-a901-014acdbc6fb2.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "71.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "XCVH7ZWGL0",
+          "skuId": "6Z5O7D6LXH",
+          "quantityDescription": "41.75 g x 2",
+          "displayName": "Cadbury Oreo Strawberry  Flavour Crème Sandwich Biscuit",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 20,
+            "unitLevelPrice": "24/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/4ecd6e30-54f5-44d7-8982-a18fd258d906_1_8aaa2aa7-dfc6-4b03-a901-014acdbc6fb2.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "71.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "TXD77WZYY9",
+      "parentProductId": "FJZC8J88GP",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Cadbury Oreo Vanilla Flavour Crème Sandwich Biscuit Family Pack",
+      "brand": "Cadbury (Imported)",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "M7DBJ9GOY3",
+          "skuId": "4K1YKLKMFB",
+          "quantityDescription": "275.55 g x 3",
+          "displayName": "Cadbury Oreo Vanilla Flavour Crème Sandwich Biscuit Family Pack",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 261,
+            "offerPrice": 200,
+            "unitLevelPrice": "24.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/e85df090-4f6b-421f-8fd5-87cf25fac871_1_MN_766f0ff8-1cc2-409d-88c9-8f2f429de8e8.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "7.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "1S3BFX4LRW",
+          "skuId": "JVCK61OP1D",
+          "quantityDescription": "275.55 g x 2",
+          "displayName": "Cadbury Oreo Vanilla Flavour Crème Sandwich Biscuit Family Pack",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 174,
+            "offerPrice": 134,
+            "unitLevelPrice": "24.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/e85df090-4f6b-421f-8fd5-87cf25fac871_1_MN_766f0ff8-1cc2-409d-88c9-8f2f429de8e8.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "7.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "N2AL6UWUYI",
+          "skuId": "8TKCGWR2XJ",
+          "quantityDescription": "275.55 g",
+          "displayName": "Cadbury Oreo Vanilla Flavour Crème Sandwich Biscuit Family Pack",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 87,
+            "offerPrice": 71,
+            "unitLevelPrice": "25.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/e85df090-4f6b-421f-8fd5-87cf25fac871_1_MN_766f0ff8-1cc2-409d-88c9-8f2f429de8e8.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "7.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "XDNISVFSNK",
+      "parentProductId": "IJ0O2CEO9R",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+      "brand": "Cadbury (Imported)",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "JWGDN9G4K4",
+          "skuId": "9GHIDVCLGQ",
+          "quantityDescription": "108.55 g x 3",
+          "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 77,
+            "unitLevelPrice": "23.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/27/9c9f425b-f056-480d-a157-b513895ffcaa_1_MN_f1972641-a3a7-494a-a6d2-d13afbd0219b.png",
+          "rating": {
+            "value": "4.4",
+            "count": "7.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "VKH3OG79CT",
+          "skuId": "475APJ99D7",
+          "quantityDescription": "108.55 g x 2",
+          "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 52,
+            "unitLevelPrice": "24/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/27/9c9f425b-f056-480d-a157-b513895ffcaa_1_MN_f1972641-a3a7-494a-a6d2-d13afbd0219b.png",
+          "rating": {
+            "value": "4.4",
+            "count": "7.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "E4VKNVO529",
+          "skuId": "ARJLD18KGB",
+          "quantityDescription": "108.55 g",
+          "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 27,
+            "unitLevelPrice": "24.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/27/9c9f425b-f056-480d-a157-b513895ffcaa_1_MN_f1972641-a3a7-494a-a6d2-d13afbd0219b.png",
+          "rating": {
+            "value": "4.4",
+            "count": "7.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "UPBYFVALZU",
+      "parentProductId": "5US18ZWPCS",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit Family Pack",
+      "brand": "Cadbury (Imported)",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "IFDG0XDGT0",
+          "skuId": "JPTDJLGKJ8",
+          "quantityDescription": "275.55 g x 2",
+          "displayName": "Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit Family Pack",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 174,
+            "offerPrice": 134,
+            "unitLevelPrice": "24.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/ac785563-5cfe-493d-857a-26027dc71805_1_MN_1301d830-e37b-40c1-a1ee-4e9d5b1204ea.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "6.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "TW4MJ4QX67",
+          "skuId": "6O5TKUUDY1",
+          "quantityDescription": "275.55 g",
+          "displayName": "Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit Family Pack",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 87,
+            "offerPrice": 71,
+            "unitLevelPrice": "25.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/ac785563-5cfe-493d-857a-26027dc71805_1_MN_1301d830-e37b-40c1-a1ee-4e9d5b1204ea.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "6.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "X9KFCCMZMG",
+          "skuId": "TZ18X6Q4YZ",
+          "quantityDescription": "275.55 g x 3",
+          "displayName": "Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit Family Pack",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 261,
+            "offerPrice": 200,
+            "unitLevelPrice": "24.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/ac785563-5cfe-493d-857a-26027dc71805_1_MN_1301d830-e37b-40c1-a1ee-4e9d5b1204ea.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "6.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "JN94932996",
+      "parentProductId": "KC2XXU2YDU",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Cadbury Oreo Strawberry Flavour Crème Sandwich Biscuit",
+      "brand": "Cadbury",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "C0Q3SM40BZ",
+          "skuId": "CBCUFSY0VH",
+          "quantityDescription": "108.55 g",
+          "displayName": "Cadbury Oreo Strawberry Flavour Crème Sandwich Biscuit",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 30,
+            "unitLevelPrice": "27.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/20/583ccc67-45f9-4faa-ac7a-34280e7010fb_mn_bg_removed_AL7_0d87ab9b-203e-42dc-9a1e-ac1d6f37a7ef.png",
+          "rating": {
+            "value": "4.5",
+            "count": "4.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "QOIAGWV698",
+          "skuId": "GLHDJTLC77",
+          "quantityDescription": "108.55 g x 2",
+          "displayName": "Cadbury Oreo Strawberry Flavour Crème Sandwich Biscuit",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 57,
+            "unitLevelPrice": "26.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/20/583ccc67-45f9-4faa-ac7a-34280e7010fb_mn_bg_removed_AL7_0d87ab9b-203e-42dc-9a1e-ac1d6f37a7ef.png",
+          "rating": {
+            "value": "4.5",
+            "count": "4.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "C8Y4101Z3Q",
+      "parentProductId": "PBTK6HK7BP",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Cadbury Oreo Vanilla Flavour Crème Sandwich Biscuit Jumbo Pack",
+      "brand": "Cadbury (Imported)",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "L0PSONM6Q7",
+          "skuId": "84DVVRFLYP",
+          "quantityDescription": "459.25 g x 2",
+          "displayName": "Cadbury Oreo Vanilla Flavour Crème Sandwich Biscuit Jumbo Pack",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 288,
+            "offerPrice": 191,
+            "unitLevelPrice": "20.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/0e28b54f-7779-49ca-964b-5a6ebe0bd2f2_1_MN_6f82cb6a-5906-46b2-b971-a88102702382.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "1.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "OJXVO0PMW1",
+          "skuId": "MRY6MG05NT",
+          "quantityDescription": "459.25 g",
+          "displayName": "Cadbury Oreo Vanilla Flavour Crème Sandwich Biscuit Jumbo Pack",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 144,
+            "offerPrice": 110,
+            "unitLevelPrice": "24/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/0e28b54f-7779-49ca-964b-5a6ebe0bd2f2_1_MN_6f82cb6a-5906-46b2-b971-a88102702382.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "1.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "U0ZBMIABLJ",
+      "parentProductId": "7WFG2A8RAE",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Cadbury Oreo BTS Korean Sweet Pancake Flavour Crème Biscuit Set Of 3",
+      "brand": "Cadbury",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "D46AR6ACIH",
+          "skuId": "TLDB3Z6GBV",
+          "quantityDescription": "310.5 g x 2",
+          "displayName": "Cadbury Oreo BTS Korean Sweet Pancake Flavour Crème Biscuit Set Of 3",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 268,
+            "offerPrice": 205,
+            "unitLevelPrice": "33/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/8/bc6407e2-1eff-40f4-94fa-f809a4733c91_NPI-143335_1_20260608_042131.png",
+          "rating": {
+            "value": "4.6",
+            "count": "997"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "Z8N0HGKO8R",
+          "skuId": "DMOF2GUZPZ",
+          "quantityDescription": "310.5 g",
+          "displayName": "Cadbury Oreo BTS Korean Sweet Pancake Flavour Crème Biscuit Set Of 3",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 134,
+            "offerPrice": 109,
+            "unitLevelPrice": "35.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/8/bc6407e2-1eff-40f4-94fa-f809a4733c91_NPI-143335_1_20260608_042131.png",
+          "rating": {
+            "value": "4.6",
+            "count": "997"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "VZ1VRTMB8B",
+      "parentProductId": "EPQWIAUJ8M",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+      "brand": "Hide & Seek",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "UTLYHN1BBA",
+          "skuId": "52YI7LMTQ9",
+          "quantityDescription": "100 g x 3",
+          "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+          "brandName": "Hide & Seek",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 75,
+            "unitLevelPrice": "25/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/23/936f461c-0286-4126-9092-7f67b530efe2_192_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "110.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "FZC5CGB9GH",
+          "skuId": "DKCJ4WGF60",
+          "quantityDescription": "100 g x 2",
+          "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+          "brandName": "Hide & Seek",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 50,
+            "unitLevelPrice": "25/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/23/936f461c-0286-4126-9092-7f67b530efe2_192_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "110.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "HEX2TREK64",
+          "skuId": "ZLOG0281SN",
+          "quantityDescription": "100 g",
+          "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+          "brandName": "Hide & Seek",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 25,
+            "unitLevelPrice": "25/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/23/936f461c-0286-4126-9092-7f67b530efe2_192_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "110.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "8RWTUPOJ9U",
+      "parentProductId": "2M5D5XEHYB",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+      "brand": "Cadbury (Imported)",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "X4GNGVJGF3",
+          "skuId": "4O6YIPB6S7",
+          "quantityDescription": "275.55 g x 2",
+          "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 174,
+            "offerPrice": 134,
+            "unitLevelPrice": "24.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/19/30ba59f1-1608-4f8c-8632-12646803f619_NPI-100509_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "OY56ETYFZB",
+          "skuId": "OX80X3W108",
+          "quantityDescription": "275.55 g x 3",
+          "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 261,
+            "offerPrice": 200,
+            "unitLevelPrice": "24.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/19/30ba59f1-1608-4f8c-8632-12646803f619_NPI-100509_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "MZC9PYCNNL",
+          "skuId": "616U9JI5IN",
+          "quantityDescription": "275.55 g",
+          "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 87,
+            "offerPrice": 71,
+            "unitLevelPrice": "25.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/19/30ba59f1-1608-4f8c-8632-12646803f619_NPI-100509_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "Q36I1Q4SNB",
+      "parentProductId": "5US18ZWPCS",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+      "brand": "Cadbury (Imported)",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "JWGDN9G4K4",
+          "skuId": "9GHIDVCLGQ",
+          "quantityDescription": "108.55 g x 3",
+          "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 77,
+            "unitLevelPrice": "23.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/27/9c9f425b-f056-480d-a157-b513895ffcaa_1_MN_f1972641-a3a7-494a-a6d2-d13afbd0219b.png",
+          "rating": {
+            "value": "4.4",
+            "count": "7.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "VKH3OG79CT",
+          "skuId": "475APJ99D7",
+          "quantityDescription": "108.55 g x 2",
+          "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 52,
+            "unitLevelPrice": "24/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/27/9c9f425b-f056-480d-a157-b513895ffcaa_1_MN_f1972641-a3a7-494a-a6d2-d13afbd0219b.png",
+          "rating": {
+            "value": "4.4",
+            "count": "7.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "E4VKNVO529",
+          "skuId": "ARJLD18KGB",
+          "quantityDescription": "108.55 g",
+          "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 27,
+            "unitLevelPrice": "24.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/27/9c9f425b-f056-480d-a157-b513895ffcaa_1_MN_f1972641-a3a7-494a-a6d2-d13afbd0219b.png",
+          "rating": {
+            "value": "4.4",
+            "count": "7.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "UPBYFVALZU",
+      "parentProductId": "5US18ZWPCS",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit Jumbo Pack",
+      "brand": "Cadbury (Imported)",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "76354JXRBZ",
+          "skuId": "WKYZH4HPZW",
+          "quantityDescription": "459.25 g x 2",
+          "displayName": "Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit Jumbo Pack",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 288,
+            "offerPrice": 191,
+            "unitLevelPrice": "20.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/6/281a9657-aa8f-469a-936d-f3f931a253ce_1_MN_7c191c70-ca88-465c-b16a-731e80069a87.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "1.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "IMTGYZ86FY",
+          "skuId": "8Q4T0KXU67",
+          "quantityDescription": "459.25 g",
+          "displayName": "Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit Jumbo Pack",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 144,
+            "offerPrice": 110,
+            "unitLevelPrice": "24/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/6/281a9657-aa8f-469a-936d-f3f931a253ce_1_MN_7c191c70-ca88-465c-b16a-731e80069a87.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "1.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "JCRXEQZWAH",
+      "parentProductId": "6ZPGT5C7IJ",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Cadbury Oreo Vanilla Flavour Crème Sandwich Biscuit Mega Family Pack",
+      "brand": "Cadbury (Imported)",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "CH2B8RJRS0",
+          "skuId": "DJRN7M9LCF",
+          "quantityDescription": "876.75 g",
+          "displayName": "Cadbury Oreo Vanilla Flavour Crème Sandwich Biscuit Mega Family Pack",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 274,
+            "offerPrice": 189,
+            "unitLevelPrice": "21.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/7/bc1d555c-f822-4c8c-a643-f333f6504529_1_MN_7ad7550c-77d5-4d75-8c12-0c0ecafe1bdd.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "780"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "5YSBI0J49K",
+      "parentProductId": "38I3RY1581",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Cadbury Oreo Vanilla Flavour Creme Sandwich Biscuit & Cadbury Oreo Chocolate Flavour Creme Sandwich Biscuit",
+      "brand": "Cadbury",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "YHRK7YENYB",
+          "skuId": "Z6YAA2OM1O",
+          "quantityDescription": "1 Combo",
+          "displayName": "Cadbury Oreo Vanilla Flavour Creme Sandwich Biscuit & Cadbury Oreo Chocolate Flavour Creme Sandwich Biscuit",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 74
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/6/17/3ab13235-25dc-45a4-b778-e625ec3eacb9_568248.png",
+          "rating": {
+            "value": "4.5",
+            "count": "433"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "C7TS81HRBM",
+      "parentProductId": "GXVGBPXNYM",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+      "brand": "Hide & Seek",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "7551BH7XIN",
+          "skuId": "93JMWUG8QX",
+          "quantityDescription": "200 g x 2",
+          "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+          "brandName": "Hide & Seek",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 80,
+            "unitLevelPrice": "20/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/22/9fac9e61-be27-43d3-a649-5ccf4d309e6e_828_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "57.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "U2TOWZQEHS",
+          "skuId": "JLJBVYQV3X",
+          "quantityDescription": "200 g",
+          "displayName": "Hide & Seek Parle Chocolate Chip Cookies",
+          "brandName": "Hide & Seek",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 40,
+            "unitLevelPrice": "20/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/22/9fac9e61-be27-43d3-a649-5ccf4d309e6e_828_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "57.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "6BT7ZBJUJH",
+      "parentProductId": "2M5D5XEHYB",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Cadbury Oreo Vanilla Flavour Creme Sandwich Biscuit Family Pack & Cadbury Oreo Chocolate Flavour Creme Sandwich Biscuit Family Pack",
+      "brand": "Cadbury",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "JMHEB4NLDT",
+          "skuId": "KOPJGNQHM9",
+          "quantityDescription": "1 Combo",
+          "displayName": "Cadbury Oreo Vanilla Flavour Creme Sandwich Biscuit Family Pack & Cadbury Oreo Chocolate Flavour Creme Sandwich Biscuit Family Pack",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 174,
+            "offerPrice": 143
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/6/17/bd0e48c0-3cca-4f21-9045-231687efebdc_881279.png",
+          "rating": {
+            "value": "4.4",
+            "count": "325"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "03SOWA1VFM",
+      "parentProductId": "O6ZM00PAX7",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+      "brand": "Cadbury (Imported)",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "X4GNGVJGF3",
+          "skuId": "4O6YIPB6S7",
+          "quantityDescription": "275.55 g x 2",
+          "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 174,
+            "offerPrice": 134,
+            "unitLevelPrice": "24.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/19/30ba59f1-1608-4f8c-8632-12646803f619_NPI-100509_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "OY56ETYFZB",
+          "skuId": "OX80X3W108",
+          "quantityDescription": "275.55 g x 3",
+          "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 261,
+            "offerPrice": 200,
+            "unitLevelPrice": "24.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/19/30ba59f1-1608-4f8c-8632-12646803f619_NPI-100509_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "MZC9PYCNNL",
+          "skuId": "616U9JI5IN",
+          "quantityDescription": "275.55 g",
+          "displayName": "Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 87,
+            "offerPrice": 71,
+            "unitLevelPrice": "25.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/19/30ba59f1-1608-4f8c-8632-12646803f619_NPI-100509_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "Q36I1Q4SNB",
+      "parentProductId": "5US18ZWPCS",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    }
+  ],
+  "similarProducts": [
+    {
+      "displayName": "Parle Milano Center Filled Regular Chocolate",
+      "brand": "Parle",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "BNUDHKXH4H",
+          "skuId": "Y7Q3CWGULP",
+          "quantityDescription": "200 g",
+          "displayName": "Parle Milano Center Filled Regular Chocolate",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 170,
+            "offerPrice": 94,
+            "unitLevelPrice": "47/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/22/25f97853-478d-45a3-ab0b-cf59be7c5fe9_79629_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "5.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "PSX7Q27ER1",
+      "parentProductId": "03PQBGKAZ7",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Sunfeast Bourbon Dark Fantasy Biscuit",
+      "brand": "Sunfeast Dark Fantasy",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "2ZLN7LQX4O",
+          "skuId": "8AFFO6JQOT",
+          "quantityDescription": "99 g",
+          "displayName": "Sunfeast Bourbon Dark Fantasy Biscuit",
+          "brandName": "Sunfeast Dark Fantasy",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 15,
+            "unitLevelPrice": "15.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/25/17ce8a43-f814-44bb-8384-559314710019_33929_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "309k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "YI28PVW4VI",
+      "parentProductId": "J7BG0X9KEP",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Sunfeast Dark fantasy choco fills | Chocolate biscuit pack",
+      "brand": "Sunfeast Dark Fantasy",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "3XT18INHHM",
+          "skuId": "BSGX5SKL0H",
+          "quantityDescription": "69 g x 3",
+          "displayName": "Sunfeast Dark fantasy choco fills | Chocolate biscuit pack",
+          "brandName": "Sunfeast Dark Fantasy",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 114,
+            "unitLevelPrice": "55.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/27/0dc2fb9d-e7ca-4e05-997c-145236e6db1d_737_1_MN_a6b41d88-9d3e-458b-acee-1a14b6c3344a.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "75.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "W16ZZVQXNM",
+          "skuId": "68C70XJW0M",
+          "quantityDescription": "69 g x 2",
+          "displayName": "Sunfeast Dark fantasy choco fills | Chocolate biscuit pack",
+          "brandName": "Sunfeast Dark Fantasy",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 76,
+            "unitLevelPrice": "55.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/27/0dc2fb9d-e7ca-4e05-997c-145236e6db1d_737_1_MN_a6b41d88-9d3e-458b-acee-1a14b6c3344a.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "75.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "KBLV0PAXPB",
+          "skuId": "OBZX2QXXVR",
+          "quantityDescription": "69 g",
+          "displayName": "Sunfeast Dark fantasy choco fills | Chocolate biscuit pack",
+          "brandName": "Sunfeast Dark Fantasy",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 38,
+            "unitLevelPrice": "55.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/27/0dc2fb9d-e7ca-4e05-997c-145236e6db1d_737_1_MN_a6b41d88-9d3e-458b-acee-1a14b6c3344a.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "75.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "H7LBP87NVU",
+      "parentProductId": "JO6782Q746",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Britannia The Original Bourbon - Creme Biscuit with Chocolate | Chocolatey Indulgence in Every Layer",
+      "brand": "Britannia",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "6OSDKHC6SG",
+          "skuId": "R4MVO961PQ",
+          "quantityDescription": "120 g x 3",
+          "displayName": "Britannia The Original Bourbon - Creme Biscuit with Chocolate | Chocolatey Indulgence in Every Layer",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 105,
+            "offerPrice": 51,
+            "unitLevelPrice": "14.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/10/d273cb25-4cf0-4fd8-964d-2ad1609f3452_E2ZNDNUI5F_cbb35611-56ea-4d26-9122-11d7f27f6ebd.png",
+          "rating": {
+            "value": "4.5",
+            "count": "51.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "XG0B6S912J",
+          "skuId": "QBN9F9GBNW",
+          "quantityDescription": "120 g x 2",
+          "displayName": "Britannia The Original Bourbon - Creme Biscuit with Chocolate | Chocolatey Indulgence in Every Layer",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 34,
+            "unitLevelPrice": "14.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/10/d273cb25-4cf0-4fd8-964d-2ad1609f3452_E2ZNDNUI5F_cbb35611-56ea-4d26-9122-11d7f27f6ebd.png",
+          "rating": {
+            "value": "4.5",
+            "count": "51.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "E2ZNDNUI5F",
+          "skuId": "T3URNZSMYT",
+          "quantityDescription": "120 g",
+          "displayName": "Britannia The Original Bourbon - Creme Biscuit with Chocolate | Chocolatey Indulgence in Every Layer",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 35,
+            "offerPrice": 16,
+            "unitLevelPrice": "13.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/10/d273cb25-4cf0-4fd8-964d-2ad1609f3452_E2ZNDNUI5F_cbb35611-56ea-4d26-9122-11d7f27f6ebd.png",
+          "rating": {
+            "value": "4.5",
+            "count": "51.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "40PPBUH7MT",
+      "parentProductId": "EBH4WWW03S",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Sandwich Vanilla Creme Biscuit by Sunfeast Dark Fantasy",
+      "brand": "Sunfeast Dark Fantasy",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "AJEKOF98UI",
+          "skuId": "HPVUR6HG06",
+          "quantityDescription": "79 g",
+          "displayName": "Sandwich Vanilla Creme Biscuit by Sunfeast Dark Fantasy",
+          "brandName": "Sunfeast Dark Fantasy",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 16,
+            "unitLevelPrice": "20.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/25/ae289e77-0c8b-4954-8091-e37fd527ba70_484216_1_MN_2eff9faf-fb71-4d13-9a87-7772faa9962e.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "25.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "HSEMR1P32M",
+      "parentProductId": "3AKBIHGLAK",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Sunfeast Dark Fantasy Chocolate Sandwich Cream Biscuits",
+      "brand": "Sunfeast Dark Fantasy",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "PRTI9T1ZGW",
+          "skuId": "CS5A44CUBS",
+          "quantityDescription": "79 g x 3",
+          "displayName": "Sunfeast Dark Fantasy Chocolate Sandwich Cream Biscuits",
+          "brandName": "Sunfeast Dark Fantasy",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 42,
+            "unitLevelPrice": "17.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/27/18a4f858-12da-47a3-abd2-8ff2da565db9_314984_1_MN_0f276b58-6a26-4de2-ae1a-6981ecea0221.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "47k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "XW9CCHQURH",
+          "skuId": "2KKUQ1OKRZ",
+          "quantityDescription": "79 g",
+          "displayName": "Sunfeast Dark Fantasy Chocolate Sandwich Cream Biscuits",
+          "brandName": "Sunfeast Dark Fantasy",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 14,
+            "unitLevelPrice": "17.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/27/18a4f858-12da-47a3-abd2-8ff2da565db9_314984_1_MN_0f276b58-6a26-4de2-ae1a-6981ecea0221.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "47k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "YSE0NV0UO4",
+      "parentProductId": "LURY3TD8AL",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Sunfeast Dark Fantasy Swiss Roll",
+      "brand": "Sunfeast Dark Fantasy",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "FU0VPVPLI0",
+          "skuId": "KOCQ7C89JJ",
+          "quantityDescription": "21.6 g x 2",
+          "displayName": "Sunfeast Dark Fantasy Swiss Roll",
+          "brandName": "Sunfeast Dark Fantasy",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 18,
+            "unitLevelPrice": "41.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/3/92bf3ae8-b697-4e7c-a26f-7df63bc5d7d4_698172_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "122.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "0DO2HV6E1E",
+          "skuId": "J04PJIDY1P",
+          "quantityDescription": "21.6 g",
+          "displayName": "Sunfeast Dark Fantasy Swiss Roll",
+          "brandName": "Sunfeast Dark Fantasy",
+          "price": {
+            "mrp": 10,
+            "offerPrice": 9,
+            "unitLevelPrice": "41.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/3/92bf3ae8-b697-4e7c-a26f-7df63bc5d7d4_698172_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "122.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "WMJKNO9Q5V",
+          "skuId": "SCSOC8WD2H",
+          "quantityDescription": "21.6 g x 3",
+          "displayName": "Sunfeast Dark Fantasy Swiss Roll",
+          "brandName": "Sunfeast Dark Fantasy",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 27,
+            "unitLevelPrice": "41.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/3/92bf3ae8-b697-4e7c-a26f-7df63bc5d7d4_698172_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "122.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "0A22DKEU1L",
+      "parentProductId": "HI6ORP7A1K",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Cadbury Dairy Milk Silk Oreo Chocolate Bar",
+      "brand": "Cadbury",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "KOFVJ6Z668",
+          "skuId": "UJ8Z84HQ6M",
+          "quantityDescription": "58.5 g",
+          "displayName": "Cadbury Dairy Milk Silk Oreo Chocolate Bar",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 100,
+            "unitLevelPrice": "17.1/10 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/18/3dd18565-1214-412b-87e4-ef80b3c8491e_871_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "40.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "4W17D4673S",
+          "skuId": "5K6521QYRG",
+          "quantityDescription": "58.5 g x 2",
+          "displayName": "Cadbury Dairy Milk Silk Oreo Chocolate Bar",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 200,
+            "offerPrice": 200,
+            "unitLevelPrice": "17.1/10 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/18/3dd18565-1214-412b-87e4-ef80b3c8491e_871_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "40.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "14I75Y9LJY",
+          "skuId": "GDM208MHMI",
+          "quantityDescription": "58.5 g x 4",
+          "displayName": "Cadbury Dairy Milk Silk Oreo Chocolate Bar",
+          "brandName": "Cadbury",
+          "price": {
+            "mrp": 400,
+            "offerPrice": 400,
+            "unitLevelPrice": "17.1/10 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/18/3dd18565-1214-412b-87e4-ef80b3c8491e_871_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "40.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "8L0SRL94RR",
+      "parentProductId": "ENODJN6TQA",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Britannia Jim Jam Biscuits-The OG Biscuit with Vanilla Creme & Jammy Center",
+      "brand": "Britannia",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "KCLTCCNN00",
+          "skuId": "9AQ9IBHRCN",
+          "quantityDescription": "138 g x 3",
+          "displayName": "Britannia Jim Jam Biscuits-The OG Biscuit with Vanilla Creme & Jammy Center",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 114,
+            "unitLevelPrice": "27.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/30/cb5ab5b7-9936-4c6e-8ae0-3ef483fb1cca_1773_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "20.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "A17327LVOA",
+          "skuId": "UJ0QJIXPKT",
+          "quantityDescription": "138 g x 2",
+          "displayName": "Britannia Jim Jam Biscuits-The OG Biscuit with Vanilla Creme & Jammy Center",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 76,
+            "unitLevelPrice": "27.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/30/cb5ab5b7-9936-4c6e-8ae0-3ef483fb1cca_1773_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "20.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "0E0BBPZZW9",
+          "skuId": "ZOCGPPPX2N",
+          "quantityDescription": "138 g",
+          "displayName": "Britannia Jim Jam Biscuits-The OG Biscuit with Vanilla Creme & Jammy Center",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 38,
+            "unitLevelPrice": "27.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/30/cb5ab5b7-9936-4c6e-8ae0-3ef483fb1cca_1773_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "20.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "6CUU7GD473",
+      "parentProductId": "IOTMGGR5GX",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Britannia Jim Jam Biscuits-The OG biscuit with Vanilla Creme & Jammy Center",
+      "brand": "Britannia",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "VXO2LDY7II",
+          "skuId": "L11SOSSB7X",
+          "quantityDescription": "92 g x 4",
+          "displayName": "Britannia Jim Jam Biscuits-The OG biscuit with Vanilla Creme & Jammy Center",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 100,
+            "unitLevelPrice": "27.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/9/9fe43577-3787-4871-8f83-078e4ea17c1d_1703_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "33.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "Z7WNHMCXZG",
+          "skuId": "8N0SB2B777",
+          "quantityDescription": "92 g x 3",
+          "displayName": "Britannia Jim Jam Biscuits-The OG biscuit with Vanilla Creme & Jammy Center",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 75,
+            "offerPrice": 75,
+            "unitLevelPrice": "27.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/9/9fe43577-3787-4871-8f83-078e4ea17c1d_1703_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "33.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "XMZQJP2HWV",
+          "skuId": "0MH7K39TMV",
+          "quantityDescription": "92 g x 2",
+          "displayName": "Britannia Jim Jam Biscuits-The OG biscuit with Vanilla Creme & Jammy Center",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 50,
+            "unitLevelPrice": "27.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/9/9fe43577-3787-4871-8f83-078e4ea17c1d_1703_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "33.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "58EBBC027N",
+          "skuId": "ITRPA9CHJ9",
+          "quantityDescription": "92 g",
+          "displayName": "Britannia Jim Jam Biscuits-The OG biscuit with Vanilla Creme & Jammy Center",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 25,
+            "offerPrice": 25,
+            "unitLevelPrice": "27.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/9/9fe43577-3787-4871-8f83-078e4ea17c1d_1703_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "33.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "0RW7XLAAAL",
+      "parentProductId": "WIX53ZGZDQ",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Cadbury 5 Star Oreo Chocolatey Bar",
+      "brand": "Cadbury (Imported)",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "PN3UOXMSCR",
+          "skuId": "1HASBIWMGV",
+          "quantityDescription": "23.6 g",
+          "displayName": "Cadbury 5 Star Oreo Chocolatey Bar",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 20,
+            "unitLevelPrice": "8.5/10 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/14/c102f0fc-2082-444d-a21d-585772c842a5_64546_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "44.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "9FT32HUITY",
+          "skuId": "ZM9SB1AK35",
+          "quantityDescription": "23.6 g x 3",
+          "displayName": "Cadbury 5 Star Oreo Chocolatey Bar",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 59,
+            "unitLevelPrice": "8.3/10 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/14/c102f0fc-2082-444d-a21d-585772c842a5_64546_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "44.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        },
+        {
+          "spinId": "A85A1JV807",
+          "skuId": "NUIK2ZTFBJ",
+          "quantityDescription": "23.6 g x 2",
+          "displayName": "Cadbury 5 Star Oreo Chocolatey Bar",
+          "brandName": "Cadbury (Imported)",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 40,
+            "unitLevelPrice": "8.5/10 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/14/c102f0fc-2082-444d-a21d-585772c842a5_64546_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "44.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "GBM1HANCSB",
+      "parentProductId": "3BU56US6UV",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Britannia Milk Bikis Sandwich Biscuits",
+      "brand": "Britannia",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "BHQB9SJDKC",
+          "skuId": "4I0NRPRY5G",
+          "quantityDescription": "188 g x 4",
+          "displayName": "Britannia Milk Bikis Sandwich Biscuits",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 220,
+            "offerPrice": 208,
+            "unitLevelPrice": "27.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/7d5c602a-36ee-4480-a75c-870945e64676_7Z66YMCLXN_MN_17122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "63.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "9D4GL3L7UB",
+          "skuId": "SZ5BMY6JL1",
+          "quantityDescription": "188 g x 2",
+          "displayName": "Britannia Milk Bikis Sandwich Biscuits",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 110,
+            "offerPrice": 104,
+            "unitLevelPrice": "27.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/7d5c602a-36ee-4480-a75c-870945e64676_7Z66YMCLXN_MN_17122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "63.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "7Z66YMCLXN",
+          "skuId": "PCU20GWYFT",
+          "quantityDescription": "188 g",
+          "displayName": "Britannia Milk Bikis Sandwich Biscuits",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 55,
+            "offerPrice": 52,
+            "unitLevelPrice": "27.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/7d5c602a-36ee-4480-a75c-870945e64676_7Z66YMCLXN_MN_17122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "63.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "1VB54IX42R",
+      "parentProductId": "DRKW7ZNX3R",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Britannia Pure Magic Choco Stars | Chunky Choco Topped Cookie",
+      "brand": "Britannia",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "YKVLU84KMZ",
+          "skuId": "Q1AV0R5PWF",
+          "quantityDescription": "68.9 g x 4",
+          "displayName": "Britannia Pure Magic Choco Stars | Chunky Choco Topped Cookie",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 112,
+            "unitLevelPrice": "40.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/20/9782fbde-069f-400f-b099-e9cc13d1753e_62200_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "17k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "XH0C638IDG",
+          "skuId": "0LIJB6474G",
+          "quantityDescription": "68.9 g x 2",
+          "displayName": "Britannia Pure Magic Choco Stars | Chunky Choco Topped Cookie",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 56,
+            "unitLevelPrice": "40.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/20/9782fbde-069f-400f-b099-e9cc13d1753e_62200_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "17k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "GAP956G76Q",
+          "skuId": "4U0K8Y1QT7",
+          "quantityDescription": "68.9 g x 3",
+          "displayName": "Britannia Pure Magic Choco Stars | Chunky Choco Topped Cookie",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 84,
+            "unitLevelPrice": "40.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/20/9782fbde-069f-400f-b099-e9cc13d1753e_62200_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "17k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "89FB8WUQH0",
+          "skuId": "IM3FKCY87S",
+          "quantityDescription": "68.9 g",
+          "displayName": "Britannia Pure Magic Choco Stars | Chunky Choco Topped Cookie",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 28,
+            "unitLevelPrice": "40.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/20/9782fbde-069f-400f-b099-e9cc13d1753e_62200_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "17k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "P8Y5MTMPQK",
+      "parentProductId": "YX1TAI4DY8",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Britannia Little Hearts Classic Crunch",
+      "brand": "Britannia",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "W95UW7Y4BI",
+          "skuId": "VFW3S1MQFG",
+          "quantityDescription": "79 g x 4",
+          "displayName": "Britannia Little Hearts Classic Crunch",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 112,
+            "unitLevelPrice": "35.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/3/bd7f55a7-c5b9-4394-9909-9eb298ffaa64_90_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "117.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "2DV8I37OR6",
+          "skuId": "U66RKIH68V",
+          "quantityDescription": "79 g x 3",
+          "displayName": "Britannia Little Hearts Classic Crunch",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 84,
+            "unitLevelPrice": "35.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/3/bd7f55a7-c5b9-4394-9909-9eb298ffaa64_90_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "117.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "WU0AKDSOF3",
+          "skuId": "4PGMUV7C2O",
+          "quantityDescription": "79 g x 2",
+          "displayName": "Britannia Little Hearts Classic Crunch",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 56,
+            "unitLevelPrice": "35.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/3/bd7f55a7-c5b9-4394-9909-9eb298ffaa64_90_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "117.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "E5R23A70GX",
+          "skuId": "B925B8JZV0",
+          "quantityDescription": "79 g",
+          "displayName": "Britannia Little Hearts Classic Crunch",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 28,
+            "unitLevelPrice": "35.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/3/bd7f55a7-c5b9-4394-9909-9eb298ffaa64_90_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "117.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "Z0Z8P7ZIFM",
+      "parentProductId": "GJUVWLNP0K",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Vanilla Creme Biscuit by Sunfeast Dark Fantasy",
+      "brand": "Sunfeast Dark Fantasy",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "1HZJOHOUBV",
+          "skuId": "TZN98C06DV",
+          "quantityDescription": "237 g x 3",
+          "displayName": "Vanilla Creme Biscuit by Sunfeast Dark Fantasy",
+          "brandName": "Sunfeast Dark Fantasy",
+          "price": {
+            "mrp": 294,
+            "offerPrice": 165,
+            "unitLevelPrice": "23.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/27/a792f719-a904-4b13-98f0-3985ba2a8efc_15430_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "80.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "O1T1VCRQ99",
+          "skuId": "PGMLOT8992",
+          "quantityDescription": "237 g x 2",
+          "displayName": "Vanilla Creme Biscuit by Sunfeast Dark Fantasy",
+          "brandName": "Sunfeast Dark Fantasy",
+          "price": {
+            "mrp": 196,
+            "offerPrice": 110,
+            "unitLevelPrice": "23.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/27/a792f719-a904-4b13-98f0-3985ba2a8efc_15430_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "80.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "HVO3J3K0L3",
+          "skuId": "X0UR59K9GI",
+          "quantityDescription": "237 g",
+          "displayName": "Vanilla Creme Biscuit by Sunfeast Dark Fantasy",
+          "brandName": "Sunfeast Dark Fantasy",
+          "price": {
+            "mrp": 98,
+            "offerPrice": 55,
+            "unitLevelPrice": "23.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/27/a792f719-a904-4b13-98f0-3985ba2a8efc_15430_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "80.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "W1GNGMT1ZS",
+      "parentProductId": "O397N03M2F",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Britannia The Original Bourbon - Creme Biscuit with Chocolate | Chocolatey Indulgence in Every Layer",
+      "brand": "Britannia",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "DP2TJ8ZJHX",
+          "skuId": "N949II4K6W",
+          "quantityDescription": "150 g x 3",
+          "displayName": "Britannia The Original Bourbon - Creme Biscuit with Chocolate | Chocolatey Indulgence in Every Layer",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 105,
+            "unitLevelPrice": "23.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/30/9b44c3e7-8ed4-46a1-89a4-583a2687c81e_1631_1_MN_152d332d-e10d-4314-8be1-67bca0f72f02.png",
+          "rating": {
+            "value": "4.6",
+            "count": "7.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "118GKVJ4P1",
+          "skuId": "ZTGKHRBZTA",
+          "quantityDescription": "150 g x 2",
+          "displayName": "Britannia The Original Bourbon - Creme Biscuit with Chocolate | Chocolatey Indulgence in Every Layer",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 70,
+            "unitLevelPrice": "23.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/30/9b44c3e7-8ed4-46a1-89a4-583a2687c81e_1631_1_MN_152d332d-e10d-4314-8be1-67bca0f72f02.png",
+          "rating": {
+            "value": "4.6",
+            "count": "7.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "6AS4JUF7HT",
+          "skuId": "9V5V3P9XKN",
+          "quantityDescription": "150 g",
+          "displayName": "Britannia The Original Bourbon - Creme Biscuit with Chocolate | Chocolatey Indulgence in Every Layer",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 40,
+            "offerPrice": 35,
+            "unitLevelPrice": "23.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/30/9b44c3e7-8ed4-46a1-89a4-583a2687c81e_1631_1_MN_152d332d-e10d-4314-8be1-67bca0f72f02.png",
+          "rating": {
+            "value": "4.6",
+            "count": "7.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "8FMHONXGDK",
+      "parentProductId": "EBH4WWW03S",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Sunfeast Dark Fantasy Chocolate Sandwich Cream Biscuits",
+      "brand": "Sunfeast Dark Fantasy",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "4H64JO1DB7",
+          "skuId": "B8GDJ976RS",
+          "quantityDescription": "237 g x 3",
+          "displayName": "Sunfeast Dark Fantasy Chocolate Sandwich Cream Biscuits",
+          "brandName": "Sunfeast Dark Fantasy",
+          "price": {
+            "mrp": 294,
+            "offerPrice": 150,
+            "unitLevelPrice": "21.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/27/fac3c044-a6aa-4ad4-97cd-ac71ee2b3c08_15431_1_MN_a20dc862-2b81-4c8e-af3b-c1a66dc3290b.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "15.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "8MJ83KLT8J",
+          "skuId": "1UM2FCLZ6S",
+          "quantityDescription": "237 g x 2",
+          "displayName": "Sunfeast Dark Fantasy Chocolate Sandwich Cream Biscuits",
+          "brandName": "Sunfeast Dark Fantasy",
+          "price": {
+            "mrp": 196,
+            "offerPrice": 100,
+            "unitLevelPrice": "21.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/27/fac3c044-a6aa-4ad4-97cd-ac71ee2b3c08_15431_1_MN_a20dc862-2b81-4c8e-af3b-c1a66dc3290b.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "15.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "PBPUT3CKZT",
+          "skuId": "K8Z614QP16",
+          "quantityDescription": "237 g",
+          "displayName": "Sunfeast Dark Fantasy Chocolate Sandwich Cream Biscuits",
+          "brandName": "Sunfeast Dark Fantasy",
+          "price": {
+            "mrp": 98,
+            "offerPrice": 50,
+            "unitLevelPrice": "21.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/27/fac3c044-a6aa-4ad4-97cd-ac71ee2b3c08_15431_1_MN_a20dc862-2b81-4c8e-af3b-c1a66dc3290b.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "15.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "DXAX3TYAGA",
+      "parentProductId": "7Y58TNTLI7",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Lotte Choco Pie",
+      "brand": "Lotte",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "CY71U56B6L",
+          "skuId": "TS29W3KMZO",
+          "quantityDescription": "168 g x 2",
+          "displayName": "Lotte Choco Pie",
+          "brandName": "Lotte",
+          "price": {
+            "mrp": 198,
+            "offerPrice": 164
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/e0256d4b-c730-4094-9a5e-9ab54c2bae04_33HM3FG902_MN_17122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "6.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "33HM3FG902",
+          "skuId": "UWJYO61787",
+          "quantityDescription": "168 g",
+          "displayName": "Lotte Choco Pie",
+          "brandName": "Lotte",
+          "price": {
+            "mrp": 99,
+            "offerPrice": 82
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/e0256d4b-c730-4094-9a5e-9ab54c2bae04_33HM3FG902_MN_17122025.png",
+          "rating": {
+            "value": "4.6",
+            "count": "6.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "SR053B6NEO",
+      "parentProductId": "PMOYY9ZNY8",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Yumfills Chocolate Pie by Sunfeast Dark Fantasy",
+      "brand": "Sunfeast Dark Fantasy",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "9SLY867RJN",
+          "skuId": "FMYFSZ0TH3",
+          "quantityDescription": "242 g x 3",
+          "displayName": "Yumfills Chocolate Pie by Sunfeast Dark Fantasy",
+          "brandName": "Sunfeast Dark Fantasy",
+          "price": {
+            "mrp": 540,
+            "offerPrice": 270,
+            "unitLevelPrice": "37.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/26/cdfbecb8-9708-4e50-b0b2-d1e90b32ad43_DZKIQJKZHG_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "71.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "BHPFUWSPQ6",
+          "skuId": "RDZ1DKCV2B",
+          "quantityDescription": "242 g x 2",
+          "displayName": "Yumfills Chocolate Pie by Sunfeast Dark Fantasy",
+          "brandName": "Sunfeast Dark Fantasy",
+          "price": {
+            "mrp": 360,
+            "offerPrice": 180,
+            "unitLevelPrice": "37.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/26/cdfbecb8-9708-4e50-b0b2-d1e90b32ad43_DZKIQJKZHG_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "71.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "DZKIQJKZHG",
+          "skuId": "NJQRO0RNDM",
+          "quantityDescription": "242 g",
+          "displayName": "Yumfills Chocolate Pie by Sunfeast Dark Fantasy",
+          "brandName": "Sunfeast Dark Fantasy",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 90,
+            "unitLevelPrice": "37.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/26/cdfbecb8-9708-4e50-b0b2-d1e90b32ad43_DZKIQJKZHG_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "71.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "A9XW5T66CV",
+      "parentProductId": "KWPOPFQQO3",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Britannia The Original Bourbon - Creme Biscuit with Chocolate | Chocolatey Indulgence in Every Layer",
+      "brand": "Britannia",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ZIVVZ5WRXP",
+          "skuId": "XCT02M6DPI",
+          "quantityDescription": "500 g",
+          "displayName": "Britannia The Original Bourbon - Creme Biscuit with Chocolate | Chocolatey Indulgence in Every Layer",
+          "brandName": "Britannia",
+          "price": {
+            "mrp": 140,
+            "offerPrice": 73,
+            "unitLevelPrice": "14.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/30/86684d90-ca22-4342-81ae-7157ab378e74_6666_1_MN_9360668b-9283-4fca-816b-d81a224b1af2.png",
+          "rating": {
+            "value": "4.6",
+            "count": "11.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "9V92FLP433",
+      "parentProductId": "EBH4WWW03S",
+      "isPromoted": false
+    }
+  ]
+}

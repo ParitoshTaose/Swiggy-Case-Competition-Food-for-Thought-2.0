@@ -1,0 +1,1701 @@
+{
+  "query": "haldiram bhujia",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "Haldiram's Nagpur Bhujia Sev",
+      "brand": "Haldiram's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "S3DV2U9L0M",
+          "skuId": "NKS7V3LF73",
+          "quantityDescription": "400 g",
+          "displayName": "Haldiram's Nagpur Bhujia Sev",
+          "brandName": "Haldiram's",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 112,
+            "unitLevelPrice": "28/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/12/2d7c9ae4-7cd6-410a-8154-9e7bc442de52_1_MN_98998d0b-092b-4ae6-a8f1-e425380708b7.png",
+          "rating": {
+            "value": "4.6",
+            "count": "5.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 9,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "WXKFIM7655",
+      "parentProductId": "S321MK0RDA",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Bikaji Tana Tan Aloo Bhujia",
+      "brand": "Bikaji",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "4G3R3FAPH2",
+          "skuId": "86C0UM6PDN",
+          "quantityDescription": "200 g",
+          "displayName": "Bikaji Tana Tan Aloo Bhujia",
+          "brandName": "Bikaji",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 55,
+            "unitLevelPrice": "27.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/7/426270fe-d889-4f74-b75e-e4396c770afc_25334_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "4.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "DW79HYJJQH",
+      "parentProductId": "40BLEC4UMC",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Haldiram's Nagpur Bhujia Sev",
+      "brand": "Haldiram's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "9098WZL1A1",
+          "skuId": "C4807GBWVR",
+          "quantityDescription": "200 g",
+          "displayName": "Haldiram's Nagpur Bhujia Sev",
+          "brandName": "Haldiram's",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 59,
+            "unitLevelPrice": "29.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/12/2d7c9ae4-7cd6-410a-8154-9e7bc442de52_1_MN_98998d0b-092b-4ae6-a8f1-e425380708b7.png",
+          "rating": {
+            "value": "4.6",
+            "count": "12.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 18,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "WS3B3LDGB3",
+      "parentProductId": "S321MK0RDA",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "The Bikaneri Kitchen Paraat Bhujia",
+      "brand": "The Bikaneri Kitchen",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "IMT7AUVTCR",
+          "skuId": "4DY0FW25T6",
+          "quantityDescription": "330 g",
+          "displayName": "The Bikaneri Kitchen Paraat Bhujia",
+          "brandName": "The Bikaneri Kitchen",
+          "price": {
+            "mrp": 525,
+            "offerPrice": 525,
+            "unitLevelPrice": "159.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/4/e5a1dc45-99c5-4356-ad07-33ce1abbd8ad_418735_1.png",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "SY1XL49T3N",
+      "parentProductId": "CZ02J4CAUU",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Haldiram's Nagpur Aloo Bhujia",
+      "brand": "Haldiram's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "5KLZ72IJLV",
+          "skuId": "GUZX2II9KB",
+          "quantityDescription": "200 g",
+          "displayName": "Haldiram's Nagpur Aloo Bhujia",
+          "brandName": "Haldiram's",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 58,
+            "unitLevelPrice": "29/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/13/3124285e-4505-4e7d-b98b-f45fe6a8d709_1_0e1db93c-90f3-434f-9f64-64717f55669e.png",
+          "rating": {
+            "value": "4.5",
+            "count": "40k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 14,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "HPFL66DHCL",
+      "parentProductId": "WMDQQFUW03",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Too Yumm! Bhujia Sev Snacks, 30% Less Saturated Fats",
+      "brand": "Too Yumm!",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "KGBGHIBY1P",
+          "skuId": "0L7LKGP6I6",
+          "quantityDescription": "125 g x 2",
+          "displayName": "Too Yumm! Bhujia Sev Snacks, 30% Less Saturated Fats",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 110,
+            "offerPrice": 96,
+            "unitLevelPrice": "38.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/13/e20a33f4-7e54-4f38-97bc-bcc807b8a2e1_1_MN_cf9f32da-0ab6-412e-be08-4c7d6a53d7c3.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "6.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "FVZ2DMJQRK",
+          "skuId": "AZV9WSI932",
+          "quantityDescription": "125 g",
+          "displayName": "Too Yumm! Bhujia Sev Snacks, 30% Less Saturated Fats",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 55,
+            "offerPrice": 48,
+            "unitLevelPrice": "38.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/13/e20a33f4-7e54-4f38-97bc-bcc807b8a2e1_1_MN_cf9f32da-0ab6-412e-be08-4c7d6a53d7c3.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "6.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "JVUG8EPCJA",
+      "parentProductId": "YDRAD3QR6O",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Haldiram's Nagpur Bhujia Sev",
+      "brand": "Haldiram's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "A80T7FZ8CV",
+          "skuId": "Z5NFG2W01H",
+          "quantityDescription": "1 kg",
+          "displayName": "Haldiram's Nagpur Bhujia Sev",
+          "brandName": "Haldiram's",
+          "price": {
+            "mrp": 299,
+            "offerPrice": 281,
+            "unitLevelPrice": "28.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/12/f7db9ef2-dcca-43ec-a087-6b2ae8ec7e57_70_8422e610-ed53-419a-89e3-1867e8109a2b.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "S5KJ8UK1UJ",
+      "parentProductId": "S321MK0RDA",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Too Yumm Crispy Aloo Bhujia Sev Snacks",
+      "brand": "Too Yumm!",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "VUVL5BJBK0",
+          "skuId": "5BGCNOA9WS",
+          "quantityDescription": "380 g",
+          "displayName": "Too Yumm Crispy Aloo Bhujia Sev Snacks",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 155,
+            "offerPrice": 115,
+            "unitLevelPrice": "30.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/28/a8d06639-393b-4adf-a2a7-035a9fe49d46_mn_bg_removed_AL8_56eb4fa2-5c0d-46ce-a75d-d9f4f37ab757.png",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "CQ9L1GVX2S",
+      "parentProductId": "JKCR9L15QI",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Haldiram's Nagpur Aloo Bhujia",
+      "brand": "Haldiram's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "VF9D7BXSOM",
+          "skuId": "O00BYK5N3I",
+          "quantityDescription": "400 g",
+          "displayName": "Haldiram's Nagpur Aloo Bhujia",
+          "brandName": "Haldiram's",
+          "price": {
+            "mrp": 110,
+            "offerPrice": 110,
+            "unitLevelPrice": "27.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/12/c96da0d4-e204-48d0-bc63-26adc6f874f3_2_AL1_40daad5d-0807-4f7b-8766-458dbda5bfaf.png",
+          "rating": {
+            "value": "4.5",
+            "count": "6.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "DT3OKFQYRZ",
+      "parentProductId": "WMDQQFUW03",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Too Yumm Bhujia Sev Snacks, 30% Less Saturated Fats",
+      "brand": "Too Yumm!",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "64CZP0J2FX",
+          "skuId": "ZLBZJK0L71",
+          "quantityDescription": "380 g",
+          "displayName": "Too Yumm Bhujia Sev Snacks, 30% Less Saturated Fats",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 155,
+            "offerPrice": 115,
+            "unitLevelPrice": "30.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/19/752a0874-ab6d-4788-838e-69017b48e1e7_1_MN_2a739603-3ad6-43e7-8dec-ad1dfe0badd8.png",
+          "rating": {
+            "value": "4.3",
+            "count": "3.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "6UAYUWKFC2",
+      "parentProductId": "ADHMVXSVO5",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Haldiram's Nagpur Aloo Bhujia",
+      "brand": "Haldiram's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "98K8KWYY1S",
+          "skuId": "NJCK158BSW",
+          "quantityDescription": "1 kg",
+          "displayName": "Haldiram's Nagpur Aloo Bhujia",
+          "brandName": "Haldiram's",
+          "price": {
+            "mrp": 280,
+            "offerPrice": 280,
+            "unitLevelPrice": "28/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/12/d4480952-458b-4fcc-8f95-926d4c219e04_68_02caa1ae-63dd-4497-99ae-227d4bc25f97.png",
+          "rating": {
+            "value": "4.4",
+            "count": "1.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "DZ4BHFHVRX",
+      "parentProductId": "7UZJATWASL",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Too Yumm! Crispy Aloo Bhujia Sev Snacks",
+      "brand": "Too Yumm!",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "45CXP9V8F6",
+          "skuId": "L6P5CCN1WR",
+          "quantityDescription": "140 g x 3",
+          "displayName": "Too Yumm! Crispy Aloo Bhujia Sev Snacks",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 165,
+            "offerPrice": 144,
+            "unitLevelPrice": "34.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/25/f189f788-0108-4e35-992b-5471600c803f_5_2c4c8dc7-d55b-4641-babd-52412193ce37.png",
+          "rating": {
+            "value": "4.4",
+            "count": "15.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "G1SWRPPZ6P",
+          "skuId": "06NLHA4O07",
+          "quantityDescription": "140 g x 2",
+          "displayName": "Too Yumm! Crispy Aloo Bhujia Sev Snacks",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 110,
+            "offerPrice": 96,
+            "unitLevelPrice": "34.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/25/f189f788-0108-4e35-992b-5471600c803f_5_2c4c8dc7-d55b-4641-babd-52412193ce37.png",
+          "rating": {
+            "value": "4.4",
+            "count": "15.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "L3YGHM4Y2F",
+          "skuId": "4B81D5FUN1",
+          "quantityDescription": "140 g",
+          "displayName": "Too Yumm! Crispy Aloo Bhujia Sev Snacks",
+          "brandName": "Too Yumm!",
+          "price": {
+            "mrp": 55,
+            "offerPrice": 48,
+            "unitLevelPrice": "34.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/25/f189f788-0108-4e35-992b-5471600c803f_5_2c4c8dc7-d55b-4641-babd-52412193ce37.png",
+          "rating": {
+            "value": "4.4",
+            "count": "15.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "HHNTUFWNTI",
+      "parentProductId": "1M1NPOGT4S",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Pitaara Bikaneri Bhujia",
+      "brand": "Pitaara",
+      "inStock": false,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "GNFU3JC6TL",
+          "skuId": "1QJHS624KM",
+          "quantityDescription": "900 g",
+          "displayName": "Pitaara Bikaneri Bhujia",
+          "brandName": "Pitaara",
+          "price": {
+            "mrp": 330,
+            "offerPrice": 211,
+            "unitLevelPrice": "23.4/100 g"
+          },
+          "isInStockAndAvailable": false,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/ceb41945-1e0e-4692-84ac-a8d1709c4dc5_GNFU3JC6TL_MN_17122025.png",
+          "rating": {
+            "value": "4.3",
+            "count": "64"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "4OHDN9YK09",
+      "parentProductId": "HMWYY2WLPX",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Pitaara Bikaneri Bhujia",
+      "brand": "Pitaara",
+      "inStock": false,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "DGDXP56NAL",
+          "skuId": "HX4AUIB6LS",
+          "quantityDescription": "180 g",
+          "displayName": "Pitaara Bikaneri Bhujia",
+          "brandName": "Pitaara",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 48,
+            "unitLevelPrice": "26.7/100 g"
+          },
+          "isInStockAndAvailable": false,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/5f724ef9-75b2-4ebe-8063-b02d1fc52dea_DGDXP56NAL_MN_17122025.png",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "NCNIHRI267",
+      "parentProductId": "HMWYY2WLPX",
+      "isPromoted": false
+    }
+  ],
+  "similarProducts": [
+    {
+      "displayName": "Bikaji Bikaneri Bhujia",
+      "brand": "Bikaji",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "72TDT2JH9N",
+          "skuId": "DA15RWH0LO",
+          "quantityDescription": "200 g",
+          "displayName": "Bikaji Bikaneri Bhujia",
+          "brandName": "Bikaji",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 48,
+            "unitLevelPrice": "24/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/7/49ecc659-39da-43de-9377-0ed62140d9c4_4377_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "23.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 13,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "4267Y7H330",
+      "parentProductId": "FEL4TOYVDC",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Haldiram's Nagpur Masala Kaju",
+      "brand": "Haldiram's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "XRHD94KF0L",
+          "skuId": "FY9Z3TG2B0",
+          "quantityDescription": "35 g",
+          "displayName": "Haldiram's Nagpur Masala Kaju",
+          "brandName": "Haldiram's",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 60,
+            "unitLevelPrice": "171.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/18/24be4f2c-0299-4e1e-946b-d05b38118a59_XRHD94KF0L_MN_17122025.png",
+          "rating": {
+            "value": "4.5",
+            "count": "12.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 14,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "WD5RKGI2PW",
+      "parentProductId": "IEM8NME6FN",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Haldiram's Mini Samosa",
+      "brand": "Haldiram's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "N1UKKZW2AZ",
+          "skuId": "T46S92CM3V",
+          "quantityDescription": "200 g",
+          "displayName": "Haldiram's Mini Samosa",
+          "brandName": "Haldiram's",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 70,
+            "unitLevelPrice": "35/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/12/a6e0368c-a913-4b11-bbc6-3672add405ee_1_AL1_563944ee-9330-4f7e-9600-f5b72518eb60.png",
+          "rating": {
+            "value": "4.1",
+            "count": "2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "FWVEU6GD6C",
+      "parentProductId": "ER7PLPRC5B",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Haldiram's Nagpur Mini Bhakarwadi",
+      "brand": "Haldiram's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "JGVVOEJC9X",
+          "skuId": "NFLIWQS0D7",
+          "quantityDescription": "200 g",
+          "displayName": "Haldiram's Nagpur Mini Bhakarwadi",
+          "brandName": "Haldiram's",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 70,
+            "unitLevelPrice": "35/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/12/04e0376f-5d6e-4ea0-aced-dd04a7725a17_1_8e22323c-d86a-47a9-9b14-fcdf52d17b51.png",
+          "rating": {
+            "value": "4.5",
+            "count": "7.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "164B74BT2I",
+      "parentProductId": "V01PTAZ2NH",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Haldiram's Nagpur Khatta Meetha",
+      "brand": "Haldiram's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "0ZPLP3WEYK",
+          "skuId": "XPF3081I2X",
+          "quantityDescription": "400 g",
+          "displayName": "Haldiram's Nagpur Khatta Meetha",
+          "brandName": "Haldiram's",
+          "price": {
+            "mrp": 110,
+            "offerPrice": 110,
+            "unitLevelPrice": "27.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/12/d1021cec-738c-43b4-866b-138e208eda33_1_MN_876bb358-e7ef-4c79-82ed-0717c9057405.png",
+          "rating": {
+            "value": "4.5",
+            "count": "16.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "X37OS55DX8",
+      "parentProductId": "2P9WPD1BGM",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Bikaji Bikaneri Bhujia",
+      "brand": "Bikaji",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "SK910APZ5W",
+          "skuId": "C4VBVO4IXU",
+          "quantityDescription": "400 g",
+          "displayName": "Bikaji Bikaneri Bhujia",
+          "brandName": "Bikaji",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 89,
+            "unitLevelPrice": "22.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/7/e65dd79e-dfc4-42e8-a006-7be0a12d467e_4378_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "20.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 11,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "NNNRGFOUCS",
+      "parentProductId": "ZY20MS2TJQ",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Haldiram's Nagpur Moong Dal",
+      "brand": "Haldiram's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "L2O24ICI99",
+          "skuId": "SQUIHRNULN",
+          "quantityDescription": "200 g",
+          "displayName": "Haldiram's Nagpur Moong Dal",
+          "brandName": "Haldiram's",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 59,
+            "unitLevelPrice": "29.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/12/2761700f-2de3-40bc-b9ec-4b47b0df77b3_6_MN_c9215e39-a888-4e3b-b808-560717a80731.png",
+          "rating": {
+            "value": "4.5",
+            "count": "33.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "GY84KWWBT6",
+      "parentProductId": "YWQY9LTW12",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Bhujialalji Dry Fruit Extra (No Palm Oil)",
+      "brand": "Bhujialalji",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "7VNOELKAQA",
+          "skuId": "HULQLSZWRT",
+          "quantityDescription": "150 g",
+          "displayName": "Bhujialalji Dry Fruit Extra (No Palm Oil)",
+          "brandName": "Bhujialalji",
+          "price": {
+            "mrp": 88,
+            "offerPrice": 55,
+            "unitLevelPrice": "36.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/3/5c0ded72-aa89-4343-bf69-4dd0c2fc0ddf_632749_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "OCTLWBB1I8",
+      "parentProductId": "88MY15C98I",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        }
+      ]
+    },
+    {
+      "displayName": "Haldiram's Nagpur Tasty Nuts",
+      "brand": "Haldiram's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "KDBCPV1X0R",
+          "skuId": "BN3I3I2JAD",
+          "quantityDescription": "200 g",
+          "displayName": "Haldiram's Nagpur Tasty Nuts",
+          "brandName": "Haldiram's",
+          "price": {
+            "mrp": 55,
+            "offerPrice": 54,
+            "unitLevelPrice": "27/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/13/7281d1b6-7244-42ce-85c2-5ce74f0d0b5a_1_MN_43b51033-6443-41ee-b4c5-0f3ccf81e7c4.png",
+          "rating": {
+            "value": "4.5",
+            "count": "13.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "189EF2RCV6",
+      "parentProductId": "2G8NP3XVNW",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Chheda's Mini Bhakarwadi",
+      "brand": "Chheda's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ZUUFGA2TPO",
+          "skuId": "6QHG06GJ76",
+          "quantityDescription": "150 g",
+          "displayName": "Chheda's Mini Bhakarwadi",
+          "brandName": "Chheda's",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 43,
+            "unitLevelPrice": "28.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/4/fbeefbda-0476-416f-8352-175b7a163880_01FOP_MN_fc7269f6-e2fc-42e1-8fc0-d724a9b07418.JPG",
+          "rating": {
+            "value": "4.5",
+            "count": "34.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 16,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "Q17S1BQ977",
+      "parentProductId": "JRDA8Y494K",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Bikano Bikaneri Bhujia",
+      "brand": "Bikano",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "CEWGDA6CCY",
+          "skuId": "LA89FLQDBR",
+          "quantityDescription": "400 g",
+          "displayName": "Bikano Bikaneri Bhujia",
+          "brandName": "Bikano",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 106,
+            "unitLevelPrice": "26.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/27/0e0a0abe-ff89-421e-bb78-e95c6902e02d_1776_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "733"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "E40L7MV5EF",
+      "parentProductId": "OQO8KOOCDC",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Bikaji Bikaneri Bhujia",
+      "brand": "Bikaji",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "SHI0JC1PHU",
+          "skuId": "G5666H3J4U",
+          "quantityDescription": "1 kg",
+          "displayName": "Bikaji Bikaneri Bhujia",
+          "brandName": "Bikaji",
+          "price": {
+            "mrp": 350,
+            "offerPrice": 275,
+            "unitLevelPrice": "27.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/7/84dcfe25-44e0-4249-898d-f1b836f06e5b_35172_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "4GU5LPEOP4",
+      "parentProductId": "ZY20MS2TJQ",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_TRENDING",
+          "text": "Trending",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "NOICE Rajasthan Aloo Bhujia (No Palm Oil Namkeen & Snacks)",
+      "brand": "NOICE",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "AOW9VPQ57G",
+          "skuId": "P9Y01LYOVH",
+          "quantityDescription": "100 g x 4",
+          "displayName": "NOICE Rajasthan Aloo Bhujia (No Palm Oil Namkeen & Snacks)",
+          "brandName": "NOICE",
+          "price": {
+            "mrp": 168,
+            "offerPrice": 156,
+            "unitLevelPrice": "39/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/24/42fea253-008b-4517-9af3-b3aae8609a15_826174-1.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "30.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "9SUVJPYGOZ",
+          "skuId": "J6UPWQ5G2T",
+          "quantityDescription": "100 g x 3",
+          "displayName": "NOICE Rajasthan Aloo Bhujia (No Palm Oil Namkeen & Snacks)",
+          "brandName": "NOICE",
+          "price": {
+            "mrp": 126,
+            "offerPrice": 117,
+            "unitLevelPrice": "39/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/24/42fea253-008b-4517-9af3-b3aae8609a15_826174-1.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "30.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "5RL0X7CSIO",
+          "skuId": "XTU0Y092AU",
+          "quantityDescription": "100 g x 2",
+          "displayName": "NOICE Rajasthan Aloo Bhujia (No Palm Oil Namkeen & Snacks)",
+          "brandName": "NOICE",
+          "price": {
+            "mrp": 84,
+            "offerPrice": 78,
+            "unitLevelPrice": "39/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/24/42fea253-008b-4517-9af3-b3aae8609a15_826174-1.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "30.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "80D70MLCBH",
+          "skuId": "6Y5YYMYL8D",
+          "quantityDescription": "100 g",
+          "displayName": "NOICE Rajasthan Aloo Bhujia (No Palm Oil Namkeen & Snacks)",
+          "brandName": "NOICE",
+          "price": {
+            "mrp": 42,
+            "offerPrice": 39,
+            "unitLevelPrice": "39/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/24/42fea253-008b-4517-9af3-b3aae8609a15_826174-1.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "30.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "3FBN0V77G9",
+      "parentProductId": "HEJORQE8GZ",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        }
+      ]
+    },
+    {
+      "displayName": "Let's Try Namkeen",
+      "brand": "Let's Try",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ZZ5054YV0L",
+          "skuId": "GU6G7AMRSD",
+          "quantityDescription": "150 g x 2",
+          "displayName": "Let's Try Namkeen",
+          "brandName": "Let's Try",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 90,
+            "unitLevelPrice": "30/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/12/42ceed75-6f6a-4b7b-9d16-5310bbde16e0_35446_1.png",
+          "rating": {
+            "value": "4.2",
+            "count": "23.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "YL0NKIB8OU",
+          "skuId": "IH2MU46NTT",
+          "quantityDescription": "150 g",
+          "displayName": "Let's Try Namkeen",
+          "brandName": "Let's Try",
+          "price": {
+            "mrp": 90,
+            "offerPrice": 45,
+            "unitLevelPrice": "30/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/12/42ceed75-6f6a-4b7b-9d16-5310bbde16e0_35446_1.png",
+          "rating": {
+            "value": "4.2",
+            "count": "23.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "2YF5KLL2NK",
+      "parentProductId": "OUSAGW7D8N",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        }
+      ]
+    },
+    {
+      "displayName": "Bhujialalji Chiwda Mixture (No Palm Oil)",
+      "brand": "Bhujialalji",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "N163YOT8H0",
+          "skuId": "8JNWK7DY33",
+          "quantityDescription": "150 g",
+          "displayName": "Bhujialalji Chiwda Mixture (No Palm Oil)",
+          "brandName": "Bhujialalji",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 32,
+            "unitLevelPrice": "21.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/23/e4a07a92-4919-43c3-846f-1665eca0d96c_SNSGG8RPXQFHG76A_0_MN_d9ab8d04-2737-4346-93b5-c1cfdfab76f0.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "2.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "EI391BGBI4",
+      "parentProductId": "GTN24B3E12",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        }
+      ]
+    },
+    {
+      "displayName": "Let's Try Garlic Bhujia, Made in Groundnut Oil",
+      "brand": "Let's Try",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "9BPHX2SPXT",
+          "skuId": "4KSOSGIAIM",
+          "quantityDescription": "150 g x 2",
+          "displayName": "Let's Try Garlic Bhujia, Made in Groundnut Oil",
+          "brandName": "Let's Try",
+          "price": {
+            "mrp": 240,
+            "offerPrice": 174,
+            "unitLevelPrice": "58/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/21/83232e00-e818-43b9-9bd9-e9328e7ad649_17121_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "1.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "W1AO2OPQNF",
+          "skuId": "N8H5CMCOFJ",
+          "quantityDescription": "150 g",
+          "displayName": "Let's Try Garlic Bhujia, Made in Groundnut Oil",
+          "brandName": "Let's Try",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 87,
+            "unitLevelPrice": "58/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/21/83232e00-e818-43b9-9bd9-e9328e7ad649_17121_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "1.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "XIAK9199NI",
+      "parentProductId": "C98AW0J4GA",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        }
+      ]
+    },
+    {
+      "displayName": "Haldiram's Nagpur Mixture",
+      "brand": "Haldiram's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "0XNK68H217",
+          "skuId": "G16POH9H1I",
+          "quantityDescription": "200 g",
+          "displayName": "Haldiram's Nagpur Mixture",
+          "brandName": "Haldiram's",
+          "price": {
+            "mrp": 55,
+            "offerPrice": 55,
+            "unitLevelPrice": "27.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/13/79a8a6d1-9f5a-4151-bd52-e79559b92148_1_AL1_6238c01f-763a-4ad3-ba5f-a8c8005c2c18.png",
+          "rating": {
+            "value": "4.4",
+            "count": "5.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "W5ML2RE7FQ",
+      "parentProductId": "28TJZTTX78",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Bikaji Falhari Mix",
+      "brand": "Bikaji",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "NYBPD1JZH6",
+          "skuId": "ALGTDIR83Q",
+          "quantityDescription": "200 g x 3",
+          "displayName": "Bikaji Falhari Mix",
+          "brandName": "Bikaji",
+          "price": {
+            "mrp": 240,
+            "offerPrice": 132,
+            "unitLevelPrice": "22/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/7/7b522251-369c-4b86-9332-abd7c5176b0f_25333_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "9.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "55ICXBA38U",
+          "skuId": "O7YH365LYJ",
+          "quantityDescription": "200 g x 2",
+          "displayName": "Bikaji Falhari Mix",
+          "brandName": "Bikaji",
+          "price": {
+            "mrp": 160,
+            "offerPrice": 88,
+            "unitLevelPrice": "22/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/7/7b522251-369c-4b86-9332-abd7c5176b0f_25333_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "9.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "BISTNY3AOG",
+          "skuId": "WNZQPFBN7H",
+          "quantityDescription": "200 g",
+          "displayName": "Bikaji Falhari Mix",
+          "brandName": "Bikaji",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 44,
+            "unitLevelPrice": "22/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/7/7b522251-369c-4b86-9332-abd7c5176b0f_25333_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "9.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "CY43TC4H24",
+      "parentProductId": "A79QZIJN16",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Haldiram's Nagpur Soya Sticks",
+      "brand": "Haldiram's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "I38PQ6RI0J",
+          "skuId": "2UY9FUH11R",
+          "quantityDescription": "200 g",
+          "displayName": "Haldiram's Nagpur Soya Sticks",
+          "brandName": "Haldiram's",
+          "price": {
+            "mrp": 55,
+            "offerPrice": 54,
+            "unitLevelPrice": "27/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/13/da247bc6-f9aa-4fea-b757-cc5aaa33587a_5_MN_3b5bb1f2-4461-46ca-ba86-7e6c2385ffea.png",
+          "rating": {
+            "value": "4.5",
+            "count": "29.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 17,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "WW2T4HJHMH",
+      "parentProductId": "F2KHIBQ4SZ",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Bikaji Punjabi Tadka",
+      "brand": "Bikaji",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "0XVU6KTYFD",
+          "skuId": "F4DOJPVHRJ",
+          "quantityDescription": "150 g x 3",
+          "displayName": "Bikaji Punjabi Tadka",
+          "brandName": "Bikaji",
+          "price": {
+            "mrp": 210,
+            "offerPrice": 192,
+            "unitLevelPrice": "42.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/17/6b39bf9c-f9d0-4ae8-bffd-0787882cfb7d_1_4109e229-84ce-4237-8e9b-95b96b52ec05.png",
+          "rating": {
+            "value": "4.3",
+            "count": "5.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "SMRIUAAUQO",
+          "skuId": "5A83LD5OKT",
+          "quantityDescription": "150 g x 2",
+          "displayName": "Bikaji Punjabi Tadka",
+          "brandName": "Bikaji",
+          "price": {
+            "mrp": 140,
+            "offerPrice": 128,
+            "unitLevelPrice": "42.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/17/6b39bf9c-f9d0-4ae8-bffd-0787882cfb7d_1_4109e229-84ce-4237-8e9b-95b96b52ec05.png",
+          "rating": {
+            "value": "4.3",
+            "count": "5.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "FF5C7P8HAH",
+          "skuId": "V4AINJ8YGW",
+          "quantityDescription": "150 g",
+          "displayName": "Bikaji Punjabi Tadka",
+          "brandName": "Bikaji",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 64,
+            "unitLevelPrice": "42.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/17/6b39bf9c-f9d0-4ae8-bffd-0787882cfb7d_1_4109e229-84ce-4237-8e9b-95b96b52ec05.png",
+          "rating": {
+            "value": "4.3",
+            "count": "5.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "WW0YRL5O3B",
+      "parentProductId": "5YZVILRAA8",
+      "isPromoted": false
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+category,brand,displayName,small_pack,small_qty_base,small_mrp,small_price,small_unit_price,large_pack,large_qty_base,large_mrp,large_price,large_unit_price,unit_label,size_ratio,equiv_small_cost,rupee_saving,savings_pct,mrp_savings_pct,distributable_sealed_multipack,large_max_qty,num_in_stock_variants
+Bath & Soap,Dettol,Dettol Icy Cool Bathing Soap Bar With 3x intense cooling  (Pack of 4),400 g,400.0,178,166,41.5,750 g,750.0,290,274,36.5,per_100g,1.88,311.25,37.25,12.05,13.11,True,2,2
+Bath & Soap,Dettol,Dettol Original Bathing Soap Bar with 12 HR protective shield,400 g,400.0,178,164,41.0,900 g,900.0,440,330,36.7,per_100g,2.25,369.0,39.0,10.49,-9.86,True,3,4
+Bath & Soap,Dove,Dove Cream Beauty Bathing Bar,100 g,100.0,65,59,59.0,625 g,625.0,519,331,53.0,per_100g,6.25,368.75,37.75,10.17,-27.75,True,6,3
+Bath & Soap,Dettol,Dettol Lime Fresh Bathing Soap Bar with 12hr Freshness,400 g,400.0,156,141,35.3,750 g,750.0,380,331,44.1,per_100g,1.88,264.38,-66.62,-24.93,-29.91,True,1,2
+Beverages & Juice,Coca Cola,Coca-Cola Zero Sugar PET - Cola Sparkling Soft Drink,750 ml,750.0,40,37,4.9,750 ml x 4,3000.0,160,124,4.1,per_100ml,4.0,148.0,24.0,16.33,0.0,True,1,4
+Beverages & Juice,Coca Cola,Coca-Cola PET Cola Sparkling Soft Drink,750 ml,750.0,40,39,5.2,750 ml x 12,9000.0,480,396,4.4,per_100ml,12.0,468.0,72.0,15.38,0.0,True,1,3
+Beverages & Juice,Real,Real Activ Juice Cranberry,1 ltr,1000.0,175,160,16.0,1 ltr x 2,2000.0,350,275,13.75,per_100ml,2.0,320.0,45.0,14.06,0.0,True,5,2
+Beverages & Juice,Tropicana,Tropicana Guava Delight Juice (Tetra Pack),180 ml,180.0,20,20,11.11,1 ltr x 2,2000.0,220,194,9.7,per_100ml,11.11,222.22,28.22,12.69,1.0,True,3,7
+Beverages & Juice,Coca Cola,"Coca Cola Diet Coke Can, Sparkling Soft Drink",330 ml,330.0,50,50,15.2,330 ml x 6,1980.0,300,288,14.5,per_100ml,6.0,300.0,12.0,4.61,0.0,True,6,5
+Beverages & Juice,Coca Cola,Coca-Cola Zero Sugar Can - Cola Sparkling Soft Drink,300 ml,300.0,45,45,15.0,300 ml x 6,1800.0,270,262,14.6,per_100ml,6.0,270.0,8.0,2.67,0.0,True,1,4
+Beverages & Juice,Coca Cola,Coca-Cola PET - Cola Sparkling Soft Drink,2.25 ltr,2250.0,90,85,3.8,2.25 ltr x 9,20250.0,810,749,3.7,per_100ml,9.0,765.0,16.0,2.63,0.0,True,,2
+Beverages & Juice,Coca Cola,Coca-Cola Can Cola Sparkling Soft Drink,300 ml,300.0,45,45,15.0,300 ml x 4,1200.0,180,176,14.7,per_100ml,4.0,180.0,4.0,2.0,0.0,True,1,3
+Beverages & Juice,Real,"Real Fruit Juice, Alphonso Mango",1 ltr,1000.0,200,112,11.2,1 ltr x 3,3000.0,600,330,11.0,per_100ml,3.0,336.0,6.0,1.79,0.0,True,1,2
+Beverages & Juice,Real,Real Fruit Power Mixed Fruit Juice,1 ltr,1000.0,125,117,11.7,1 ltr x 2,2000.0,250,231,11.55,per_100ml,2.0,234.0,3.0,1.28,0.0,True,2,2
+Beverages & Juice,Real,Real Activ Multi Fruit Juice,1 ltr,1000.0,160,135,13.5,1 ltr x 2,2000.0,320,267,13.35,per_100ml,2.0,270.0,3.0,1.11,0.0,True,1,2
+Beverages & Juice,Real,Real Fruit Power Guava Juice (Tetra Pack),1 ltr,1000.0,115,106,10.6,1 ltr x 2,2000.0,230,210,10.5,per_100ml,2.0,212.0,2.0,0.94,0.0,True,2,2
+Beverages & Juice,Real,Real Activ Orange Juice,1 ltr,1000.0,160,135,13.5,1 ltr x 3,3000.0,480,405,13.5,per_100ml,3.0,405.0,0.0,0.0,0.0,True,3,3
+Beverages & Juice,Real,Real Masala Mixed Fruit Juice,1 ltr,1000.0,150,79,7.9,1 ltr x 2,2000.0,300,158,7.9,per_100ml,2.0,158.0,0.0,0.0,0.0,True,1,2
+Beverages & Juice,Real,Real Activ Apple Juice,1 ltr,1000.0,160,135,13.5,1 ltr x 3,3000.0,480,405,13.5,per_100ml,3.0,405.0,0.0,0.0,0.0,True,1,3
+Beverages & Juice,Real,Real Fruit Power Orange Juice,1 ltr,1000.0,125,115,11.5,1 ltr x 2,2000.0,250,230,11.5,per_100ml,2.0,230.0,0.0,0.0,0.0,True,1,2
+Biscuits & Cookies,Sunfeast Dark Fantasy,Sunfeast Dark fantasy choco fills | Chocolate biscuit pack,69 g,69.0,40,38,55.1,460 g,460.0,370,150,32.6,per_100g,6.67,253.33,103.33,40.83,-38.75,False,3,5
+Biscuits & Cookies,Britannia,Britannia Good Day Cashew Cookies,82.7 g,82.7,20,20,24.2,827 g,827.0,275,147,17.8,per_100g,10.0,200.0,53.0,26.45,-37.5,False,6,9
+Biscuits & Cookies,Hide & Seek,Hide & Seek Parle Chocolate Chip Cookies,100 g,100.0,30,25,25.0,200 g x 2,400.0,120,80,20.0,per_100g,4.0,100.0,20.0,20.0,0.0,True,1,4
+Biscuits & Cookies,Parle,Parle Krack Jack Sweet & Salty Crackers,176.4 g,176.4,35,34,19.3,352.8 g x 2,705.6,140,118,16.7,per_100g,4.0,136.0,18.0,13.47,0.0,True,1,4
+Biscuits & Cookies,Cadbury (Imported),Cadbury Oreo Vanilla Flavour Crème Sandwich Biscuit Jumbo Pack,459.25 g,459.2,144,110,24.0,459.25 g x 2,918.5,288,191,20.8,per_100g,2.0,220.0,29.0,13.33,0.0,True,2,2
+Biscuits & Cookies,Cadbury (Imported),Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit Jumbo Pack,459.25 g,459.2,144,110,24.0,459.25 g x 2,918.5,288,191,20.8,per_100g,2.0,220.0,29.0,13.33,0.0,True,1,2
+Biscuits & Cookies,Sunfeast Dark Fantasy,Sunfeast Bourbon Dark Fantasy Biscuit,99 g,99.0,30,15,15.2,450 g,450.0,142,64,14.2,per_100g,4.55,68.18,4.18,6.58,-4.13,False,4,2
+Biscuits & Cookies,Cadbury (Imported),Cadbury Oreo Vanilla Flavour Crème Sandwich Biscuit Family Pack,275.55 g,275.6,87,71,25.8,275.55 g x 3,826.7,261,200,24.2,per_100g,3.0,213.0,13.0,6.2,0.0,True,2,3
+Biscuits & Cookies,Cadbury (Imported),Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit Family Pack,275.55 g,275.6,87,71,25.8,275.55 g x 3,826.7,261,200,24.2,per_100g,3.0,213.0,13.0,6.2,0.0,True,,3
+Biscuits & Cookies,Cadbury,Cadbury Oreo BTS Korean Sweet Pancake Flavour Crème Biscuit Set Of 3,310.5 g,310.5,134,109,35.1,310.5 g x 2,621.0,268,205,33.0,per_100g,2.0,218.0,13.0,5.98,0.0,True,2,2
+Biscuits & Cookies,Cadbury,Cadbury Oreo Strawberry Flavour Crème Sandwich Biscuit,108.55 g,108.5,30,30,27.6,108.55 g x 2,217.1,60,57,26.3,per_100g,2.0,60.0,3.0,4.71,0.0,True,,2
+Biscuits & Cookies,Cadbury (Imported),Cadbury Oreo Golden Vanilla Flavoured Cookie & Creme,108.55 g,108.5,30,27,24.9,275.55 g x 3,826.7,261,200,24.2,per_100g,7.62,205.62,5.62,2.81,-14.24,True,1,6
+Biscuits & Cookies,Parle,Parle G Glucose,250 g,250.0,30,30,12.0,250 g x 3,750.0,90,90,12.0,per_100g,3.0,90.0,0.0,0.0,0.0,True,1,3
+Biscuits & Cookies,Parle,Parle Parle G Gold Biscuits Pouch,1 kg,1000.0,160,127,12.7,1 kg x 2,2000.0,320,254,12.7,per_100g,2.0,254.0,0.0,0.0,0.0,True,3,2
+Biscuits & Cookies,Parle,Parle Monaco Crispy Light Salty Snack,185.6 g,185.6,35,34,18.3,185.6 g x 4,742.4,140,136,18.3,per_100g,4.0,136.0,0.0,0.0,0.0,True,1,4
+Biscuits & Cookies,Parle,Parle Monaco Classic Salty Biscuits,371.2 g,371.2,70,57,15.4,371.2 g x 2,742.4,140,114,15.4,per_100g,2.0,114.0,0.0,0.0,0.0,True,3,2
+Biscuits & Cookies,Cadbury,Cadbury Oreo Strawberry  Flavour Crème Sandwich Biscuit,41.75 g,41.8,10,10,24.0,41.75 g x 2,83.5,20,20,24.0,per_100g,2.0,20.0,0.0,0.0,0.0,True,3,2
+Biscuits & Cookies,Sunfeast,Ghee Roasted Cashew and Almond Biscuits By Sunfeast Mom's Magic,190 g,190.0,45,33,17.4,190 g x 3,570.0,135,99,17.4,per_100g,3.0,99.0,0.0,0.0,0.0,True,1,3
+Biscuits & Cookies,Britannia,Britannia Good Day Butter Cookies - 25% Extra,150 g,150.0,25,25,16.7,150 g x 3,450.0,75,75,16.7,per_100g,3.0,75.0,0.0,0.0,0.0,True,1,3
+Biscuits & Cookies,Britannia,Britannia Good Day Cashew Cookies | Many Smiles Make a Good Day,526 g,526.0,130,94,17.9,526 g x 2,1052.0,260,188,17.9,per_100g,2.0,188.0,0.0,0.0,0.0,True,1,2
+Biscuits & Cookies,Britannia,Britannia Good Day Chocochip Biscuits - Combo,400 g,400.0,150,99,24.8,400 g x 2,800.0,300,198,24.8,per_100g,2.0,198.0,0.0,0.0,0.0,True,2,2
+Biscuits & Cookies,Britannia,"Britannia Good Day Butter Jeera Cookies, Zero Trans Fat",450 g,450.0,200,100,22.2,450 g x 2,900.0,400,200,22.2,per_100g,2.0,200.0,0.0,0.0,0.0,True,2,2
+Biscuits & Cookies,Britannia,Britannia Good Day Chunkies Coconut Cookies,100 g,100.0,50,46,46.0,100 g x 4,400.0,200,184,46.0,per_100g,4.0,184.0,0.0,0.0,0.0,True,,4
+Biscuits & Cookies,Parle,Parle Hide & Seek Cafe Mocha Cookies,100 g,100.0,30,17,17.0,100 g x 4,400.0,120,68,17.0,per_100g,4.0,68.0,0.0,0.0,0.0,True,6,3
+Biscuits & Cookies,Sunfeast Dark Fantasy,Sunfeast Dark Fantasy Swiss Roll,21.6 g,21.6,10,9,41.7,21.6 g x 3,64.8,30,27,41.7,per_100g,3.0,27.0,0.0,0.0,0.0,True,2,3
+Biscuits & Cookies,Sunfeast Dark Fantasy,Yumfills Chocolate Pie by Sunfeast Dark Fantasy,242 g,242.0,180,90,37.2,242 g x 3,726.0,540,270,37.2,per_100g,3.0,270.0,0.0,0.0,0.0,True,1,3
+Biscuits & Cookies,The Baker's Dozen,The Baker's Dozen Chunky Cookies - Gooey Chocolate,80 g,80.0,119,100,125.0,80 g x 2,160.0,238,200,125.0,per_100g,2.0,200.0,0.0,0.0,0.0,True,2,2
+Biscuits & Cookies,Sunfeast Dark Fantasy,Sunfeast Dark Fantasy Chocolate Sandwich Cream Biscuits,79 g,79.0,30,14,17.7,79 g x 3,237.0,90,42,17.7,per_100g,3.0,42.0,0.0,0.0,0.0,True,1,2
+Biscuits & Cookies,Sunfeast Dark Fantasy,Mocha Vanilla Dual Fills Biscuit by Sunfeast Dark Fantasy,69 g,69.0,50,48,69.6,69 g x 3,207.0,150,144,69.6,per_100g,3.0,144.0,0.0,0.0,0.0,True,,3
+Biscuits & Cookies,Sunfeast Dark Fantasy,Choco Nut Dipped Cookies by Sunfeast Dark Fantasy,100 g,100.0,75,67,67.0,100 g x 3,300.0,225,201,67.0,per_100g,3.0,201.0,0.0,0.0,0.0,True,1,3
+Biscuits & Cookies,Sunfeast Dark Fantasy,Peanut Butter Choco Dual Fills Biscuit by Sunfeast Dark Fantasy,69 g,69.0,50,47,68.1,69 g x 3,207.0,150,141,68.1,per_100g,3.0,141.0,0.0,0.0,0.0,True,1,2
+Biscuits & Cookies,Parle,Parle Hide & Seek Creme,400 g,400.0,180,81,20.3,400 g x 2,800.0,360,174,21.8,per_100g,2.0,162.0,-12.0,-7.39,0.0,True,3,2
+Biscuits & Cookies,Cadbury,Cadbury Oreo Chocolate Flavour Crème Sandwich Biscuit,41.75 g,41.8,10,10,24.0,125.25 g x 3,375.8,120,103,27.4,per_100g,9.0,90.0,-13.0,-14.17,-33.33,True,1,5
+Biscuits & Cookies,Cadbury,Cadbury Oreo Vanilla Flavour Crème Sandwich Biscuit,41.75 g,41.8,10,10,24.0,125.25 g x 3,375.8,120,111,29.5,per_100g,9.0,90.0,-21.0,-22.92,-33.33,True,1,4
+Instant Noodles,Maggi,"MAGGI 2-Minute Instant Noodles, Made With Quality Spices",280 g,280.0,60,60,21.4,560 g x 2,1120.0,240,216,19.3,per_100g,4.0,240.0,24.0,9.81,0.0,True,1,5
+Instant Noodles,Yippee,Sunfeast Yippee Korean Noodles Spicy Kimchi,75 g,75.0,55,33,44.0,75 g x 3,225.0,165,92,40.9,per_100g,3.0,99.0,7.0,7.05,0.0,True,2,3
+Instant Noodles,Yippee,Yippee Mood Masala Noodles- 4 in 1,260 g,260.0,100,85,32.7,260 g x 2,520.0,200,164,31.5,per_100g,2.0,170.0,6.0,3.67,0.0,True,1,2
+Instant Noodles,Maggi Veggie Masala,"Maggi Nutri-Licious Masala Veg Atta Noodles, Instant Noodles",290 g,290.0,116,107,36.9,290 g x 2,580.0,232,214,36.9,per_100g,2.0,214.0,0.0,0.0,0.0,True,6,2
+Instant Noodles,Maggi,MAGGI Double Masala Noodles,95 g,95.0,20,20,21.1,95 g x 6,570.0,120,120,21.1,per_100g,6.0,120.0,0.0,0.0,0.0,True,1,5
+Instant Noodles,Maggi,Maggi Pazzta Instant Pasta Cheese Macaroni,75 g,75.0,35,35,46.7,75 g x 4,300.0,140,140,46.7,per_100g,4.0,140.0,0.0,0.0,0.0,True,1,3
+Instant Noodles,Yippee,YiPPee! Tom Yum Tangy Thai Style Flat Noodles,73 g,73.0,60,29,39.7,73 g x 3,219.0,180,87,39.7,per_100g,3.0,87.0,0.0,0.0,0.0,True,1,3
+Instant Noodles,Maggi,Maggi Pazzta Instant Pasta Masala Penne,69.5 g,69.5,35,35,50.4,69.5 g x 4,278.0,140,140,50.4,per_100g,4.0,140.0,0.0,0.0,0.0,True,1,3
+Instant Noodles,Maggi,Maggi Pazzta Instant Pasta Cheesy Tomato Twist,68.5 g,68.5,35,35,51.1,68.5 g x 4,274.0,140,140,51.1,per_100g,4.0,140.0,0.0,0.0,0.0,True,1,4
+Instant Noodles,Yu,Yu Chilli Cheese - Korean Ramen Noodles,100 g,100.0,69,54,54.0,100 g x 3,300.0,207,162,54.0,per_100g,3.0,162.0,0.0,0.0,0.0,True,1,3
+Instant Noodles,Yippee,Yippee Power Up Atta Noodles- 4 in 1,280 g,280.0,116,98,35.0,280 g x 2,560.0,232,196,35.0,per_100g,2.0,196.0,0.0,0.0,0.0,True,1,2
+Instant Noodles,Yippee,Yippee Magic Masala Noodles- 12 in 1,840 g,840.0,180,135,16.1,840 g x 2,1680.0,360,270,16.1,per_100g,2.0,270.0,0.0,0.0,0.0,True,3,2
+Instant Noodles,Yippee,Sunfeast Yippee Korean Noodles Fiery Hot,75 g,75.0,55,33,44.0,75 g x 3,225.0,165,99,44.0,per_100g,3.0,99.0,0.0,0.0,0.0,True,1,3
+Instant Noodles,Yippee,YiPPee! Gochujang Spicy And Tangy Korean Style Noodles,73 g,73.0,60,29,39.7,73 g x 3,219.0,180,87,39.7,per_100g,3.0,87.0,0.0,0.0,0.0,True,2,3

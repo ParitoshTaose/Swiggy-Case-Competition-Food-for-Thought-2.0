@@ -1,0 +1,1872 @@
+{
+  "query": "tata tea",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "Tata Tea Gold Premium Assam Tea Rich Taste & Irresistible Aroma",
+      "brand": "Tata Tea",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "B2T6RKW664",
+          "skuId": "XHBXUR0KV7",
+          "quantityDescription": "500 g x 2",
+          "displayName": "Tata Tea Gold Premium Assam Tea Rich Taste & Irresistible Aroma",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 640,
+            "offerPrice": 524,
+            "unitLevelPrice": "52.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/bf79f8d0-dfcb-4ebb-be63-b3e291656666_Q5AIG72TKQ_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "10.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "Q5AIG72TKQ",
+          "skuId": "FTNUYX4J0X",
+          "quantityDescription": "500 g",
+          "displayName": "Tata Tea Gold Premium Assam Tea Rich Taste & Irresistible Aroma",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 320,
+            "offerPrice": 265,
+            "unitLevelPrice": "53/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/bf79f8d0-dfcb-4ebb-be63-b3e291656666_Q5AIG72TKQ_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "10.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 7,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "9MU6G6ZJ8J",
+      "parentProductId": "PCIBJJHVSV",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Tata Tea Gold Tea, Rich Taste & Irresistible Aroma",
+      "brand": "Tata Tea",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "FFLTC3GKJW",
+          "skuId": "NXVWKFTVAY",
+          "quantityDescription": "250 g x 2",
+          "displayName": "Tata Tea Gold Tea, Rich Taste & Irresistible Aroma",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 320,
+            "offerPrice": 317,
+            "unitLevelPrice": "63.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/4bba33f8-725c-41e6-997a-23d52802d9a9_5SU1VOGVGG_MN_18022026.png",
+          "rating": {
+            "value": "4.7",
+            "count": "11k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "5SU1VOGVGG",
+          "skuId": "BCI9SVW344",
+          "quantityDescription": "250 g",
+          "displayName": "Tata Tea Gold Tea, Rich Taste & Irresistible Aroma",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 160,
+            "offerPrice": 160,
+            "unitLevelPrice": "64/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/4bba33f8-725c-41e6-997a-23d52802d9a9_5SU1VOGVGG_MN_18022026.png",
+          "rating": {
+            "value": "4.7",
+            "count": "11k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "Y25FNX1JSF",
+      "parentProductId": "T2OFTQ23KR",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Tata Tea Premium Black Tea Desh Ki Chai Unique Blend Crafted For Chai Lovers",
+      "brand": "Tata Tea",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "8GHO2O878J",
+          "skuId": "KNI38ZO71G",
+          "quantityDescription": "250 g",
+          "displayName": "Tata Tea Premium Black Tea Desh Ki Chai Unique Blend Crafted For Chai Lovers",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 155,
+            "offerPrice": 155,
+            "unitLevelPrice": "62/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/bea01351bca6d442c1794574bd2919c5",
+          "rating": {
+            "value": "4.6",
+            "count": "10.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "XZB7QRL7A2",
+          "skuId": "2MULSQSTHV",
+          "quantityDescription": "250 g x 2",
+          "displayName": "Tata Tea Premium Black Tea Desh Ki Chai Unique Blend Crafted For Chai Lovers",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 310,
+            "offerPrice": 307,
+            "unitLevelPrice": "61.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/bea01351bca6d442c1794574bd2919c5",
+          "rating": {
+            "value": "4.6",
+            "count": "10.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "6U0WI5179X",
+      "parentProductId": "5WBFAX5DRI",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Tata Tea Agni Strong Black Leaf Tea 10% Extra Strong Leaves",
+      "brand": "Tata Tea",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "H9YOTBUB78",
+          "skuId": "KGOHL5O4FU",
+          "quantityDescription": "250 g x 2",
+          "displayName": "Tata Tea Agni Strong Black Leaf Tea 10% Extra Strong Leaves",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 150,
+            "offerPrice": 148,
+            "unitLevelPrice": "29.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/91211d6f-8468-4101-92f0-2301c927994f_H166IOVSU7_MN_18022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "23.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "H166IOVSU7",
+          "skuId": "UBKWUXTI2V",
+          "quantityDescription": "250 g",
+          "displayName": "Tata Tea Agni Strong Black Leaf Tea 10% Extra Strong Leaves",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 75,
+            "offerPrice": 75,
+            "unitLevelPrice": "30/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/91211d6f-8468-4101-92f0-2301c927994f_H166IOVSU7_MN_18022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "23.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "AKU7L5OTBL",
+      "parentProductId": "ER2E91U009",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Tata Tea Premium Black Tea Desh Ki Chai Unique Blend Crafted For Chai Lovers",
+      "brand": "Tata Tea",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "6V1BQCHH6Z",
+          "skuId": "Y3L0BB7N7Z",
+          "quantityDescription": "1.5 kg x 2",
+          "displayName": "Tata Tea Premium Black Tea Desh Ki Chai Unique Blend Crafted For Chai Lovers",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 1520,
+            "offerPrice": 1079,
+            "unitLevelPrice": "36/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/03c1ed5b-8d90-4076-958b-c3c84fc91126_P814T6GNZ4_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "10.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "P814T6GNZ4",
+          "skuId": "M9XU0SZLAN",
+          "quantityDescription": "1.5 kg",
+          "displayName": "Tata Tea Premium Black Tea Desh Ki Chai Unique Blend Crafted For Chai Lovers",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 760,
+            "offerPrice": 547,
+            "unitLevelPrice": "36.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/03c1ed5b-8d90-4076-958b-c3c84fc91126_P814T6GNZ4_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "10.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "M2Z6XF9M54",
+      "parentProductId": "QFRM18FHUK",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Tata Tea Gold Premium Assam Tea Rich Taste & Irresistible Aroma",
+      "brand": "Tata Tea",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "CKXMUPJUFZ",
+          "skuId": "TZ07VM4G62",
+          "quantityDescription": "100 g",
+          "displayName": "Tata Tea Gold Premium Assam Tea Rich Taste & Irresistible Aroma",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 50,
+            "unitLevelPrice": "50/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/a523cfc0-2248-4f9c-a79f-49734fd0c91d_CKXMUPJUFZ_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "J6000ROV86",
+      "parentProductId": "X7J356U6WR",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Tata Tea Premium Black Tea Desh Ki Chai Unique Blend Crafted For Chai Lover",
+      "brand": "Tata Tea",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "J0MBZCT6GU",
+          "skuId": "76IL9Q0CXN",
+          "quantityDescription": "100 g x 2",
+          "displayName": "Tata Tea Premium Black Tea Desh Ki Chai Unique Blend Crafted For Chai Lover",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 99,
+            "unitLevelPrice": "49.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/c0aee743-5689-42cb-8599-321904da1988_LTSN5F2CNT_MN_18022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "20.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "LTSN5F2CNT",
+          "skuId": "OJFIFK8CB6",
+          "quantityDescription": "100 g",
+          "displayName": "Tata Tea Premium Black Tea Desh Ki Chai Unique Blend Crafted For Chai Lover",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 50,
+            "offerPrice": 50,
+            "unitLevelPrice": "50/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/c0aee743-5689-42cb-8599-321904da1988_LTSN5F2CNT_MN_18022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "20.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "MQBV46M8S1",
+      "parentProductId": "QFRM18FHUK",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Tata Tea Premium Black Tea Desh Ki Chai Unique Blend Crafted For Chai Lovers",
+      "brand": "Tata Tea",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "R48KK1ZMYO",
+          "skuId": "XJ3R4AZQ9Z",
+          "quantityDescription": "500 g",
+          "displayName": "Tata Tea Premium Black Tea Desh Ki Chai Unique Blend Crafted For Chai Lovers",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 310,
+            "offerPrice": 276,
+            "unitLevelPrice": "55.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/9c9baf7a-6de9-43fe-b4af-146d43278fdb_R48KK1ZMYO_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "6.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "FWVTVHKS75",
+      "parentProductId": "0JXXFBCQDF",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Tata Tea Gold Premium Assam Tea Rich Taste & Irresistible Aroma",
+      "brand": "Tata Tea",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "1D924WTYWQ",
+          "skuId": "9P7CKNLONJ",
+          "quantityDescription": "1 kg",
+          "displayName": "Tata Tea Gold Premium Assam Tea Rich Taste & Irresistible Aroma",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 640,
+            "offerPrice": 476,
+            "unitLevelPrice": "47.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/22055908-15a6-4982-9ed2-5d1b45033c0b_1D924WTYWQ_MN_18022026.png",
+          "rating": {
+            "value": "4.7",
+            "count": "6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "UOYZHA0BSK",
+      "parentProductId": "5QJBNIXVC9",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Tata Tea Gold Care Rich In Taste Goodness Of Elaichi Ginger Tulsi Brahmi & Mulethi",
+      "brand": "Tata Tea",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "F11V913CKX",
+          "skuId": "L9AFNKGOPR",
+          "quantityDescription": "250 g",
+          "displayName": "Tata Tea Gold Care Rich In Taste Goodness Of Elaichi Ginger Tulsi Brahmi & Mulethi",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 165,
+            "offerPrice": 160,
+            "unitLevelPrice": "64/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/3bf4f422-5ca2-49ff-ac1f-30843f0f3a31_F11V913CKX_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "4.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "H13W08ZDJ8",
+      "parentProductId": "A85W7WL72R",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Tata Tea Premium Black Tea Desh Ki Chai Unique Blend Crafted For Chai Lovers",
+      "brand": "Tata Tea",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "C48EYYY1EY",
+          "skuId": "FBSZ90JLZA",
+          "quantityDescription": "1 kg",
+          "displayName": "Tata Tea Premium Black Tea Desh Ki Chai Unique Blend Crafted For Chai Lovers",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 540,
+            "offerPrice": 475,
+            "unitLevelPrice": "47.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/8ff3b9c0-9dda-478c-a8ba-64fd948d5abc_C48EYYY1EY_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "1.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "41SLUT6LTX",
+      "parentProductId": "HPBGGCZFU1",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Tata Tea Agni Strong Black Leaf Tea 10% Extra Strong Leaves",
+      "brand": "Tata Tea",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "7IOCBM7GF0",
+          "skuId": "ZBAPX6YMAG",
+          "quantityDescription": "1 kg",
+          "displayName": "Tata Tea Agni Strong Black Leaf Tea 10% Extra Strong Leaves",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 280,
+            "offerPrice": 280,
+            "unitLevelPrice": "28/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/68d6d583-8f59-41e6-8c26-f9dfdedf19fe_7IOCBM7GF0_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "HV1DNHWMAV",
+      "parentProductId": "ER2E91U009",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Tata Tea Agni Strong Black Leaf Tea 10% Extra Strong Leaves",
+      "brand": "Tata Tea",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "4UG5OVQS91",
+          "skuId": "LCQ8ABU8QR",
+          "quantityDescription": "500 g x 2",
+          "displayName": "Tata Tea Agni Strong Black Leaf Tea 10% Extra Strong Leaves",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 300,
+            "offerPrice": 297,
+            "unitLevelPrice": "29.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/f7d0a07c-1572-456c-bad6-01525672162c_0W1WX8R6M9_MN_18022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "5.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "0W1WX8R6M9",
+          "skuId": "C27AL6V1YJ",
+          "quantityDescription": "500 g",
+          "displayName": "Tata Tea Agni Strong Black Leaf Tea 10% Extra Strong Leaves",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 150,
+            "offerPrice": 150,
+            "unitLevelPrice": "30/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/f7d0a07c-1572-456c-bad6-01525672162c_0W1WX8R6M9_MN_18022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "5.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "SGD9DDAWW3",
+      "parentProductId": "KQAZ5CSJZB",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Tata Tea Gold Care Rich In Taste Goodness Of Elaichi Ginger Tulsi Brahmi & Mulethi",
+      "brand": "Tata Tea",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "F7MLUCZ0W1",
+          "skuId": "I9BJ92LQZ8",
+          "quantityDescription": "500 g",
+          "displayName": "Tata Tea Gold Care Rich In Taste Goodness Of Elaichi Ginger Tulsi Brahmi & Mulethi",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 315,
+            "offerPrice": 290,
+            "unitLevelPrice": "58/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/37dddb00-c5dc-42ab-a728-3b2d21b761e7_F7MLUCZ0W1_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "1.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "OYPHF9MOGP",
+      "parentProductId": "A85W7WL72R",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Tata Tea Gold Care Rich In Taste Goodness Of Elaichi Ginger Tulsi Brahmi & Mulethi",
+      "brand": "Tata Tea",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "0TTDCIN8CD",
+          "skuId": "7Y4QLQMO4I",
+          "quantityDescription": "1 kg",
+          "displayName": "Tata Tea Gold Care Rich In Taste Goodness Of Elaichi Ginger Tulsi Brahmi & Mulethi",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 610,
+            "offerPrice": 506,
+            "unitLevelPrice": "50.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/387a68aa-585e-4486-bcdb-574ae05672a2_0TTDCIN8CD_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "904"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "63DYV7Y3QD",
+      "parentProductId": "A85W7WL72R",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Tata Tea Gold Rich Taste & Irresistible Aroma",
+      "brand": "Tata Tea",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "NHYZ0J0VUM",
+          "skuId": "5LNN3XKUID",
+          "quantityDescription": "1.5 kg",
+          "displayName": "Tata Tea Gold Rich Taste & Irresistible Aroma",
+          "brandName": "Tata Tea",
+          "price": {
+            "mrp": 930,
+            "offerPrice": 670,
+            "unitLevelPrice": "44.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/3a1a003c-d1ed-4414-9f82-bf38ec0ddf9b_NHYZ0J0VUM_MN_18022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "527"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "N23Y9BQ3IQ",
+      "parentProductId": "6UN5K33R3R",
+      "isPromoted": false
+    },
+    {
+      "displayName": "TATA Tea Premium Leaf & Parle Rusk Combo",
+      "brand": "Parle",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "H6AMXUFYMS",
+          "skuId": "ZCI7IK3WOM",
+          "quantityDescription": "1 Combo",
+          "displayName": "TATA Tea Premium Leaf & Parle Rusk Combo",
+          "brandName": "Parle",
+          "price": {
+            "mrp": 660,
+            "offerPrice": 577
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/x3myl0kziwqc39w4sltm",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "WIDTMDQNC9",
+      "parentProductId": "HJC9W9K6GI",
+      "isPromoted": false
+    },
+    {
+      "displayName": "TATA Tea Gold Leaf & Haldiram's Soya Sticks Combo",
+      "brand": "Haldiram's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "X17U7MFVNU",
+          "skuId": "A381L1Y0C2",
+          "quantityDescription": "1 Combo",
+          "displayName": "TATA Tea Gold Leaf & Haldiram's Soya Sticks Combo",
+          "brandName": "Haldiram's",
+          "price": {
+            "mrp": 430,
+            "offerPrice": 373
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/qdqx86bkikk1fyxdeoub",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "L47GVFHPMZ",
+      "parentProductId": "A41QRC1D6B",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Unibic Biscott 250 Gm And Tata Tea Gold Care 250G",
+      "brand": "Unibic",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ZHJ5LXD9TM",
+          "skuId": "T3LH8STHMW",
+          "quantityDescription": "1 Combo",
+          "displayName": "Unibic Biscott 250 Gm And Tata Tea Gold Care 250G",
+          "brandName": "Unibic",
+          "price": {
+            "mrp": 315,
+            "offerPrice": 257
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2024/9/26/1e4b86cf-0685-49a5-bafa-6517c86f5622_45931.png",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "SHIJHKZAWT",
+      "parentProductId": "DJYH3YNRMK",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Bauli Moonfils Choco Croissants & Tata Tea Premium Tea Combo",
+      "brand": "Bauli",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "H399VTLZZY",
+          "skuId": "TO6GWTCY61",
+          "quantityDescription": "1 Combo",
+          "displayName": "Bauli Moonfils Choco Croissants & Tata Tea Premium Tea Combo",
+          "brandName": "Bauli",
+          "price": {
+            "mrp": 75,
+            "offerPrice": 72
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/0259c330a5e454ea7284952179c34588",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "Q1BICWEEND",
+      "parentProductId": "PLW7FEYZTH",
+      "isPromoted": false
+    }
+  ],
+  "similarProducts": [
+    {
+      "displayName": "Tata Tea Agni Elaichi Pouch",
+      "brand": "Tata Tea Agni",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "OF3OW4H9W9",
+          "skuId": "83XO4UFZ3P",
+          "quantityDescription": "250 g",
+          "displayName": "Tata Tea Agni Elaichi Pouch",
+          "brandName": "Tata Tea Agni",
+          "price": {
+            "mrp": 85,
+            "offerPrice": 85,
+            "unitLevelPrice": "34/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/1/30/79df959a-c268-4f96-af24-0a55ccf26990_240602_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "18.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "WLXUIX4MLT",
+      "parentProductId": "U6DMHDK6CE",
+      "isPromoted": false
+    },
+    {
+      "displayName": "1868 BY TATA Tea Cream Of Assam Chai",
+      "brand": "1868 BY TATA Tea",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "5OCGK82LG1",
+          "skuId": "YOB8LQ5OTM",
+          "quantityDescription": "200 g",
+          "displayName": "1868 BY TATA Tea Cream Of Assam Chai",
+          "brandName": "1868 BY TATA Tea",
+          "price": {
+            "mrp": 245,
+            "offerPrice": 196,
+            "unitLevelPrice": "98/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/9/d9c68c83-4f32-4f93-8725-2397547f8a1e_425210_1.png",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "2PA7EOXG2C",
+      "parentProductId": "1W1V2J6S15",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Taj Mahal Rich and Flavourful Tea",
+      "brand": "Taj Mahal",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "FSGDTTF3KJ",
+          "skuId": "YH4J0IRABJ",
+          "quantityDescription": "100 g",
+          "displayName": "Taj Mahal Rich and Flavourful Tea",
+          "brandName": "Taj Mahal",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 80,
+            "unitLevelPrice": "80/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/11/ec02ccd8-25e4-4dbb-b404-880b1e49ee06_8612_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "10.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "BHICCSQURE",
+      "parentProductId": "DFIF0D5VQD",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Tata Tea Agni Elaichi Chai",
+      "brand": "Tata Tea Agni",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "SV64NPUWCJ",
+          "skuId": "9Y22XQIM3P",
+          "quantityDescription": "1 kg",
+          "displayName": "Tata Tea Agni Elaichi Chai",
+          "brandName": "Tata Tea Agni",
+          "price": {
+            "mrp": 340,
+            "offerPrice": 313,
+            "unitLevelPrice": "31.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/2/4/60b94eea-5572-4e63-9351-358a1f396c39_240411_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "69S7H9EI6R",
+      "parentProductId": "G4FZYXCWJ5",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Red Label Tea",
+      "brand": "Red Label",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "LJHH449J6F",
+          "skuId": "MIW7L34PYQ",
+          "quantityDescription": "95 g",
+          "displayName": "Red Label Tea",
+          "brandName": "Red Label",
+          "price": {
+            "mrp": 45,
+            "offerPrice": 45,
+            "unitLevelPrice": "47.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/6/78b3b972-abc3-486c-be04-7160efeb88a6_8724_BOP_MN_229d2826-2abb-4b3b-bb22-e759331a4ae4.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "16.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "J8LA0VQJCG",
+      "parentProductId": "KSD203JCM6",
+      "isPromoted": false
+    },
+    {
+      "displayName": "1868 BY TATA Tea Masala Chai",
+      "brand": "1868 BY TATA Tea",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "GIE4W2ZQJ6",
+          "skuId": "2HL9KUXL5F",
+          "quantityDescription": "100 g",
+          "displayName": "1868 BY TATA Tea Masala Chai",
+          "brandName": "1868 BY TATA Tea",
+          "price": {
+            "mrp": 130,
+            "offerPrice": 121,
+            "unitLevelPrice": "121/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/19/a52b64d6-313a-4b88-a125-8ed18055b108_413056.1_MN_0b62b797-21f0-4a2c-8190-7bcdb53e8520.jpg",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "AQ28SLXHAX",
+      "parentProductId": "1HT4I3OSX7",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Red Label Brooke Bond Tea",
+      "brand": "Red Label",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "G9GZUCY6SD",
+          "skuId": "4S4CAQ80CY",
+          "quantityDescription": "250 g x 2",
+          "displayName": "Red Label Brooke Bond Tea",
+          "brandName": "Red Label",
+          "price": {
+            "mrp": 320,
+            "offerPrice": 317,
+            "unitLevelPrice": "63.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/23/3c7abce0-6690-4c95-818b-37700cab1036_2099_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "16.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "QUJSKTOXF4",
+          "skuId": "AZZSN1H2DZ",
+          "quantityDescription": "250 g",
+          "displayName": "Red Label Brooke Bond Tea",
+          "brandName": "Red Label",
+          "price": {
+            "mrp": 160,
+            "offerPrice": 160,
+            "unitLevelPrice": "64/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/23/3c7abce0-6690-4c95-818b-37700cab1036_2099_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "16.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "ELHBGXIHW2",
+      "parentProductId": "GHI3ZAO0AY",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Tata Tea Gold All in 1 Instant Premix Masala Tea",
+      "brand": "Tata Tea Gold",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "XEB785TARH",
+          "skuId": "KS9F39IGOR",
+          "quantityDescription": "10 Pieces",
+          "displayName": "Tata Tea Gold All in 1 Instant Premix Masala Tea",
+          "brandName": "Tata Tea Gold",
+          "price": {
+            "mrp": 135,
+            "offerPrice": 99,
+            "unitLevelPrice": "9.9/piece"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/18/69d0e6fc-a0df-4e50-bd28-b28cfd052bcd_XEB785TARH_MN_18022026.png",
+          "rating": {
+            "value": "4.6",
+            "count": "570"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "AGFPY1F37K",
+      "parentProductId": "729EUPIZ88",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Red Label Natural Care Tea, with 5 Ayurvedic Ingredients",
+      "brand": "Red Label",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "LMG2OYUP29",
+          "skuId": "BO7TMR0HAG",
+          "quantityDescription": "100 g x 2",
+          "displayName": "Red Label Natural Care Tea, with 5 Ayurvedic Ingredients",
+          "brandName": "Red Label",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 119,
+            "unitLevelPrice": "59.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/16/f2244d72-7dea-4c1a-8c96-37a95979cdfb_8602_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "13k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "NLMO66ZKBD",
+          "skuId": "RA78ZSRX8Y",
+          "quantityDescription": "100 g",
+          "displayName": "Red Label Natural Care Tea, with 5 Ayurvedic Ingredients",
+          "brandName": "Red Label",
+          "price": {
+            "mrp": 60,
+            "offerPrice": 60,
+            "unitLevelPrice": "60/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/16/f2244d72-7dea-4c1a-8c96-37a95979cdfb_8602_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "13k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "WFI8BWSLZC",
+      "parentProductId": "D1WHR1OTK2",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Taj Mahal Rich and Flavourful Tea",
+      "brand": "Taj Mahal",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "UKCISOW29T",
+          "skuId": "13B8U2LQST",
+          "quantityDescription": "250 g x 2",
+          "displayName": "Taj Mahal Rich and Flavourful Tea",
+          "brandName": "Taj Mahal",
+          "price": {
+            "mrp": 440,
+            "offerPrice": 436,
+            "unitLevelPrice": "87.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/18/f877eea8-bdb8-41c4-bb11-17b2ced106d9_860_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "12.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "6HV1APWYR9",
+          "skuId": "JBB5P7RX8K",
+          "quantityDescription": "250 g",
+          "displayName": "Taj Mahal Rich and Flavourful Tea",
+          "brandName": "Taj Mahal",
+          "price": {
+            "mrp": 220,
+            "offerPrice": 220,
+            "unitLevelPrice": "88/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/18/f877eea8-bdb8-41c4-bb11-17b2ced106d9_860_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "12.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "G7126YK69Y",
+      "parentProductId": "ZUP3D6ZAGQ",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Red Label Natural Care Tea, with 5 Ayurvedic Ingredients",
+      "brand": "Red Label",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "N94KXPJGJ2",
+          "skuId": "GNG799GU7H",
+          "quantityDescription": "250 g x 2",
+          "displayName": "Red Label Natural Care Tea, with 5 Ayurvedic Ingredients",
+          "brandName": "Red Label",
+          "price": {
+            "mrp": 360,
+            "offerPrice": 356,
+            "unitLevelPrice": "71.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/16/df8d614f-f3b7-4317-af65-ffd9139d6a3f_37_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "9.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "1I2ZSLDA55",
+          "skuId": "0AMSL50CF0",
+          "quantityDescription": "250 g",
+          "displayName": "Red Label Natural Care Tea, with 5 Ayurvedic Ingredients",
+          "brandName": "Red Label",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 180,
+            "unitLevelPrice": "72/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/16/df8d614f-f3b7-4317-af65-ffd9139d6a3f_37_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "9.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "CNTE88XFKU",
+      "parentProductId": "D44C3EBDER",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Society Tea Leaf Tea",
+      "brand": "Society Tea",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "299X37S411",
+          "skuId": "BLJI7AM675",
+          "quantityDescription": "250 g",
+          "displayName": "Society Tea Leaf Tea",
+          "brandName": "Society Tea",
+          "price": {
+            "mrp": 160,
+            "offerPrice": 154,
+            "unitLevelPrice": "61.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/13/40c58352-5516-4874-8e30-31c9c2f39f86_mn_bg_removed_AL1_86821089-b3cf-41e0-99a6-223797c8d4bd.png",
+          "rating": {
+            "value": "4.6",
+            "count": "12.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 10,
+          "maxQuantityMessage": "Only 10 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "9X9Z7BJR2H",
+      "parentProductId": "8WNDU8QFXB",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Taj Mahal Rich and Flavourful Tea",
+      "brand": "Taj Mahal",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "CL3G214990",
+          "skuId": "2T1KIHZQ7B",
+          "quantityDescription": "500 g x 2",
+          "displayName": "Taj Mahal Rich and Flavourful Tea",
+          "brandName": "Taj Mahal",
+          "price": {
+            "mrp": 860,
+            "offerPrice": 783,
+            "unitLevelPrice": "78.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/18/6031f43d-ad0d-4a48-8196-3dfebd10c341_9626_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "4.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "HALZX9I4U7",
+          "skuId": "T9CINRN6A8",
+          "quantityDescription": "500 g",
+          "displayName": "Taj Mahal Rich and Flavourful Tea",
+          "brandName": "Taj Mahal",
+          "price": {
+            "mrp": 430,
+            "offerPrice": 396,
+            "unitLevelPrice": "79.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/18/6031f43d-ad0d-4a48-8196-3dfebd10c341_9626_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "4.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "MQ4D3J6MM0",
+      "parentProductId": "21QKQ5DDBC",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Wagh Bakri Premium Leaf Tea Pouch",
+      "brand": "Wagh Bakri",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "8I9548MDG3",
+          "skuId": "HGD1053CI5",
+          "quantityDescription": "250 g x 2",
+          "displayName": "Wagh Bakri Premium Leaf Tea Pouch",
+          "brandName": "Wagh Bakri",
+          "price": {
+            "mrp": 310,
+            "offerPrice": 307,
+            "unitLevelPrice": "61.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/27/c1078059-8304-4a80-92ad-f58da2258600_6068_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "16.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "4T8WMIFCAU",
+          "skuId": "CSBTWIBNM5",
+          "quantityDescription": "250 g",
+          "displayName": "Wagh Bakri Premium Leaf Tea Pouch",
+          "brandName": "Wagh Bakri",
+          "price": {
+            "mrp": 155,
+            "offerPrice": 155,
+            "unitLevelPrice": "62/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/12/27/c1078059-8304-4a80-92ad-f58da2258600_6068_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "16.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 10,
+          "maxQuantityMessage": "Only 10 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "CGF02UH6CX",
+      "parentProductId": "YG1EFNWCV0",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "1868 BY TATA Tea Cream Of Assam Chai",
+      "brand": "1868 BY TATA Tea",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "360LT002JH",
+          "skuId": "5VNCT7FYV8",
+          "quantityDescription": "100 g",
+          "displayName": "1868 BY TATA Tea Cream Of Assam Chai",
+          "brandName": "1868 BY TATA Tea",
+          "price": {
+            "mrp": 130,
+            "offerPrice": 121,
+            "unitLevelPrice": "121/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/19/11820198-1c46-4bdf-adfa-29c14f13f8b6_604054.1_MN_422c1e14-be7e-46ee-b3e5-2f5def0e5cdf.jpg",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "4PRPBBW5IJ",
+      "parentProductId": "1W1V2J6S15",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Society Tea Leaf Tea",
+      "brand": "Society Tea",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "VM9VNVOUCD",
+          "skuId": "9N7LKP2WFF",
+          "quantityDescription": "500 g x 2",
+          "displayName": "Society Tea Leaf Tea",
+          "brandName": "Society Tea",
+          "price": {
+            "mrp": 640,
+            "offerPrice": 590,
+            "unitLevelPrice": "59/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/16/1b71697a-5178-47cc-9a02-b175ef6c11f1_mn_bg_removed_AL1_ad07c043-eef0-40ac-9bc4-015dd499ead5.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "VOF5KPSIKL",
+          "skuId": "16AJR6N6YI",
+          "quantityDescription": "500 g",
+          "displayName": "Society Tea Leaf Tea",
+          "brandName": "Society Tea",
+          "price": {
+            "mrp": 320,
+            "offerPrice": 298,
+            "unitLevelPrice": "59.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/16/1b71697a-5178-47cc-9a02-b175ef6c11f1_mn_bg_removed_AL1_ad07c043-eef0-40ac-9bc4-015dd499ead5.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 8,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "2XGVAV0TEK",
+      "parentProductId": "20AY81O8MX",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Wagh Bakri premium Leaf Tea Pouch",
+      "brand": "Wagh Bakri",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "BG7NAQ7597",
+          "skuId": "NX3HIY6H2T",
+          "quantityDescription": "500 g",
+          "displayName": "Wagh Bakri premium Leaf Tea Pouch",
+          "brandName": "Wagh Bakri",
+          "price": {
+            "mrp": 310,
+            "offerPrice": 297,
+            "unitLevelPrice": "59.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/1/9/b2cd7452-e5cb-4025-92a0-5783a28a4e0f_7114_1.png",
+          "rating": {
+            "value": "4.7",
+            "count": "6.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "8PR40TX7TS",
+      "parentProductId": "NNF6SQO773",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Red Label Natural Care Tea, with 5 Ayurvedic Ingredients",
+      "brand": "Red Label",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "R6CNR7GXU0",
+          "skuId": "5RJ5PFPQ71",
+          "quantityDescription": "1 kg",
+          "displayName": "Red Label Natural Care Tea, with 5 Ayurvedic Ingredients",
+          "brandName": "Red Label",
+          "price": {
+            "mrp": 660,
+            "offerPrice": 535,
+            "unitLevelPrice": "53.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/16/6319fffa-342b-491c-b59e-82f9496be10d_8605_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "3.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "FYXLJPES4C",
+      "parentProductId": "JE92IMO5UA",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Red Label Natural Care Tea, with 5 Ayurvedic Ingredients",
+      "brand": "Red Label",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "37BJ9CIM03",
+          "skuId": "ONWPZ99H6X",
+          "quantityDescription": "500 g x 2",
+          "displayName": "Red Label Natural Care Tea, with 5 Ayurvedic Ingredients",
+          "brandName": "Red Label",
+          "price": {
+            "mrp": 700,
+            "offerPrice": 657,
+            "unitLevelPrice": "65.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/16/de321b1c-a54a-4cf0-a210-5b3355b73d6d_365_1.png",
+          "rating": {
+            "value": "4.7",
+            "count": "5.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "XQM6HZZUXO",
+          "skuId": "JG7FPJM1Y5",
+          "quantityDescription": "500 g",
+          "displayName": "Red Label Natural Care Tea, with 5 Ayurvedic Ingredients",
+          "brandName": "Red Label",
+          "price": {
+            "mrp": 350,
+            "offerPrice": 332,
+            "unitLevelPrice": "66.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/16/de321b1c-a54a-4cf0-a210-5b3355b73d6d_365_1.png",
+          "rating": {
+            "value": "4.7",
+            "count": "5.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "VOVUJ5KK9O",
+      "parentProductId": "3OWGMNDS04",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Society Tea Leaf Tea Pouch",
+      "brand": "Society Tea",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "SANSAQPAWJ",
+          "skuId": "HDZD8LQNWF",
+          "quantityDescription": "1 kg",
+          "displayName": "Society Tea Leaf Tea Pouch",
+          "brandName": "Society Tea",
+          "price": {
+            "mrp": 640,
+            "offerPrice": 608,
+            "unitLevelPrice": "60.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/cb26c44b691754d7ca67f67d824e8411",
+          "rating": {
+            "value": "4.6",
+            "count": "2.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "DMLAXH0P6H",
+      "parentProductId": "8WNDU8QFXB",
+      "isPromoted": false
+    }
+  ]
+}

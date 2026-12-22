@@ -1,0 +1,1310 @@
+{
+  "query": "real fruit juice",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "Real Fruit Power Mixed Fruit Juice",
+      "brand": "Real",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "P7I8KNS8LU",
+          "skuId": "R5QW6X1K2M",
+          "quantityDescription": "1 ltr x 2",
+          "displayName": "Real Fruit Power Mixed Fruit Juice",
+          "brandName": "Real",
+          "price": {
+            "mrp": 250,
+            "offerPrice": 231,
+            "unitLevelPrice": "115.5/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/15/ed33d567-3072-48e0-adc1-b0153c98bb3f_BK733NOU2M_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "6.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "DQI56U37CQ",
+          "skuId": "5DSHJSAL81",
+          "quantityDescription": "1 ltr",
+          "displayName": "Real Fruit Power Mixed Fruit Juice",
+          "brandName": "Real",
+          "price": {
+            "mrp": 125,
+            "offerPrice": 117,
+            "unitLevelPrice": "117/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/15/ed33d567-3072-48e0-adc1-b0153c98bb3f_BK733NOU2M_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "6.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "D0P822N87K",
+      "parentProductId": "0WAFE3A4VI",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Coco Mama Coconut Water",
+      "brand": "Coco Mama",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "EUQF7OVTWB",
+          "skuId": "XUN1QR2DV8",
+          "quantityDescription": "200 ml",
+          "displayName": "Coco Mama Coconut Water",
+          "brandName": "Coco Mama",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 28,
+            "unitLevelPrice": "140/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/22/2fca6e73-c75a-4a70-97fa-5d3fa6ad32c9_NPI-143319_1_20260612_133154.png",
+          "rating": {
+            "value": "4.1",
+            "count": "120"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "QO1JWPY4RT",
+      "parentProductId": "7AVSH9TV6G",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Real Fruit Power Mixed Juice",
+      "brand": "Real",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "ITO0LQ631Y",
+          "skuId": "B3QQVG5AMM",
+          "quantityDescription": "1.1 ltr",
+          "displayName": "Real Fruit Power Mixed Juice",
+          "brandName": "Real",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 95,
+            "unitLevelPrice": "86.4/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/15/2a3ce4e2-f225-40d1-a80d-38d7213980af_583350_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "6.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "QAQRQRNGS3",
+      "parentProductId": "0WAFE3A4VI",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Coco Mama Lush Guava Flavoured Coconut Water",
+      "brand": "Coco Mama",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "9YF6ZNSGZR",
+          "skuId": "I5F3A9TCDH",
+          "quantityDescription": "200 ml",
+          "displayName": "Coco Mama Lush Guava Flavoured Coconut Water",
+          "brandName": "Coco Mama",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 28,
+            "unitLevelPrice": "140/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/22/4d823717-8ca9-4750-acb3-586fdedb5c71_NPI-143318_1_20260612_131039.png",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "V6QXQRKAGT",
+      "parentProductId": "4AV62VZJCR",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Real Fruit Power Activ Mixed Fruit Juice",
+      "brand": "Real",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "KQUJIU7JZD",
+          "skuId": "FR3C6K4U36",
+          "quantityDescription": "1 ltr x 2",
+          "displayName": "Real Fruit Power Activ Mixed Fruit Juice",
+          "brandName": "Real",
+          "price": {
+            "mrp": 320,
+            "offerPrice": 282,
+            "unitLevelPrice": "141/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/8/fcec8eab-8664-44c9-9b63-e73b8cd2807f_4SCG87S67C_2_8e3fff26-255a-40e2-9d1f-ac82c028209a.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "4SCG87S67C",
+          "skuId": "3MX48X01UC",
+          "quantityDescription": "1 ltr",
+          "displayName": "Real Fruit Power Activ Mixed Fruit Juice",
+          "brandName": "Real",
+          "price": {
+            "mrp": 160,
+            "offerPrice": 141,
+            "unitLevelPrice": "141/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/8/fcec8eab-8664-44c9-9b63-e73b8cd2807f_4SCG87S67C_2_8e3fff26-255a-40e2-9d1f-ac82c028209a.png",
+          "rating": {
+            "value": "4.5",
+            "count": "1.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "0AL6UKFO32",
+      "parentProductId": "WI62QGO1S3",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Coco Mama Zesty Mango Flavoured Coconut Water",
+      "brand": "Coco Mama",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "5IPFP7TWWW",
+          "skuId": "366PQ9R93G",
+          "quantityDescription": "200 ml",
+          "displayName": "Coco Mama Zesty Mango Flavoured Coconut Water",
+          "brandName": "Coco Mama",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 28,
+            "unitLevelPrice": "140/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/22/3899561f-a5d9-45b9-9a95-ec01d9f4527f_NPI-143315_1_20260612_123856.png",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "TINMALIEML",
+      "parentProductId": "UNOFOKGZY5",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Real Masala Mixed Fruit Juice",
+      "brand": "Real",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "W5Q4UOWY7A",
+          "skuId": "MLAD1CGZ23",
+          "quantityDescription": "1 ltr x 2",
+          "displayName": "Real Masala Mixed Fruit Juice",
+          "brandName": "Real",
+          "price": {
+            "mrp": 300,
+            "offerPrice": 158,
+            "unitLevelPrice": "79/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/062c05dd-31c6-4661-b15a-237f1f39eccf_1_MN_13c95d9e-2a12-4753-8144-2d13b2fb2c8d.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "12.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "R1C3I9HTSY",
+          "skuId": "HVN8AYT0UM",
+          "quantityDescription": "1 ltr",
+          "displayName": "Real Masala Mixed Fruit Juice",
+          "brandName": "Real",
+          "price": {
+            "mrp": 150,
+            "offerPrice": 79,
+            "unitLevelPrice": "79/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/062c05dd-31c6-4661-b15a-237f1f39eccf_1_MN_13c95d9e-2a12-4753-8144-2d13b2fb2c8d.jpg",
+          "rating": {
+            "value": "4.3",
+            "count": "12.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "2LBVVLNI60",
+      "parentProductId": "50NMCFIY35",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Coco Mama Juicy Apple Flavoured Coconut Water",
+      "brand": "Coco Mama",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "AKAV6UVEIH",
+          "skuId": "CJD49MK6JV",
+          "quantityDescription": "200 ml",
+          "displayName": "Coco Mama Juicy Apple Flavoured Coconut Water",
+          "brandName": "Coco Mama",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 28,
+            "unitLevelPrice": "140/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/22/3f202b3f-38ba-42ef-882f-7f2d9a602800_NPI-143316_1_20260612_124648.png",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "7VDH0J0F7O",
+      "parentProductId": "CRZFCNY7HY",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Real Fruit Power Litchi Vitamin Boost",
+      "brand": "Real",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "717FPF46YP",
+          "skuId": "28JIBBGJ0Y",
+          "quantityDescription": "1 ltr",
+          "displayName": "Real Fruit Power Litchi Vitamin Boost",
+          "brandName": "Real",
+          "price": {
+            "mrp": 150,
+            "offerPrice": 79,
+            "unitLevelPrice": "79/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/29/f0c03e2e-7281-4d3d-ac60-959e4e2dc0f6_1_MN_6e26f829-e57c-4aa7-bc3b-1a12a4cdf7b6.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "529"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "SX98HUBOEQ",
+      "parentProductId": "FFJLUNF8KE",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Coco Mama Spiced Jeera Flavoured Coconut Water",
+      "brand": "Coco Mama",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "14NA49QC8A",
+          "skuId": "WZF1IACPKZ",
+          "quantityDescription": "200 ml",
+          "displayName": "Coco Mama Spiced Jeera Flavoured Coconut Water",
+          "brandName": "Coco Mama",
+          "price": {
+            "mrp": 30,
+            "offerPrice": 28,
+            "unitLevelPrice": "140/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/22/0c4c11d3-153f-4592-9323-f33dff6d682c_NPI-143314_1_20260612_123253.png",
+          "rating": {
+            "value": "4.3",
+            "count": "54"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "VKVA3K9BX8",
+      "parentProductId": "DJL7D9R7LV",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        },
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Real Fruit Juice, Alphonso Mango",
+      "brand": "Real",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "P55YOVN1K4",
+          "skuId": "HGQOAW5KZH",
+          "quantityDescription": "1 ltr x 3",
+          "displayName": "Real Fruit Juice, Alphonso Mango",
+          "brandName": "Real",
+          "price": {
+            "mrp": 600,
+            "offerPrice": 330,
+            "unitLevelPrice": "110/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/4/9a93de02-8609-4c03-89ff-79aabc32605a_C6GP382PI3_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "13.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "C6GP382PI3",
+          "skuId": "BJ9OB946T1",
+          "quantityDescription": "1 ltr",
+          "displayName": "Real Fruit Juice, Alphonso Mango",
+          "brandName": "Real",
+          "price": {
+            "mrp": 200,
+            "offerPrice": 112,
+            "unitLevelPrice": "112/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/4/9a93de02-8609-4c03-89ff-79aabc32605a_C6GP382PI3_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "13.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "SZVL9FCQAL",
+      "parentProductId": "E8ICTL7D79",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Real Fruit Power Litchi Juice (Tetra Pack)",
+      "brand": "Real",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "IW7AJGWKID",
+          "skuId": "GZ83XISLV0",
+          "quantityDescription": "1 ltr x 2",
+          "displayName": "Real Fruit Power Litchi Juice (Tetra Pack)",
+          "brandName": "Real",
+          "price": {
+            "mrp": 240,
+            "offerPrice": 220,
+            "unitLevelPrice": "110/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/4e8808fa-7151-4cc3-8baa-eb262b4e917b_LITCHI2025_2000x2000_MN_8f7a6d47-d1c2-42ad-8fda-1c1b556758bd.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "TG580P1XP1",
+          "skuId": "HDC3HT1L2D",
+          "quantityDescription": "1 ltr",
+          "displayName": "Real Fruit Power Litchi Juice (Tetra Pack)",
+          "brandName": "Real",
+          "price": {
+            "mrp": 120,
+            "offerPrice": 110,
+            "unitLevelPrice": "110/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/4e8808fa-7151-4cc3-8baa-eb262b4e917b_LITCHI2025_2000x2000_MN_8f7a6d47-d1c2-42ad-8fda-1c1b556758bd.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "KS49U5VWK4",
+      "parentProductId": "F0ROK5LKKB",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Real Fruit Power Guava Juice (Tetra Pack)",
+      "brand": "Real",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "VDADXF2P7P",
+          "skuId": "GFGHP4JU6S",
+          "quantityDescription": "1 ltr x 2",
+          "displayName": "Real Fruit Power Guava Juice (Tetra Pack)",
+          "brandName": "Real",
+          "price": {
+            "mrp": 230,
+            "offerPrice": 210,
+            "unitLevelPrice": "105/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/a27f1aca-2f46-4194-9820-81a8cf5c4f83_1_MN_428718b8-f406-4ee7-92d9-3ee64918c325.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "3.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "ETAO3I05U9",
+          "skuId": "XFBIKV6JKM",
+          "quantityDescription": "1 ltr",
+          "displayName": "Real Fruit Power Guava Juice (Tetra Pack)",
+          "brandName": "Real",
+          "price": {
+            "mrp": 115,
+            "offerPrice": 106,
+            "unitLevelPrice": "106/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/a27f1aca-2f46-4194-9820-81a8cf5c4f83_1_MN_428718b8-f406-4ee7-92d9-3ee64918c325.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "3.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "8T9PP5W72Z",
+      "parentProductId": "OQB0ZJMCF2",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Real Activ Juice Cranberry",
+      "brand": "Real",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "60TUPTZW35",
+          "skuId": "WKUIGIUBRR",
+          "quantityDescription": "1 ltr x 2",
+          "displayName": "Real Activ Juice Cranberry",
+          "brandName": "Real",
+          "price": {
+            "mrp": 350,
+            "offerPrice": 275,
+            "unitLevelPrice": "137.5/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/bfe34eb7-a134-43dc-b290-a34337dc2538_1FOP_73c990d4-9206-415c-bcba-b48bf6068ab3",
+          "rating": {
+            "value": "4.6",
+            "count": "14.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "YBP65M5KHJ",
+          "skuId": "TFKWALJC2R",
+          "quantityDescription": "1 ltr",
+          "displayName": "Real Activ Juice Cranberry",
+          "brandName": "Real",
+          "price": {
+            "mrp": 175,
+            "offerPrice": 160,
+            "unitLevelPrice": "160/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/bfe34eb7-a134-43dc-b290-a34337dc2538_1FOP_73c990d4-9206-415c-bcba-b48bf6068ab3",
+          "rating": {
+            "value": "4.6",
+            "count": "14.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 10,
+          "maxQuantityMessage": "Only 10 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "RKBWPZHRAT",
+      "parentProductId": "0BPKJITHPB",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Real Activ Multi Fruit Juice",
+      "brand": "Real",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "HLP3AD058M",
+          "skuId": "UJFUKF7Z2O",
+          "quantityDescription": "1 ltr x 2",
+          "displayName": "Real Activ Multi Fruit Juice",
+          "brandName": "Real",
+          "price": {
+            "mrp": 320,
+            "offerPrice": 267,
+            "unitLevelPrice": "133.5/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/5607796b-4d29-4921-b50c-b625fde0508d_1_MN_0e7acd48-d110-43c2-a1a8-8b1c1a6b05fb.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "2.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "KQAYGVIS8C",
+          "skuId": "2LDD2AP3BJ",
+          "quantityDescription": "1 ltr",
+          "displayName": "Real Activ Multi Fruit Juice",
+          "brandName": "Real",
+          "price": {
+            "mrp": 160,
+            "offerPrice": 135,
+            "unitLevelPrice": "135/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/5607796b-4d29-4921-b50c-b625fde0508d_1_MN_0e7acd48-d110-43c2-a1a8-8b1c1a6b05fb.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "2.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "ZZBVXEOTV3",
+      "parentProductId": "TPAUNU5KLJ",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Real Fruit Power Cranberry Juice (Tetra Pack)",
+      "brand": "Real",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "WLX4SQHYP2",
+          "skuId": "1KRHOFSJS8",
+          "quantityDescription": "1 ltr x 4",
+          "displayName": "Real Fruit Power Cranberry Juice (Tetra Pack)",
+          "brandName": "Real",
+          "price": {
+            "mrp": 560,
+            "offerPrice": 520,
+            "unitLevelPrice": "130/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/4/a12b6d2b-fedf-460a-bd09-92c5c9bfe42b_HOL14DT6B5_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "11k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "Only 2 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "BC5C1XVQT0",
+          "skuId": "85DM55MDHB",
+          "quantityDescription": "1 ltr x 2",
+          "displayName": "Real Fruit Power Cranberry Juice (Tetra Pack)",
+          "brandName": "Real",
+          "price": {
+            "mrp": 280,
+            "offerPrice": 260,
+            "unitLevelPrice": "130/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/4/a12b6d2b-fedf-460a-bd09-92c5c9bfe42b_HOL14DT6B5_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "11k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "HOL14DT6B5",
+          "skuId": "W5QSQPSTRP",
+          "quantityDescription": "1 ltr",
+          "displayName": "Real Fruit Power Cranberry Juice (Tetra Pack)",
+          "brandName": "Real",
+          "price": {
+            "mrp": 140,
+            "offerPrice": 130,
+            "unitLevelPrice": "130/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/4/a12b6d2b-fedf-460a-bd09-92c5c9bfe42b_HOL14DT6B5_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "11k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 10,
+          "maxQuantityMessage": "Only 10 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "8BOLRXL6O5",
+      "parentProductId": "YKC6NURMAU",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Real Activ Orange Juice",
+      "brand": "Real",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "1L4HDHM4X0",
+          "skuId": "B0FOXISYVF",
+          "quantityDescription": "1 ltr x 3",
+          "displayName": "Real Activ Orange Juice",
+          "brandName": "Real",
+          "price": {
+            "mrp": 480,
+            "offerPrice": 405,
+            "unitLevelPrice": "135/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/10/f9ccdecd-62d3-464e-a29d-374f9b180783_8OM50PF5CY_d732c649-ad87-473d-9042-4148a2664192.png",
+          "rating": {
+            "value": "4.6",
+            "count": "6.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "F1FOOJ31LM",
+          "skuId": "97DQ42AF7B",
+          "quantityDescription": "1 ltr x 2",
+          "displayName": "Real Activ Orange Juice",
+          "brandName": "Real",
+          "price": {
+            "mrp": 320,
+            "offerPrice": 270,
+            "unitLevelPrice": "135/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/10/f9ccdecd-62d3-464e-a29d-374f9b180783_8OM50PF5CY_d732c649-ad87-473d-9042-4148a2664192.png",
+          "rating": {
+            "value": "4.6",
+            "count": "6.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "Only 5 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "8OM50PF5CY",
+          "skuId": "9QYA1PARSV",
+          "quantityDescription": "1 ltr",
+          "displayName": "Real Activ Orange Juice",
+          "brandName": "Real",
+          "price": {
+            "mrp": 160,
+            "offerPrice": 135,
+            "unitLevelPrice": "135/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/10/f9ccdecd-62d3-464e-a29d-374f9b180783_8OM50PF5CY_d732c649-ad87-473d-9042-4148a2664192.png",
+          "rating": {
+            "value": "4.6",
+            "count": "6.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 10,
+          "maxQuantityMessage": "Only 10 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "LGK8HOTA0T",
+      "parentProductId": "6M8XHSOWRY",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Real Fruit Power Apple Juice",
+      "brand": "Real",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "9QXMRM8LA2",
+          "skuId": "87PTYVPF7Y",
+          "quantityDescription": "1.25 ltr",
+          "displayName": "Real Fruit Power Apple Juice",
+          "brandName": "Real",
+          "price": {
+            "mrp": 100,
+            "offerPrice": 95,
+            "unitLevelPrice": "76/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/10/15/09112325-337e-44fe-bae0-3ea9a61c12da_563020_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "1.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "QR3G0Q51BY",
+      "parentProductId": "8K0VYCTIME",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Real Fruit Power Masala Guava Juice, No Added Preservatives",
+      "brand": "Real",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "NRTADZGJ8R",
+          "skuId": "UOSX7GU1PC",
+          "quantityDescription": "1 ltr x 2",
+          "displayName": "Real Fruit Power Masala Guava Juice, No Added Preservatives",
+          "brandName": "Real",
+          "price": {
+            "mrp": 300,
+            "offerPrice": 155,
+            "unitLevelPrice": "77.5/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/5cb0bcba-7d4f-40ea-91f9-b08800daf807_1_MN_8ff86b67-5dc7-4a8e-92dc-13bce659b8b6.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "8B6TRR41NK",
+          "skuId": "A4X56IA6S9",
+          "quantityDescription": "1 ltr",
+          "displayName": "Real Fruit Power Masala Guava Juice, No Added Preservatives",
+          "brandName": "Real",
+          "price": {
+            "mrp": 150,
+            "offerPrice": 79,
+            "unitLevelPrice": "79/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/5cb0bcba-7d4f-40ea-91f9-b08800daf807_1_MN_8ff86b67-5dc7-4a8e-92dc-13bce659b8b6.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "W8GPY6QCBQ",
+      "parentProductId": "0NGPWPLSEI",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Real Fruit Power Apple Juice (Tetra Pack)",
+      "brand": "Real",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "0DMAWWLTMP",
+          "skuId": "5RCDBTIAL8",
+          "quantityDescription": "1 ltr x 2",
+          "displayName": "Real Fruit Power Apple Juice (Tetra Pack)",
+          "brandName": "Real",
+          "price": {
+            "mrp": 220,
+            "offerPrice": 202,
+            "unitLevelPrice": "101/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/6ce1ff22-1de0-4d6f-803b-5f5eda1ae884_1_MN_e1681520-8a83-47f9-98f5-e7106d911254.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "2.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "V20BIVZ875",
+          "skuId": "3AYVHYF3TJ",
+          "quantityDescription": "1 ltr",
+          "displayName": "Real Fruit Power Apple Juice (Tetra Pack)",
+          "brandName": "Real",
+          "price": {
+            "mrp": 110,
+            "offerPrice": 101,
+            "unitLevelPrice": "101/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/12/6ce1ff22-1de0-4d6f-803b-5f5eda1ae884_1_MN_e1681520-8a83-47f9-98f5-e7106d911254.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "2.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "TX3LZ9OWGB",
+      "parentProductId": "M1JPRHACX5",
+      "isPromoted": false
+    }
+  ],
+  "similarProducts": [
+    {
+      "displayName": "B Natural Mixed Fruit Juice",
+      "brand": "B Natural",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "736SWI04H7",
+          "skuId": "SVDR6IHRM4",
+          "quantityDescription": "1 ltr x 2",
+          "displayName": "B Natural Mixed Fruit Juice",
+          "brandName": "B Natural",
+          "price": {
+            "mrp": 304,
+            "offerPrice": 155,
+            "unitLevelPrice": "77.5/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/5/df76c9cd-d87e-4c20-8c81-307e7e73e006_JV3OC5NHTI_d25ce48b-9f93-42f6-b6c3-a35419737683.png",
+          "rating": {
+            "value": "4.5",
+            "count": "20.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "JV3OC5NHTI",
+          "skuId": "27YG4DTMLU",
+          "quantityDescription": "1 ltr",
+          "displayName": "B Natural Mixed Fruit Juice",
+          "brandName": "B Natural",
+          "price": {
+            "mrp": 152,
+            "offerPrice": 79,
+            "unitLevelPrice": "79/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/5/df76c9cd-d87e-4c20-8c81-307e7e73e006_JV3OC5NHTI_d25ce48b-9f93-42f6-b6c3-a35419737683.png",
+          "rating": {
+            "value": "4.5",
+            "count": "20.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "DUGDUZ5SCJ",
+      "parentProductId": "MXRFDAYZO7",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Frooti Tetra Pack",
+      "brand": "Frooti",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "9GGAO0NB06",
+          "skuId": "WSP6ALZTYD",
+          "quantityDescription": "10 Pieces",
+          "displayName": "Frooti Tetra Pack",
+          "brandName": "Frooti",
+          "price": {
+            "mrp": 80,
+            "offerPrice": 76
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/2/11/c50e9a62-27b4-4821-bc14-ee03411ba4bf_9GGAO0NB06_MN_11022026.png",
+          "rating": {
+            "value": "4.5",
+            "count": "2.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "ZQAS1LNRZX",
+      "parentProductId": "K952RU8BYS",
+      "isPromoted": false
+    },
+    {
+      "displayName": "B Natural No Added Sugar Mixed Fruit",
+      "brand": "B Natural",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "LKUZI8TBIH",
+          "skuId": "K72V2OYUG1",
+          "quantityDescription": "750 ml",
+          "displayName": "B Natural No Added Sugar Mixed Fruit",
+          "brandName": "B Natural",
+          "price": {
+            "mrp": 152,
+            "offerPrice": 75,
+            "unitLevelPrice": "100/ltr"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/5/a22b4057-31bc-4e99-b378-e30dca548079_685362_1_MN_4c85c43a-7417-4976-bf64-9185e863f5c1.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "1.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "LSW5F25KZM",
+      "parentProductId": "MV51SHWUMS",
+      "isPromoted": false
+    }
+  ]
+}

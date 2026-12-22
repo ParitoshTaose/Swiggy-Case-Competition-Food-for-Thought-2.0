@@ -1,0 +1,1521 @@
+{
+  "query": "kelloggs cornflakes",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "Kellogg's Corn Flakes Original 250g | Power Breakfast | 7 Vitamins & Protein",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "FV89MB59YF",
+          "skuId": "0TMUQDM4M7",
+          "quantityDescription": "250 g",
+          "shortDescription": "Classic Cereal, Crispy & Wholesome.",
+          "displayName": "Kellogg's Corn Flakes Original 250g | Power Breakfast | 7 Vitamins & Protein",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 115,
+            "offerPrice": 115,
+            "unitLevelPrice": "46/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/16/55bfa505-466c-4bd9-b509-d96c7e758aae_436_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "8.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "QUDGARD2SD",
+      "parentProductId": "HNVR2P0I4O",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Kellogg’s Multigrain plus Corn Flakes 450g| Power Breakfast |6 Vitamins |High Iron & Fibre",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "B4IPF4T346",
+          "skuId": "MWSXWNVYIA",
+          "quantityDescription": "450 g",
+          "displayName": "Kellogg’s Multigrain plus Corn Flakes 450g| Power Breakfast |6 Vitamins |High Iron & Fibre",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 280,
+            "offerPrice": 140,
+            "unitLevelPrice": "31.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/24/ea2af680-9014-479e-bf0b-6ae97019d28d_922968_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "EO9MMGTX52",
+      "parentProductId": "G3NQ0W17WM",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Kellogg's Corn Flakes Strawberry Puree 300g | Power Breakfast | 7 Vitamins, Iron & Protein",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "QW6XD4X648",
+          "skuId": "QPDTFLK6ZN",
+          "quantityDescription": "300 g",
+          "shortDescription": "Fruity Crunch, Real Strawberry Puree.",
+          "displayName": "Kellogg's Corn Flakes Strawberry Puree 300g | Power Breakfast | 7 Vitamins, Iron & Protein",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 169,
+            "unitLevelPrice": "56.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/16/42b08889-1d76-4d0d-b3f3-aec9f81b0237_4047_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "F7YOUFPUXG",
+      "parentProductId": "5DWKHF1OGL",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Kellogg's Corn Flakes Real Almonds & Honey 1kg | Power Breakfast | 7 Vitamins & Protein",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "4JJ7GUNH0D",
+          "skuId": "CBG1JB0RIS",
+          "quantityDescription": "1 kg",
+          "shortDescription": "Nutty & Sweet, Honey Almond Crunch.",
+          "displayName": "Kellogg's Corn Flakes Real Almonds & Honey 1kg | Power Breakfast | 7 Vitamins & Protein",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 540,
+            "offerPrice": 443,
+            "unitLevelPrice": "44.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/16/2a89cf6b-d76e-4672-b4b1-dda109da1212_4044_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "AQ0FDGGUDH",
+      "parentProductId": "DQPZ0UHK5G",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Kellogg's Corn Flakes Real Almonds & Honey 300g | Power Breakfast | 7 Vitamins & Protein",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "SOQ8M2N8RN",
+          "skuId": "8RWL0PD907",
+          "quantityDescription": "300 g x 2",
+          "shortDescription": "Crunchy corn flakes with real almonds and honey",
+          "displayName": "Kellogg's Corn Flakes Real Almonds & Honey 300g | Power Breakfast | 7 Vitamins & Protein",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 398,
+            "offerPrice": 382,
+            "unitLevelPrice": "63.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/16/24a6fbc7-d579-4b16-a5be-640a63cb49f1_976_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "UGC3Z8ND0X",
+          "skuId": "A7HCCQNLSC",
+          "quantityDescription": "300 g",
+          "shortDescription": "Crunchy corn flakes with real almonds and honey",
+          "displayName": "Kellogg's Corn Flakes Real Almonds & Honey 300g | Power Breakfast | 7 Vitamins & Protein",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 199,
+            "offerPrice": 199,
+            "unitLevelPrice": "66.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/16/24a6fbc7-d579-4b16-a5be-640a63cb49f1_976_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.9k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "I7IUM0ZCDR",
+      "parentProductId": "DQPZ0UHK5G",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Kellogg's Corn Flakes Original 1.15kg | Power Breakfast | 7 Vitamins & Protein",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "NO47MRFR0G",
+          "skuId": "L7VGIMX4UG",
+          "quantityDescription": "1.15 kg",
+          "shortDescription": "Classic crispy corn flakes from Kellogg’s.",
+          "displayName": "Kellogg's Corn Flakes Original 1.15kg | Power Breakfast | 7 Vitamins & Protein",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 490,
+            "offerPrice": 408,
+            "unitLevelPrice": "35.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/16/1c8c6a08-bbed-411f-9586-75f764034582_21960_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "2.4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "WUW04ZNEOE",
+      "parentProductId": "QHZMDWR5OX",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Kellogg's Corn Flakes Original Power Of 5 Energy Protein Iron Immuno Nutrients",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "OPOUY1CDD9",
+          "skuId": "MOLJG3PDF4",
+          "quantityDescription": "56 g",
+          "shortDescription": "Nutritious Start, Energy & Immunity Boost.",
+          "displayName": "Kellogg's Corn Flakes Original Power Of 5 Energy Protein Iron Immuno Nutrients",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 20,
+            "offerPrice": 20,
+            "unitLevelPrice": "35.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2024/8/14/cffb44d6-0907-48bf-a27a-99d9f91fd25b_61409_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "13.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "G2GGRQNUIN",
+      "parentProductId": "HNVR2P0I4O",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Kellogg's Chocos Variety Pack",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "M6DWVVDUAZ",
+          "skuId": "2LJ1Q31L5D",
+          "quantityDescription": "156 g x 2",
+          "shortDescription": "Chocos breakfast cereals in assorted flavors",
+          "displayName": "Kellogg's Chocos Variety Pack",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 140,
+            "offerPrice": 122,
+            "unitLevelPrice": "39.1/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/17/168ddad9-1d88-4240-a938-56ba12844f35_CCIYGPUV6V_6_AL4_115aba10-c8d6-4b2c-861c-6cbaa71c0bfe.png",
+          "rating": {
+            "value": "4.6",
+            "count": "24.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "Only 3 unit(s) of this item can be added per order."
+        },
+        {
+          "spinId": "CCIYGPUV6V",
+          "skuId": "M2CS9MJSOK",
+          "quantityDescription": "156 g",
+          "shortDescription": "Chocos breakfast cereals in assorted flavors",
+          "displayName": "Kellogg's Chocos Variety Pack",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 70,
+            "offerPrice": 64,
+            "unitLevelPrice": "41/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/17/168ddad9-1d88-4240-a938-56ba12844f35_CCIYGPUV6V_6_AL4_115aba10-c8d6-4b2c-861c-6cbaa71c0bfe.png",
+          "rating": {
+            "value": "4.6",
+            "count": "24.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 8,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "DU6G7EBQHR",
+      "parentProductId": "BFOZOBAE5G",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Kellogg's Corn Flakes Real Almonds & Honey 168g | Power Breakfast | 7 Vitamins & Protein",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "53W92JR7UX",
+          "skuId": "ASFJTN2XIS",
+          "quantityDescription": "168 g",
+          "shortDescription": "Almond & Honey, Wholesome Cereal.",
+          "displayName": "Kellogg's Corn Flakes Real Almonds & Honey 168g | Power Breakfast | 7 Vitamins & Protein",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 99,
+            "offerPrice": 95,
+            "unitLevelPrice": "56.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/16/92ea6456-fb45-4103-95f9-283c90f8b2af_21959_1.png",
+          "rating": {
+            "value": "4.6",
+            "count": "4.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "VPDNPR0Y9R",
+      "parentProductId": "DQPZ0UHK5G",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Kellogg's Corn Flakes Original 475g | Power Breakfast | 7 Vitamins & Protein",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "9G182L51N9",
+          "skuId": "U8NX5CO789",
+          "quantityDescription": "475 g",
+          "shortDescription": "Classic Cereal, Crispy & Wholesome.",
+          "displayName": "Kellogg's Corn Flakes Original 475g | Power Breakfast | 7 Vitamins & Protein",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 195,
+            "offerPrice": 193,
+            "unitLevelPrice": "40.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/16/e7a30dd4-d59c-4b2f-aa1a-c1ad844ec95d_977_1.png",
+          "rating": {
+            "value": "4.5",
+            "count": "3.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "UBTLOOQS2A",
+      "parentProductId": "HNVR2P0I4O",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Kellogg's Corn Flakes Real Honey 300g | Power Breakfast | 7 Vitamins & Iron",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "7NPZMLT1ZD",
+          "skuId": "GQ9CRK5WGB",
+          "quantityDescription": "300 g",
+          "shortDescription": "Honey Sweetness, Iron Boost.",
+          "displayName": "Kellogg's Corn Flakes Real Honey 300g | Power Breakfast | 7 Vitamins & Iron",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 185,
+            "offerPrice": 185,
+            "unitLevelPrice": "61.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/17/5674bff0-98f7-4720-9b5c-22532a3163b5_7NPZMLT1ZD_1_bd5311c5-6c2f-46d8-a035-ac73e65ef2d2.png",
+          "rating": {
+            "value": "4.5",
+            "count": "794"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 8,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "XFTBOUU2XX",
+      "parentProductId": "Y2K085P3KD",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Kellogg's Almond Honey Corn Flakes & Nandini Milk Combo",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "LLA54QPY06",
+          "skuId": "7HN3PSHM85",
+          "quantityDescription": "1 Combo",
+          "shortDescription": "Nutty & Sweet, Nutritious Breakfast.",
+          "displayName": "Kellogg's Almond Honey Corn Flakes & Nandini Milk Combo",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 273,
+            "offerPrice": 273
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/bfwl1npyjeblwfyi0pnc",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "T1UE96Q33X",
+      "parentProductId": "TU6QZEVKGM",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Kellogg's Corn Flakes & Amul Milk Combo",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "A0WY2CO8UQ",
+          "skuId": "4D4QXAM1Z9",
+          "quantityDescription": "1 Combo",
+          "displayName": "Kellogg's Corn Flakes & Amul Milk Combo",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 192,
+            "offerPrice": 192
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/bje6tsjkceexlewdzczt",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "Z4PN9XZ6F4",
+      "parentProductId": "BNYVCFTSK5",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Kellogg's Corn Flakes & Nandini Milk Combo",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "XM35L88Q60",
+          "skuId": "UKY1AI03XS",
+          "quantityDescription": "1 Combo",
+          "shortDescription": "Breakfast combo with cereal and milk",
+          "displayName": "Kellogg's Corn Flakes & Nandini Milk Combo",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 189,
+            "offerPrice": 189
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ucy01cs7j8iyzw7lfpvr",
+          "rating": {
+            "value": "4.6",
+            "count": "54"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "I15M36QSG3",
+      "parentProductId": "PA0DI68HJO",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Kellogg's Corn Flakes Real Almond Honey Pack &Nandini GoodLife Toned Milk",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "IGO7OKPRQJ",
+          "skuId": "03MDDDI6SF",
+          "quantityDescription": "1 Combo",
+          "displayName": "Kellogg's Corn Flakes Real Almond Honey Pack &Nandini GoodLife Toned Milk",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 173,
+            "offerPrice": 165
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/5a88cd36653d782e69004771365c8794",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "4ZMWIHN4WC",
+      "parentProductId": "6027WEJJZ0",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Kellogg's Corn Flakes Real Almond Honey Pack & Mother Dairy Toned Milk Tetra",
+      "brand": "Kellogg's",
+      "inStock": false,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "Y7IARRXJR9",
+          "skuId": "YISJCO14JO",
+          "quantityDescription": "1 Combo",
+          "displayName": "Kellogg's Corn Flakes Real Almond Honey Pack & Mother Dairy Toned Milk Tetra",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 176,
+            "offerPrice": 168
+          },
+          "isInStockAndAvailable": false,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/0d3a979b9c85e103acca0e0f0815a357",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "9BNN466FUV",
+      "parentProductId": "ULZEX1IXSD",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Kellogg's Corn Flakes Real Almonds & Honey 650g | Power Breakfast | 7 Vitamins & Protein",
+      "brand": "Kellogg's",
+      "inStock": false,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "XIV0XKYFB9",
+          "skuId": "XW6Q9RI725",
+          "quantityDescription": "650 g",
+          "shortDescription": "Nutritious Breakfast with Almond Crunch & Sweet Honey",
+          "displayName": "Kellogg's Corn Flakes Real Almonds & Honey 650g | Power Breakfast | 7 Vitamins & Protein",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 450,
+            "offerPrice": 450,
+            "unitLevelPrice": "69.2/100 g"
+          },
+          "isInStockAndAvailable": false,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/16/1f5f9667-ac62-42d8-8870-6eaf4e306c92_80685_1.png",
+          "rating": {
+            "value": "4.0",
+            "count": "108"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "SYPNXSI8YR",
+      "parentProductId": "DQPZ0UHK5G",
+      "isPromoted": false
+    }
+  ],
+  "similarProducts": [
+    {
+      "displayName": "Kellogg's Original Special K Less than 2% Fat 37% Less Sugar Whole Wheat Flakes Source of Protein",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "P4PAO31O2X",
+          "skuId": "GZG4GW56BP",
+          "quantityDescription": "455 g",
+          "shortDescription": "Wholesome Start, Light & Crispy.",
+          "displayName": "Kellogg's Original Special K Less than 2% Fat 37% Less Sugar Whole Wheat Flakes Source of Protein",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 270,
+            "offerPrice": 270,
+            "unitLevelPrice": "59.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/15/667c9b5b-1794-4dcc-8507-ef400a4acf44_mn_bg_removed_AL8_698c23d2-ecd0-486e-86a9-36667071b1bc.png",
+          "rating": {
+            "value": "4.7",
+            "count": "949"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "QI703JEDC1",
+      "parentProductId": "AWQZ85VGW8",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Kellogg's Chocolate Muesli|12 In 1 Power Breakfast |No Maida No Palm Oil",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "5PNMCS98Z7",
+          "skuId": "P8JAY8PCV5",
+          "quantityDescription": "60 g",
+          "displayName": "Kellogg's Chocolate Muesli|12 In 1 Power Breakfast |No Maida No Palm Oil",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 56,
+            "offerPrice": 52,
+            "unitLevelPrice": "86.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/4/22/f8fbf44a-b32a-4688-b415-d17e37874fe8_mn_bg_removed_AL9_cd71aefc-4307-4da4-b01d-d5ed6ff72fff.png",
+          "rating": {
+            "value": "4.5",
+            "count": "4.2k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "GHBHMSBFU9",
+      "parentProductId": "TSTOZX2XS9",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Kellogg’S Multigrain Chocos|More Chocolatey|No-Maida",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "Y7H6N24ZFI",
+          "skuId": "V3MVLY5KY7",
+          "quantityDescription": "250 g x 2",
+          "displayName": "Kellogg’S Multigrain Chocos|More Chocolatey|No-Maida",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 288,
+            "offerPrice": 262,
+            "unitLevelPrice": "52.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/8/01608a30-5e84-4c92-8b4d-a276ef463d76_GW8IZKYH4Y_cc36e8ef-be8e-4133-a17e-3e932dc05929.png",
+          "rating": {
+            "value": "4.6",
+            "count": "6.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "GW8IZKYH4Y",
+          "skuId": "0VX7N9HXSB",
+          "quantityDescription": "250 g",
+          "displayName": "Kellogg’S Multigrain Chocos|More Chocolatey|No-Maida",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 144,
+            "offerPrice": 137,
+            "unitLevelPrice": "54.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/8/01608a30-5e84-4c92-8b4d-a276ef463d76_GW8IZKYH4Y_cc36e8ef-be8e-4133-a17e-3e932dc05929.png",
+          "rating": {
+            "value": "4.6",
+            "count": "6.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "RRUDV953S6",
+      "parentProductId": "BFOZOBAE5G",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Kellogg’S Multigrain Chocos|More Chocolatey|No-Maida",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "SYU7Z4AL60",
+          "skuId": "9NL1G9VISS",
+          "quantityDescription": "675 g",
+          "displayName": "Kellogg’S Multigrain Chocos|More Chocolatey|No-Maida",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 310,
+            "offerPrice": 310,
+            "unitLevelPrice": "45.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/8/c137762f-7560-4dd4-9fbc-61e04d6ebb99_SYU7Z4AL60_6ced6175-0a6d-4108-b37b-4370285ff1d3.png",
+          "rating": {
+            "value": "4.6",
+            "count": "767"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "HUZVCHWTW8",
+      "parentProductId": "R8WCGMM6L5",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Kellogg's Choco Fills & Pringles Potato Chips Sour Cream & Onion Flavour",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "6LIYBDMVIL",
+          "skuId": "HFZQ0DPPUD",
+          "quantityDescription": "1 Combo",
+          "shortDescription": "Chocolate cereal & savory chips combo",
+          "displayName": "Kellogg's Choco Fills & Pringles Potato Chips Sour Cream & Onion Flavour",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 309,
+            "offerPrice": 259
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2024/11/7/7e12925a-3a7e-4b2a-8d0b-19c0ed66ebd0_39382_1.png",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "GAUOLCYM6F",
+      "parentProductId": "CWYEF40T4U",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Kellogg’s Chocolate Muesli India’s Tastiest Muesli & Epigamia Greek Yogurt Strawberry",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "GUMHJHI731",
+          "skuId": "24847FQ2Y7",
+          "quantityDescription": "1 Combo",
+          "shortDescription": "Breakfast power duo",
+          "displayName": "Kellogg’s Chocolate Muesli India’s Tastiest Muesli & Epigamia Greek Yogurt Strawberry",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 435,
+            "offerPrice": 375
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/250e5692e301181d7fab1610a38582a4",
+          "rating": {
+            "value": "4.8",
+            "count": "76"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "KBDRS7YT66",
+      "parentProductId": "XNO4H43F7N",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Kellogg’s Chocolate Muesli India’s Tastiest Muesli & Epigamia Greek Yogurt Mango",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "G31MKR9B86",
+          "skuId": "AAAJJ2MMPW",
+          "quantityDescription": "1 Combo",
+          "shortDescription": "Chocolate-mango crunch",
+          "displayName": "Kellogg’s Chocolate Muesli India’s Tastiest Muesli & Epigamia Greek Yogurt Mango",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 435,
+            "offerPrice": 375
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/afa7dac110cae9a7060a8d2a7637c743",
+          "rating": {
+            "value": "4.4",
+            "count": "61"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "N9FV664U3C",
+      "parentProductId": "C6II6C5VYS",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Bagrry’s 16 in 1 Crunchy Fruit & Nut Muesli with 30% Fruits, Nuts, Seeds, Bran & Honey",
+      "brand": "Bagrry's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "SPOYDAVWVW",
+          "skuId": "OMLY1WRDPH",
+          "quantityDescription": "750 g",
+          "displayName": "Bagrry’s 16 in 1 Crunchy Fruit & Nut Muesli with 30% Fruits, Nuts, Seeds, Bran & Honey",
+          "brandName": "Bagrry's",
+          "price": {
+            "mrp": 499,
+            "offerPrice": 354,
+            "unitLevelPrice": "47.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/22/1d59f65c-b201-4de3-a094-d76d76f1156f_Copyof40170230_1_MN_c50b03eb-89f8-48ac-ac1f-aed13c09d6e3.jpg",
+          "rating": {
+            "value": "4.2",
+            "count": "711"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "ENQHJP3U6N",
+      "parentProductId": "BC8OE9E0PF",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Kellogg's Fruit, Nuts & Seeds Muelsi & Raw Pressery Almond Milk Plain",
+      "brand": "Kellogg's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "QTFXPBK9SA",
+          "skuId": "LCWKU7UBJC",
+          "quantityDescription": "1 Combo",
+          "shortDescription": "Fruits, nuts & seeds muesli with almond milk",
+          "displayName": "Kellogg's Fruit, Nuts & Seeds Muelsi & Raw Pressery Almond Milk Plain",
+          "brandName": "Kellogg's",
+          "price": {
+            "mrp": 778,
+            "offerPrice": 592
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/12f16b2d51ebffd61ac66db21c8bd804",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "O2H1XQYJ1V",
+      "parentProductId": "UTAJWJ8UPN",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Bagrry's No Added Sugar Muesli with Fruits, Nuts & Seeds - Almonds, Raisins & Berries",
+      "brand": "Bagrry's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "KMC07LZ3WB",
+          "skuId": "3DTOV0GGZW",
+          "quantityDescription": "700 g",
+          "displayName": "Bagrry's No Added Sugar Muesli with Fruits, Nuts & Seeds - Almonds, Raisins & Berries",
+          "brandName": "Bagrry's",
+          "price": {
+            "mrp": 598,
+            "offerPrice": 293,
+            "unitLevelPrice": "41.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/21/f14a04c5-8a95-4cae-a4a3-456189887313_1_MN_a7fc19c7-5381-4346-ae3e-b22addce6879.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "2.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "N4LVXXPUCT",
+      "parentProductId": "8INNMTOX23",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Yoga Bar Muesli Fruits; Nuts & Seeds; Crunchy Protein Breakfast Cereal ",
+      "brand": "Yogabar",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "SXV1X5JJLJ",
+          "skuId": "TNPDFHKR8T",
+          "quantityDescription": "700 g",
+          "displayName": "Yoga Bar Muesli Fruits; Nuts & Seeds; Crunchy Protein Breakfast Cereal ",
+          "brandName": "Yogabar",
+          "price": {
+            "mrp": 399,
+            "offerPrice": 299,
+            "unitLevelPrice": "42.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/9/19/ef9a15a5-8004-49ee-af1a-f7690e2a3402_13485_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "1.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "O66LXTJVWA",
+      "parentProductId": "AIXF7AP3SO",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Yoga Bar Breakfast Muesli Dark Chocolate + Cranberry & Amul Taaza Fresh Toned Milk",
+      "brand": "Yogabar",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "JTUG6TT1KW",
+          "skuId": "CXC01MVQFV",
+          "quantityDescription": "1 Combo",
+          "shortDescription": "Healthy cereal and milk pack",
+          "displayName": "Yoga Bar Breakfast Muesli Dark Chocolate + Cranberry & Amul Taaza Fresh Toned Milk",
+          "brandName": "Yogabar",
+          "price": {
+            "mrp": 467,
+            "offerPrice": 292
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/82955a036c089d392353566fba0c4f53",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "RP0CZR6DYJ",
+      "parentProductId": "ELZKSLMTGU",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Bagrry'S On-The-Go Fruit & Nut Cup Muesli- With 12G Protein",
+      "brand": "Bagrry's",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "4VK97U6IQE",
+          "skuId": "I1FK02X46V",
+          "quantityDescription": "70 g",
+          "displayName": "Bagrry'S On-The-Go Fruit & Nut Cup Muesli- With 12G Protein",
+          "brandName": "Bagrry's",
+          "price": {
+            "mrp": 89,
+            "offerPrice": 79,
+            "unitLevelPrice": "112.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/7/24/554e19b9-90c6-4486-b4da-2784b2927267_1_MN_5c1843d2-27fe-45ed-b09e-9efc58c21195.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "206"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "KCFZTM51V3",
+      "parentProductId": "9SMN25ENZW",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_INSTA_UPGRADE",
+          "text": "Switch",
+          "backgroundColor": "#002E99"
+        }
+      ]
+    },
+    {
+      "displayName": "Yogabar Dark Chocolate Muesli & Amul Taaza Fresh Toned Milk",
+      "brand": "Yogabar",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "JHJ5HVCQK3",
+          "skuId": "VBDM89YPTN",
+          "quantityDescription": "1 Combo",
+          "shortDescription": "Nutritious breakfast combo with milk and muesli.",
+          "displayName": "Yogabar Dark Chocolate Muesli & Amul Taaza Fresh Toned Milk",
+          "brandName": "Yogabar",
+          "price": {
+            "mrp": 476,
+            "offerPrice": 376
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/f665d81935a4e46c92bcc9c839fd98c0",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "LHKWEGT9IK",
+      "parentProductId": "SJQEIPOOPT",
+      "isPromoted": false
+    },
+    {
+      "displayName": "True Elements Fruit And Nut Muesli & Nestle A+ Slim Skimmed Milk",
+      "brand": "True Elements",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "T198NZGV7B",
+          "skuId": "0W7B39B6R3",
+          "quantityDescription": "1 Combo",
+          "shortDescription": "50% less Calories",
+          "displayName": "True Elements Fruit And Nut Muesli & Nestle A+ Slim Skimmed Milk",
+          "brandName": "True Elements",
+          "price": {
+            "mrp": 748,
+            "offerPrice": 534
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2024/9/11/d9c3f319-9030-46ff-9e69-e65583ad72c5_T198NZGV7B_mn.png",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "GSL8FAHHBY",
+      "parentProductId": "HV0HITE08S",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Yummy Valley Ragi Choco Munch",
+      "brand": "Yummy Valley",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "0DKL19A2YV",
+          "skuId": "26K98KJOHK",
+          "quantityDescription": "200 g",
+          "shortDescription": "Ragi Choco Munch for Kids is a tasty, nutritious cereal made with ragi . With a crunchy texture and essential nutrients, it supports kids energy and growth perfect for breakfast or snack time.",
+          "displayName": "Yummy Valley Ragi Choco Munch",
+          "brandName": "Yummy Valley",
+          "price": {
+            "mrp": 155,
+            "offerPrice": 119,
+            "unitLevelPrice": "59.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/4/f20d3f92-dbee-43db-90d9-b9f6dc14df54_0DKL19A2YV_1.png",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "FN1PW4PTD1",
+      "parentProductId": "L2UX8GUL7H",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Kelloggs Chocolate Muesli & Epigamia Greek Yogurt Raspberry Combo",
+      "brand": "Epigamia",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "B8T3Q3QZF2",
+          "skuId": "TILWAFOB04",
+          "quantityDescription": "1 Combo",
+          "displayName": "Kelloggs Chocolate Muesli & Epigamia Greek Yogurt Raspberry Combo",
+          "brandName": "Epigamia",
+          "price": {
+            "mrp": 116,
+            "offerPrice": 112
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/8fd2426643a321cbc8542a77baf68332",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "QVJH9CJZXZ",
+      "parentProductId": "U5S05MQBY7",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Pintola High Protein Muesli Dark Chocolate & Cranberry, 24g Protein, High Fibre, Trans Fat Free",
+      "brand": "Pintola",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "E7BTIEW2GY",
+          "skuId": "Q3BSWYRSO0",
+          "quantityDescription": "1 kg",
+          "displayName": "Pintola High Protein Muesli Dark Chocolate & Cranberry, 24g Protein, High Fibre, Trans Fat Free",
+          "brandName": "Pintola",
+          "price": {
+            "mrp": 710,
+            "offerPrice": 625,
+            "unitLevelPrice": "62.5/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/22/a9942f3b-92de-486f-8184-5d2f8e205354_1_MN_06950f09-fc26-4085-9aa1-0b1d6ec11c37.jpg",
+          "rating": {
+            "value": "4.6",
+            "count": "1.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "NQBWAI5212",
+      "parentProductId": "OQJMUFDO06",
+      "isPromoted": false
+    },
+    {
+      "displayName": "The Whole Truth Nuts Fruits And Seeds Breakfast Muesli",
+      "brand": "The Whole Truth",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "RCBRUBXQ2G",
+          "skuId": "8IQMJUZ4DJ",
+          "quantityDescription": "750 g",
+          "displayName": "The Whole Truth Nuts Fruits And Seeds Breakfast Muesli",
+          "brandName": "The Whole Truth",
+          "price": {
+            "mrp": 625,
+            "offerPrice": 550,
+            "unitLevelPrice": "73.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/16/62b42728-8609-4d6d-87c7-ab3bbe94840e_mn_bg_removed_AL7_b95fa46f-0df1-4452-aa2e-b9f0ca0915b9.png",
+          "rating": {
+            "value": "4.5",
+            "count": "249"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "5RM97XCTKW",
+          "skuId": "WL3M68824Q",
+          "quantityDescription": "750 g x 3",
+          "displayName": "The Whole Truth Nuts Fruits And Seeds Breakfast Muesli",
+          "brandName": "The Whole Truth",
+          "price": {
+            "mrp": 1875,
+            "offerPrice": 1594,
+            "unitLevelPrice": "70.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/16/62b42728-8609-4d6d-87c7-ab3bbe94840e_mn_bg_removed_AL7_b95fa46f-0df1-4452-aa2e-b9f0ca0915b9.png",
+          "rating": {
+            "value": "4.5",
+            "count": "249"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        },
+        {
+          "spinId": "DQFPTV9AGP",
+          "skuId": "S7GZGTHCPR",
+          "quantityDescription": "750 g x 2",
+          "displayName": "The Whole Truth Nuts Fruits And Seeds Breakfast Muesli",
+          "brandName": "The Whole Truth",
+          "price": {
+            "mrp": 1250,
+            "offerPrice": 1075,
+            "unitLevelPrice": "71.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/5/16/62b42728-8609-4d6d-87c7-ab3bbe94840e_mn_bg_removed_AL7_b95fa46f-0df1-4452-aa2e-b9f0ca0915b9.png",
+          "rating": {
+            "value": "4.5",
+            "count": "249"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID"
+        }
+      ],
+      "productId": "HUK2R2OZDE",
+      "parentProductId": "QKRJNO9F8X",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Quaker Oats - Milk & Honey",
+      "brand": "Quaker",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "1ZVI22UVCQ",
+          "skuId": "XLWU7YXDAH",
+          "quantityDescription": "1 Combo",
+          "displayName": "Quaker Oats - Milk & Honey",
+          "brandName": "Quaker",
+          "price": {
+            "mrp": 249,
+            "offerPrice": 226
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ef3aa86b8ee9c21fb7724f7b69c10f37",
+          "rating": {
+            "value": "4.5",
+            "count": "94"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "Only 1 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "RDBQ5J1KJL",
+      "parentProductId": "9PCQCZIS73",
+      "isPromoted": false
+    }
+  ]
+}

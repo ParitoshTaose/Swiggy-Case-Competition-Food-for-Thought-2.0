@@ -1,0 +1,114 @@
+"# Swiggy Food for Thought 2.0 stress test: editable economics model. Edit pess/base/opt in ASSUMPTION rows, then run scripts/economics_model.py --from-csv this-file."
+# INR per campus per academic year unless unit says otherwise. VERIFIED = primary source or own MCP pull; PROXY = public stand-in; ASSUMPTION = hypothesis.
+section,idea,key,label,unit,pess,base,opt,evidence,note_or_formula
+ASSUMPTION,SO,societies,Societies/committees that serve food at events,count/campus,8,15,25,ASSUMPTION,Count from the student-council list; validate
+ASSUMPTION,SO,events,Food events per society,events/yr,3,6,10,ASSUMPTION,Validate from last semester's receipts
+ASSUMPTION,SO,heads,Attendees fed per event,people,30,50,70,ASSUMPTION,HTML example uses 65
+ASSUMPTION,SO,price,Budget per head,INR/person,110,140,170,ASSUMPTION,HTML example uses ₹100; validate with invoices
+ASSUMPTION,SO,capture,Share of those events Swiggy wins,%,10,25,40,ASSUMPTION,Depends on price gap vs caterer
+ASSUMPTION,SO,cm,Contribution margin on this GOV,% of GOV,5,7.7,10,PROXY,"Swiggy Food delivery CM 7.7% of GOV, Q2 FY27 shareholder letter. Bulk drops may beat average; unverified"
+ASSUMPTION,SO,incent,Swiggy-funded incentive per order,INR/order,250,100,0,ASSUMPTION,Off-peak discount itself is restaurant-funded
+ASSUMPTION,SO,cannib,Share of captured GOV already on Swiggy (group order etc.),%,25,10,5,ASSUMPTION,Ask organisers how they ordered last time
+ASSUMPTION,SO,ops,"Campus ops cost (ambassador, onboarding, invoices)",INR/campus/yr,40000,20000,10000,ASSUMPTION,
+ASSUMPTION,CH,students,Students on campus,count,3000,5000,8000,ASSUMPTION,Use your campus figure
+ASSUMPTION,CH,eligible,Students with a participating venue in walking range and free in the slot,%,15,30,45,ASSUMPTION,NMIMS pull: 1 of 10 cafés within 1.5 km
+ASSUMPTION,CH,adopt,Eligible students who book at least once a year,%,3,8,15,ASSUMPTION,
+ASSUMPTION,CH,freq,Bookings per adopter,bookings/yr,2,4,8,ASSUMPTION,
+ASSUMPTION,CH,party,Diners per booking,people,3,3.5,4,ASSUMPTION,
+ASSUMPTION,CH,price,Fixed price per head,INR/person,199,199,199,ASSUMPTION,From the HTML
+ASSUMPTION,CH,regular,Normal spend per head at these venues,INR/person,400,400,400,PROXY,NMIMS Dineout pull: cost for two ₹500-2000; median café ~₹1000 for two
+ASSUMPTION,CH,take,Swiggy revenue as share of Dineout GOV,% of GOV,7,8.7,10,PROXY,"Out-of-home revenue ~₹131 Cr / GOV ₹1,508 Cr, Q2 FY27 (revenue figure from press, GOV from letter)"
+ASSUMPTION,CH,incent,Swiggy-funded incentive per booking,INR/booking,30,15,0,ASSUMPTION,
+ASSUMPTION,CH,cannib,Bookings that would have happened at full price anyway,%,50,35,20,ASSUMPTION,Student Rewards already gives 20% off Dineout bills over ₹799 (2025 reports)
+ASSUMPTION,CH,ops,Merchant onboarding and slot management,INR/campus/yr,25000,15000,8000,ASSUMPTION,
+ASSUMPTION,LC,venues,Bakeries/cafés near campus listing surplus,venues/campus,2,5,10,ASSUMPTION,
+ASSUMPTION,LC,bags,Surplus bags sold per venue per day,bags/day,2,4,8,ASSUMPTION,Validate by asking what is thrown away at close
+ASSUMPTION,LC,days,Selling days,days/yr,200,260,300,ASSUMPTION,
+ASSUMPTION,LC,price,Price per bag,INR/bag,99,120,150,ASSUMPTION,At 50-60% off shelf value
+ASSUMPTION,LC,take,Swiggy revenue as share of GOV,% of GOV,7,8.7,12,PROXY,"Out-of-home take proxy, as Campus Hours"
+ASSUMPTION,LC,cannib,Bags bought by customers who would have paid full price,%,30,20,10,ASSUMPTION,
+ASSUMPTION,LC,shelf,Full-price spend lost per cannibalised bag,INR/bag,120,120,120,ASSUMPTION,
+ASSUMPTION,LC,ops,Merchant onboarding and support,INR/campus/yr,20000,12000,6000,ASSUMPTION,
+ASSUMPTION,BB,students,Students on campus,count,3000,5000,8000,ASSUMPTION,
+ASSUMPTION,BB,hostel,Students living in hostels or shared flats,%,30,45,60,ASSUMPTION,
+ASSUMPTION,BB,adopt,"Of those, students in an active buying group",%,2,5,10,ASSUMPTION,
+ASSUMPTION,BB,group,Group size,people,4,4,4,ASSUMPTION,From the HTML
+ASSUMPTION,BB,freq,Pooled orders per group,orders/month,0.5,1,2,ASSUMPTION,
+ASSUMPTION,BB,months,Active months,months/yr,9,9,9,ASSUMPTION,
+ASSUMPTION,BB,basket,Pooled basket value,INR/order,800,1000,1200,ASSUMPTION,HTML sample ₹888
+ASSUMPTION,BB,saving,Pack-size saving on the pooled basket,% of basket,0.5,2.2,5,VERIFIED,Our 20 Dec pull: spend-weighted 2.2% across 159 identical-SKU ladders; median 0%
+ASSUMPTION,BB,replaced,Separate orders each pooled order replaces,orders,1.5,2,3,ASSUMPTION,Many roommates already share one cart
+ASSUMPTION,BB,fee,Fee revenue lost per order removed,INR/order,25,15,10,PROXY,Handling ₹7-10 and small-cart ₹15 reported by press (Feb 2026); unverified
+ASSUMPTION,BB,dcost,Delivery cost saved per order removed,INR/order,20,30,40,ASSUMPTION,Not published
+ASSUMPTION,BB,gm,Instamart margin on GOV lost to cheaper packs,% of GOV,18,15,12,ASSUMPTION,
+ASSUMPTION,BB,newgov,Share of pooled basket that is new to Instamart,%,5,15,30,ASSUMPTION,From kirana or other apps
+ASSUMPTION,BB,cm_new,Contribution on new Instamart GOV,% of GOV,-1,1,3,PROXY,"Instamart CM -1.0% of GOV, Q2 FY27 letter"
+OUTPUT,SO,orders,orders,INR or count,2.4,22.5,100.0,CALCULATED,societies*events*capture
+OUTPUT,SO,gov,gov,INR or count,7920.0,157500.0,1190000.0,CALCULATED,orders*heads*price
+OUTPUT,SO,revenue_proxy,revenue proxy,INR or count,396.0,12127.5,119000.0,CALCULATED,gov*cm
+OUTPUT,SO,contribution_before_ops,contribution before ops,INR or count,-303.0,8664.75,113050.0,CALCULATED,contribution + ops
+OUTPUT,SO,contribution,contribution,INR or count,-40303.0,-11335.25,103050.0,CALCULATED,gov*(1-cannib)*cm - orders*incent - ops
+OUTPUT,SO,contrib_per_order,contrib per order,INR or count,-126.25,385.1,1130.5,CALCULATED,heads*price*(1-cannib)*cm - incent
+OUTPUT,SO,breakeven_orders,breakeven orders,INR or count,inf,51.93,8.85,CALCULATED,ops/contrib_per_order
+OUTPUT,SO,breakeven_capture_pct,breakeven capture pct,INR or count,inf,57.71,3.54,CALCULATED,breakeven_orders/(societies*events)
+OUTPUT,SO,breakeven_events_per_society,breakeven events per society,INR or count,inf,13.85,0.88,CALCULATED,breakeven_orders/(societies*capture)
+OUTPUT,CH,adopters,adopters,INR or count,13.5,120.0,540.0,CALCULATED,students*eligible*adopt
+OUTPUT,CH,bookings,bookings,INR or count,27.0,480.0,4320.0,CALCULATED,adopters*freq
+OUTPUT,CH,gov,gov,INR or count,16119.0,334320.0,3438720.0,CALCULATED,bookings*party*price
+OUTPUT,CH,revenue,revenue,INR or count,1128.33,29085.84,343872.0,CALCULATED,gov*take
+OUTPUT,CH,cannibalised_revenue,cannibalised revenue,INR or count,1134.0,20462.4,138240.0,CALCULATED,bookings*cannib*party*regular*take
+OUTPUT,CH,contribution_before_ops,contribution before ops,INR or count,-815.67,1423.44,205632.0,CALCULATED,contribution + ops
+OUTPUT,CH,contribution,contribution,INR or count,-25815.67,-13576.56,197632.0,CALCULATED,revenue - cannibalised_revenue - bookings*incent - ops
+OUTPUT,CH,contrib_per_booking,contrib per booking,INR or count,-30.21,2.97,47.6,CALCULATED,party*price*take - cannib*party*regular*take - incent
+OUTPUT,CH,breakeven_bookings,breakeven bookings,INR or count,inf,5058.17,168.07,CALCULATED,ops/contrib_per_booking
+OUTPUT,CH,breakeven_adoption_pct,breakeven adoption pct,INR or count,inf,84.3,0.58,CALCULATED,breakeven_bookings/(freq*students*eligible)
+OUTPUT,LC,bags,bags,INR or count,800.0,5200.0,24000.0,CALCULATED,venues*bags*days
+OUTPUT,LC,gov,gov,INR or count,79200.0,624000.0,3600000.0,CALCULATED,bags*price
+OUTPUT,LC,revenue,revenue,INR or count,5544.0,54288.0,432000.0,CALCULATED,gov*take
+OUTPUT,LC,contribution_before_ops,contribution before ops,INR or count,3528.0,43430.4,397440.0,CALCULATED,contribution + ops
+OUTPUT,LC,contribution,contribution,INR or count,-16472.0,31430.4,391440.0,CALCULATED,revenue - bags*cannib*shelf*take - ops
+OUTPUT,LC,contrib_per_bag,contrib per bag,INR or count,4.41,8.35,16.56,CALCULATED,price*take - cannib*shelf*take
+OUTPUT,LC,breakeven_bags_per_venue_day,breakeven bags per venue day,INR or count,11.34,1.11,0.12,CALCULATED,ops/contrib_per_bag/(venues*days)
+OUTPUT,BB,groups,groups,INR or count,4.5,28.12,120.0,CALCULATED,students*hostel*adopt/group
+OUTPUT,BB,pooled_orders,pooled orders,INR or count,20.25,253.12,2160.0,CALCULATED,groups*freq*months
+OUTPUT,BB,saving_per_student_per_order,saving per student per order,INR or count,1.0,5.5,15.0,CALCULATED,basket*saving/group
+OUTPUT,BB,saving_per_student_per_year,saving per student per year,INR or count,4.5,49.5,270.0,CALCULATED,saving_per_student_per_order*freq*months
+OUTPUT,BB,orders_removed,orders removed,INR or count,10.12,253.12,4320.0,CALCULATED,pooled_orders*(replaced-1)
+OUTPUT,BB,swiggy_contribution_change,swiggy contribution change,INR or count,-73.3,3341.25,137376.0,CALCULATED,orders_removed*(dcost-fee) - pooled_orders*basket*saving*gm + pooled_orders*basket*newgov*cm_new
+SCALE,SO,contribution_10_campuses,Contribution across 10 campuses,INR/yr,-403030,-113352,1030500,CALCULATED,contribution*campuses; ignores central fixed costs
+SCALE,SO,contribution_100_campuses,Contribution across 100 campuses,INR/yr,-4030300,-1133525,10305000,CALCULATED,contribution*campuses; ignores central fixed costs
+SCALE,SO,contribution_1000_campuses,Contribution across 1000 campuses,INR/yr,-40303000,-11335250,103050000,CALCULATED,contribution*campuses; ignores central fixed costs
+SCALE,CH,contribution_10_campuses,Contribution across 10 campuses,INR/yr,-258157,-135766,1976320,CALCULATED,contribution*campuses; ignores central fixed costs
+SCALE,CH,contribution_100_campuses,Contribution across 100 campuses,INR/yr,-2581567,-1357656,19763200,CALCULATED,contribution*campuses; ignores central fixed costs
+SCALE,CH,contribution_1000_campuses,Contribution across 1000 campuses,INR/yr,-25815670,-13576560,197632000,CALCULATED,contribution*campuses; ignores central fixed costs
+SCALE,LC,contribution_10_campuses,Contribution across 10 campuses,INR/yr,-164720,314304,3914400,CALCULATED,contribution*campuses; ignores central fixed costs
+SCALE,LC,contribution_100_campuses,Contribution across 100 campuses,INR/yr,-1647200,3143040,39144000,CALCULATED,contribution*campuses; ignores central fixed costs
+SCALE,LC,contribution_1000_campuses,Contribution across 1000 campuses,INR/yr,-16472000,31430400,391440000,CALCULATED,contribution*campuses; ignores central fixed costs
+SENSITIVITY,SO,ops,"Campus ops cost (ambassador, onboarding, invoices)",INR/campus/yr,-31335,,-1335,CALCULATED,swing 30000; others at base
+SENSITIVITY,SO,capture,Share of those events Swiggy wins,INR/campus/yr,-16534,,-6136,CALCULATED,swing 10398; others at base
+SENSITIVITY,SO,events,Food events per society,INR/campus/yr,-15668,,-5559,CALCULATED,swing 10109; others at base
+SENSITIVITY,SO,societies,Societies/committees that serve food at events,INR/campus/yr,-15379,,-5559,CALCULATED,swing 9820; others at base
+SENSITIVITY,SO,heads,Attendees fed per event,INR/campus/yr,-15701,,-6969,CALCULATED,swing 8732; others at base
+SENSITIVITY,CH,cannib,Bookings that would have happened at full price anyway,INR/campus/yr,-22346,,-4807,CALCULATED,swing 17539; others at base
+SENSITIVITY,CH,ops,Merchant onboarding and slot management,INR/campus/yr,-23577,,-6577,CALCULATED,swing 17000; others at base
+SENSITIVITY,CH,incent,Swiggy-funded incentive per booking,INR/campus/yr,-20777,,-6377,CALCULATED,swing 14400; others at base
+SENSITIVITY,CH,take,Swiggy revenue as share of Dineout GOV,INR/campus/yr,-15262,,-12288,CALCULATED,swing 2974; others at base
+SENSITIVITY,CH,party,Diners per booking,INR/campus/yr,-14808,,-12345,CALCULATED,swing 2464; others at base
+SENSITIVITY,LC,venues,Bakeries/cafés near campus listing surplus,INR/campus/yr,5372,,74861,CALCULATED,swing 69489; others at base
+SENSITIVITY,LC,bags,Surplus bags sold per venue per day,INR/campus/yr,9715,,74861,CALCULATED,swing 65146; others at base
+SENSITIVITY,LC,take,Swiggy revenue as share of GOV,INR/campus/yr,22944,,47904,CALCULATED,swing 24960; others at base
+SENSITIVITY,LC,price,Price per bag,INR/campus/yr,21930,,45002,CALCULATED,swing 23072; others at base
+SENSITIVITY,LC,days,Selling days,INR/campus/yr,21408,,38112,CALCULATED,swing 16704; others at base
+SENSITIVITY,BB,replaced,Separate orders each pooled order replaces,INR/campus/yr,1443,,7138,CALCULATED,swing 5695; others at base
+SENSITIVITY,BB,adopt,"Of those, students in an active buying group",INR/campus/yr,1336,,6682,CALCULATED,swing 5346; others at base
+SENSITIVITY,BB,dcost,Delivery cost saved per order removed,INR/campus/yr,810,,5872,CALCULATED,swing 5062; others at base
+SENSITIVITY,BB,freq,Pooled orders per group,INR/campus/yr,1671,,6682,CALCULATED,swing 5012; others at base
+SENSITIVITY,BB,fee,Fee revenue lost per order removed,INR/campus/yr,810,,4607,CALCULATED,swing 3797; others at base
+AUDIT_888,BB,Noodles,Maggi 420 g: 2 x ₹79 = ₹158 vs 420 g x 2 at ₹156,INR,24,2.2,1.3,VERIFIED,HTML assumed 14.3%
+AUDIT_888,BB,Soap,"Dettol Original 400 g ₹164 vs 750 g ₹268, per gram",INR,40,30.7,12.8,VERIFIED,HTML assumed 16.7%
+AUDIT_888,BB,Biscuits,Good Day Cashew 200 g x 4 ₹180 = 4 x ₹45,INR,30,0.0,0.0,VERIFIED,HTML assumed 16.7%
+AUDIT_888,BB,Juice,Real Fruit Power Mixed 1 L x 2 ₹231 vs 2 x ₹117,INR,50,3.9,1.3,VERIFIED,HTML assumed 16.7%
+RESTAURANT_199,CH,net_price,net price,INR/cover,,189.5,,CALCULATED,"food 33%, take 8.7%, GST 5% incl., labour ₹15, regular ₹400, cannib 35%"
+RESTAURANT_199,CH,contrib_incremental_cover,contrib incremental cover,INR/cover,,94.7,,CALCULATED,"food 33%, take 8.7%, GST 5% incl., labour ₹15, regular ₹400, cannib 35%"
+RESTAURANT_199,CH,contrib_full_price_cover,contrib full price cover,INR/cover,,205.4,,CALCULATED,"food 33%, take 8.7%, GST 5% incl., labour ₹15, regular ₹400, cannib 35%"
+RESTAURANT_199,CH,blended_per_cover,blended per cover,INR/cover,,22.8,,CALCULATED,"food 33%, take 8.7%, GST 5% incl., labour ₹15, regular ₹400, cannib 35%"

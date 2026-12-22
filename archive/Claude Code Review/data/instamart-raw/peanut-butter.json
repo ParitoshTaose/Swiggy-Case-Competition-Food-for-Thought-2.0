@@ -1,0 +1,1011 @@
+{
+  "query": "peanut butter",
+  "nextOffset": "1",
+  "products": [
+    {
+      "displayName": "NOICE Crunchy Peanut Butter | 25% Protein (Jaggery Sweetened & No Preservatives)",
+      "brand": "NOICE",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "3DMEWH2J95",
+          "skuId": "33MTONW0WX",
+          "quantityDescription": "250 g x 2",
+          "displayName": "NOICE Crunchy Peanut Butter | 25% Protein (Jaggery Sweetened & No Preservatives)",
+          "brandName": "NOICE",
+          "price": {
+            "mrp": 250,
+            "offerPrice": 200,
+            "unitLevelPrice": "40/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/16/1ad49a62-98f0-4f24-9114-ccebc40cea9a_170946-1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "2.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "IZZ56RUYTX",
+          "skuId": "W7VVBQJIA7",
+          "quantityDescription": "250 g",
+          "displayName": "NOICE Crunchy Peanut Butter | 25% Protein (Jaggery Sweetened & No Preservatives)",
+          "brandName": "NOICE",
+          "price": {
+            "mrp": 125,
+            "offerPrice": 100,
+            "unitLevelPrice": "40/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/16/1ad49a62-98f0-4f24-9114-ccebc40cea9a_170946-1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "2.6k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "Only 6 unit(s) of this item can be added per order."
+        }
+      ],
+      "productId": "6XBA49NA3Y",
+      "parentProductId": "B5E3YNGRYJ",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Pintola Dark Chocolate Peanut Butter Crunchy Protein & Dietary Fiber, Gluten Free",
+      "brand": "Pintola",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "SZD6LI7WLJ",
+          "skuId": "ZJ5U1KRRNO",
+          "quantityDescription": "350 g",
+          "displayName": "Pintola Dark Chocolate Peanut Butter Crunchy Protein & Dietary Fiber, Gluten Free",
+          "brandName": "Pintola",
+          "price": {
+            "mrp": 180,
+            "offerPrice": 164,
+            "unitLevelPrice": "46.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/25/1e0e440e-2e5f-4194-b379-2d2b300fd0af_63265_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "8.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 5,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "Y2L48WOM1E",
+      "parentProductId": "TZE39B78M0",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "MyFitness Chocolate Peanut Butter Crunchy Spread (High Protein)",
+      "brand": "MyFitness",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "6Y8KWNABA1",
+          "skuId": "JYVM2Y8LFA",
+          "quantityDescription": "510 g",
+          "displayName": "MyFitness Chocolate Peanut Butter Crunchy Spread (High Protein)",
+          "brandName": "MyFitness",
+          "price": {
+            "mrp": 319,
+            "offerPrice": 269,
+            "unitLevelPrice": "52.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/16/8ac6f8f2-0e48-4237-95f3-858c774f8b83_1_MN_03047492-5dde-42a1-a712-5e24b6d6e58c.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "11.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 8,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "0YSSY1LH3L",
+      "parentProductId": "LIN1VSG228",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Sundrop Chocolate Crunchy Peanut Butter | Rich Chocolate Taste | Delicious & Crunchy",
+      "brand": "Sundrop",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "6U8T54H9W9",
+          "skuId": "M6MWH6BTZF",
+          "quantityDescription": "500 g",
+          "displayName": "Sundrop Chocolate Crunchy Peanut Butter | Rich Chocolate Taste | Delicious & Crunchy",
+          "brandName": "Sundrop",
+          "price": {
+            "mrp": 199,
+            "offerPrice": 159,
+            "unitLevelPrice": "31.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/16/23ceb326-358e-42cb-ae7b-7f6683090276_919109_1.png",
+          "rating": {
+            "value": "4.2",
+            "count": "1.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "Q22G0BMU95",
+      "parentProductId": "VIXO95TI3Z",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Pintola All Natural Peanut Butter Crunchy, Unsweetened,Protein, Gluten Free, Vegan, Cholesterol Free",
+      "brand": "Pintola",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "9D2PDS3FO1",
+          "skuId": "YIRHC8UI9N",
+          "quantityDescription": "350 g x 2",
+          "displayName": "Pintola All Natural Peanut Butter Crunchy, Unsweetened,Protein, Gluten Free, Vegan, Cholesterol Free",
+          "brandName": "Pintola",
+          "price": {
+            "mrp": 340,
+            "offerPrice": 303,
+            "unitLevelPrice": "43.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/25/fd23f425-f3e7-4a8a-9c9d-8fa2b103ea10_6829_1.png",
+          "rating": {
+            "value": "4.2",
+            "count": "8.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "D3O0H03WDS",
+          "skuId": "5X1DI69RVS",
+          "quantityDescription": "350 g",
+          "displayName": "Pintola All Natural Peanut Butter Crunchy, Unsweetened,Protein, Gluten Free, Vegan, Cholesterol Free",
+          "brandName": "Pintola",
+          "price": {
+            "mrp": 170,
+            "offerPrice": 155,
+            "unitLevelPrice": "44.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/25/fd23f425-f3e7-4a8a-9c9d-8fa2b103ea10_6829_1.png",
+          "rating": {
+            "value": "4.2",
+            "count": "8.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "E5KAGC5EBU",
+      "parentProductId": "GPPBJFUQ2N",
+      "isPromoted": false,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_BEST_SELLER",
+          "text": "Bestseller",
+          "backgroundColor": "#238BF4"
+        }
+      ]
+    },
+    {
+      "displayName": "Pintola All Natural Peanut Butter Creamy, Unsweetened,Protein, Gluten Free, Vegan, Cholesterol Free",
+      "brand": "Pintola",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "R2W8H3A49Y",
+          "skuId": "SBA8ARHDI2",
+          "quantityDescription": "350 g",
+          "displayName": "Pintola All Natural Peanut Butter Creamy, Unsweetened,Protein, Gluten Free, Vegan, Cholesterol Free",
+          "brandName": "Pintola",
+          "price": {
+            "mrp": 170,
+            "offerPrice": 155,
+            "unitLevelPrice": "44.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/25/01bc05d7-5b56-4416-9c13-f0df99bdf72b_6828_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "3.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "SWGF7VLMGI",
+      "parentProductId": "BJP1SGWBUJ",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Disano Peanut Butter Crunchy",
+      "brand": "Disano",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "LKEWTV5CTD",
+          "skuId": "WS1I3XHDCB",
+          "quantityDescription": "924 g",
+          "displayName": "Disano Peanut Butter Crunchy",
+          "brandName": "Disano",
+          "price": {
+            "mrp": 450,
+            "offerPrice": 220,
+            "unitLevelPrice": "23.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/10/b5955f5f-93de-4bde-989e-d431775ae420_775889_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "2.7k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "620L6REVJ2",
+      "parentProductId": "VYCRCAWOYY",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Pintola All Natural Peanut Butter Crunchy, Unsweetened,Protein, Gluten Free, Vegan, Cholesterol Free",
+      "brand": "Pintola",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "A31NCMM9W7",
+          "skuId": "SBVLJWXY7N",
+          "quantityDescription": "1 kg",
+          "displayName": "Pintola All Natural Peanut Butter Crunchy, Unsweetened,Protein, Gluten Free, Vegan, Cholesterol Free",
+          "brandName": "Pintola",
+          "price": {
+            "mrp": 430,
+            "offerPrice": 388,
+            "unitLevelPrice": "38.8/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/25/09463077-1b6a-494f-855d-ca5f2c97ba5a_21978_1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "5.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 6,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "S6VMJEQ69G",
+      "parentProductId": "YBVWR8S07F",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Sundrop Regular Creamy Peanut Butter 26g Protein per 100g",
+      "brand": "Sundrop",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "XJPXY6QKRW",
+          "skuId": "X9RBPHRZLN",
+          "quantityDescription": "300 g",
+          "displayName": "Sundrop Regular Creamy Peanut Butter 26g Protein per 100g",
+          "brandName": "Sundrop",
+          "price": {
+            "mrp": 99,
+            "offerPrice": 95,
+            "unitLevelPrice": "31.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/4/14/a79800a6-b6cf-4d7e-b23e-e47b83f5075b_42660_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "4k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "JZ3LXNQKOR",
+      "parentProductId": "GRXDHQXQD6",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Pintola Dark Chocolate Peanut Butter Creamy",
+      "brand": "Pintola",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "9GFJUGKBUU",
+          "skuId": "DSANMOD894",
+          "quantityDescription": "1 kg",
+          "displayName": "Pintola Dark Chocolate Peanut Butter Creamy",
+          "brandName": "Pintola",
+          "price": {
+            "mrp": 475,
+            "offerPrice": 432,
+            "unitLevelPrice": "43.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/25/1242c449-1c86-4516-b63a-8b732e1b55ab_21968_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "3.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "H5ECWS31PU",
+      "parentProductId": "1CJTQL2PC1",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "MyFitness 26g Protein Chocolate Peanut Butter Crunchy | Crunchy Peanut Butter Spread with Premium Roasted Peanuts",
+      "brand": "MyFitness",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "XR7CFMFKVD",
+          "skuId": "M178DLN2ZI",
+          "quantityDescription": "210 g x 2",
+          "displayName": "MyFitness 26g Protein Chocolate Peanut Butter Crunchy | Crunchy Peanut Butter Spread with Premium Roasted Peanuts",
+          "brandName": "MyFitness",
+          "price": {
+            "mrp": 318,
+            "offerPrice": 278,
+            "unitLevelPrice": "66.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/16/21b8693a-ed99-4b9d-84d3-175e77b7fbde_1_MN_97393a49-7eaa-4fd4-9ca1-395167dde5c5.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "RJ52SPFPO0",
+          "skuId": "H7YWTAWG85",
+          "quantityDescription": "210 g",
+          "displayName": "MyFitness 26g Protein Chocolate Peanut Butter Crunchy | Crunchy Peanut Butter Spread with Premium Roasted Peanuts",
+          "brandName": "MyFitness",
+          "price": {
+            "mrp": 159,
+            "offerPrice": 139,
+            "unitLevelPrice": "66.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/16/21b8693a-ed99-4b9d-84d3-175e77b7fbde_1_MN_97393a49-7eaa-4fd4-9ca1-395167dde5c5.jpg",
+          "rating": {
+            "value": "4.4",
+            "count": "8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "9956KXSZ5G",
+      "parentProductId": "LIN1VSG228",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Pintola High Protein Dark Chocolate Peanut Butter Creamy, Added Whey, 30% Protein, High In Fiber",
+      "brand": "Pintola",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "YRRD01OXA0",
+          "skuId": "1AY7SLOHBI",
+          "quantityDescription": "510 g",
+          "displayName": "Pintola High Protein Dark Chocolate Peanut Butter Creamy, Added Whey, 30% Protein, High In Fiber",
+          "brandName": "Pintola",
+          "price": {
+            "mrp": 375,
+            "offerPrice": 341,
+            "unitLevelPrice": "66.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/8/14/c67ba786-2a05-4031-9808-e0844ef6b3e5_98704_1.png",
+          "rating": {
+            "value": "4.4",
+            "count": "3.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "IVHKGYJN35",
+      "parentProductId": "H9R38E89Y0",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "The Whole Truth Crunchy Peanut Butter (Unsweetened)",
+      "brand": "The Whole Truth",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "A0QTFSFZ3S",
+          "skuId": "S81JMJFOW4",
+          "quantityDescription": "325 g x 3",
+          "displayName": "The Whole Truth Crunchy Peanut Butter (Unsweetened)",
+          "brandName": "The Whole Truth",
+          "price": {
+            "mrp": 630,
+            "offerPrice": 578,
+            "unitLevelPrice": "59.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/5/05072ed4-28d0-42bc-85eb-54a827b338fa_1_MN_21f7326d-8367-4bfd-a622-96b31cde2641.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "1.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "WD7F3BN5AR",
+          "skuId": "XKG5FOGWAR",
+          "quantityDescription": "325 g x 2",
+          "displayName": "The Whole Truth Crunchy Peanut Butter (Unsweetened)",
+          "brandName": "The Whole Truth",
+          "price": {
+            "mrp": 420,
+            "offerPrice": 386,
+            "unitLevelPrice": "59.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/5/05072ed4-28d0-42bc-85eb-54a827b338fa_1_MN_21f7326d-8367-4bfd-a622-96b31cde2641.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "1.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "H1OX5YXQMI",
+          "skuId": "Z4UGMSL4QH",
+          "quantityDescription": "325 g",
+          "displayName": "The Whole Truth Crunchy Peanut Butter (Unsweetened)",
+          "brandName": "The Whole Truth",
+          "price": {
+            "mrp": 210,
+            "offerPrice": 197,
+            "unitLevelPrice": "60.6/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/10/5/05072ed4-28d0-42bc-85eb-54a827b338fa_1_MN_21f7326d-8367-4bfd-a622-96b31cde2641.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "1.5k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 4,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "ZGAQOR1Y4M",
+      "parentProductId": "LHMTVHT2AW",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Sundrop Zero 27g High Protein Crunchy Peanut Butter | Delicious & Nutritious",
+      "brand": "Sundrop",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "TUTKHJRQAZ",
+          "skuId": "XTUCMNTJ35",
+          "quantityDescription": "924 g",
+          "displayName": "Sundrop Zero 27g High Protein Crunchy Peanut Butter | Delicious & Nutritious",
+          "brandName": "Sundrop",
+          "price": {
+            "mrp": 325,
+            "offerPrice": 249,
+            "unitLevelPrice": "26.9/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/12/16/ab6f094b-bebc-4e60-ac6e-b72f0fc23260_424810_1.png",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "7UTJZVGO8K",
+      "parentProductId": "TS66WOFA1L",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "MyFitness Chocolate Peanut Butter Crunchy Spread (High Protein)",
+      "brand": "MyFitness",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "6Y8KWNABA1",
+          "skuId": "JYVM2Y8LFA",
+          "quantityDescription": "510 g",
+          "displayName": "MyFitness Chocolate Peanut Butter Crunchy Spread (High Protein)",
+          "brandName": "MyFitness",
+          "price": {
+            "mrp": 319,
+            "offerPrice": 269,
+            "unitLevelPrice": "52.7/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/11/16/8ac6f8f2-0e48-4237-95f3-858c774f8b83_1_MN_03047492-5dde-42a1-a712-5e24b6d6e58c.jpg",
+          "rating": {
+            "value": "4.5",
+            "count": "11.8k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 8,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "0YSSY1LH3L",
+      "parentProductId": "LIN1VSG228",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "Pintola Dark Chocolate Peanut Butter Crunchy",
+      "brand": "Pintola",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "MPVE3805V0",
+          "skuId": "L07G90SHUY",
+          "quantityDescription": "1 kg",
+          "displayName": "Pintola Dark Chocolate Peanut Butter Crunchy",
+          "brandName": "Pintola",
+          "price": {
+            "mrp": 475,
+            "offerPrice": 432,
+            "unitLevelPrice": "43.2/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/25/0c54331c-dd16-4547-a45e-6f5ba12aa931_663107_1.png",
+          "rating": {
+            "value": "4.1",
+            "count": "100"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "7D1UDOBPZQ",
+      "parentProductId": "5AKBMVT3C0",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "NOICE Chocolate Peanut Butter | 22% Protein (Date Sweetened & No Preservatives)",
+      "brand": "NOICE",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "NDJJIYJHLK",
+          "skuId": "V2P9Q1HI6F",
+          "quantityDescription": "250 g x 2",
+          "displayName": "NOICE Chocolate Peanut Butter | 22% Protein (Date Sweetened & No Preservatives)",
+          "brandName": "NOICE",
+          "price": {
+            "mrp": 378,
+            "offerPrice": 302,
+            "unitLevelPrice": "60.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/16/e54ecc4f-f840-4d9c-bbee-93e59fe27040_758055-1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "2.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "251NDXAGIJ",
+          "skuId": "BOYPPFSIBY",
+          "quantityDescription": "250 g",
+          "displayName": "NOICE Chocolate Peanut Butter | 22% Protein (Date Sweetened & No Preservatives)",
+          "brandName": "NOICE",
+          "price": {
+            "mrp": 189,
+            "offerPrice": 151,
+            "unitLevelPrice": "60.4/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/16/e54ecc4f-f840-4d9c-bbee-93e59fe27040_758055-1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "2.3k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "TEF64H0CFA",
+      "parentProductId": "5G0FZ4V4JM",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Pintola All Natural Peanut Butter, Extra Crunchy, Unsweetened, 30g Protein, Vegan, Gluten Free",
+      "brand": "Pintola",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "QWGWP3HT7D",
+          "skuId": "8PU4BXUI69",
+          "quantityDescription": "350 g",
+          "displayName": "Pintola All Natural Peanut Butter, Extra Crunchy, Unsweetened, 30g Protein, Vegan, Gluten Free",
+          "brandName": "Pintola",
+          "price": {
+            "mrp": 170,
+            "offerPrice": 155,
+            "unitLevelPrice": "44.3/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/11/25/82c8caed-9a0a-4b0f-8d0d-6042f9daff64_429875_1.png",
+          "rating": {
+            "value": "3.8",
+            "count": "74"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 3,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "QAM3TAQEIM",
+      "parentProductId": "OOZ4BM6SMK",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    },
+    {
+      "displayName": "NOICE Creamy Peanut Butter | 25% Protein (Jaggery Sweetened & No Preservatives)",
+      "brand": "NOICE",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "SRA5HJJ6IV",
+          "skuId": "2ZUKCCB7QH",
+          "quantityDescription": "250 g x 2",
+          "displayName": "NOICE Creamy Peanut Butter | 25% Protein (Jaggery Sweetened & No Preservatives)",
+          "brandName": "NOICE",
+          "price": {
+            "mrp": 250,
+            "offerPrice": 200,
+            "unitLevelPrice": "40/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/16/8abb7ae9-d119-4b9d-8899-1883d6df589a_770720-1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "1.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 1,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        },
+        {
+          "spinId": "C2BFF4C8AJ",
+          "skuId": "I5QW91Y20O",
+          "quantityDescription": "250 g",
+          "displayName": "NOICE Creamy Peanut Butter | 25% Protein (Jaggery Sweetened & No Preservatives)",
+          "brandName": "NOICE",
+          "price": {
+            "mrp": 125,
+            "offerPrice": 100,
+            "unitLevelPrice": "40/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/7/16/8abb7ae9-d119-4b9d-8899-1883d6df589a_770720-1.png",
+          "rating": {
+            "value": "4.3",
+            "count": "1.1k"
+          },
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "33A2XWUAYK",
+      "parentProductId": "3MROWMGVY8",
+      "isPromoted": false
+    },
+    {
+      "displayName": "Pintola High Protein All Natural Peanut Butter Unsweetened 37% Protein (Creamy)",
+      "brand": "Pintola",
+      "inStock": true,
+      "isAvail": true,
+      "variations": [
+        {
+          "spinId": "T0B7RKZGR9",
+          "skuId": "QOOUP1G9AV",
+          "quantityDescription": "510 g",
+          "displayName": "Pintola High Protein All Natural Peanut Butter Unsweetened 37% Protein (Creamy)",
+          "brandName": "Pintola",
+          "price": {
+            "mrp": 398,
+            "offerPrice": 362,
+            "unitLevelPrice": "71/100 g"
+          },
+          "isInStockAndAvailable": true,
+          "variantInStock": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/9/14/eeddc13a-b6b7-47ce-b7a2-003d9806a817_1_MN_ed81fded-99d6-4324-993d-24605bba762e.jpg",
+          "sla": {
+            "value": "8",
+            "unit": "MINS"
+          },
+          "vegClassifier": "VEG_CLASSIFIER_INVALID",
+          "maxQuantity": 2,
+          "maxQuantityMessage": "That’s all we have in stock at the moment!"
+        }
+      ],
+      "productId": "BCAL0AG12D",
+      "parentProductId": "98FNJ1CHJV",
+      "isPromoted": true,
+      "badges": [
+        {
+          "type": "BADGE_TYPE_AD",
+          "text": "Ad",
+          "backgroundColor": "rgba(2,6,12,0.05)"
+        }
+      ]
+    }
+  ]
+}

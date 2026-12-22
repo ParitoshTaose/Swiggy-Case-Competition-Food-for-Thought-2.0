@@ -1,0 +1,16 @@
+{
+  "auditType": "food_single_campus_point_in_time_audit",
+  "location": "Vile Parle West / NMIMS Mumbai area (19.1035, 72.8371)",
+  "timestamp": "2026-12-20T15:51:39.882355+05:30",
+  "searches": {
+    "thali": {
+      "_error": "Error: Rate limited; retry after ? s"
+    },
+    "meal box": {
+      "_error": "Error: Rate limited; retry after ? s"
+    },
+    "combo": {
+      "_error": "Error: Rate limited; retry after ? s"
+    }
+  }
+}
